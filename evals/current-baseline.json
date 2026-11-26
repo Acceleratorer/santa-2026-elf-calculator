@@ -1,20 +1,42 @@
 {
-  "checked_on": "2026-11-26",
+  "checked_at_utc": "2026-11-26T16:41:25Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "metric": "total instruction count; lower is better",
-  "public_portfolio_score": 127796,
-  "best_public_kernel_score": 127795,
-  "merged_public_score": 127795,
+  "best_replayed_public_kernel_score": 127692,
+  "merged_public_score": 127692,
   "invalid_programs": 0,
-  "leaderboard_best_score_snapshot": 124462,
-  "gap_to_snapshot": 3333,
-  "sources": [
-    "asteriospanoras/santa-2026-elf-programs-and-experiments",
-    "ozertuu/santa-2026-multi-engine-frontier-lb-127-796",
-    "ishankarnick/santa-2026-frontier-programs-127-796",
-    "avazaku/elf-calc-live-range-compactor",
-    "alexchilton/rudolph-the-red-nosed-register-allocator"
-  ]
+  "candidate_audit": {
+    "kernel_output_files": 17,
+    "dataset_portfolios": 4,
+    "full_candidate_pool_merge_score": 127692,
+    "merged_source_counts": {
+      "asteriospanoras/santa-2026-elf-programs-and-experiments (2026-11-26 16:23 UTC)": 988,
+      "ozertuu/santa-2026-multi-engine-frontier-lb-127-692": 12
+    }
+  },
+  "leaderboard_best_score_snapshot": 124442,
+  "leaderboard_checked_at_utc": "2026-11-26T16:41:25Z",
+  "gap_to_snapshot": 3250,
+  "reproduction_inputs": [
+    {
+      "ref": "asteriospanoras/santa-2026-elf-programs-and-experiments",
+      "file": "best_programs.csv",
+      "file_timestamp_utc": "2026-11-26T16:23:57Z",
+      "exact_replay_score": 127713,
+      "license": "Apache-2.0",
+      "sha256": "b4f129a198aec0fcb6a6abedce55cbff5f73696e81c05e93432723bb67a4146e"
+    },
+    {
+      "ref": "ozertuu/santa-2026-multi-engine-frontier-lb-127-692",
+      "file": "submission.csv",
+      "kernel_last_run_utc": "2026-11-26T16:27:58Z",
+      "exact_replay_score": 127692,
+      "sha256": "fb27eee847b87fa4958c9250d611443b43dc1cc670c8b5452de5c0b945ea7095"
+    }
+  ],
+  "merge_command": "python -m elfcalc build --puzzles data/raw/puzzles.csv --output data/processed/submission.csv data/raw/asterios-1625/best_programs.csv data/raw/kernels/ozertuu-1627/submission.csv",
+  "merged_output_sha256": "7a4b8982810355fc540e5f953ad445a701123cf6f551ad962ebae3b4d20546ab",
+  "submission_made": false
 }

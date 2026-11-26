@@ -1,0 +1,20 @@
+{
+  "checked_on": "2026-11-26",
+  "competition": "santa-2026",
+  "scored_puzzles": 1000,
+  "practice_puzzles": 200,
+  "metric": "total instruction count; lower is better",
+  "public_portfolio_score": 127796,
+  "best_public_kernel_score": 127795,
+  "merged_public_score": 127795,
+  "invalid_programs": 0,
+  "leaderboard_best_score_snapshot": 124462,
+  "gap_to_snapshot": 3333,
+  "sources": [
+    "asteriospanoras/santa-2026-elf-programs-and-experiments",
+    "ozertuu/santa-2026-multi-engine-frontier-lb-127-796",
+    "ishankarnick/santa-2026-frontier-programs-127-796",
+    "avazaku/elf-calc-live-range-compactor",
+    "alexchilton/rudolph-the-red-nosed-register-allocator"
+  ]
+}

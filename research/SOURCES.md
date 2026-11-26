@@ -1,15 +1,15 @@
 # Research sources
 
-Checked 2026-11-26 16:17 UTC. Public pages and local API downloads can change; record the retrieval time and exact replay score with each experiment.
+Checked 2026-11-26 16:41 UTC. Public pages and local API downloads can change; record the retrieval time and exact replay score with each experiment.
 
 ## Competition and data
 
 - [Santa 2026 — The Elf Calculator](https://www.kaggle.com/competitions/santa-2026): competition overview, data, rules, discussions, and leaderboard.
 - [Kaggle API documentation](https://www.kaggle.com/docs/api): official command-line/API entry point.
-- [Santa 2026 Elf Calculator: Programs + Experiments](https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments), Apache-2.0. Its 2026-11-26 16:08 UTC `best_programs.csv` replays to 127,734; the dataset itself is not committed.
-- [Ozertuu — Multi-Engine Frontier, 127,713](https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-713). Latest checked run: 2026-11-26 16:14 UTC; its output replays to 127,713.
+- [Santa 2026 Elf Calculator: Programs + Experiments](https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments), Apache-2.0. Its 2026-11-26 16:23 UTC `best_programs.csv` replays to 127,713; the dataset itself is not committed.
+- [Ozertuu — Multi-Engine Frontier, 127,692](https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-692). Latest checked run: 2026-11-26 16:27 UTC; its output replays to 127,692.
 - [Ishan Karnick — Frontier Programs, 127,734](https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-734). Output replays to 127,734.
-- The current 127,713 merge uses 979 Asterios rows and 21 Ozertuu rows. See `evals/current-baseline.json` for the exact input references and source counts.
+- The current 127,692 merge uses 988 Asterios rows and 12 Ozertuu rows. An audit of all 17 downloaded kernel outputs and four Asterios dataset snapshots found no lower total. See `evals/current-baseline.json` for exact input hashes and source counts.
 
 ## Local notebooks retained for research
 

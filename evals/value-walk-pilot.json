@@ -2,7 +2,7 @@
   "checked_on": "2026-11-26",
   "baseline_score": 127773,
   "baseline_source": "asteriospanoras/santa-2026-elf-programs-and-experiments, best_programs.csv fetched 2026-11-26 15:52 UTC",
-  "current_frontier_score": 127713,
+  "current_frontier_score": 127692,
   "selection": "24 highest-instruction-count eligible puzzles; each had at most 504 unique values",
   "puzzles": [
     "scored_0051", "scored_0218", "scored_0183", "scored_0744", "scored_0729", "scored_0269",
@@ -29,6 +29,6 @@
       "strict_instruction_savings": 0
     }
   },
-  "relevance": "All 24 pilot puzzle programs are unchanged in the current 127,713 frontier.",
+  "relevance": "All 24 pilot puzzle programs are unchanged in the current 127,692 frontier.",
   "source_files_kept_out_of_git": true
 }

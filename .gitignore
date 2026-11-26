@@ -1,0 +1,12 @@
+# Kaggle data, downloaded notebooks, and generated submissions are local artifacts.
+data/raw/
+data/processed/
+research/notebooks/*.ipynb
+submission.csv
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env

@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is 127,290 instructions across all 1,000 scored puzzles. Kaggle’s leading public score was 124,053 at the 2026-11-27 16:28 UTC check, leaving a 3,237-instruction gap. We have not reached top 1 and have not submitted to Kaggle. The local score is an exact replay, not a competition submission result.
+The latest verified local portfolio is 127,267 instructions across all 1,000 scored puzzles. Kaggle’s leading public score was 124,010 at the 2026-11-27 17:11 UTC check, leaving a 3,257-instruction gap. We have not reached top 1 and have not submitted to Kaggle. The local score is an exact replay, not a competition submission result.
 
 ## Quick start
 
@@ -22,7 +22,7 @@ Replace `data/raw/candidate.csv` with the candidate file you want to evaluate. C
 
 ## Reproduce the recorded frontier
 
-The exact public-input manifest is in evals/public-audit-inputs.json. It pins 153 unique candidate files across 208 candidate paths, lists 55 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
+The exact public-input manifest is in evals/public-audit-inputs.json. It pins 159 unique candidate files across 214 candidate paths, lists 55 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
 
     $manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json
     if ((Get-FileHash -LiteralPath $manifest.puzzles_path -Algorithm SHA256).Hash -ne $manifest.puzzles_sha256) { throw 'Puzzle hash mismatch' }

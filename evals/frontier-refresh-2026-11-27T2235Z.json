@@ -1,0 +1,55 @@
+{
+  "checked_at_utc": "2026-11-27T22:35:00Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 127172,
+  "verified_local_score": 127171,
+  "instruction_savings": 1,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 1,
+  "new_unique_candidate_files": 1,
+  "input_count": 212,
+  "candidate_path_count": 277,
+  "duplicate_paths_omitted": 65,
+  "output_path": "data/processed/frontier-plus-2235Z.csv",
+  "output_sha256": "0069DFA99116EA1CEA48881F87954E40D8D57EF00EDC8B39AB46FC1609D5AA29",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0898",
+      "previous_instructions": 77,
+      "instructions": 76
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-27T22:35:00Z",
+    "best_score": 123964,
+    "best_submission_time_utc": "2026-11-27T22:35:02.533Z",
+    "best_team_name": "Amin Eb",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 1",
+    "gap_to_snapshot": 3207
+  },
+  "local_gap_to_public_leader": 3207,
+  "top1_reached": false,
+  "submission_made": false,
+  "retrieval_batch": "kaggle-refresh-2026-11-27T2235Z",
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2235Z/ozertuu/submission.csv",
+      "source_ref": "ozertuu/santa-2026-verified-frontier-lb-127-171",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-127-171",
+      "kernel_run_utc": "2026-11-27T22:30:24.880Z",
+      "replay_score": 127171,
+      "selected_rows": 1,
+      "sha256": "A75C7B7121D46CD4ED76D133524B24EEAFF442CBBE8640D317D39E1C5C301041"
+    }
+  ],
+  "related_analysis": {
+    "source_ref": "asteriospanoras/santa-2026-1-gift-per-run-best-public-score",
+    "kernel_run_utc": "2026-11-27T22:30:45.857Z",
+    "observed_change": "scored_0898: 77 -> 76",
+    "output_status": "analysis log only; no submission CSV emitted"
+  }
+}

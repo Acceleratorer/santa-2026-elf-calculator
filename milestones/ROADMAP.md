@@ -33,9 +33,9 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: 127,176 instructions.
-- Kaggle public leaderboard snapshot at 2026-11-27 22:10 UTC: 123,974.
-- Current gap: 3,202 instructions. Lower scores rank higher.
+- Verified local frontier: 127,167 instructions.
+- Kaggle public leaderboard snapshot at 2026-11-27 22:53 UTC: 123,955.
+- Current gap: 3,212 instructions. Lower scores rank higher.
 - Refresh the leaderboard and public inputs before reporting a new result.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
@@ -52,3 +52,15 @@
 - The public two-lineage CP-SAT study proves that 228 of 232 analyzed puzzles cannot improve by splicing those two existing lineages alone. Generate new intermediate values before spending more time on the same splice search; test the four open cases separately.
 - Reproduce one additional optimizer stage from Goodpjw’s Apache-2.0 toolkit on practice puzzles, then carry only replay-valid strict savings to a scored holdout.
 - Keep Kaggle submission score separate from exact local replay and submit only after checking the current public leaderboard and validating all 1,000 rows.
+
+## 2026-11-27 22:35 UTC — refresh the public frontier to 127,171
+
+- Replayed Ozertuu’s newest 127,171 output; it is valid across all 1,000 scored puzzles and shortens `scored_0898` from 77 to 76 instructions.
+- The 212-file pool across 277 candidate paths (65 duplicates) replays validly at 127,171, one instruction below the 22:23 checkpoint. Output SHA-256: `0069DFA99116EA1CEA48881F87954E40D8D57EF00EDC8B39AB46FC1609D5AA29`.
+- Kaggle’s public leaderboard check at 22:35 UTC was 123,964, leaving a 3,207-instruction gap. No submission was made. Full hashes and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T2235Z.json`.
+
+## 2026-11-27 22:53 UTC — refresh the public frontier to 127,167
+
+- Replayed six new public outputs from Ozertuu, Goodpjw, Ishan, ELDLABL0, and Hanif. All are valid across the 1,000 scored puzzles; ELDLABL0 supplies three strict improvements and Ozertuu supplies one.
+- The 218-file pool across 283 candidate paths (65 duplicates) replays validly at 127,167, four instructions below the 22:35 checkpoint. Output SHA-256: `49D544996EFC1A55066FE7B3E5FC1259200DB04103B00AC168A22E8C3111D54A`.
+- Kaggle’s public leaderboard check at 22:53 UTC was 123,955, leaving a 3,212-instruction gap. No submission was made. Full hashes and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T2245Z.json`.

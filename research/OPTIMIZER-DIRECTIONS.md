@@ -2,8 +2,8 @@
 
 ## Current state
 
-- Verified local frontier: 127,176 instructions over all 1,000 scored puzzles.
-- Best public leaderboard score at the 2026-11-27 22:10 UTC check: 123,974; local gap: 3,202.
+- Verified local frontier: 127,167 instructions over all 1,000 scored puzzles.
+- Best public leaderboard score at the 2026-11-27 22:53 UTC check: 123,955; local gap: 3,212.
 - No Kaggle submission has been made. The local replay score is not a Kaggle submission score.
 - The exact public pool is pinned in evals/public-audit-inputs.json. Raw source files stay under ignored data/raw.
 
@@ -26,6 +26,6 @@ The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpj
 ## Reproducibility
 
 - Latest input hashes, sources, and exact build output: evals/public-audit-inputs.json.
-- Latest frontier and leaderboard comparison: evals/frontier-refresh-2026-11-27T2210Z.json.
+- Latest frontier and leaderboard comparison: evals/frontier-refresh-2026-11-27T2245Z.json.
 - Historical optimizer pilots: evals/README.md and logs/experiment-log.md.
 - Competition resources: [data](https://www.kaggle.com/competitions/santa-2026/data), [code](https://www.kaggle.com/competitions/santa-2026/code), [models](https://www.kaggle.com/competitions/santa-2026/models), and [discussion](https://www.kaggle.com/competitions/santa-2026/discussion).

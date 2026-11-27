@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is 127,334 instructions across all 1,000 scored puzzles. Kaggle’s leading public score was 124,099 when checked at 2026-11-27 10:56 UTC, leaving a gap of 3,235 instructions. We have not reached top 1 and have not submitted to Kaggle. The score is a local exact replay, not a competition submission result.
+The latest verified local portfolio is 127,329 instructions across all 1,000 scored puzzles. Kaggle’s leading public score was 124,099 when checked at 2026-11-27 11:47 UTC, leaving a gap of 3,230 instructions. We have not reached top 1 and have not submitted to Kaggle. The score is a local exact replay, not a competition submission result.
 
 ## Quick start
 
@@ -22,7 +22,7 @@ Replace `data/raw/candidate.csv` with the candidate file you want to evaluate. C
 
 ## Reproduce the recorded frontier
 
-The exact public-input manifest is in evals/public-audit-inputs.json. It pins 92 unique candidate files, lists 25 duplicate paths separately, and records source links plus the available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
+The exact public-input manifest is in evals/public-audit-inputs.json. It pins 105 unique candidate files across 137 candidate paths, lists 32 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
 
     $manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json
     if ((Get-FileHash -LiteralPath $manifest.puzzles_path -Algorithm SHA256).Hash -ne $manifest.puzzles_sha256) { throw 'Puzzle hash mismatch' }

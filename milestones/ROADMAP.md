@@ -14,8 +14,8 @@
 
 ## M2 — Reproduce the public frontier · complete
 
-- Pin 153 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 214 candidate paths and mark 55 byte-identical copies separately.
-- Replay the shortest valid portfolio at 127,267 instructions across 1,000 puzzles.
+- Pin 153 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 216 candidate paths and mark 55 byte-identical copies separately.
+- Replay the shortest valid portfolio at 127,265 instructions across 1,000 puzzles.
 - Record the output hash and source counts in evals/current-baseline.json.
 - Keep full inputs and generated portfolios outside Git.
 
@@ -33,9 +33,9 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: 127,267 instructions.
+- Verified local frontier: 127,265 instructions.
 - Kaggle public leaderboard snapshot at 2026-11-27 17:11 UTC: 124,010.
-- Current gap: 3,257 instructions. Lower scores rank higher.
+- Current gap: 3,255 instructions. Lower scores rank higher.
 - Refresh the leaderboard and public inputs before reporting a new result.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 

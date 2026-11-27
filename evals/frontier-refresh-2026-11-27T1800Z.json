@@ -1,0 +1,92 @@
+{
+  "checked_at_utc": "2026-11-27T18:07:23Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 127265,
+  "verified_local_score": 127263,
+  "instruction_savings": 2,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 5,
+  "new_unique_candidate_files": 3,
+  "input_count": 163,
+  "candidate_path_count": 221,
+  "duplicate_paths_omitted": 58,
+  "output_path": "data/processed/frontier-plus-1800Z.csv",
+  "output_sha256": "231D72BA7E6CE7E8CE6579C6B3E6C8811019664DEB2EBE87858D40F2AFA695AC",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0247",
+      "previous_instructions": 105,
+      "instructions": 104
+    },
+    {
+      "puzzle_id": "scored_0391",
+      "previous_instructions": 186,
+      "instructions": 185
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-27T18:07:23Z",
+    "best_score": 124010,
+    "best_submission_time_utc": "2026-11-27T17:03:25.256Z",
+    "best_team_name": "Amin Eb",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 1",
+    "gap_to_snapshot": 3253
+  },
+  "local_gap_to_public_leader": 3253,
+  "top1_reached": false,
+  "submission_made": false,
+  "retrieval_batch": "kaggle-refresh-2026-11-27T1800Z",
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1800Z/eldlabl0-structural/submission.csv",
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "kernel_run_utc": "2026-11-27T17:44:29.233Z",
+      "replay_score": 127264,
+      "selected_rows": 0,
+      "sha256": "8EDFAA1E417ED6C35E0D659EA0B63979BF82A417F80D071193460198B3360D13"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1800Z/goodpjw-127-263/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-263",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-263",
+      "kernel_run_utc": "2026-11-27T17:51:32.047Z",
+      "replay_score": 127263,
+      "selected_rows": 1,
+      "sha256": "FC90A26969D21578128FEA6D8D1E2B43074DD82CB717A1FD9991903974856D01"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1800Z/goodpjw-127-263/submission_live_merge.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-263",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-263",
+      "kernel_run_utc": "2026-11-27T17:51:32.047Z",
+      "replay_score": 127263,
+      "selected_rows": 0,
+      "sha256": "FC90A26969D21578128FEA6D8D1E2B43074DD82CB717A1FD9991903974856D01",
+      "same_submission_bytes_as": "data/raw/kaggle-refresh-2026-11-27T1800Z/goodpjw-127-263/submission.csv"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1800Z/viktor-127-263/submission.csv",
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-263",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-263",
+      "kernel_run_utc": "2026-11-27T17:57:03.437Z",
+      "replay_score": 127263,
+      "selected_rows": 0,
+      "sha256": "0F3E15ADF88BC1308BDBA1A733B335F6F53C8FA8CC5EA7FA48B413048CD222C9"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1800Z/viktor-127-263-animated/submission.csv",
+      "source_ref": "viktorbarbarich/what-is-going-on-here-127-263-animated",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/what-is-going-on-here-127-263-animated",
+      "kernel_run_utc": "2026-11-27T17:58:30.453Z",
+      "replay_score": 127263,
+      "selected_rows": 0,
+      "sha256": "0F3E15ADF88BC1308BDBA1A733B335F6F53C8FA8CC5EA7FA48B413048CD222C9",
+      "same_submission_bytes_as": "data/raw/kaggle-refresh-2026-11-27T1800Z/viktor-127-263/submission.csv"
+    }
+  ]
+}

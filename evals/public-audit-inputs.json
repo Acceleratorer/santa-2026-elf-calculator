@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-11-27T20:36:00Z",
+  "checked_at_utc": "2026-11-27T21:09:00Z",
   "puzzles_path": "data/raw/puzzles.csv",
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
-  "input_count": 186,
+  "input_count": 195,
   "selection_rule": "Merge candidate files in manifest order, one file per SHA-256. Duplicate paths are retained for provenance and omitted from build inputs. The official sample submission is recorded under excluded_paths and is not a candidate. Each candidate has id and program columns, unique parseable puzzle IDs, and no IDs outside puzzles.csv. Invalid programs are ignored during shortest-valid selection.",
-  "score": 127192,
-  "output_path": "data/processed/frontier-plus-2034Z.csv",
-  "output_sha256": "B7E450848FC81CD0E8E56846258BAEE3FD2EB13D5FAC8337DA3F581102AE8DEF",
+  "score": 127189,
+  "output_path": "data/processed/frontier-plus-2105Z.csv",
+  "output_sha256": "26E9E0C715DC39DE0F5CC84B2EA5CDACC2F882F241D0F7C80709ED5E9B47491B",
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "files": [
     {
@@ -2240,9 +2240,135 @@
       "score": 127193,
       "valid": true,
       "kernel_run_utc": "2026-11-27T20:25:43.637Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/ozertuu-127-189/submission.csv",
+      "rows": 1000,
+      "sha256": "DFAB71AA8E6B6DD56F1014C8EE2204A68C3EFE0B3DDE3C3943CF8BAA230C17A2",
+      "source_ref": "ozertuu/santa-2026-verified-frontier-lb-127-189",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-127-189",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:55:01.443Z",
+      "version_status": "run timestamp recorded",
+      "score": 127189,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:55:01.443Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/ishan-127-189/submission.csv",
+      "rows": 1000,
+      "sha256": "F24A6D39BCE97210400653D385AF1CE04D0699FF4AFABA4A8920F8204066263B",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-189",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-189",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:54:24.660Z",
+      "version_status": "run timestamp recorded",
+      "score": 127189,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:54:24.660Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/goodpjw-127-189/submission_live_merge.csv",
+      "rows": 1000,
+      "sha256": "97A851924D5363369B369933E044A3D405A70613B06A620162C2271D33CC6B49",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-189",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-189",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:53:39.113Z",
+      "version_status": "run timestamp recorded",
+      "score": 127189,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:53:39.113Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/eldlabl0-latest/submission.csv",
+      "rows": 1000,
+      "sha256": "ACEC93E54BBD91728F27D2C46E5D795A9FE43A62EC488E918DB49C27A993A13E",
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:45:09.623Z",
+      "version_status": "run timestamp recorded",
+      "score": 127191,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:45:09.623Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/submission.csv",
+      "rows": 1000,
+      "sha256": "72BE6FCCE84A5DD56A12AC6BC1B132C3CDAC7F4DDFA3EEF0052F4598BF9FDA06",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:42:21.377Z",
+      "version_status": "run timestamp recorded",
+      "score": 127198,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/xray_anchor_v12.csv",
+      "rows": 1000,
+      "sha256": "418CF373B8D3641DB23146392A37CB93B481FDFA701D899125F6C13902BA48B9",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:42:21.377Z",
+      "version_status": "run timestamp recorded",
+      "score": 128508,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/xray_anchor_v13.csv",
+      "rows": 1000,
+      "sha256": "879D9B8016ECB3FFA36C5AD3F6EC2E21353E0746155AE44D5F093937B983C605",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:42:21.377Z",
+      "version_status": "run timestamp recorded",
+      "score": 128507,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/xray_anchor_v14.csv",
+      "rows": 1000,
+      "sha256": "761794B03B1C64E683FD5EF4913FA1BF7AE4BB3CA4813C133252BF98E74E0ACA",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:42:21.377Z",
+      "version_status": "run timestamp recorded",
+      "score": 128306,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/xray_anchor_v15.csv",
+      "rows": 1000,
+      "sha256": "C3A9DEF0AB9C07DB9531926ADFC309E81BE22DE5E4AF7441EF18C8DA635E64C8",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:42:21.377Z",
+      "version_status": "run timestamp recorded",
+      "score": 127202,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z"
     }
   ],
-  "candidate_path_count": 247,
+  "candidate_path_count": 258,
   "duplicate_paths_omitted": [
     {
       "path": "data/raw/asterios-1659/public_day_ago.csv",
@@ -2914,6 +3040,34 @@
       "retrieval_batch": "kaggle-refresh-2026-11-27T1948Z",
       "source_version": "kernel run 2026-11-27T19:34:07.947Z",
       "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/goodpjw-127-189/submission.csv",
+      "sha256": "DFAB71AA8E6B6DD56F1014C8EE2204A68C3EFE0B3DDE3C3943CF8BAA230C17A2",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T2105Z/ozertuu-127-189/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-189",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-189",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:53:39.113Z",
+      "version_status": "run timestamp recorded",
+      "score": 127189,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:53:39.113Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/xray_anchor_v16.csv",
+      "sha256": "72BE6FCCE84A5DD56A12AC6BC1B132C3CDAC7F4DDFA3EEF0052F4598BF9FDA06",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/submission.csv",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:42:21.377Z",
+      "version_status": "run timestamp recorded",
+      "score": 127198,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z"
     }
   ],
   "excluded_paths": [
@@ -2938,8 +3092,30 @@
       "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
       "source_version": "kernel run 2026-11-27T12:46:03.283Z",
       "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/cone_resolve_programs.csv",
+      "sha256": "A74C46D2A47CCB2BFDC8D9DF989D26E62347B05E1A437E1E6C2A8050E34BA96A",
+      "reason": "Partial X-Ray helper output: valid rows are incomplete and cannot form a 1,000-puzzle candidate portfolio.",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:42:21.377Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/xray_public_patch_v16.csv",
+      "sha256": "BB7CB7FA12D05829195C02602BCAB9A06B071C697586E3CE341DE951139C5803",
+      "reason": "X-Ray patch output contains only a partial patch and is not a complete candidate portfolio.",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+      "source_version": "kernel run 2026-11-27T20:42:21.377Z",
+      "version_status": "run timestamp recorded"
     }
   ],
-  "unique_path_count": 186,
-  "provenance_note": "source_ref and source_url identify the Kaggle artifact where available. retrieval_batch records the UTC download batch; source_version records a kernel run timestamp when available. Legacy artifacts without a captured Kaggle version are explicitly marked; their SHA-256 remains pinned. The 2026-11-27 20:34 UTC refresh adds 4 unique candidate contents from 4 new candidate paths; totals are 186 unique files across 247 candidate paths and 61 duplicate paths."
+  "unique_path_count": 195,
+  "provenance_note": "source_ref and source_url identify the Kaggle artifact where available. retrieval_batch records the UTC download batch; source_version records a kernel run timestamp when available. Legacy artifacts without a captured Kaggle version are explicitly marked; their SHA-256 remains pinned. The 2026-11-27 21:05 UTC refresh adds 9 unique candidate contents from 11 candidate paths; totals are 195 unique files across 258 candidate paths and 63 duplicate paths."
 }

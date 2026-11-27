@@ -1,0 +1,131 @@
+{
+  "checked_at_utc": "2026-11-27T21:09:00Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 127192,
+  "verified_local_score": 127189,
+  "instruction_savings": 3,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 11,
+  "new_unique_candidate_files": 9,
+  "input_count": 195,
+  "candidate_path_count": 258,
+  "duplicate_paths_omitted": 63,
+  "output_path": "data/processed/frontier-plus-2105Z.csv",
+  "output_sha256": "26E9E0C715DC39DE0F5CC84B2EA5CDACC2F882F241D0F7C80709ED5E9B47491B",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0341",
+      "previous_instructions": 113,
+      "instructions": 112
+    },
+    {
+      "puzzle_id": "scored_0533",
+      "previous_instructions": 105,
+      "instructions": 104
+    },
+    {
+      "puzzle_id": "scored_0696",
+      "previous_instructions": 73,
+      "instructions": 72
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-27T21:09:00Z",
+    "best_score": 123983,
+    "best_submission_time_utc": "2026-11-27T21:07:19.026Z",
+    "best_team_name": "Amin Eb",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 1",
+    "gap_to_snapshot": 3206
+  },
+  "local_gap_to_public_leader": 3206,
+  "top1_reached": false,
+  "submission_made": false,
+  "retrieval_batch": "kaggle-refresh-2026-11-27T2105Z",
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/ozertuu-127-189/submission.csv",
+      "source_ref": "ozertuu/santa-2026-verified-frontier-lb-127-189",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-127-189",
+      "kernel_run_utc": "2026-11-27T20:55:01.443Z",
+      "replay_score": 127189,
+      "selected_rows": 3,
+      "sha256": "DFAB71AA8E6B6DD56F1014C8EE2204A68C3EFE0B3DDE3C3943CF8BAA230C17A2"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/ishan-127-189/submission.csv",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-189",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-189",
+      "kernel_run_utc": "2026-11-27T20:54:24.660Z",
+      "replay_score": 127189,
+      "selected_rows": 0,
+      "sha256": "F24A6D39BCE97210400653D385AF1CE04D0699FF4AFABA4A8920F8204066263B"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/goodpjw-127-189/submission_live_merge.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-189",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-189",
+      "kernel_run_utc": "2026-11-27T20:53:39.113Z",
+      "replay_score": 127189,
+      "selected_rows": 0,
+      "sha256": "97A851924D5363369B369933E044A3D405A70613B06A620162C2271D33CC6B49"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/eldlabl0-latest/submission.csv",
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "kernel_run_utc": "2026-11-27T20:45:09.623Z",
+      "replay_score": 127191,
+      "selected_rows": 0,
+      "sha256": "ACEC93E54BBD91728F27D2C46E5D795A9FE43A62EC488E918DB49C27A993A13E"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/submission.csv",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z",
+      "replay_score": 127198,
+      "selected_rows": 0,
+      "sha256": "72BE6FCCE84A5DD56A12AC6BC1B132C3CDAC7F4DDFA3EEF0052F4598BF9FDA06"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/xray_anchor_v12.csv",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z",
+      "replay_score": 128508,
+      "selected_rows": 0,
+      "sha256": "418CF373B8D3641DB23146392A37CB93B481FDFA701D899125F6C13902BA48B9"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/xray_anchor_v13.csv",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z",
+      "replay_score": 128507,
+      "selected_rows": 0,
+      "sha256": "879D9B8016ECB3FFA36C5AD3F6EC2E21353E0746155AE44D5F093937B983C605"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/xray_anchor_v14.csv",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z",
+      "replay_score": 128306,
+      "selected_rows": 0,
+      "sha256": "761794B03B1C64E683FD5EF4913FA1BF7AE4BB3CA4813C133252BF98E74E0ACA"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2105Z/lucifer-xray/xray_anchor_v15.csv",
+      "source_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "source_url": "https://www.kaggle.com/code/lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "kernel_run_utc": "2026-11-27T20:42:21.377Z",
+      "replay_score": 127202,
+      "selected_rows": 0,
+      "sha256": "C3A9DEF0AB9C07DB9531926ADFC309E81BE22DE5E4AF7441EF18C8DA635E64C8"
+    }
+  ]
+}

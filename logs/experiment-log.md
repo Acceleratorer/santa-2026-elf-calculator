@@ -184,3 +184,9 @@
 - Replayed Ishan 127,206, Ozertuu 127,204, Goodpjw 127,207, Rishabh 127,213, ELDLABL0 127,208, and Alex 127,207 outputs. Every CSV was valid across all 1,000 puzzles; Goodpjw's two files are byte-identical.
 - The 177-file pool across 238 candidate paths (61 duplicate paths) replays validly at 127,204, saving 5 instructions from the previous 127,209 frontier. Output SHA-256: 089E0048700D50ECC15FB87BD1EDB2F590DD079ED3283D604A65963FACBE07FB.
 - Kaggle's top public score remained 124,010 at 19:57 UTC, leaving a 3,194-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1948Z.json.
+
+## 2026-11-27 20:11 UTC - refresh the public frontier to 127,199
+
+- Replayed Ozertuu 127,199, Ishan 127,202, Goodpjw 127,202, and Vignesh 127,202 outputs. Every CSV was valid across all 1,000 puzzles.
+- The 182-file pool across 243 candidate paths (61 duplicate paths) replays validly at 127,199, saving 5 instructions from the previous 127,204 frontier. Output SHA-256: 5C38E2DB297262E40DAE69C5B2E4B550B69E9EDF9235751E38F1EB054437F680.
+- Kaggle's top public score was 123,989 at 20:11 UTC, leaving a 3,210-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T2008Z.json.

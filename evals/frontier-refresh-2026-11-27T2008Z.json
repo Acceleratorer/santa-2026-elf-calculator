@@ -1,0 +1,105 @@
+{
+  "checked_at_utc": "2026-11-27T20:11:21Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 127204,
+  "verified_local_score": 127199,
+  "instruction_savings": 5,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 5,
+  "new_unique_candidate_files": 5,
+  "input_count": 182,
+  "candidate_path_count": 243,
+  "duplicate_paths_omitted": 61,
+  "output_path": "data/processed/frontier-plus-2008Z.csv",
+  "output_sha256": "5C38E2DB297262E40DAE69C5B2E4B550B69E9EDF9235751E38F1EB054437F680",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0341",
+      "previous_instructions": 114,
+      "instructions": 113
+    },
+    {
+      "puzzle_id": "scored_0543",
+      "previous_instructions": 91,
+      "instructions": 90
+    },
+    {
+      "puzzle_id": "scored_0547",
+      "previous_instructions": 102,
+      "instructions": 101
+    },
+    {
+      "puzzle_id": "scored_0652",
+      "previous_instructions": 88,
+      "instructions": 87
+    },
+    {
+      "puzzle_id": "scored_0670",
+      "previous_instructions": 166,
+      "instructions": 165
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-27T20:11:21Z",
+    "best_score": 123989,
+    "best_submission_time_utc": "2026-11-27T19:36:17.300Z",
+    "best_team_name": "Amin Eb",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 1",
+    "gap_to_snapshot": 3210
+  },
+  "local_gap_to_public_leader": 3210,
+  "top1_reached": false,
+  "submission_made": false,
+  "retrieval_batch": "kaggle-refresh-2026-11-27T2008Z",
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2008Z/ozertuu-127-199/submission.csv",
+      "source_ref": "ozertuu/santa-2026-verified-frontier-lb-127-199",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-127-199",
+      "kernel_run_utc": "2026-11-27T20:05:45.457Z",
+      "replay_score": 127199,
+      "selected_rows": 5,
+      "sha256": "39357C247DFA4B3E59E9475A3D6D8428B72384BCB11C70BBD5926DADB8F9C165"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2008Z/ishan-127-202/submission.csv",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-202",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-202",
+      "kernel_run_utc": "2026-11-27T20:02:53.073Z",
+      "replay_score": 127202,
+      "selected_rows": 0,
+      "sha256": "8D792D4E209D7C08E57B0746DF43377E50FE29CD63F9B11169CF85116BDE2849"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2008Z/goodpjw-127-202/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-202",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-202",
+      "kernel_run_utc": "2026-11-27T19:57:14.297Z",
+      "replay_score": 127202,
+      "selected_rows": 0,
+      "sha256": "0FA0794992D7B1B9F6FA3637BBEF135956795801EFA57B13B415A9B2705DDF2B"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2008Z/goodpjw-127-202/submission_live_merge.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-202",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-202",
+      "kernel_run_utc": "2026-11-27T19:57:14.297Z",
+      "replay_score": 127202,
+      "selected_rows": 0,
+      "sha256": "C6AF67EE3BDA65E59E4D0262708FA13B8ABD19685F8240475CF0AA6E64B73529"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2008Z/vignesh-cpsat/submission.csv",
+      "source_ref": "vigneshsankar1962/santa-2026-free-order-cp-sat-dag-optimizer",
+      "source_url": "https://www.kaggle.com/code/vigneshsankar1962/santa-2026-free-order-cp-sat-dag-optimizer",
+      "kernel_run_utc": "2026-11-27T19:56:49.733Z",
+      "replay_score": 127202,
+      "selected_rows": 0,
+      "sha256": "D19E4702BEEF3A95DAB237B8EB18C685E654AE8BB4BA1992815A25CF36B7B34E"
+    }
+  ]
+}

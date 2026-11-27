@@ -49,6 +49,6 @@
       "strict_instruction_savings": 0
     }
   },
-  "relevance": "This historical pilot was evaluated against the 127,692 frontier on 2026-11-26. The current verified frontier is 127,334; see current-baseline.json.",
+  "relevance": "This pilot was evaluated against the 127,692 frontier on 2026-11-26; see current-baseline.json for the present score.",
   "source_files_kept_out_of_git": true
 }

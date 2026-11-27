@@ -78,3 +78,18 @@
 
 - The leaderboard still shows 124,099 at the top; the verified local frontier remains 127,334, a 3,235-instruction gap.
 - Goodpjw’s newest kernel title reports 127,333, but Kaggle’s output endpoint returned no CSV. It was not replayed or added to the verified pool.
+
+## 2026-11-27 11:23 UTC — refresh the public frontier to 127,329
+
+- Refreshed Alex Chilton, Ozertuu, Goodpjw, Ishan Karnick, and Viktor Barbarich datasets and kernel outputs. Every distinct candidate file replayed validly across all 1,000 scored puzzles. The newest Ozertuu and Goodpjw portfolios each replay at 127,330; merging Ozertuu with the 127,333 local frontier saves three instructions on scored_0230, scored_0456, and scored_0509.
+- Elias Shieh and Viktor Barbarich each published another 127,330 output; neither shortened the merged portfolio. ELDLABL0’s structural-analysis output also replays at 127,330 and shortens scored_0031 from 237 to 236 instructions.
+- The final public-input merge is 127,329 instructions with zero invalid programs. It improves the 127,334 checkpoint by five instructions. Output SHA-256: 5167FAFCE4AF9B7B60CD5AE76CE1F75A408304BC6019663829AED413C3DAFBD8.
+- The manifest now records 104 unique candidate inputs from 136 candidate paths; 32 byte-identical paths are provenance-only. Puzzle and input SHA-256 values are pinned in evals/public-audit-inputs.json.
+- The Deterministic Atlas Solver output replayed at 131,946 on scored puzzles and 32,650 on practice; its merge added no savings. Other fresh candidates that tied or scored higher than the current frontier were retained in the audit manifest.
+- Kaggle’s leading visible score remained 124,099 at 11:23 UTC, leaving a 3,230-instruction gap. No Kaggle submission was made.
+
+## 2026-11-27 11:47 UTC — verify the latest public candidate
+
+- Replayed Viktor Barbarich’s 11:38 UTC output: 127,329 instructions across 1,000 puzzles, zero invalid programs; SHA-256 `48AE9CDBA49644E6398DCA65ED585D6CA26C116ED233FDC3BA11D9C28ABC2062`.
+- Rebuilt with 105 unique inputs from 137 candidate paths, omitting 32 byte-identical paths. The verified portfolio stayed at 127,329 with the same output SHA-256, `5167FAFCE4AF9B7B60CD5AE76CE1F75A408304BC6019663829AED413C3DAFBD8`; the new candidate supplied no selected rows.
+- Kaggle CLI public leaderboard check at 11:47 UTC: 124,099, leaving a 3,230-instruction gap. No submission was made. The updated audit is in `evals/public-audit-inputs.json`; the checkpoint is in `evals/frontier-refresh-2026-11-27T1147Z.json`.

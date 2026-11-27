@@ -2,15 +2,15 @@
 
 Use python -m elfcalc evaluate to validate and score candidate CSV files. Use python -m elfcalc build to select the shortest valid program for each puzzle.
 
-Raw Kaggle inputs and generated portfolios belong under data/raw and data/processed; both are ignored by Git. The current exact-replay result and leaderboard snapshot are in current-baseline.json. The input audit is in public-audit-inputs.json. It records 117 candidate paths, 92 unique input files, and 25 duplicate paths with matching SHA-256 values. The official sample submission is recorded separately as an excluded format template.
+Raw Kaggle inputs and generated portfolios belong under data/raw and data/processed; both are ignored by Git. The current exact-replay result and leaderboard snapshot are in current-baseline.json; the latest timestamped refresh is in frontier-refresh-2026-11-27T1147Z.json. The input audit is in public-audit-inputs.json. It records 137 candidate paths, 105 unique input files, and 32 duplicate paths with matching SHA-256 values. The official sample submission is recorded separately as an excluded format template.
 
-The verified frontier is 127,334 instructions over all 1,000 scored puzzles, with zero invalid programs. The merge uses 92 unique files; 25 byte-identical paths are recorded under duplicate_paths_omitted and are not passed into the build. Per-file source links, retrieval batches, and available kernel run timestamps are in the manifest. The generated portfolio SHA-256 is E5D330E45C0B9AD355C25CBEFE09C916F385EBFC0A535C096EC2F8B7F6F08120.
+The verified frontier is 127,329 instructions over all 1,000 scored puzzles, with zero invalid programs. The merge uses 105 unique files; 32 byte-identical paths are recorded under duplicate_paths_omitted and are not passed into the build. Per-file source links, retrieval batches, and available kernel run timestamps are in the manifest. The generated portfolio SHA-256 is 5167FAFCE4AF9B7B60CD5AE76CE1F75A408304BC6019663829AED413C3DAFBD8.
 
-Kaggle’s best leaderboard score was 124,099 at the 2026-11-27 10:56 UTC check. The verified local gap is 3,235 instructions. This is not a top-1 result, and no Kaggle submission was made.
+Kaggle’s best leaderboard score was 124,099 at the 2026-11-27 11:47 UTC check. The verified local gap is 3,230 instructions. This is not a top-1 result, and no Kaggle submission was made.
 
 ## Replay
 
-All 92 unique merge inputs must exist locally at the paths listed in the manifest. Duplicate paths are listed for provenance but are not required for replay. Verify hashes before building:
+All 105 unique merge inputs must exist locally at the paths listed in the manifest. Duplicate paths are listed for provenance but are not required for replay. Verify hashes before building:
 
     $manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json
     if ((Get-FileHash -LiteralPath $manifest.puzzles_path -Algorithm SHA256).Hash -ne $manifest.puzzles_sha256) { throw 'Puzzle hash mismatch' }

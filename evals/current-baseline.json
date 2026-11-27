@@ -1,48 +1,49 @@
 {
-  "checked_at_utc": "2026-11-27T10:56:41Z",
+  "checked_at_utc": "2026-11-27T11:47:32Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 127334,
+  "verified_local_score": 127329,
   "invalid_programs": 0,
   "top1_reached": false,
   "current_frontier": {
-    "score": 127334,
-    "input_count": 92,
+    "score": 127329,
+    "input_count": 105,
     "input_manifest": "public-audit-inputs.json",
     "selected_source_counts": {
-      "data/raw/alexchilton-1700/rudolph_programs.csv": 775,
-      "data/raw/kaggle-refresh-2026-11-27T1015Z/aadigupta-127357/submission.csv": 182,
+      "data/raw/alexchilton-1700/rudolph_programs.csv": 773,
+      "data/raw/kaggle-refresh-2026-11-27T1015Z/aadigupta-127357/submission.csv": 181,
       "data/raw/kaggle-refresh-2026-11-27T1015Z/elias-127345/submission.csv": 9,
       "data/raw/kaggle-refresh-2026-11-26T1915Z/ozertuu-kernel-output/submission.csv": 8,
       "data/raw/kaggle-refresh-2026-11-27T1042Z/ozertuu-127335/submission.csv": 5,
       "data/raw/kaggle-refresh-2026-11-26T1840Z/alexchilton/submission.csv": 5,
       "data/raw/kaggle-refresh-2026-11-26T1735Z/asterios-dataset/best_programs.csv": 4,
+      "data/raw/kaggle-refresh-2026-11-27T1117Z/ozertuu/best_programs.csv": 3,
       "data/raw/kaggle-refresh-2026-11-27T1015Z/goodpjw-127342/submission.csv": 3,
+      "data/raw/kaggle-refresh-2026-11-27T1123Z/eldlabl0/kernel-output/submission.csv": 1,
       "data/raw/kaggle-refresh-2026-11-27T1015Z/bytetraveller-127356/submission.csv": 1,
+      "data/raw/kaggle-refresh-2026-11-27T1103Z/alexchilton/rudolph_programs.csv": 1,
       "data/raw/kaggle-refresh-2026-11-26T1935Z/alexchilton-dataset/rudolph_programs.csv": 1,
       "data/raw/kaggle-refresh-2026-11-26T1735Z/ozertuu-127672/submission.csv": 1,
       "data/raw/kaggle-refresh-2026-11-27T1049Z/viktor-127334/submission.csv": 1,
-      "data/raw/kaggle-refresh-2026-11-26T1905Z/asterios-dataset/best_programs.csv": 1,
       "data/raw/kaggle-refresh-2026-11-26T1915Z/asterios-dataset/best_programs.csv": 1,
       "data/raw/kaggle-refresh-2026-11-27T1035Z/goodpjw-127340/submission.csv": 1,
-      "data/raw/kaggle-live-2026-11-26T2005Z/ozertuu-kernel/submission.csv": 1,
       "data/raw/kaggle-refresh-2026-11-27T1015Z/ozertuu-127341/submission.csv": 1
     },
-    "output_path": "data/processed/frontier-from-manifest.csv",
-    "output_sha256": "E5D330E45C0B9AD355C25CBEFE09C916F385EBFC0A535C096EC2F8B7F6F08120",
+    "output_path": "data/processed/frontier-plus-1138Z-all.csv",
+    "output_sha256": "5167FAFCE4AF9B7B60CD5AE76CE1F75A408304BC6019663829AED413C3DAFBD8",
     "newest_improvement": {
-      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-334",
-      "kernel_run_utc": "2026-11-27T10:45:20.993Z",
-      "exact_replay_score": 127334,
-      "input_sha256": "BDB6CDD3612CD1FD35BBCF4A4DD2591E7F56D34A3461D183D258DF3818BCAB06",
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "kernel_run_utc": "2026-11-27T11:22:13.493Z",
+      "exact_replay_score": 127330,
+      "input_sha256": "712090B6F2FDD80C508758A268D915A97DC8F732887AF8926175B063CE940F1F",
       "savings_vs_previous_verified_frontier": 1
     },
-    "candidate_path_count": 117,
-    "duplicate_paths_omitted": 25,
+    "candidate_path_count": 137,
+    "duplicate_paths_omitted": 32,
     "excluded_non_candidate_paths": 1
   },
   "public_candidate_replays": [
@@ -55,6 +56,26 @@
       "valid": true,
       "sha256": "0F20524F82CEF4AB9456583AE399A5574254B3A4E758A9629BA83854B8FE7F65",
       "path": "data/raw/kaggle-refresh-2026-11-27T1015Z/aadigupta-127357/submission.csv"
+    },
+    {
+      "source_ref": "royalacecat/santa-2026-public-frontier-score-127-359",
+      "source_url": "https://www.kaggle.com/code/royalacecat/santa-2026-public-frontier-score-127-359",
+      "kernel_run_utc": "2026-11-27T08:49:50.693Z",
+      "checked_at_utc": "2026-11-27T10:17:00Z",
+      "score": 127359,
+      "valid": true,
+      "sha256": "F5131B49097E2068A9A6E7CD2FD57ECDE7C14DAF147353FABD0D268F565E5406",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1015Z/royalacecat-127359/submission.csv"
+    },
+    {
+      "source_ref": "evgendvorkin/santa-2026-inside-the-elf-s-calculator",
+      "source_url": "https://www.kaggle.com/code/evgendvorkin/santa-2026-inside-the-elf-s-calculator",
+      "kernel_run_utc": "2026-11-27T08:52:23.033Z",
+      "checked_at_utc": "2026-11-27T10:17:00Z",
+      "score": 127361,
+      "valid": true,
+      "sha256": "283B47FF33A90C24088DB127B8FBF23B7692737D224E77905F04E7ED10B1E7DA",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1015Z/evgen-latest/submission.csv"
     },
     {
       "source_ref": "bytetraveller/santa-2026-127356-verified-frontier",
@@ -77,14 +98,14 @@
       "path": "data/raw/kaggle-refresh-2026-11-27T1015Z/elias-127345/submission.csv"
     },
     {
-      "source_ref": "evgendvorkin/santa-2026-inside-the-elf-s-calculator",
-      "source_url": "https://www.kaggle.com/code/evgendvorkin/santa-2026-inside-the-elf-s-calculator",
-      "kernel_run_utc": "2026-11-27T08:52:23.033Z",
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-342",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-342",
+      "kernel_run_utc": "2026-11-27T09:52:59.380Z",
       "checked_at_utc": "2026-11-27T10:17:00Z",
-      "score": 127361,
+      "score": 127342,
       "valid": true,
-      "sha256": "283B47FF33A90C24088DB127B8FBF23B7692737D224E77905F04E7ED10B1E7DA",
-      "path": "data/raw/kaggle-refresh-2026-11-27T1015Z/evgen-latest/submission.csv"
+      "sha256": "21C9019E62B5037DB208ED7BB2AECE2AF667E53508E72A53ECAAB67F0D40800B",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1015Z/viktor-127342/submission.csv"
     },
     {
       "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-342",
@@ -127,26 +148,6 @@
       "path": "data/raw/kaggle-refresh-2026-11-27T1015Z/ozertuu-127341/submission.csv"
     },
     {
-      "source_ref": "royalacecat/santa-2026-public-frontier-score-127-359",
-      "source_url": "https://www.kaggle.com/code/royalacecat/santa-2026-public-frontier-score-127-359",
-      "kernel_run_utc": "2026-11-27T08:49:50.693Z",
-      "checked_at_utc": "2026-11-27T10:17:00Z",
-      "score": 127359,
-      "valid": true,
-      "sha256": "F5131B49097E2068A9A6E7CD2FD57ECDE7C14DAF147353FABD0D268F565E5406",
-      "path": "data/raw/kaggle-refresh-2026-11-27T1015Z/royalacecat-127359/submission.csv"
-    },
-    {
-      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-342",
-      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-342",
-      "kernel_run_utc": "2026-11-27T09:52:59.380Z",
-      "checked_at_utc": "2026-11-27T10:17:00Z",
-      "score": 127342,
-      "valid": true,
-      "sha256": "21C9019E62B5037DB208ED7BB2AECE2AF667E53508E72A53ECAAB67F0D40800B",
-      "path": "data/raw/kaggle-refresh-2026-11-27T1015Z/viktor-127342/submission.csv"
-    },
-    {
       "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-340",
       "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-340",
       "kernel_run_utc": "2026-11-27T10:18:37.977Z",
@@ -167,16 +168,6 @@
       "path": "data/raw/kaggle-refresh-2026-11-27T1035Z/goodpjw-127340/submission_live_merge.csv"
     },
     {
-      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-340",
-      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-340",
-      "kernel_run_utc": "2026-11-27T10:33:01.733Z",
-      "checked_at_utc": "2026-11-27T10:35:00Z",
-      "score": 127340,
-      "valid": true,
-      "sha256": "64E39608BF5066C46F32DE8C796C008F4E3913D0CC84DEC769A43C72935DFD3F",
-      "path": "data/raw/kaggle-refresh-2026-11-27T1035Z/ishan-127340/submission.csv"
-    },
-    {
       "source_ref": "ozertuu/santa-2026-multi-engine-frontier-lb-127-340",
       "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-340",
       "kernel_run_utc": "2026-11-27T10:23:31.290Z",
@@ -195,6 +186,16 @@
       "valid": true,
       "sha256": "6FD8705ACD82F8C9C56A733A05628B7252833D8B6200B29CA622CC70E5BF2447",
       "path": "data/raw/kaggle-refresh-2026-11-27T1035Z/viktor-127340/submission.csv"
+    },
+    {
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-340",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-340",
+      "kernel_run_utc": "2026-11-27T10:33:01.733Z",
+      "checked_at_utc": "2026-11-27T10:35:00Z",
+      "score": 127340,
+      "valid": true,
+      "sha256": "64E39608BF5066C46F32DE8C796C008F4E3913D0CC84DEC769A43C72935DFD3F",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1035Z/ishan-127340/submission.csv"
     },
     {
       "source_ref": "ozertuu/santa-2026-multi-engine-frontier-lb-127-335",
@@ -225,16 +226,97 @@
       "valid": true,
       "sha256": "BDB6CDD3612CD1FD35BBCF4A4DD2591E7F56D34A3461D183D258DF3818BCAB06",
       "path": "data/raw/kaggle-refresh-2026-11-27T1049Z/viktor-127334/submission.csv"
+    },
+    {
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-333",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-333",
+      "kernel_run_utc": "2026-11-27T11:07:18.430Z",
+      "checked_at_utc": "2026-11-27T11:23:14Z",
+      "score": 127333,
+      "valid": true,
+      "sha256": "8A163FB28A752D323546D26BA3C7DA03A32F3773F11573E3A07E75A57EE1DF80",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1117Z/viktorbarbarich/kernel-output/submission.csv"
+    },
+    {
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-333",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-333",
+      "kernel_run_utc": "2026-11-27T11:07:20.827Z",
+      "checked_at_utc": "2026-11-27T11:23:14Z",
+      "score": 127333,
+      "valid": true,
+      "sha256": "02C09B836ECE4DCAF44F3CA1CC6438B45F0787A249D79CC4726E8F0DC1CDF0BC",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1117Z/ishankarnick/kernel-output/submission.csv"
+    },
+    {
+      "source_ref": "ozertuu/santa-2026-multi-engine-frontier-lb-127-330",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-330",
+      "kernel_run_utc": "2026-11-27T11:12:34.687Z",
+      "checked_at_utc": "2026-11-27T11:23:14Z",
+      "score": 127330,
+      "valid": true,
+      "sha256": "5E9387A700D9945C64076E6C02E9D3B7ABEF2A202674953D815DDEB911F9E50F",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1117Z/ozertuu/kernel-output/submission.csv"
+    },
+    {
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-330",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-330",
+      "kernel_run_utc": "2026-11-27T11:13:42.553Z",
+      "checked_at_utc": "2026-11-27T11:23:14Z",
+      "score": 127330,
+      "valid": true,
+      "sha256": "196BC50B63CB4F3A7639714AC8705D92E9FA1A64B51DE2CE63DC640DE726DA3F",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1117Z/goodpjw2008/kernel-output/submission_live_merge.csv"
+    },
+    {
+      "source_ref": "b05204047elias/santa-2026-where-3-000-steps-hide-127-330",
+      "source_url": "https://www.kaggle.com/code/b05204047elias/santa-2026-where-3-000-steps-hide-127-330",
+      "kernel_run_utc": "2026-11-27T11:18:59.413Z",
+      "checked_at_utc": "2026-11-27T11:23:14Z",
+      "score": 127330,
+      "valid": true,
+      "sha256": "E289214C433934A2A7028890DA3D859A546A863D812EB809585F3FC0E62CE2BA",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1120Z/b05204047elias/kernel-output/submission.csv"
+    },
+    {
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "kernel_run_utc": "2026-11-27T11:22:13.493Z",
+      "checked_at_utc": "2026-11-27T11:23:14Z",
+      "score": 127330,
+      "valid": true,
+      "sha256": "712090B6F2FDD80C508758A268D915A97DC8F732887AF8926175B063CE940F1F",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1123Z/eldlabl0/kernel-output/submission.csv"
+    },
+    {
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-330",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-330",
+      "kernel_run_utc": "2026-11-27T11:22:38.727Z",
+      "checked_at_utc": "2026-11-27T11:23:14Z",
+      "score": 127330,
+      "valid": true,
+      "sha256": "2545B5D3D71D9C04DD50412DDA07569633185920355985AD79B3AE41D91B4A07",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1123Z/viktorbarbarich/kernel-output/submission.csv"
+    },
+    {
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-329",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-329",
+      "checked_at_utc": "2026-11-27T11:46:51Z",
+      "score": 127329,
+      "valid": true,
+      "sha256": "48AE9CDBA49644E6398DCA65ED585D6CA26C116ED233FDC3BA11D9C28ABC2062",
+      "path": "data/raw/kaggle-refresh-2026-11-27T1138Z/viktorbarbarich/kernel-output/submission.csv"
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-11-27T10:56:41Z",
+    "checked_at_utc": "2026-11-27T11:47:32Z",
     "best_score": 124099,
     "best_submission_time_utc": "2026-11-27T08:53:04.710Z",
-    "gap_to_snapshot": 3235,
-    "command": "uvx --with six --from kaggle kaggle competitions leaderboard santa-2026 --show --format json --page-size 5"
+    "best_team_name": "Amin Eb",
+    "gap_to_snapshot": 3230,
+    "visibility": "public leaderboard",
+    "command": "kaggle competitions leaderboard santa-2026 --show --public --page-size 1 --format json"
   },
-  "build_command": "python -m elfcalc build --puzzles data/raw/puzzles.csv --output data/processed/frontier-from-manifest.csv @files",
+  "build_command": "python -m elfcalc build --puzzles data/raw/puzzles.csv --output data/processed/frontier-plus-1138Z-all.csv @files",
   "raw_data_committed": false,
   "submission_made": false
 }

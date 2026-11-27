@@ -1,6 +1,6 @@
 # Research sources
 
-Last checked 2026-11-27 10:56 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json.
+Last checked 2026-11-27 11:47 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json and the [latest frontier refresh](FRONTIER-REFRESH-2026-11-27.md).
 
 ## Competition pages and data
 
@@ -13,7 +13,7 @@ Last checked 2026-11-27 10:56 UTC. Kaggle pages and public artifacts change freq
 
 ## Latest public candidates checked
 
-Viktor Barbarich’s 2026-11-27 10:45 UTC output replays to 127,334 instructions. The exact merge of that output and the audited public pool also replays to 127,334. Ozertuu’s 10:40 UTC output replays to 127,335. The best live leaderboard submission was 124,099 at the recorded snapshot. Individual candidate scores and hashes are in evals/current-baseline.json.
+The exact public-input merge replays to 127,329 instructions across all 1,000 scored puzzles. The best visible leaderboard score was 124,099 at 11:47 UTC, leaving 3,230 instructions between the local portfolio and first place. This remains a local replay, not a leaderboard submission. The input hashes are in evals/public-audit-inputs.json; recent exact replay checks are in evals/current-baseline.json and the dated frontier refresh report.
 
 - Earlier snapshot: [Ozertuu — Multi-Engine Frontier, 127,644](https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-644). The Kaggle CLI reported an unknown license when this version was retrieved; its portfolio remains local and is not redistributed here.
 - [Ozertuu — Verified Programs dataset](https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs).
@@ -22,18 +22,26 @@ Viktor Barbarich’s 2026-11-27 10:45 UTC output replays to 127,334 instructions
 - [Ishan Karnick — Frontier Programs](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs), Apache-2.0.
 - [Viktor Barbarich — Value-Graph LNS programs](https://www.kaggle.com/datasets/viktorbarbarich/santa-2026-value-graph-lns-programs), CC0-1.0.
 - [Farshid Amira — OpPrime Dataset](https://www.kaggle.com/datasets/farshidamira/opprime-dataset). Its latest checked output duplicated an already audited candidate file.
-- [Ozertuu — Multi-Engine Frontier, 127,335](https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-335). Kernel output run at 2026-11-27 10:40 UTC; exact replay 127,335.
+- [Ozertuu - Multi-Engine Frontier, 127,330](https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-330). Kernel output run at 11:12:34 UTC; exact replay 127,330.
 - [Viktor Barbarich — Value-Graph LNS, 127,334](https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-334), run at 10:45 UTC; exact replay 127,334.
 - [Ishan Karnick — Frontier Programs, 127,340](https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-340), run at 10:33 UTC.
-- [Goodpjw — Triwalk Live Annealing, 127,340](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-340), run at 10:18 UTC and replayed locally. Later runs report 127,338 and 127,333 in their titles, but the output endpoint returned no CSV for those runs, so neither was replayed.
+- [Goodpjw - Triwalk Live Annealing, 127,340](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-340), run at 10:18 UTC and replayed locally. Later 127,333 and 127,330 outputs were retrieved and replayed; the 127,330 portfolio is in the current merged frontier.
 - [Viktor Barbarich — Value-Graph LNS, 127,340](https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-340), run at 10:29 UTC.
 - [Elias Shieh — Where 3,000 Steps Hide, 127,345](https://www.kaggle.com/code/b05204047elias/santa-2026-where-3-000-steps-hide-127-345), run at 09:47 UTC.
 - [ByteTraveller — Verified Frontier, 127,356](https://www.kaggle.com/code/bytetraveller/santa-2026-127356-verified-frontier), run at 08:59 UTC.
 - [RoyalAceCat — Public Frontier, 127,359](https://www.kaggle.com/code/royalacecat/santa-2026-public-frontier-score-127-359), run at 08:49 UTC.
 - [Evgen Dvorkin — Inside the Elf’s Calculator, 127,361](https://www.kaggle.com/code/evgendvorkin/santa-2026-inside-the-elf-s-calculator), run at 08:52 UTC.
 - [AADIGUPTA — Verified Programs, 127,357](https://www.kaggle.com/code/aadigupta7686/santa-2026-verified-programs-127-357), run at 08:47 UTC.
+- [Goodpjw - Triwalk Live Annealing, 127,330](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-330). Kernel output run at 11:13:42 UTC; exact replay 127,330.
+- [Ishan Karnick - Frontier Programs, 127,333](https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-333). Kernel output run at 11:07:20 UTC; exact replay 127,333.
+- [Viktor Barbarich - Value-Graph LNS, 127,333](https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-333). Kernel output run at 11:07:18 UTC; exact replay 127,333.
+- [Elias Shieh - Where 3,000 Steps Hide, 127,330](https://www.kaggle.com/code/b05204047elias/santa-2026-where-3-000-steps-hide-127-330). Kernel output run at 11:18:59 UTC; exact replay 127,330.
+- [Viktor Barbarich - Value-Graph LNS, 127,330](https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-330). Kernel output run at 11:22:38 UTC; exact replay 127,330.
+- [ELDLABL0 - Structural Analysis](https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis). Kernel output run at 11:22:13 UTC; exact replay 127,330 and one instruction saved when merged.
+- [Viktor Barbarich - Value-Graph LNS, 127,329](https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-329). Output downloaded at 11:38 UTC and replayed locally at 127,329; it adds no selected rows to the merged portfolio.
+- [Pablo Diego Pereira - Deterministic Atlas Solver](https://www.kaggle.com/code/pablodiegoo/santa-2026-deterministic-atlas-solver). Exact replay 131,946 scored and 32,650 practice; merging it did not improve the 127,333 frontier.
 
-The manifest pins 91 unique files from 116 candidate paths; it lists 25 duplicate paths separately and records per-file source links and available retrieval/run versions. The official sample submission is excluded from the candidate pool. Raw Kaggle files and the generated portfolio stay outside Git.
+The manifest pins 105 unique files from 137 candidate paths; it lists 32 duplicate paths separately and records per-file source links and available retrieval/run versions. The official sample submission is excluded from the candidate pool. Raw Kaggle files and the generated portfolio stay outside Git.
 
 ## Optimizer ideas tested locally
 
@@ -46,4 +54,4 @@ The manifest pins 91 unique files from 116 candidate paths; it lists 25 duplicat
 Notebook copies from earlier research remain local under research/notebooks and are excluded from Git. Their source pages and use notes are in research/notebooks/README.md. Follow each page’s license before redistributing notebook content.
 
 
-An earlier Kaggle CLI search for Santa 2026 models returned none. The competition discussion URL was checked, but the available page retrieval returned no readable post text, so this research note does not rely on discussion claims.
+An earlier Kaggle CLI search for Santa 2026 models returned none. The competition discussion URL was checked, but the available page retrieval returned no readable post text, so this source list does not rely on discussion claims. Historical experiment details belong in logs/experiment-log.md.

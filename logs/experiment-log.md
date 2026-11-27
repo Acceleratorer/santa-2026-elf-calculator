@@ -2,30 +2,79 @@
 
 ## 2026-11-26 — establish a replayable public baseline
 
-- Downloaded the official `puzzles.csv`, `practice_puzzles.csv`, and `sample_submission.csv` with the Kaggle CLI. The scored set contains 1,000 puzzles; practice contains 200.
-- Downloaded the Apache-2.0 public programs-and-experiments dataset. Its `best_programs.csv` replays exactly and totals 127,796 instructions.
-- Pulled current public notebook outputs and replayed each against all scored puzzles. The Ozertuu output totals 127,795; the other checked portfolios total 127,796. The shortest-valid merge also totals 127,795.
-- Kaggle CLI leaderboard snapshot: best score 124,462. Gap from the local public baseline: 3,333 instructions.
-- A stratified 20-puzzle trial of the dataset's DAG-aware exact cone re-synthesis (up to four instructions) saved 0 instructions and took 40.8 seconds. It is not included in the default pipeline.
-- The retained live-range notebook's MILP recipe pass reported 902 recipe selections but 0 instruction savings on its public frontier. Register-only reductions do not change the objective.
-- No Kaggle submission was made; the local validator and reproducible portfolio path are the current baseline for experiments.
+- Downloaded the official puzzles, practice puzzles, and sample submission with the Kaggle CLI. The scored set contains 1,000 puzzles; practice contains 200.
+- Downloaded public programs and replayed the full portfolios with the local exact referee.
+- A stratified 20-puzzle DAG-aware exact cone re-synthesis trial found no instruction savings.
+- The retained live-range notebook’s MILP recipe pass reported recipe selections but no instruction savings on its public frontier.
+- No Kaggle submission was made.
 
 ## 2026-11-26 — refresh the frontier and test value-set search
 
-- Pulled the current Asterios `best_programs.csv` and Ozertuu's latest public kernel output with the Kaggle CLI. Exact replay scores were 127,734 and 127,713; their shortest-valid merge also scored 127,713 across all 1,000 puzzles.
-- Audited 16 public kernel output files and three Asterios dataset portfolio snapshots. The recorded 127,713 merge selects 979 rows from the 16:08 UTC Asterios dataset and 21 from Ozertuu's 16:14 UTC output; no other checked candidate improves those rows.
-- Refreshed the Kaggle leaderboard at 16:17 UTC: 124,446. The local public frontier is 3,267 instructions behind.
-- On the previous 127,773 frontier, tested the 24 longest programs with `triwalk`, `setwalk`, and Ross Wade's slack annealer at 8 seconds per puzzle. None found a strict reduction. `triwalk` produced 20 equal-length variants; exact replay accepted them before they were used as crossover seeds. These 24 rows are unchanged in the current frontier.
-- No Kaggle submission was made. Full pilot details and optimizer sources are in `evals/value-walk-pilot.json` and `research/SOURCES.md`.
+- Replayed public datasets and notebook outputs, then merged the shortest valid programs.
+- A 24-puzzle pilot with triwalk, setwalk, and the slack annealer found no strict savings; details are in evals/value-walk-pilot.json.
+- No Kaggle submission was made.
 
-## 2026-11-26 16:34 UTC — refresh the public frontier again
+## 2026-11-26 18:24 UTC — refresh and audit the frontier
 
-- The Asterios dataset updated at 16:23 UTC and its `best_programs.csv` replays to 127,713. Ozertuu's 16:27 UTC notebook output replays to 127,692.
-- The two-input merge scores 127,692 across 1,000 valid puzzles, selecting 988 Asterios rows and 12 Ozertuu rows. A full audit of 17 kernel outputs and four dataset portfolios also scores 127,692.
-- Since the 15:52 UTC 127,773 baseline, the frontier has saved 81 instructions across 67 rows. The new Ozertuu rows save 21 instructions over the 16:23 UTC Asterios portfolio.
-- The leaderboard snapshot at 16:33 UTC is 124,446; the local public gap is 3,246 instructions. All 24 value-walk pilot programs remain unchanged in the current frontier.
+- Replayed Alex Chilton’s Rudolph output and Asterios’s Apache-2.0 dataset. The two-input shortest-valid merge scored 127,670 across all 1,000 puzzles.
+- A wider 86-portfolio audit also scored 127,670, but its complete input manifest was not retained.
+- The leaderboard snapshot was 124,413. The local public frontier was 3,257 instructions behind.
+- Rudolph ruin-and-recreate, Asterios jointcut, and suffix-rebuild pilots found no strict savings on their tested samples. See the separate eval records.
 
-## 2026-11-26 16:41 UTC — refresh the leaderboard snapshot
+## 2026-11-26 18:55 UTC — verify a public program improvement
 
-- Kaggle's competition leaderboard now shows a best score of 124,442 (CLI checked at 16:41 UTC).
-- The verified 127,692 local public frontier is 3,250 instructions behind that snapshot. No Kaggle submission was made.
+- Asterios’s Apache-2.0 notebook exposed a 104-instruction replacement for scored_0456, attributed to goodpjw2008’s Apache-2.0 triwalk optimizer.
+- The patch reduced the then-current merge from 127,664 to 127,663. This historical patch is no longer needed for the current frontier.
+- The 79-file audit replayed to 127,664 before that patch. Its manifest was later expanded and superseded by the newer audit.
+
+## 2026-11-26 19:51 UTC — audit the refreshed public pool
+
+- The exact 93-input audit replayed to 127,646 across all 1,000 puzzles, with output SHA-256 128576524934F45650D78F2828A9466E28982CCF0D62A35398CE680F39F8D9F2.
+- The scored puzzle file hash remained unchanged.
+- The leaderboard snapshot was 124,386. No Kaggle submission was made.
+
+## 2026-11-26 20:11 UTC — update to the latest verified frontier
+
+- Refreshed Kaggle’s public kernels and datasets, then replayed the new candidates. The latest Ozertuu output and its dataset copy both score 127,644; the refreshed Asterios, Alex Chilton, and Viktor Barbarich files score 127,645, and Ishan Karnick’s file scores 127,647.
+- The refreshed audit kept the original 93 paths and added seven distinct file contents. The 100 path entries contained 77 unique hashes and 23 byte-identical copies.
+- The merge across those 100 path entries was valid at 127,644 instructions. Selected source counts and input hashes were recorded in evals/public-audit-inputs.json. Output SHA-256: 22007EEF6A4ACCE4155C68A0842CFA02B2292E808B7819B19BE9197B636CB35B.
+- Kaggle’s leaderboard was checked at 20:05 UTC: 124,386. The verified local gap is 3,258 instructions. No Kaggle submission was made.
+
+## 2026-11-26 20:19 UTC — replay the newest Ishan portfolio
+
+- Ishan Karnick’s dataset updated at 20:12 UTC and its notebook ran at 20:13 UTC. The dataset and kernel output are byte-identical; both validate at 127,645 instructions.
+- Added that unique file to the 101-path audit. The paths contain 78 unique file hashes and 23 duplicate copies. Rebuilding from 78 unique files remains valid at 127,644 with the same output hash, so the new portfolio adds no shorter rows.
+- Kaggle’s leaderboard check at 20:19 UTC still shows 124,386 at the top, leaving a 3,258-instruction gap. No Kaggle submission was made.
+
+## 2026-11-26 20:25 UTC — refresh the leaderboard
+
+- The public candidate list is unchanged; the best verified local portfolio remains 127,644.
+- Kaggle’s leaderboard now shows 124,367, submitted at 20:24:51 UTC. The local gap is 3,277 instructions. No Kaggle submission was made.
+
+## 2026-11-27 10:17 UTC — replay the latest public frontier
+
+- Downloaded the newest public notebook outputs for Ozertuu, Ishan Karnick, Goodpjw, Viktor Barbarich, Elias Shieh, Alex Chilton, Evgen Dvorkin, ByteTraveller, RoyalAceCat, and AADIGUPTA.
+- All 10 candidate CSVs replayed successfully across 1,000 puzzles. Their individual totals range from 127,341 to 127,361; one Ishan file is byte-identical to a Goodpjw file, and a non-submission analysis CSV was excluded.
+- The exact merge of 86 unique candidates scored 127,341 with zero invalid programs. This is 303 instructions below the previous local frontier. Output SHA-256: A1BCCD0D2D79AEFEFB30E57DE42385587FB4115506C17E27EB38D815B0FC9337.
+- The candidate manifest now records source links and available run/retrieval metadata. Legacy artifact versions that were not captured are marked as unavailable rather than inferred.
+- Kaggle’s leading public score was 124,099 at 10:29 UTC, leaving a 3,242-instruction gap. No Kaggle submission was made.
+
+## 2026-11-27 10:43 UTC — update the public frontier to 127,335
+
+- Replayed Ozertuu’s 10:40:19 UTC kernel output. It is valid across all 1,000 puzzles at 127,335 instructions.
+- Merging it with the audited pool reduced the verified total from 127,340 to 127,335. The manifest now pins 91 unique inputs from 116 candidate paths; 25 byte-identical paths are recorded separately.
+- Rebuilt from the manifest after verifying every input and puzzle hash. Output SHA-256: 76C9BBE0D5BF3C9A631D83094398514A64BD5709F67A6BC2813406E1BECA7C2F.
+- A newer Goodpjw run reported 127,338 in its title, but its downloaded output contained no submission-shaped CSV and was not replayed.
+- Kaggle’s leading public score was 124,099 at 10:42 UTC, leaving a 3,236-instruction gap. No Kaggle submission was made.
+
+## 2026-11-27 10:50 UTC — update the public frontier to 127,334
+
+- Replayed Viktor Barbarich’s 10:45:20 UTC kernel output. It is valid across all 1,000 puzzles at 127,334 instructions.
+- Adding the output to the audited pool reduced the verified total by one instruction. The manifest now pins 92 unique inputs from 117 candidate paths; 25 duplicate paths remain provenance-only.
+- Rebuilt from the manifest after checking the puzzle and every candidate SHA-256. Output SHA-256: E5D330E45C0B9AD355C25CBEFE09C916F385EBFC0A535C096EC2F8B7F6F08120.
+- Kaggle’s leading public score was 124,099 at 10:49 UTC, leaving a 3,235-instruction gap. No Kaggle submission was made.
+
+## 2026-11-27 10:56 UTC — refresh the leaderboard and public runs
+
+- The leaderboard still shows 124,099 at the top; the verified local frontier remains 127,334, a 3,235-instruction gap.
+- Goodpjw’s newest kernel title reports 127,333, but Kaggle’s output endpoint returned no CSV. It was not replayed or added to the verified pool.

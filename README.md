@@ -1,42 +1,53 @@
 # Santa 2026 — The Elf Calculator
 
-A small, reproducible toolkit for validating candidate arithmetic programs, merging public solution portfolios, and measuring instruction counts. The current replayed public portfolio is 127,692 instructions across the 1,000 scored puzzles. The Kaggle leaderboard snapshot retrieved at 2026-11-26 16:41 UTC was 124,442, leaving a 3,250-instruction gap. The inputs and per-puzzle source counts are recorded in [evals/current-baseline.json](evals/current-baseline.json).
+A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
+
+The latest verified local portfolio is 127,334 instructions across all 1,000 scored puzzles. Kaggle’s leading public score was 124,099 when checked at 2026-11-27 10:56 UTC, leaving a gap of 3,235 instructions. We have not reached top 1 and have not submitted to Kaggle. The score is a local exact replay, not a competition submission result.
 
 ## Quick start
 
-Download the competition files and a current public portfolio. Keep all downloaded data under `data/raw/`; it is excluded from Git.
+Use Python 3.10 or later. The solver and tests use the standard library.
 
-```powershell
-New-Item -ItemType Directory -Force data/raw, data/raw/kernels/ozertuu-1627, data/raw/asterios-1625 | Out-Null
-uvx --with six --from kaggle kaggle competitions download santa-2026 --path data/raw --unzip
-uvx --with six --from kaggle kaggle datasets download asteriospanoras/santa-2026-elf-programs-and-experiments --path data/raw/asterios-1625 --unzip
-uvx --with six --from kaggle kaggle kernels output ozertuu/santa-2026-multi-engine-frontier-lb-127-692 --path data/raw/kernels/ozertuu-1627 --file-pattern '^submission\.csv$'
-$env:PYTHONPATH = "src"
-python -m elfcalc evaluate --puzzles data/raw/puzzles.csv data/raw/asterios-1625/best_programs.csv data/raw/kernels/ozertuu-1627/submission.csv
-python -m elfcalc build --puzzles data/raw/puzzles.csv --output data/processed/submission.csv data/raw/asterios-1625/best_programs.csv data/raw/kernels/ozertuu-1627/submission.csv
-```
+Download the competition files with the Kaggle CLI:
 
-Install the Kaggle CLI separately if `uvx` is unavailable. It needs an accepted competition account and a local Kaggle credential; this project never reads or stores credentials itself.
+    uvx --with six --from kaggle kaggle competitions download santa-2026 --path data/raw --unzip
 
-Run the local checks with:
+Set the source folder and run the checks:
 
-```powershell
-$env:PYTHONPATH = "src"
-python -m unittest discover -s tests -v
-```
+    $env:PYTHONPATH = 'src'
+    python -m unittest discover -s tests -v
+    python -m elfcalc evaluate --puzzles data/raw/puzzles.csv data/raw/candidate.csv
 
-## Layout
+Replace `data/raw/candidate.csv` with the candidate file you want to evaluate. Candidate files stay local. Keep Kaggle credentials outside this repository.
 
-- `src/elfcalc/` — puzzle model, exact referee, CSV I/O, evaluation, and portfolio selection.
-- `tests/` — standard-library unit tests for validation and candidate selection.
-- `evals/` — reproducible baseline and evaluation notes.
-- `logs/` — concise experiment history.
-- `milestones/` — optimization roadmap and measurable checkpoints.
-- `research/` — source notes and links; original notebook copies stay local and are excluded from Git.
-- `data/raw/` and `data/processed/` — local-only Kaggle inputs and generated outputs.
+## Reproduce the recorded frontier
 
-## Rules used by the validator
+The exact public-input manifest is in evals/public-audit-inputs.json. It pins 92 unique candidate files, lists 25 duplicate paths separately, and records source links plus the available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
 
-Programs use 48 registers, start from each puzzle's listed values, and may use `+`, `-`, `*`, and exact `/`. Every written value must be positive and no greater than the puzzle's limit; subtraction must stay positive; every target must occur in an initial register or a later write. The score recorded here is the total number of instructions, so lower is better.
+    $manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json
+    if ((Get-FileHash -LiteralPath $manifest.puzzles_path -Algorithm SHA256).Hash -ne $manifest.puzzles_sha256) { throw 'Puzzle hash mismatch' }
+    foreach ($entry in $manifest.files) {
+        if ((Get-FileHash -LiteralPath $entry.path -Algorithm SHA256).Hash -ne $entry.sha256) { throw ('Input hash mismatch: ' + $entry.path) }
+    }
+    $files = @($manifest.files | ForEach-Object { $_.path })
+    $env:PYTHONPATH = 'src'
+    python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files
+    if ((Get-FileHash -LiteralPath $manifest.output_path -Algorithm SHA256).Hash -ne $manifest.output_sha256) { throw 'Output hash mismatch' }
 
-The validator is deliberately separate from the search code. Every candidate is replayed before it can enter the portfolio or be written as a submission.
+The baseline record includes the Kaggle leaderboard snapshot, the input and output hashes, and the newest public candidate checks.
+
+## Project layout
+
+- src/elfcalc/ — puzzle model, exact referee, CSV I/O, evaluation, and portfolio selection.
+- tests/ — standard-library unit tests for parsing, validation, and portfolio selection.
+- evals/ — current baseline, pinned public inputs, and separate optimizer pilot records.
+- logs/ — dated experiment results.
+- milestones/ — measurable work plan toward a lower instruction count.
+- research/ — Kaggle sources and optimizer references.
+- data/raw/ and data/processed/ — ignored downloads and generated files.
+
+## Validator rules
+
+Programs use 48 registers. They may add, subtract, multiply, or divide exactly. Every written value must stay positive and within the puzzle limit, and every target must occur in an initial register or a later write. The recorded objective is the total instruction count, so lower is better.
+
+Every candidate is replayed by the local validator before selection or submission-file generation.

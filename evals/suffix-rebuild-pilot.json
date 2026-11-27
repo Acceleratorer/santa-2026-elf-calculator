@@ -1,0 +1,20 @@
+{
+  "checked_on_local_date": "2026-11-27",
+  "optimizer": "Asterios suffix rebuild",
+  "source": "asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/suffix.py",
+  "short_pilot": {
+    "scope": "eight rows",
+    "runtime_seconds": 23.1,
+    "strict_instruction_savings": 0
+  },
+  "stratified_pilot": {
+    "scope": "100 scored puzzles sampled across instruction-length deciles",
+    "seed": 20261127,
+    "sample_manifest": "suffix-rebuild-sample.json",
+    "runtime_seconds": 450.4,
+    "input_portfolio_score": 127671,
+    "output_portfolio_score": 127671,
+    "strict_instruction_savings": 0,
+    "output_sha256": "A484F35A1FB2B1BAB264962CD98600A0F4A97DB142950D5DDDEC54B6EE187B61"
+  }
+}

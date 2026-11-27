@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-11-26",
+  "optimizer": "Asterios jointcut",
+  "source": "asteriospanoras/santa-2026-elf-programs-and-experiments/elf_tools/jointcut.py",
+  "scope": "five hardest puzzles on the 127672 frontier",
+  "puzzle_ids": [
+    "scored_0051",
+    "scored_0183",
+    "scored_0218",
+    "scored_0729",
+    "scored_0744"
+  ],
+  "runtime_seconds": 245,
+  "input_portfolio_score": 127672,
+  "output_portfolio_score": 127672,
+  "strict_instruction_savings": 0,
+  "invalid_programs": 0,
+  "output_sha256": "DA20D5FD1C9E306BE36E9BEF4E529F5706F734CE6A4869E3239CE2BADB213DD4"
+}

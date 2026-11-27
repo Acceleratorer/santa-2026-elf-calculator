@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-11-27T19:57:06Z",
+  "checked_at_utc": "2026-11-27T20:11:21Z",
   "puzzles_path": "data/raw/puzzles.csv",
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
-  "input_count": 177,
+  "input_count": 182,
   "selection_rule": "Merge candidate files in manifest order, one file per SHA-256. Duplicate paths are retained for provenance and omitted from build inputs. The official sample submission is recorded under excluded_paths and is not a candidate. Each candidate has id and program columns, unique parseable puzzle IDs, and no IDs outside puzzles.csv. Invalid programs are ignored during shortest-valid selection.",
-  "score": 127204,
-  "output_path": "data/processed/frontier-plus-1948Z.csv",
-  "output_sha256": "089E0048700D50ECC15FB87BD1EDB2F590DD079ED3283D604A65963FACBE07FB",
+  "score": 127199,
+  "output_path": "data/processed/frontier-plus-2008Z.csv",
+  "output_sha256": "5C38E2DB297262E40DAE69C5B2E4B550B69E9EDF9235751E38F1EB054437F680",
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "files": [
     {
@@ -2114,9 +2114,79 @@
       "score": 127207,
       "valid": true,
       "kernel_run_utc": "2026-11-27T19:32:36.137Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2008Z/ozertuu-127-199/submission.csv",
+      "rows": 1000,
+      "sha256": "39357C247DFA4B3E59E9475A3D6D8428B72384BCB11C70BBD5926DADB8F9C165",
+      "source_ref": "ozertuu/santa-2026-verified-frontier-lb-127-199",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-127-199",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2008Z",
+      "source_version": "kernel run 2026-11-27T20:05:45.457Z",
+      "version_status": "run timestamp recorded",
+      "score": 127199,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:05:45.457Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2008Z/ishan-127-202/submission.csv",
+      "rows": 1000,
+      "sha256": "8D792D4E209D7C08E57B0746DF43377E50FE29CD63F9B11169CF85116BDE2849",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-202",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-202",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2008Z",
+      "source_version": "kernel run 2026-11-27T20:02:53.073Z",
+      "version_status": "run timestamp recorded",
+      "score": 127202,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T20:02:53.073Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2008Z/goodpjw-127-202/submission.csv",
+      "rows": 1000,
+      "sha256": "0FA0794992D7B1B9F6FA3637BBEF135956795801EFA57B13B415A9B2705DDF2B",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-202",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-202",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2008Z",
+      "source_version": "kernel run 2026-11-27T19:57:14.297Z",
+      "version_status": "run timestamp recorded",
+      "score": 127202,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T19:57:14.297Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2008Z/goodpjw-127-202/submission_live_merge.csv",
+      "rows": 1000,
+      "sha256": "C6AF67EE3BDA65E59E4D0262708FA13B8ABD19685F8240475CF0AA6E64B73529",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-202",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-202",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2008Z",
+      "source_version": "kernel run 2026-11-27T19:57:14.297Z",
+      "version_status": "run timestamp recorded",
+      "score": 127202,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T19:57:14.297Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2008Z/vignesh-cpsat/submission.csv",
+      "rows": 1000,
+      "sha256": "D19E4702BEEF3A95DAB237B8EB18C685E654AE8BB4BA1992815A25CF36B7B34E",
+      "source_ref": "vigneshsankar1962/santa-2026-free-order-cp-sat-dag-optimizer",
+      "source_url": "https://www.kaggle.com/code/vigneshsankar1962/santa-2026-free-order-cp-sat-dag-optimizer",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T2008Z",
+      "source_version": "kernel run 2026-11-27T19:56:49.733Z",
+      "version_status": "run timestamp recorded",
+      "score": 127202,
+      "valid": true,
+      "kernel_run_utc": "2026-11-27T19:56:49.733Z"
     }
   ],
-  "candidate_path_count": 238,
+  "candidate_path_count": 243,
   "duplicate_paths_omitted": [
     {
       "path": "data/raw/asterios-1659/public_day_ago.csv",
@@ -2814,6 +2884,6 @@
       "version_status": "run timestamp recorded"
     }
   ],
-  "unique_path_count": 177,
-  "provenance_note": "source_ref and source_url identify the Kaggle artifact where available. retrieval_batch records the UTC download batch; source_version records a kernel run timestamp when available. Legacy artifacts without a captured Kaggle version are explicitly marked; their SHA-256 remains pinned. The 2026-11-27 19:48 UTC refresh adds 6 unique candidate contents and 1 duplicate path from 7 new candidate paths; totals are 177 unique files across 238 candidate paths and 61 duplicate paths."
+  "unique_path_count": 182,
+  "provenance_note": "source_ref and source_url identify the Kaggle artifact where available. retrieval_batch records the UTC download batch; source_version records a kernel run timestamp when available. Legacy artifacts without a captured Kaggle version are explicitly marked; their SHA-256 remains pinned. The 2026-11-27 20:08 UTC refresh adds 5 unique candidate contents from 5 new candidate paths; totals are 182 unique files across 243 candidate paths and 61 duplicate paths."
 }

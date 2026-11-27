@@ -1,0 +1,124 @@
+{
+  "checked_at_utc": "2026-11-27T19:57:06Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 127209,
+  "verified_local_score": 127204,
+  "instruction_savings": 5,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 7,
+  "new_unique_candidate_files": 6,
+  "input_count": 177,
+  "candidate_path_count": 238,
+  "duplicate_paths_omitted": 61,
+  "output_path": "data/processed/frontier-plus-1948Z.csv",
+  "output_sha256": "089E0048700D50ECC15FB87BD1EDB2F590DD079ED3283D604A65963FACBE07FB",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0276",
+      "previous_instructions": 70,
+      "instructions": 69
+    },
+    {
+      "puzzle_id": "scored_0374",
+      "previous_instructions": 198,
+      "instructions": 197
+    },
+    {
+      "puzzle_id": "scored_0383",
+      "previous_instructions": 122,
+      "instructions": 121
+    },
+    {
+      "puzzle_id": "scored_0609",
+      "previous_instructions": 142,
+      "instructions": 141
+    },
+    {
+      "puzzle_id": "scored_0649",
+      "previous_instructions": 107,
+      "instructions": 106
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-27T19:57:06Z",
+    "best_score": 124010,
+    "best_submission_time_utc": "2026-11-27T17:03:25.256Z",
+    "best_team_name": "Amin Eb",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 1",
+    "gap_to_snapshot": 3194
+  },
+  "local_gap_to_public_leader": 3194,
+  "top1_reached": false,
+  "submission_made": false,
+  "retrieval_batch": "kaggle-refresh-2026-11-27T1948Z",
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1948Z/ishan-127-206/submission.csv",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-206",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-206",
+      "kernel_run_utc": "2026-11-27T19:45:39.760Z",
+      "replay_score": 127206,
+      "selected_rows": 3,
+      "sha256": "463B16C3BD708375769E0BC443DE873BEE4796D5F10AF653176C2E315BD446DA"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1948Z/ozertuu-127-204/submission.csv",
+      "source_ref": "ozertuu/santa-2026-verified-frontier-lb-127-204",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-127-204",
+      "kernel_run_utc": "2026-11-27T19:43:57.853Z",
+      "replay_score": 127204,
+      "selected_rows": 2,
+      "sha256": "AC857459C728D65F966BDBF28C143D672D4FE45837B1858813F96659CC2FFE11"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1948Z/goodpjw-127-207/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-207",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-207",
+      "kernel_run_utc": "2026-11-27T19:34:07.947Z",
+      "replay_score": 127207,
+      "selected_rows": 0,
+      "sha256": "BD92E7E6604BC0CF5AA97EB3E130A4CD8FA9408A7758162AB08CB6DED33E39D6"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1948Z/goodpjw-127-207/submission_live_merge.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-207",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-207",
+      "kernel_run_utc": "2026-11-27T19:34:07.947Z",
+      "replay_score": 127207,
+      "selected_rows": 0,
+      "sha256": "BD92E7E6604BC0CF5AA97EB3E130A4CD8FA9408A7758162AB08CB6DED33E39D6",
+      "same_submission_bytes_as": "data/raw/kaggle-refresh-2026-11-27T1948Z/goodpjw-127-207/submission.csv"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1948Z/rishabh-latest/submission.csv",
+      "source_ref": "rishabhbafnaiiitd/arithmetic-dag-synthesis-and-register-allocation",
+      "source_url": "https://www.kaggle.com/code/rishabhbafnaiiitd/arithmetic-dag-synthesis-and-register-allocation",
+      "kernel_run_utc": "2026-11-27T19:34:05.047Z",
+      "replay_score": 127213,
+      "selected_rows": 0,
+      "sha256": "1E998DE86FD897730404EBBD1E227751E15B435A69B06F26E3145F27D3DB48E6"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1948Z/eldlabl0-latest/submission.csv",
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "kernel_run_utc": "2026-11-27T19:27:16.137Z",
+      "replay_score": 127208,
+      "selected_rows": 0,
+      "sha256": "EBBBF2A23F29EB4E2EF8D50C98F7FE98CEDD8D3CA3E51F4AE1C46E4442B54CD6"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1948Z/alex-latest/submission.csv",
+      "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "source_url": "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
+      "kernel_run_utc": "2026-11-27T19:32:36.137Z",
+      "replay_score": 127207,
+      "selected_rows": 0,
+      "sha256": "59946D9A7968886CA64C8B50EB69284D2D84C09BBC12CE4D2D43DABA11D4B51C"
+    }
+  ]
+}

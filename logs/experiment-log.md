@@ -93,3 +93,21 @@
 - Replayed Viktor Barbarich’s 11:38 UTC output: 127,329 instructions across 1,000 puzzles, zero invalid programs; SHA-256 `48AE9CDBA49644E6398DCA65ED585D6CA26C116ED233FDC3BA11D9C28ABC2062`.
 - Rebuilt with 105 unique inputs from 137 candidate paths, omitting 32 byte-identical paths. The verified portfolio stayed at 127,329 with the same output SHA-256, `5167FAFCE4AF9B7B60CD5AE76CE1F75A408304BC6019663829AED413C3DAFBD8`; the new candidate supplied no selected rows.
 - Kaggle CLI public leaderboard check at 11:47 UTC: 124,099, leaving a 3,230-instruction gap. No submission was made. The updated audit is in `evals/public-audit-inputs.json`; the checkpoint is in `evals/frontier-refresh-2026-11-27T1147Z.json`.
+
+## 2026-11-27 12:11 UTC — merge the newest public optimizer outputs
+
+- Refreshed recent ELDLABL0, Goodpjw, Ishan Karnick, and Viktor Barbarich kernel outputs. All downloaded CSVs replay validly across 1,000 puzzles; the Goodpjw and ELDLABL0 outputs are byte-identical at 127,328.
+- Added three distinct files to the pinned audit. The 108-input merge across 143 candidate paths (35 duplicates) scores 127,328 with zero invalid programs; output SHA-256 `72FDB07A176DDF46D80B52B5D6A518CA87462B32C722D0888950169FD1435A8F`. It saves one instruction on `scored_0463` (96 to 95).
+- Kaggle CLI public leaderboard check at 12:11 UTC: 124,099, leaving a 3,229-instruction gap. No submission was made. Full candidate and score details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T1211Z.json`.
+
+## 2026-11-27 13:19 UTC — verify the 127,322 public frontier
+
+- Refreshed 12:57 UTC candidate outputs, the latest OpPrime output, and Goodpjw’s 13:14 UTC run. The seven unique new files replayed validly; Goodpjw’s latest file scores 127,322, and its two output paths are byte-identical.
+- Rebuilt the portfolio from 122 unique files across 167 candidate paths (45 duplicate paths). The valid merge scores 127,322 across all 1,000 puzzles and shortens `scored_0144` from 105 to 104 instructions. Output SHA-256: `D458A4E3FC322C8CFF95ABD30A7B94E41AC4D606EE3372B18CD238D55AAE2B9D`.
+- Kaggle’s public leaderboard check at 13:19 UTC remained 124,099, leaving a 3,223-instruction gap. No submission was made. The audit and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T1319Z.json`.
+
+## 2026-11-27 13:27 UTC — compare two practice-first optimizer pilots
+
+- Deterministic target-branch pruning reduced the 200-puzzle practice portfolio from 32,650 to 32,649 by shortening `practice_0098` from four instructions to three. Applying it to the current scored frontier saved nothing; the result remained valid at 127,322.
+- A temporary fix for missing operand producers allowed the public CP-SAT recombination notebook to run on the five longest practice programs. It returned no scheduleable candidate on those puzzles; OR-Tools remained isolated with `uvx` and no project dependency was added.
+- Separate input hashes, puzzle IDs, timing, and results are recorded in `evals/target-branch-prune-practice-pilot-2026-11-27T1327Z.json` and `evals/cpsat-practice-pilot-2026-11-27T1327Z.json`.

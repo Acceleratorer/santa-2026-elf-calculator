@@ -1,0 +1,55 @@
+{
+  "checked_at_utc": "2026-11-27T13:27:22Z",
+  "optimizer": "Vignesh free-order CP-SAT DAG recombination",
+  "source_url": "https://www.kaggle.com/code/vigneshsankar1962/santa-2026-free-order-cp-sat-dag-optimizer",
+  "source_sha256": "9280703AB8CF9C51F87652C5B67FD034C288EF354AF4D46F456658B8B5EE3140",
+  "practice_set": {
+    "path": "data/raw/practice_puzzles.csv",
+    "sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
+    "baseline_path": "data/processed/practice-target-branch-2026-11-27.csv",
+    "baseline_sha256": "BCC01930E4EFBC3BBC58F14C5B12C3C4557B4FEB27088136A59F227540798FD8",
+    "baseline_score": 32649,
+    "puzzles_attempted": 5,
+    "time_limit_seconds_per_puzzle": 3,
+    "attempts": [
+      {
+        "id": "practice_0018",
+        "baseline_instructions": 313,
+        "proposal_instructions": null,
+        "elapsed_seconds": 4.78,
+        "result": "no scheduleable proposal"
+      },
+      {
+        "id": "practice_0179",
+        "baseline_instructions": 312,
+        "proposal_instructions": null,
+        "elapsed_seconds": 5.84,
+        "result": "no scheduleable proposal"
+      },
+      {
+        "id": "practice_0138",
+        "baseline_instructions": 312,
+        "proposal_instructions": null,
+        "elapsed_seconds": 5.83,
+        "result": "no scheduleable proposal"
+      },
+      {
+        "id": "practice_0135",
+        "baseline_instructions": 309,
+        "proposal_instructions": null,
+        "elapsed_seconds": 5.75,
+        "result": "no scheduleable proposal"
+      },
+      {
+        "id": "practice_0055",
+        "baseline_instructions": 307,
+        "proposal_instructions": null,
+        "elapsed_seconds": 5.5,
+        "result": "no scheduleable proposal"
+      }
+    ],
+    "improved_programs": 0
+  },
+  "temporary_model_adjustment": "Represent recipe operand values with no selected producer as absent (presence=0, level=0), preventing a KeyError and forbidding recipes that depend on unavailable values.",
+  "result": "No candidate was retained; the five-puzzle probe found no scheduleable output. OR-Tools remained an isolated uvx dependency; project dependencies were unchanged."
+}

@@ -46,3 +46,18 @@ Next, refresh newly published candidate outputs before running the next full bui
 - Viktor Barbarich’s 11:38 UTC output replayed validly at 127,329. Its SHA-256 is `48AE9CDBA49644E6398DCA65ED585D6CA26C116ED233FDC3BA11D9C28ABC2062`.
 - Rebuilt the portfolio from 105 unique inputs across 137 candidate paths (32 duplicate paths omitted). The total remains **127,329**; the new file contributes no selected rows. Output SHA-256 remains `5167FAFCE4AF9B7B60CD5AE76CE1F75A408304BC6019663829AED413C3DAFBD8`.
 - The checked leaderboard score is separate from local replay. No Kaggle submission was made. Machine-readable details are in `evals/frontier-refresh-2026-11-27T1147Z.json`.
+
+## Follow-up check — 2026-11-27 12:11 UTC
+
+- Kaggle CLI public leaderboard check: 124,099 at the top; the local gap is 3,229 instructions.
+- Downloaded and replayed the latest ELDLABL0, Goodpjw, Ishan Karnick, and Viktor Barbarich outputs. The new candidates validate at 127,328; Goodpjw and ELDLABL0 are byte-identical. Viktor’s 127,329 animated output duplicates the earlier 11:38 file.
+- Rebuilt the portfolio from 108 unique inputs across 143 candidate paths (35 duplicate paths omitted). The total is **127,328**; output SHA-256 `72FDB07A176DDF46D80B52B5D6A518CA87462B32C722D0888950169FD1435A8F`. The ELDLABL0 output shortens `scored_0463` from 96 to 95 instructions.
+- No Kaggle submission was made. Machine-readable details are in `evals/frontier-refresh-2026-11-27T1211Z.json`.
+
+## Follow-up check — 2026-11-27 13:19 UTC
+
+- Kaggle CLI showed 124,099 at the top of the public leaderboard. Goodpjw’s 13:14 UTC kernel output replayed at 127,322; the newer Evgen kernel run had no downloadable CSV.
+- Merged seven unique new candidate files into the audit. The frontier is **127,322** across 1,000 puzzles, with zero invalid programs. It shortens `scored_0144` from 105 to 104 instructions. The output SHA-256 is `D458A4E3FC322C8CFF95ABD30A7B94E41AC4D606EE3372B18CD238D55AAE2B9D`.
+- The manifest now contains 122 unique inputs across 167 candidate paths, with 45 byte-identical duplicates recorded separately. The local gap is 3,223 instructions. No Kaggle submission was made.
+- The target-branch-pruning pass saved one instruction on practice but none on the scored set. The CP-SAT practice probe produced no scheduleable proposals; separate records are in `evals/`.
+- Machine-readable refresh details are in `evals/frontier-refresh-2026-11-27T1319Z.json`.

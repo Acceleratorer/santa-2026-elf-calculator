@@ -19,7 +19,7 @@ All 218 unique merge inputs must exist locally at the paths listed in the manife
     }
     $files = @($manifest.files | ForEach-Object { $_.path })
     $env:PYTHONPATH = 'src'
-    python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files
+    python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path $files
     if ((Get-FileHash -LiteralPath $manifest.output_path -Algorithm SHA256).Hash -ne $manifest.output_sha256) { throw 'Output hash mismatch' }
 
 ## Optimizer pilots

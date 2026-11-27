@@ -31,7 +31,7 @@ The exact public-input manifest is in evals/public-audit-inputs.json. It pins 21
     }
     $files = @($manifest.files | ForEach-Object { $_.path })
     $env:PYTHONPATH = 'src'
-    python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files
+    python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path $files
     if ((Get-FileHash -LiteralPath $manifest.output_path -Algorithm SHA256).Hash -ne $manifest.output_sha256) { throw 'Output hash mismatch' }
 
 The baseline record includes the Kaggle leaderboard snapshot, the input and output hashes, and the newest public candidate checks.

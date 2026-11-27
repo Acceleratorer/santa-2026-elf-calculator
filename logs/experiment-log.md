@@ -166,3 +166,15 @@
 - Replayed Goodpjw’s 127,263, Viktor’s 127,263, and ELDLABL0’s 127,264 outputs. All are valid across all 1,000 puzzles; the Goodpjw live-merge and Viktor animated outputs are byte-identical to their paired candidates.
 - The 163-file pool across 221 candidate paths (58 duplicate paths) replays validly at 127,263, saving two instructions from the previous 127,265 frontier. Output SHA-256: 231D72BA7E6CE7E8CE6579C6B3E6C8811019664DEB2EBE87858D40F2AFA695AC.
 - Kaggle’s top public score remained 124,010 at 18:07 UTC, leaving a 3,253-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1800Z.json.
+
+## 2026-11-27 18:21 UTC — refresh the public frontier to 127,240
+
+- Replayed Goodpjw 127,240, Ishan 127,240, ELDLABL0 127,240, and Elias 127,250 outputs. Every CSV was valid across all 1,000 puzzles; Goodpjw’s live-merge artifact is byte-identical to ELDLABL0’s output.
+- The 167-file pool across 226 candidate paths (59 duplicate paths) replays validly at 127,240, saving 23 instructions from the previous 127,263 frontier. Output SHA-256: 5B3FCDC9A0E799A51F16329FAF466F7EB94D047004AE98EA6C813CA437268463.
+- Kaggle’s top public score remained 124,010 at 18:21 UTC, leaving a 3,230-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1820Z.json.
+
+## 2026-11-27 19:18 UTC - refresh the public frontier to 127,209
+
+- Replayed Goodpjw, Ishan, and Ozertuu 127,209 outputs plus Elias 127,222. Every CSV was valid across all 1,000 puzzles; Goodpjw and Ozertuu are byte-identical, while the live-merge artifact is distinct.
+- The 171-file pool across 231 candidate paths (60 duplicate paths) replays validly at 127,209, saving 31 instructions from the previous 127,240 frontier. Output SHA-256: 000C751A82FDDB7577A5B0BFC3C0511974C6F2CED315596971E369C28BBCD7E5.
+- Kaggle's top public score remained 124,010 at 19:18 UTC, leaving a 3,199-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1915Z.json.

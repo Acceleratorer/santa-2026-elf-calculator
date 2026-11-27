@@ -217,3 +217,13 @@
 - Replayed Goodpjw 127,176 outputs, Ishan 127,178, ELDLABL0 127,180, and Avazaku 127,181. All five complete outputs were valid across all 1,000 puzzles; Goodpjw's regular and live-merge artifacts are distinct.
 - The 206-file pool across 270 candidate paths (64 duplicate paths) replays validly at 127,176, saving 5 instructions from the previous 127,181 frontier on scored_0319 (205 to 204), scored_0704 (108 to 107), scored_0710 (102 to 101), scored_0772 (107 to 106), and scored_0801 (92 to 91). Output SHA-256: 44B7C29FF80354BE956ACAD9948403E2CC804BAE547177F8AC5636CD4865EC53.
 - Kaggle's top public score was 123,974 at 22:10 UTC, leaving a 3,202-instruction gap. No submission was made. Full hashes and replay details are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T2210Z.json.
+## 2026-11-27 22:35 UTC — refresh the public frontier to 127,171
+
+- Replayed Ozertuu’s newest verified-frontier output from the 22:30 UTC kernel run. It validates across all 1,000 scored puzzles at 127,171 instructions; Asterios’s paired analysis reports the same strict change on `scored_0898` (77 to 76) but did not emit a submission CSV.
+- The 212-file pool across 277 candidate paths (65 byte-identical paths) replays validly at 127,171, saving one instruction from the 127,172 checkpoint. Output SHA-256: `0069DFA99116EA1CEA48881F87954E40D8D57EF00EDC8B39AB46FC1609D5AA29`.
+- Kaggle’s top public score was 123,964 at 22:35 UTC, leaving a 3,207-instruction gap. No Kaggle submission was made. Full hashes and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T2235Z.json`.
+## 2026-11-27 22:53 UTC — refresh the public frontier to 127,167
+
+- Replayed six new public outputs from Ozertuu, Goodpjw, Ishan, ELDLABL0, and Hanif. All are valid across the 1,000 scored puzzles; ELDLABL0 supplies three strict improvements and Ozertuu supplies one.
+- The 218-file pool across 283 candidate paths (65 byte-identical paths) replays validly at 127,167, saving four instructions from the 127,171 checkpoint on `scored_0153` (93 to 91), `scored_0297` (112 to 111), and `scored_0319` (203 to 202). Output SHA-256: `49D544996EFC1A55066FE7B3E5FC1259200DB04103B00AC168A22E8C3111D54A`.
+- Kaggle’s top public score was 123,955 at 22:53 UTC, leaving a 3,212-instruction gap. No Kaggle submission was made. Full hashes and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T2245Z.json`.

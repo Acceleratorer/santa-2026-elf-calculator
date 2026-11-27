@@ -168,3 +168,13 @@ Next, refresh newly published candidate outputs before running the next full bui
 - Replayed Goodpjw's 127,176 outputs, Ishan's 127,178, ELDLABL0's 127,180, and Avazaku's 127,181 outputs. Every complete CSV was valid across all 1,000 puzzles.
 - Rebuilt the public pool at 127,176, 5 instructions below the 21:52 checkpoint. The manifest has 206 unique inputs across 270 candidate paths and 64 duplicate paths; output SHA-256: 44B7C29FF80354BE956ACAD9948403E2CC804BAE547177F8AC5636CD4865EC53. Changes are scored_0319 (205 to 204), scored_0704 (108 to 107), scored_0710 (102 to 101), scored_0772 (107 to 106), and scored_0801 (92 to 91).
 - Kaggle CLI showed 123,974 at the top of the public leaderboard at 22:10 UTC, leaving a 3,202-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T2210Z.json.
+## Follow-up - 2026-11-27 22:35 UTC
+
+- Replayed Ozertuu's newest 127,171 kernel output. It is valid across all 1,000 scored puzzles and shortens `scored_0898` from 77 to 76 instructions. Asterios's same-time analysis confirms the row-level change but emitted no submission CSV.
+- Rebuilt the public pool at 127,171, one instruction below the 22:23 checkpoint. The manifest has 212 unique inputs across 277 candidate paths and 65 duplicate paths; output SHA-256: `0069DFA99116EA1CEA48881F87954E40D8D57EF00EDC8B39AB46FC1609D5AA29`.
+- Kaggle CLI showed 123,964 at the top of the public leaderboard at 22:35 UTC, leaving a 3,207-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T2235Z.json.
+## Follow-up - 2026-11-27 22:53 UTC
+
+- Replayed six new public outputs from Ozertuu, Goodpjw, Ishan, ELDLABL0, and Hanif. All are valid across the 1,000 scored puzzles; ELDLABL0 supplies three strict improvements and Ozertuu supplies one.
+- Rebuilt the public pool at 127,167, four instructions below the 22:35 checkpoint. The manifest has 218 unique inputs across 283 candidate paths and 65 duplicate paths; output SHA-256: `49D544996EFC1A55066FE7B3E5FC1259200DB04103B00AC168A22E8C3111D54A`. Changes are scored_0153 (93 to 91), scored_0297 (112 to 111), and scored_0319 (203 to 202).
+- Kaggle CLI showed 123,955 at the top of the public leaderboard at 22:53 UTC, leaving a 3,212-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T2245Z.json.

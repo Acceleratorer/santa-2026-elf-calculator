@@ -142,3 +142,9 @@
 - Downloaded and replayed the latest Goodpjw 127,296, Ishan 127,296, and Ozertuu 127,296 outputs. Ishan’s file is byte-identical to Goodpjw’s live-merge artifact. Sargis Khachatryan’s live-range compactor output replays at 127,295; Goodpjw’s later output replays at 127,294. Alex Chilton’s newest kernel returned no downloadable output.
 - The 148-file pool across 203 candidate paths (55 byte-identical paths) replays validly at 127,294, saving 16 instructions from the previous 127,310 frontier. Output SHA-256: 80723BC1FE97BF3B3E817D221B72CC86A752F59A0CD0DE9916F62DF10710A2CB.
 - Kaggle’s top public score remained 124,053 at 16:09 UTC, leaving a 3,241-instruction gap. No submission was made. The complete hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1602Z.json.
+
+## 2026-11-27 16:28 UTC — refresh the public frontier to 127,290
+
+- Downloaded and replayed the latest Ozertuu 127,290, Goodpjw 127,292, Ishan 127,293, and ELDLABL0 127,293 outputs. Every CSV was valid across all 1,000 puzzles.
+- The 153-file pool across 208 candidate paths (55 duplicate paths) replays validly at 127,290, saving four instructions from the previous 127,294 frontier. Output SHA-256: EF6F455AADE01231A5FCE899C4D56CCBC09246733781396F0EC61806A279CF50.
+- Kaggle’s top public score remained 124,053 at 16:28 UTC, leaving a 3,237-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1621Z.json.

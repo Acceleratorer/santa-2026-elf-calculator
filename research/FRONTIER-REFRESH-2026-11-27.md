@@ -89,3 +89,9 @@ Next, refresh newly published candidate outputs before running the next full bui
 - Goodpjw’s 16:02 output replays at 127,294; the Sargis live-range compactor output replays at 127,295. The newly refreshed pool validates at 127,294, 16 instructions below the previous 127,310 checkpoint.
 - The input manifest now pins 148 unique files across 203 candidate paths, with 55 byte-identical copies listed separately. The output SHA-256 is 80723BC1FE97BF3B3E817D221B72CC86A752F59A0CD0DE9916F62DF10710A2CB.
 - Kaggle CLI showed 124,053 at the top of the public leaderboard at 16:09 UTC, leaving a 3,241-instruction gap. No submission was made. The detailed replay is in evals/frontier-refresh-2026-11-27T1602Z.json.
+
+## Follow-up — 2026-11-27 16:28 UTC
+
+- Replayed the newest Ozertuu, Goodpjw, Ishan, and ELDLABL0 kernel outputs. All are valid; Ozertuu’s 127,290 file is the best individual candidate.
+- Rebuilt the public pool at 127,290, four instructions below the 16:09 checkpoint. The manifest has 153 unique inputs across 208 candidate paths and 55 duplicate paths; output SHA-256: EF6F455AADE01231A5FCE899C4D56CCBC09246733781396F0EC61806A279CF50.
+- Kaggle CLI showed 124,053 at the top of the public leaderboard at 16:28 UTC, leaving a 3,237-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T1621Z.json.

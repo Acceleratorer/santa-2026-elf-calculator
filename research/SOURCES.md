@@ -1,6 +1,6 @@
 # Research sources
 
-Last checked 2026-11-27 16:09 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json and the [latest frontier refresh](FRONTIER-REFRESH-2026-11-27.md).
+Last checked 2026-11-27 16:28 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json and the [latest frontier refresh](FRONTIER-REFRESH-2026-11-27.md).
 
 ## Competition pages and data
 
@@ -13,7 +13,7 @@ Last checked 2026-11-27 16:09 UTC. Kaggle pages and public artifacts change freq
 
 ## Latest public candidates checked
 
-The latest exact public-input merge replays to 127,294 instructions across all 1,000 scored puzzles. The best visible leaderboard score was 124,053 at 16:09 UTC, leaving 3,241 instructions between the local portfolio and first place. This remains a local replay, not a leaderboard submission. The input hashes are in evals/public-audit-inputs.json; recent exact replay checks are in evals/current-baseline.json and the dated frontier refresh report.
+The latest exact public-input merge replays to 127,290 instructions across all 1,000 scored puzzles. The best visible leaderboard score was 124,053 at 16:28 UTC, leaving 3,237 instructions between the local portfolio and first place. This remains a local replay, not a leaderboard submission. The input hashes are in evals/public-audit-inputs.json; recent exact replay checks are in evals/current-baseline.json and the dated frontier refresh report.
 
 - Earlier snapshot: [Ozertuu — Multi-Engine Frontier, 127,644](https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-644). The Kaggle CLI reported an unknown license when this version was retrieved; its portfolio remains local and is not redistributed here.
 - [Ozertuu — Verified Programs dataset](https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs).
@@ -48,7 +48,7 @@ The latest exact public-input merge replays to 127,294 instructions across all 1
 - [OpPrime - Six Public Programs](https://www.kaggle.com/code/farshidamira/opprime-six-public-programs-in-1-place). Output replayed at 127,323; it did not shorten the merged frontier.
 - [Pablo Diego Pereira - Deterministic Atlas Solver](https://www.kaggle.com/code/pablodiegoo/santa-2026-deterministic-atlas-solver). Exact replay 131,946 scored and 32,650 practice; merging it did not improve the 127,333 frontier.
 
-The manifest pins 148 unique files from 203 candidate paths; it lists 55 duplicate paths separately and records per-file source links and available retrieval/run versions. The official sample submission and one seed portfolio are excluded from the candidate pool. Raw Kaggle files and the generated portfolio stay outside Git.
+The manifest pins 153 unique files from 208 candidate paths; it lists 55 duplicate paths separately and records per-file source links and available retrieval/run versions. The official sample submission and one seed portfolio are excluded from the candidate pool. Raw Kaggle files and the generated portfolio stay outside Git.
 
 ## Optimizer ideas tested locally
 
@@ -87,3 +87,9 @@ Across the 14:24–14:55 refreshes, 25 new candidate paths contained 17 new uniq
 - [Goodpjw’s 127,294 Triwalk Live Annealing output](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-294) replays validly across all 1,000 puzzles. The earlier [Goodpjw 127,296](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-296), [Ishan 127,296](https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-296), and [Ozertuu 127,296](https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-127-296) outputs also replay validly; Ishan’s bytes match Goodpjw’s live-merge artifact.
 - [Sargis Khachatryan’s live-range compactor](https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor) replays at 127,295 and contributes one instruction below the preceding public merge. The combined pool now scores 127,294 over 1,000 puzzles, with 148 unique files across 203 candidate paths and 55 duplicate paths.
 - Alex Chilton’s 16:02 UTC [Rudolph register allocator](https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator) run returned no downloadable output file. The public leaderboard remained at 124,053 at 16:09 UTC; the local gap is 3,241. No submission was made.
+
+## 2026-11-27 16:28 UTC refresh
+
+- [Ozertuu’s 127,290 verified frontier](https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-127-290), [Goodpjw’s 127,292 Triwalk output](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-292), [Ishan’s 127,293 frontier](https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-293), and [ELDLABL0’s structural-analysis output](https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis) all replay validly across 1,000 puzzles.
+- The merged pool is 127,290, four instructions below the prior 127,294 checkpoint. The manifest now pins 153 unique files across 208 candidate paths, with 55 duplicate paths listed separately. The output SHA-256 is EF6F455AADE01231A5FCE899C4D56CCBC09246733781396F0EC61806A279CF50.
+- Kaggle’s public leaderboard remained at 124,053 at 16:28 UTC, leaving a 3,237-instruction local gap. No submission was made.

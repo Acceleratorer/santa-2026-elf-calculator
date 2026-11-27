@@ -1,0 +1,105 @@
+{
+  "checked_at_utc": "2026-11-27T22:10:00Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 127181,
+  "verified_local_score": 127176,
+  "instruction_savings": 5,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 5,
+  "new_unique_candidate_files": 5,
+  "input_count": 206,
+  "candidate_path_count": 270,
+  "duplicate_paths_omitted": 64,
+  "output_path": "data/processed/frontier-plus-2210Z.csv",
+  "output_sha256": "44B7C29FF80354BE956ACAD9948403E2CC804BAE547177F8AC5636CD4865EC53",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0319",
+      "previous_instructions": 205,
+      "instructions": 204
+    },
+    {
+      "puzzle_id": "scored_0704",
+      "previous_instructions": 108,
+      "instructions": 107
+    },
+    {
+      "puzzle_id": "scored_0710",
+      "previous_instructions": 102,
+      "instructions": 101
+    },
+    {
+      "puzzle_id": "scored_0772",
+      "previous_instructions": 107,
+      "instructions": 106
+    },
+    {
+      "puzzle_id": "scored_0801",
+      "previous_instructions": 92,
+      "instructions": 91
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-27T22:10:00Z",
+    "best_score": 123974,
+    "best_submission_time_utc": "2026-11-27T21:52:01.800Z",
+    "best_team_name": "Amin Eb",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 1",
+    "gap_to_snapshot": 3202
+  },
+  "local_gap_to_public_leader": 3202,
+  "top1_reached": false,
+  "submission_made": false,
+  "retrieval_batch": "kaggle-refresh-2026-11-27T2210Z",
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2210Z/avazaku-latest/submission.csv",
+      "source_ref": "avazaku/elf-calc-live-range-compactor",
+      "source_url": "https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor",
+      "kernel_run_utc": "2026-11-27T21:45:23.940Z",
+      "replay_score": 127181,
+      "selected_rows": 0,
+      "sha256": "76906A7D766FF958C71EC28FE33F0D5E39799A717C891A935575980FFB7F79B4"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2210Z/eldlabl0-latest/submission.csv",
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "kernel_run_utc": "2026-11-27T21:49:48.807Z",
+      "replay_score": 127180,
+      "selected_rows": 1,
+      "sha256": "DCF85A576014587374D3F6C11C14F7BEB084C3A95F1897E7D981DB6777800ECE"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2210Z/goodpjw-127-176/submission_live_merge.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-176",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-176",
+      "kernel_run_utc": "2026-11-27T22:05:00.720Z",
+      "replay_score": 127176,
+      "selected_rows": 4,
+      "sha256": "C856BECB7358936BB7990C3398408A9CA1FBC99589919D9C0FC9DF9CB68A0C42"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2210Z/goodpjw-127-176/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-176",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-176",
+      "kernel_run_utc": "2026-11-27T22:05:00.720Z",
+      "replay_score": 127176,
+      "selected_rows": 0,
+      "sha256": "19C3F5E0E5861757506AC22B6C4ED955B9E1C4A72E946E7C5F12A6CC0DA8B349"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T2210Z/ishan-127-178/submission.csv",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-178",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-178",
+      "kernel_run_utc": "2026-11-27T22:02:58.977Z",
+      "replay_score": 127178,
+      "selected_rows": 0,
+      "sha256": "542FA1D195C6C48D2A8579497B19A4AEFCCF75235510BB4E2E861E878422F561"
+    }
+  ]
+}

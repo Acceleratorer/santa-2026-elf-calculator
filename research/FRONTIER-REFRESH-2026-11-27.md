@@ -161,3 +161,10 @@ Next, refresh newly published candidate outputs before running the next full bui
 - Replayed Ozertuu and Goodpjw's 127,181 outputs, Ishan's 127,184, Avazaku's 127,183, ELDLABL0's 127,186, and Hillside's 127,187 outputs. Every complete CSV was valid across all 1,000 puzzles; Ozertuu's and Goodpjw's regular files are byte-identical, while the live-merge file is distinct.
 - Rebuilt the public pool at 127,181, 8 instructions below the 21:09 checkpoint. The manifest has 201 unique inputs across 265 candidate paths and 64 duplicate paths; output SHA-256: 0FF3A1721ABD3FFADEEE9613798022C4956C36BD027B32236811BBBC25B82B7C. Changes are scored_0290 (137 to 135), scored_0543 (90 to 89), scored_0691 (123 to 122), scored_0710 (103 to 102), scored_0743 (95 to 94), scored_0753 (85 to 84), and scored_0775 (112 to 111).
 - Kaggle CLI showed 123,978 at the top of the public leaderboard at 21:52 UTC, leaving a 3,203-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T2152Z.json.
+
+
+## Follow-up - 2026-11-27 22:10 UTC
+
+- Replayed Goodpjw's 127,176 outputs, Ishan's 127,178, ELDLABL0's 127,180, and Avazaku's 127,181 outputs. Every complete CSV was valid across all 1,000 puzzles.
+- Rebuilt the public pool at 127,176, 5 instructions below the 21:52 checkpoint. The manifest has 206 unique inputs across 270 candidate paths and 64 duplicate paths; output SHA-256: 44B7C29FF80354BE956ACAD9948403E2CC804BAE547177F8AC5636CD4865EC53. Changes are scored_0319 (205 to 204), scored_0704 (108 to 107), scored_0710 (102 to 101), scored_0772 (107 to 106), and scored_0801 (92 to 91).
+- Kaggle CLI showed 123,974 at the top of the public leaderboard at 22:10 UTC, leaving a 3,202-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T2210Z.json.

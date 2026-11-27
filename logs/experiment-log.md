@@ -111,3 +111,34 @@
 - Deterministic target-branch pruning reduced the 200-puzzle practice portfolio from 32,650 to 32,649 by shortening `practice_0098` from four instructions to three. Applying it to the current scored frontier saved nothing; the result remained valid at 127,322.
 - A temporary fix for missing operand producers allowed the public CP-SAT recombination notebook to run on the five longest practice programs. It returned no scheduleable candidate on those puzzles; OR-Tools remained isolated with `uvx` and no project dependency was added.
 - Separate input hashes, puzzle IDs, timing, and results are recorded in `evals/target-branch-prune-practice-pilot-2026-11-27T1327Z.json` and `evals/cpsat-practice-pilot-2026-11-27T1327Z.json`.
+
+## 2026-11-27 14:55 UTC — refresh public frontier to 127,316
+
+- Replayed 25 candidate paths from the 14:24–14:55 Kaggle refreshes; 17 file contents were new after hash deduplication. The refreshed pool has 139 unique inputs across 192 paths, with 53 duplicate paths recorded separately.
+- The valid merge scores 127,316 over all 1,000 puzzles, three instructions below the 127,319 checkpoint. Goodpjw's 127,316 output supplies the changes on scored_0334, scored_0588, and scored_0591; output SHA-256: 34E2FC2B4F5510EC1E999BA8BF53F065A4298EE5960853B90B16817E187EC026.
+- Kaggle CLI leaderboard check at 14:55 UTC: 124,053, leaving a 3,263-instruction local gap. No submission was made.
+- Goodpjw's 14:51 kernel output and 14:49 dataset snapshot agree byte-for-byte at 127,316. The 127,317 Viktor/ELDLABL0 candidates and Ishan's 127,318 candidate were also replayed and did not shorten the merge.
+- Alex Chilton's 14:32 kernel output request returned no downloadable CSV. Its retrieved 127,320 candidate remains in the replay audit.
+- Removed 105 ignored scratch files from data/processed; kept the current frontier and the historical artifacts referenced by evaluation records.
+
+## 2026-11-27 15:27 UTC — test target-block rebuilding on practice
+
+- Compiled Atakan Aldemir's Apache-2.0 `elf_block_rebuild` source from the Goodpjw dataset and ran it for one second each on the 20 practice puzzles with the largest measured headroom. Every returned program replayed; none was strictly shorter than the 32,649-instruction practice baseline.
+- The source hashes, parameters, sample IDs, input hash, and runtime are in `evals/block-rebuild-practice-pilot-2026-11-27T1520Z.json`. The trial output matched the baseline byte-for-byte and was discarded.
+
+## 2026-11-27 15:30 UTC — test shared synthesis on practice
+
+- Ran the Apache-2.0 from-scratch shared-synthesis stage on the three practice puzzles with the largest measured headroom. It generated longer programs and no strict savings; the 32,649-instruction practice portfolio stayed unchanged.
+- Parameters, source hashes, generated lengths, and replay result are in `evals/shared-synthesis-practice-pilot-2026-11-27T1530Z.json`. The duplicate output was discarded.
+
+## 2026-11-27 15:37 UTC — refresh the public frontier to 127,310
+
+- Downloaded and replayed the latest Goodpjw, Ishan, and Viktor outputs. Goodpjw and Ishan's 127,310 portfolios are byte-identical; Goodpjw's distinct live-merge output and Viktor's 127,311 output also validate.
+- The 142-input merge across 196 paths (54 duplicates) scores **127,310** and saves six instructions on four puzzles. Output SHA-256: `E21517675DC5A287B7C61875071FA37FB5907C44E01EF966CC9C0716CD2A29DA`.
+- Kaggle's top public score was 124,053 at 15:37 UTC, leaving a 3,257-instruction gap. No Kaggle submission was made. Full hashes and replay results are recorded in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T1530Z.json`.
+
+## 2026-11-27 16:09 UTC — refresh the public frontier to 127,294
+
+- Downloaded and replayed the latest Goodpjw 127,296, Ishan 127,296, and Ozertuu 127,296 outputs. Ishan’s file is byte-identical to Goodpjw’s live-merge artifact. Sargis Khachatryan’s live-range compactor output replays at 127,295; Goodpjw’s later output replays at 127,294. Alex Chilton’s newest kernel returned no downloadable output.
+- The 148-file pool across 203 candidate paths (55 byte-identical paths) replays validly at 127,294, saving 16 instructions from the previous 127,310 frontier. Output SHA-256: 80723BC1FE97BF3B3E817D221B72CC86A752F59A0CD0DE9916F62DF10710A2CB.
+- Kaggle’s top public score remained 124,053 at 16:09 UTC, leaving a 3,241-instruction gap. No submission was made. The complete hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1602Z.json.

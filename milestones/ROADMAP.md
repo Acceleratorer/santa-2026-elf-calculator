@@ -14,8 +14,8 @@
 
 ## M2 — Reproduce the public frontier · complete
 
-- Pin 122 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 167 candidate paths and mark 45 byte-identical copies separately.
-- Replay the shortest valid portfolio at 127,322 instructions across 1,000 puzzles.
+- Pin 148 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 203 candidate paths and mark 55 byte-identical copies separately.
+- Replay the shortest valid portfolio at 127,294 instructions across 1,000 puzzles.
 - Record the output hash and source counts in evals/current-baseline.json.
 - Keep full inputs and generated portfolios outside Git.
 
@@ -33,9 +33,9 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: 127,322 instructions.
-- Kaggle public leaderboard snapshot at 2026-11-27 13:19 UTC: 124,099.
-- Current gap: 3,223 instructions. Lower scores rank higher.
+- Verified local frontier: 127,294 instructions.
+- Kaggle public leaderboard snapshot at 2026-11-27 16:09 UTC: 124,053.
+- Current gap: 3,241 instructions. Lower scores rank higher.
 - Refresh the leaderboard and public inputs before reporting a new result.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
@@ -44,3 +44,11 @@
 - No submission has been made.
 - Prepare a candidate only after all 1,000 rows pass exact replay and the output hash is recorded.
 - Record the Kaggle score separately if a submission is made.
+
+## Next experiment sequence
+
+- The 20-puzzle block-rebuild and three-puzzle shared-synthesis practice pilots found no strict savings at their recorded settings; treat those runs as negative controls and try different search states, target orders, or triwalk seeds.
+- Start with puzzles that have the largest gap to the trivial target-count lower bound; this headroom is an upper bound, not expected savings.
+- The public two-lineage CP-SAT study proves that 228 of 232 analyzed puzzles cannot improve by splicing those two existing lineages alone. Generate new intermediate values before spending more time on the same splice search; test the four open cases separately.
+- Reproduce one additional optimizer stage from Goodpjw’s Apache-2.0 toolkit on practice puzzles, then carry only replay-valid strict savings to a scored holdout.
+- Keep Kaggle submission score separate from exact local replay and submit only after checking the current public leaderboard and validating all 1,000 rows.

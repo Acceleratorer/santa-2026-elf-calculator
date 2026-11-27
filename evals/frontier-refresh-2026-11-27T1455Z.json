@@ -1,0 +1,85 @@
+{
+  "checked_at_utc": "2026-11-27T14:55:10Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 127319,
+  "verified_local_score": 127316,
+  "instruction_savings": 3,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 10,
+  "new_unique_candidate_files": 5,
+  "input_count": 139,
+  "candidate_path_count": 192,
+  "duplicate_paths_omitted": 53,
+  "output_path": "data/processed/frontier-plus-1455Z.csv",
+  "output_sha256": "34E2FC2B4F5510EC1E999BA8BF53F065A4298EE5960853B90B16817E187EC026",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0334",
+      "previous_instructions": 212,
+      "instructions": 211
+    },
+    {
+      "puzzle_id": "scored_0588",
+      "previous_instructions": 132,
+      "instructions": 131
+    },
+    {
+      "puzzle_id": "scored_0591",
+      "previous_instructions": 113,
+      "instructions": 112
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-27T14:55:10Z",
+    "best_score": 124053,
+    "best_submission_time_utc": "2026-11-27T14:18:13.203Z",
+    "best_team_name": "Amin Eb",
+    "gap_to_snapshot": 3263,
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 1"
+  },
+  "local_gap_to_public_leader": 3263,
+  "top1_reached": false,
+  "submission_made": false,
+  "retrieval_batches": [
+    "kaggle-refresh-2026-11-27T1451Z",
+    "kaggle-refresh-2026-11-27T1455Z"
+  ],
+  "new_sources": [
+    {
+      "source_ref": "goodpjw2008/santa-2026-dag-lns-programs",
+      "source_url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+      "updated_utc": "2026-11-27T14:49:19.757Z",
+      "replay_score": 127316,
+      "selected_rows": 3
+    },
+    {
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-316",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-316",
+      "kernel_run_utc": "2026-11-27T14:51:02.930Z",
+      "replay_score": 127316,
+      "same_submission_bytes_as_dataset": true
+    },
+    {
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-318",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-318",
+      "kernel_run_utc": "2026-11-27T14:43:05.210Z",
+      "replay_score": 127318
+    },
+    {
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-317",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-317",
+      "kernel_run_utc": "2026-11-27T14:44:44.027Z",
+      "replay_score": 127317
+    },
+    {
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "kernel_run_utc": "2026-11-27T14:44:18.517Z",
+      "replay_score": 127317
+    }
+  ]
+}

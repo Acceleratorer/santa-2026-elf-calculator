@@ -1,0 +1,113 @@
+{
+  "checked_at_utc": "2026-11-27T15:37:07Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 127316,
+  "verified_local_score": 127310,
+  "instruction_savings": 6,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 4,
+  "new_unique_candidate_files": 3,
+  "input_count": 142,
+  "candidate_path_count": 196,
+  "duplicate_paths_omitted": 54,
+  "output_path": "data/processed/frontier-plus-1530Z.csv",
+  "output_sha256": "E21517675DC5A287B7C61875071FA37FB5907C44E01EF966CC9C0716CD2A29DA",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0048",
+      "previous_instructions": 138,
+      "instructions": 136
+    },
+    {
+      "puzzle_id": "scored_0229",
+      "previous_instructions": 138,
+      "instructions": 137
+    },
+    {
+      "puzzle_id": "scored_0230",
+      "previous_instructions": 201,
+      "instructions": 199
+    },
+    {
+      "puzzle_id": "scored_0606",
+      "previous_instructions": 151,
+      "instructions": 150
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-27T15:37:07Z",
+    "best_score": 124053,
+    "best_submission_time_utc": "2026-11-27T14:18:13.203Z",
+    "best_team_name": "Amin Eb",
+    "gap_to_snapshot": 3257,
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 1"
+  },
+  "local_gap_to_public_leader": 3257,
+  "top1_reached": false,
+  "submission_made": false,
+  "retrieval_batch": "kaggle-refresh-2026-11-27T1530Z",
+  "selected_source_counts": {
+    "data/raw/kaggle-refresh-2026-11-27T1015Z/aadigupta-127357/submission.csv": 177,
+    "data/raw/alexchilton-1700/rudolph_programs.csv": 764,
+    "data/raw/kaggle-refresh-2026-11-27T1123Z/eldlabl0/kernel-output/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1530Z/goodpjw-127-310/submission.csv": 4,
+    "data/raw/kaggle-refresh-2026-11-27T1015Z/bytetraveller-127356/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1015Z/elias-127345/submission.csv": 9,
+    "data/raw/kaggle-refresh-2026-11-27T1042Z/ozertuu-127335/submission.csv": 4,
+    "data/raw/kaggle-refresh-2026-11-27T1319Z/goodpjw-127-322/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1103Z/alexchilton/rudolph_programs.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-26T1935Z/alexchilton-dataset/rudolph_programs.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-26T1840Z/alexchilton/submission.csv": 5,
+    "data/raw/kaggle-refresh-2026-11-27T1015Z/goodpjw-127342/submission.csv": 3,
+    "data/raw/kaggle-refresh-2026-11-26T1915Z/ozertuu-kernel-output/submission.csv": 7,
+    "data/raw/kaggle-refresh-2026-11-27T1424Z/alexchilton/submission.csv": 2,
+    "data/raw/kaggle-refresh-2026-11-27T1451Z/goodpjw-dataset/our_programs.csv": 3,
+    "data/raw/kaggle-refresh-2026-11-26T1735Z/asterios-dataset/best_programs.csv": 4,
+    "data/raw/kaggle-refresh-2026-11-27T1235Z/eldlabl0-latest/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-26T1735Z/ozertuu-127672/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1049Z/viktor-127334/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1424Z/eldlabl0/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1205Z/eldlabl0/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-26T1915Z/asterios-dataset/best_programs.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1035Z/goodpjw-127340/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1117Z/ozertuu/best_programs.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1226Z/viktor-127-326/submission.csv": 2,
+    "data/raw/kaggle-refresh-2026-11-27T1235Z/ishan-127-325/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1257Z/goodpjw-127-323/submission.csv": 1,
+    "data/raw/kaggle-refresh-2026-11-27T1015Z/ozertuu-127341/submission.csv": 1
+  },
+  "new_sources": [
+    {
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-310",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-310",
+      "kernel_run_utc": "2026-11-27T15:15:06.333Z",
+      "replay_score": 127310,
+      "selected_rows": 4
+    },
+    {
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-310",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-310",
+      "kernel_run_utc": "2026-11-27T15:17:41.723Z",
+      "replay_score": 127310,
+      "same_submission_bytes_as": "data/raw/kaggle-refresh-2026-11-27T1530Z/goodpjw-127-310/submission.csv"
+    },
+    {
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-310",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-310",
+      "kernel_run_utc": "2026-11-27T15:15:06.333Z",
+      "artifact": "submission_live_merge.csv",
+      "replay_score": 127310,
+      "selected_rows": 0
+    },
+    {
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-311",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-311",
+      "kernel_run_utc": "2026-11-27T15:18:52.550Z",
+      "replay_score": 127311,
+      "selected_rows": 0
+    }
+  ]
+}

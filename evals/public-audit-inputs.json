@@ -1,13 +1,13 @@
 {
-  "checked_at_utc": "2026-11-27T11:46:51Z",
+  "checked_at_utc": "2026-11-27T13:27:22Z",
   "puzzles_path": "data/raw/puzzles.csv",
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
-  "input_count": 105,
+  "input_count": 122,
   "selection_rule": "Merge candidate files in manifest order, one file per SHA-256. Duplicate paths are retained for provenance and omitted from build inputs. The official sample submission is recorded under excluded_paths and is not a candidate. Each candidate has id and program columns, unique parseable puzzle IDs, and no IDs outside puzzles.csv. Invalid programs are ignored during shortest-valid selection.",
-  "score": 127329,
-  "output_path": "data/processed/frontier-plus-1138Z-all.csv",
-  "output_sha256": "5167FAFCE4AF9B7B60CD5AE76CE1F75A408304BC6019663829AED413C3DAFBD8",
-  "build_command": "python -m elfcalc build --puzzles data/raw/puzzles.csv --output data/processed/frontier-plus-1138Z-all.csv @files",
+  "score": 127322,
+  "output_path": "data/processed/frontier-plus-1319Z.csv",
+  "output_sha256": "D458A4E3FC322C8CFF95ABD30A7B94E41AC4D606EE3372B18CD238D55AAE2B9D",
+  "build_command": "PowerShell manifest replay block in README.md (expand manifest.files into elfcalc build arguments)",
   "files": [
     {
       "path": "data/raw/alexchilton-1700/rudolph_programs.csv",
@@ -1163,9 +1163,196 @@
       "retrieval_batch": "kaggle-refresh-2026-11-27T1138Z",
       "source_version": "downloaded 2026-11-27T11:38Z; exact kernel run timestamp not captured",
       "version_status": "retrieval time only"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1205Z/eldlabl0/submission.csv",
+      "rows": 1000,
+      "sha256": "20FDC96BC0A138CCEDDB0DE1F2CB95B92C28177F851FD5656BC6A721E818534F",
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1205Z",
+      "source_version": "kernel run 2026-11-27T12:02:45.793Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1205Z/ishan-127-328/submission.csv",
+      "rows": 1000,
+      "sha256": "4927683CD499D72E7AB9BCE2E00FA5845108818C69C5856B985A90B8BB2A176E",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-328",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-328",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1205Z",
+      "source_version": "kernel run 2026-11-27T11:41:39.770Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1205Z/viktorbarbarich-127-328/submission.csv",
+      "rows": 1000,
+      "sha256": "0CBCEDF369C3435D6D28ACD3386B16C890F740187FB4D71026737FDC199E8EC7",
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-328",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-328",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1205Z",
+      "source_version": "kernel run 2026-11-27T11:55:15.803Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1226Z/viktor-127-326/submission.csv",
+      "rows": 1000,
+      "sha256": "1D8FB7D6204771FCF1BD17840D6628D39A9D3468177E23E8A29B78C64FB3C8A0",
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-326",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-326",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1226Z",
+      "source_version": "kernel run 2026-11-27T12:21:37.913Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1226Z/eldlabl0-latest/submission.csv",
+      "rows": 1000,
+      "sha256": "5E808261E3563689018BE2ED8B8DE4E6E8BF60EF5FF03440AC696128AF569954",
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1226Z",
+      "source_version": "kernel run 2026-11-27T12:14:47.220Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1226Z/ishan-127-327/submission.csv",
+      "rows": 1000,
+      "sha256": "7EA11124DA8EE3B86470F5258767C6E0EF420B7C8A9543CB88BD3BD1B4793939",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-327",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-327",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1226Z",
+      "source_version": "kernel run 2026-11-27T12:14:05.210Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1226Z/goodpjw-127-327/submission.csv",
+      "rows": 1000,
+      "sha256": "DACFC3DA7B3FB6C050DBBA3271BA856F7A6E4365E6EA2C3CEC82230C18962329",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-327",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-327",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1226Z",
+      "source_version": "kernel run 2026-11-27T12:09:13.487Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1235Z/ishan-127-325/submission.csv",
+      "rows": 1000,
+      "sha256": "90228968541018B788986FB6CF37D0F654A5C4ACC34F6188841EA66075D0193B",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-325",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-325",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1235Z",
+      "source_version": "kernel run 2026-11-27T12:31:16.210Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1235Z/goodpjw-127-325/submission.csv",
+      "rows": 1000,
+      "sha256": "CF27B39DB710DDD450359D265E55B3381D21B159A8D042C656F60B3A70A4703C",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-325",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-325",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1235Z",
+      "source_version": "kernel run 2026-11-27T12:26:31.833Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1235Z/eldlabl0-latest/submission.csv",
+      "rows": 1000,
+      "sha256": "497CE4B58A56EB712C6B95894675C135A1A49CB9DB2847D25505BD0159AA6396",
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1235Z",
+      "source_version": "kernel run 2026-11-27T12:29:25.790Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/goodpjw-127-323/submission.csv",
+      "rows": 1000,
+      "sha256": "823F220D478C6138EA0FE421B3EE29FAECCF83A79369F2604EC1D75ED4680173",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-323",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-323",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:44:42.517Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/goodpjw-127-323/submission_live_merge.csv",
+      "rows": 1000,
+      "sha256": "3AE8B8D5B5CCE067271079FAF34FBEEF2DCD71FD33D8A5836DBFF73F43FCB1F2",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-323",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-323",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:44:42.517Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/ishan-127-323/submission.csv",
+      "rows": 1000,
+      "sha256": "77E136791746E5D38F219ACDF93E570E56ABC872C1FAC0495CA9710D5424D9E3",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-323",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-323",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:48:27.827Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/vignesh-gpu-bidirectional/submission.csv",
+      "rows": 1000,
+      "sha256": "C2DC82B80465551EB4C26894B05AE2D7E336E5A8BB74872CD06E4F3183B76007",
+      "source_ref": "vigneshsankar1962/santa-2026-gpu-frontier-bidirectional-search",
+      "source_url": "https://www.kaggle.com/code/vigneshsankar1962/santa-2026-gpu-frontier-bidirectional-search",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:46:03.283Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/vignesh-hyperwalk/submission.csv",
+      "rows": 1000,
+      "sha256": "1DB0147A59A4587FCDEA798541DE349F63E7D3438B0A2F4669955017615211FF",
+      "source_ref": "vigneshsankar1962/santa-2026-hyperwalk-pollard-rho-synthesizer",
+      "source_url": "https://www.kaggle.com/code/vigneshsankar1962/santa-2026-hyperwalk-pollard-rho-synthesizer",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:44:32.480Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1310Z/opprime-six/submission.csv",
+      "rows": 1000,
+      "sha256": "E0787865FEE3B368369CA098F5262D38DDAF67C646AF09E796D58A644393BBCC",
+      "source_ref": "farshidamira/opprime-six-public-programs-in-1-place",
+      "source_url": "https://www.kaggle.com/code/farshidamira/opprime-six-public-programs-in-1-place",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1310Z",
+      "source_version": "kernel run 2026-11-27T13:03:23.353Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1319Z/goodpjw-127-322/submission.csv",
+      "rows": 1000,
+      "sha256": "25C02B2CBB4D5B42EDEF1C21D3569C82C33EF3DE008F30E6E4FFBC966005024C",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-322",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-322",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1319Z",
+      "source_version": "kernel run 2026-11-27T13:14:50.210Z",
+      "version_status": "run timestamp recorded"
     }
   ],
-  "candidate_path_count": 137,
+  "candidate_path_count": 167,
   "duplicate_paths_omitted": [
     {
       "path": "data/raw/asterios-1659/public_day_ago.csv",
@@ -1518,6 +1705,149 @@
       "retrieval_batch": "kaggle-refresh-2026-11-27T1117Z",
       "source_version": "kernel run 2026-11-27T11:07:20.827Z",
       "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1205Z/goodpjw-127-328/submission_live_merge.csv",
+      "sha256": "20FDC96BC0A138CCEDDB0DE1F2CB95B92C28177F851FD5656BC6A721E818534F",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1205Z/eldlabl0/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-328",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-328",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1205Z",
+      "source_version": "kernel run 2026-11-27T11:40:53.853Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1205Z/viktor-animated-127-329/submission.csv",
+      "sha256": "48AE9CDBA49644E6398DCA65ED585D6CA26C116ED233FDC3BA11D9C28ABC2062",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1138Z/viktorbarbarich/kernel-output/submission.csv",
+      "source_ref": "viktorbarbarich/what-is-going-on-here-127-329-animated",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/what-is-going-on-here-127-329-animated",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1205Z",
+      "source_version": "kernel run 2026-11-27T11:41:03.697Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1205Z/goodpjw-127-328/submission.csv",
+      "sha256": "20FDC96BC0A138CCEDDB0DE1F2CB95B92C28177F851FD5656BC6A721E818534F",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1205Z/eldlabl0/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-328",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-328",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1205Z",
+      "source_version": "kernel run 2026-11-27T11:40:53.853Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1226Z/goodpjw-127-327/submission_live_merge.csv",
+      "sha256": "DACFC3DA7B3FB6C050DBBA3271BA856F7A6E4365E6EA2C3CEC82230C18962329",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1226Z/goodpjw-127-327/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-327",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-327",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1226Z",
+      "source_version": "kernel run 2026-11-27T12:09:13.487Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1226Z/alexchilton-latest/submission.csv",
+      "sha256": "20FDC96BC0A138CCEDDB0DE1F2CB95B92C28177F851FD5656BC6A721E818534F",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1205Z/eldlabl0/submission.csv",
+      "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "source_url": "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1226Z",
+      "source_version": "kernel run 2026-11-27T12:02:34.720Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1235Z/goodpjw-127-325/submission_live_merge.csv",
+      "sha256": "CF27B39DB710DDD450359D265E55B3381D21B159A8D042C656F60B3A70A4703C",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1235Z/goodpjw-127-325/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-325",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-325",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1235Z",
+      "source_version": "kernel run 2026-11-27T12:26:31.833Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1235Z/viktor-animated-127-326/submission.csv",
+      "sha256": "1D8FB7D6204771FCF1BD17840D6628D39A9D3468177E23E8A29B78C64FB3C8A0",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1226Z/viktor-127-326/submission.csv",
+      "source_ref": "viktorbarbarich/what-is-going-on-here-127-326-animated",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/what-is-going-on-here-127-326-animated",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1235Z",
+      "source_version": "kernel run 2026-11-27T12:24:12.010Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/vignesh-128k-portfolio/submission.csv",
+      "sha256": "823F220D478C6138EA0FE421B3EE29FAECCF83A79369F2604EC1D75ED4680173",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1257Z/goodpjw-127-323/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-323",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-323",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:46:43.063Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/vignesh-cpsat/submission.csv",
+      "sha256": "823F220D478C6138EA0FE421B3EE29FAECCF83A79369F2604EC1D75ED4680173",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1257Z/goodpjw-127-323/submission.csv",
+      "source_ref": "vigneshsankar1962/santa-2026-free-order-cp-sat-dag-optimizer",
+      "source_url": "https://www.kaggle.com/code/vigneshsankar1962/santa-2026-free-order-cp-sat-dag-optimizer",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:47:00.550Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/vignesh-slack-annealer/submission.csv",
+      "sha256": "1DB0147A59A4587FCDEA798541DE349F63E7D3438B0A2F4669955017615211FF",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1257Z/vignesh-hyperwalk/submission.csv",
+      "source_ref": "vigneshsankar1962/santa-2026-slack-annealer-knockout-engine",
+      "source_url": "https://www.kaggle.com/code/vigneshsankar1962/santa-2026-slack-annealer-knockout-engine",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:45:11.053Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/viktor-127-323/submission.csv",
+      "sha256": "823F220D478C6138EA0FE421B3EE29FAECCF83A79369F2604EC1D75ED4680173",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1257Z/goodpjw-127-323/submission.csv",
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-127-323",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-323",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:53:59.463Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/viktor-animated-127-323/submission.csv",
+      "sha256": "823F220D478C6138EA0FE421B3EE29FAECCF83A79369F2604EC1D75ED4680173",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1257Z/goodpjw-127-323/submission.csv",
+      "source_ref": "viktorbarbarich/what-is-going-on-here-127-323-animated",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/what-is-going-on-here-127-323-animated",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:24:12.010Z",
+      "version_status": "run timestamp recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1319Z/goodpjw-127-322/submission_live_merge.csv",
+      "sha256": "25C02B2CBB4D5B42EDEF1C21D3569C82C33EF3DE008F30E6E4FFBC966005024C",
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1319Z/goodpjw-127-322/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-322",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-322",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1319Z",
+      "source_version": "kernel run 2026-11-27T13:14:50.210Z",
+      "version_status": "run timestamp recorded"
     }
   ],
   "excluded_paths": [
@@ -1531,8 +1861,19 @@
       "retrieval_batch": "legacy retrieval; timestamp not captured",
       "source_version": "official sample template; artifact hash pinned",
       "version_status": "artifact hash recorded"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1257Z/vignesh-gpu-bidirectional/baseline_master.csv",
+      "sha256": "77E136791746E5D38F219ACDF93E570E56ABC872C1FAC0495CA9710D5424D9E3",
+      "reason": "GPU kernel seed portfolio, not a newly produced candidate output; its bytes are already represented by the Ishan candidate file.",
+      "source_ref": "vigneshsankar1962/santa-2026-gpu-frontier-bidirectional-search",
+      "source_url": "https://www.kaggle.com/code/vigneshsankar1962/santa-2026-gpu-frontier-bidirectional-search",
+      "source_kind": "kernel_seed_input",
+      "retrieval_batch": "kaggle-refresh-2026-11-27T1257Z",
+      "source_version": "kernel run 2026-11-27T12:46:03.283Z",
+      "version_status": "run timestamp recorded"
     }
   ],
-  "unique_path_count": 105,
+  "unique_path_count": 122,
   "provenance_note": "source_ref and source_url identify the Kaggle artifact where available. retrieval_batch records the UTC download batch; source_version records a kernel run timestamp when available. Legacy artifacts without a captured Kaggle version are explicitly marked; their SHA-256 remains pinned."
 }

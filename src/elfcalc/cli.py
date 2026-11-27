@@ -5,7 +5,7 @@ from pathlib import Path
 
 from .csvio import load_programs, load_puzzles, write_submission
 from .evaluation import evaluate
-from .portfolio import Candidate, select_shortest_valid
+from .portfolio import select_shortest_valid_files
 
 
 def _report(path: Path, result) -> None:
@@ -44,8 +44,7 @@ def main() -> int:
             all_valid &= result.valid
         return 0 if all_valid else 1
 
-    candidates = [Candidate(str(path), load_programs(path)) for path in args.candidates]
-    programs, source_counts = select_shortest_valid(puzzles, candidates)
+    programs, source_counts = select_shortest_valid_files(puzzles, args.candidates)
     write_submission(args.output, puzzles.keys(), programs)
     result = evaluate(puzzles, programs)
     _report(args.output, result)

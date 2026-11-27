@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-11-27T13:27:22Z",
+  "optimizer": "prune_redundant_target_branches",
+  "deterministic": true,
+  "practice_set": {
+    "puzzles": 200,
+    "before": {
+      "path": "data/raw/kernel_sources/deterministic-atlas/output/practice_submission.csv",
+      "sha256": "4BBFD1E3C880862CF307DF902CC9E9DD4754D8266227FE1C11F0F98B4097EE24",
+      "score": 32650,
+      "valid": true
+    },
+    "after": {
+      "path": "data/processed/practice-target-branch-2026-11-27.csv",
+      "sha256": "BCC01930E4EFBC3BBC58F14C5B12C3C4557B4FEB27088136A59F227540798FD8",
+      "score": 32649,
+      "valid": true
+    },
+    "instruction_delta": -1,
+    "changed_programs": [
+      {
+        "id": "practice_0098",
+        "before": 4,
+        "after": 3
+      }
+    ]
+  },
+  "scored_set_holdout": {
+    "puzzles": 1000,
+    "input_path": "data/processed/frontier-plus-1319Z.csv",
+    "input_sha256": "D458A4E3FC322C8CFF95ABD30A7B94E41AC4D606EE3372B18CD238D55AAE2B9D",
+    "before_score": 127322,
+    "after_score": 127322,
+    "valid": true,
+    "changed_programs": []
+  }
+}

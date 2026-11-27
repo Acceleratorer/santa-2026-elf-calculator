@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is 127,329 instructions across all 1,000 scored puzzles. Kaggle’s leading public score was 124,099 when checked at 2026-11-27 11:47 UTC, leaving a gap of 3,230 instructions. We have not reached top 1 and have not submitted to Kaggle. The score is a local exact replay, not a competition submission result.
+The latest verified local portfolio is 127,322 instructions across all 1,000 scored puzzles. Kaggle’s leading public score was 124,099 when checked at 2026-11-27 13:19 UTC, leaving a gap of 3,223 instructions. We have not reached top 1 and have not submitted to Kaggle. The score is a local exact replay, not a competition submission result.
 
 ## Quick start
 
@@ -10,7 +10,7 @@ Use Python 3.10 or later. The solver and tests use the standard library.
 
 Download the competition files with the Kaggle CLI:
 
-    uvx --with six --from kaggle kaggle competitions download santa-2026 --path data/raw --unzip
+    uvx --python 3.12 --with kaggle --with six kaggle competitions download santa-2026 --path data/raw --unzip
 
 Set the source folder and run the checks:
 
@@ -22,7 +22,7 @@ Replace `data/raw/candidate.csv` with the candidate file you want to evaluate. C
 
 ## Reproduce the recorded frontier
 
-The exact public-input manifest is in evals/public-audit-inputs.json. It pins 105 unique candidate files across 137 candidate paths, lists 32 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
+The exact public-input manifest is in evals/public-audit-inputs.json. It pins 122 unique candidate files across 167 candidate paths, lists 45 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
 
     $manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json
     if ((Get-FileHash -LiteralPath $manifest.puzzles_path -Algorithm SHA256).Hash -ne $manifest.puzzles_sha256) { throw 'Puzzle hash mismatch' }

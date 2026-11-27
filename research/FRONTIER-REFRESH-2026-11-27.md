@@ -154,3 +154,10 @@ Next, refresh newly published candidate outputs before running the next full bui
 - Replayed Ozertuu, Ishan, and Goodpjw's 127,189 kernel outputs, ELDLABL0's structural-analysis output, and Lucifer's X-Ray portfolio files. The three 127,189 portfolios are valid; Goodpjw's regular output is byte-identical to Ozertuu's, while its live-merge output is distinct.
 - Rebuilt the public pool at 127,189, 3 instructions below the 20:36 checkpoint. The manifest has 195 unique inputs across 258 candidate paths and 63 duplicate paths; output SHA-256: 26E9E0C715DC39DE0F5CC84B2EA5CDACC2F882F241D0F7C80709ED5E9B47491B. Changes are scored_0341 (113 to 112), scored_0533 (105 to 104), and scored_0696 (73 to 72).
 - Kaggle CLI showed 123,983 at the top of the public leaderboard at 21:09 UTC, leaving a 3,206-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T2109Z.json.
+
+
+## Follow-up - 2026-11-27 21:52 UTC
+
+- Replayed Ozertuu and Goodpjw's 127,181 outputs, Ishan's 127,184, Avazaku's 127,183, ELDLABL0's 127,186, and Hillside's 127,187 outputs. Every complete CSV was valid across all 1,000 puzzles; Ozertuu's and Goodpjw's regular files are byte-identical, while the live-merge file is distinct.
+- Rebuilt the public pool at 127,181, 8 instructions below the 21:09 checkpoint. The manifest has 201 unique inputs across 265 candidate paths and 64 duplicate paths; output SHA-256: 0FF3A1721ABD3FFADEEE9613798022C4956C36BD027B32236811BBBC25B82B7C. Changes are scored_0290 (137 to 135), scored_0543 (90 to 89), scored_0691 (123 to 122), scored_0710 (103 to 102), scored_0743 (95 to 94), scored_0753 (85 to 84), and scored_0775 (112 to 111).
+- Kaggle CLI showed 123,978 at the top of the public leaderboard at 21:52 UTC, leaving a 3,203-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T2152Z.json.

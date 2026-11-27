@@ -203,3 +203,10 @@
 - Replayed the newest Ozertuu, Ishan, and Goodpjw 127,189 outputs plus ELDLABL0 127,191 and the Lucifer X-Ray artifacts. All complete candidates were valid across all 1,000 puzzles; two duplicate byte paths and two incomplete X-Ray helper files were recorded separately.
 - The 195-file pool across 258 candidate paths (63 duplicate paths) replays validly at 127,189, saving 3 instructions from the previous 127,192 frontier on scored_0341 (113 to 112), scored_0533 (105 to 104), and scored_0696 (73 to 72). Output SHA-256: 26E9E0C715DC39DE0F5CC84B2EA5CDACC2F882F241D0F7C80709ED5E9B47491B.
 - Kaggle's top public score was 123,983 at 21:09 UTC, leaving a 3,206-instruction gap. No submission was made. Full hashes and replay details are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T2109Z.json.
+
+
+## 2026-11-27 21:52 UTC - refresh the public frontier to 127,181
+
+- Replayed Ozertuu and Goodpjw 127,181 outputs, Ishan 127,184, Avazaku 127,183, ELDLABL0 127,186, and Hillside 127,187. All seven complete outputs were valid across all 1,000 puzzles; Ozertuu and Goodpjw's regular output is byte-identical, while Goodpjw's live-merge output is distinct.
+- The 201-file pool across 265 candidate paths (64 duplicate paths) replays validly at 127,181, saving 8 instructions from the previous 127,189 frontier on scored_0290 (137 to 135), scored_0543 (90 to 89), scored_0691 (123 to 122), scored_0710 (103 to 102), scored_0743 (95 to 94), scored_0753 (85 to 84), and scored_0775 (112 to 111). Output SHA-256: 0FF3A1721ABD3FFADEEE9613798022C4956C36BD027B32236811BBBC25B82B7C.
+- Kaggle's top public score was 123,978 at 21:52 UTC, leaving a 3,203-instruction gap. No submission was made. Full hashes and replay details are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T2152Z.json.

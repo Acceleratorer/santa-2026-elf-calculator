@@ -33,9 +33,9 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: 127,189 instructions.
-- Kaggle public leaderboard snapshot at 2026-11-27 21:09 UTC: 123,983.
-- Current gap: 3,206 instructions. Lower scores rank higher.
+- Verified local frontier: 127,181 instructions.
+- Kaggle public leaderboard snapshot at 2026-11-27 21:52 UTC: 123,978.
+- Current gap: 3,203 instructions. Lower scores rank higher.
 - Refresh the leaderboard and public inputs before reporting a new result.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 

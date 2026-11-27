@@ -6,7 +6,7 @@ Raw Kaggle inputs and generated portfolios belong under data/raw and data/proces
 
 The verified frontier is 127,334 instructions over all 1,000 scored puzzles, with zero invalid programs. The merge uses 92 unique files; 25 byte-identical paths are recorded under duplicate_paths_omitted and are not passed into the build. Per-file source links, retrieval batches, and available kernel run timestamps are in the manifest. The generated portfolio SHA-256 is E5D330E45C0B9AD355C25CBEFE09C916F385EBFC0A535C096EC2F8B7F6F08120.
 
-Kaggle’s best leaderboard score was 124,099 at the 2026-11-27 10:49 UTC check. The verified local gap is 3,235 instructions. This is not a top-1 result, and no Kaggle submission was made.
+Kaggle’s best leaderboard score was 124,099 at the 2026-11-27 10:56 UTC check. The verified local gap is 3,235 instructions. This is not a top-1 result, and no Kaggle submission was made.
 
 ## Replay
 

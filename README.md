@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is 127,334 instructions across all 1,000 scored puzzles. Kaggle’s leading public score was 124,099 when checked at 2026-11-27 10:49 UTC, leaving a gap of 3,235 instructions. We have not reached top 1 and have not submitted to Kaggle. The score is a local exact replay, not a competition submission result.
+The latest verified local portfolio is 127,334 instructions across all 1,000 scored puzzles. Kaggle’s leading public score was 124,099 when checked at 2026-11-27 10:56 UTC, leaving a gap of 3,235 instructions. We have not reached top 1 and have not submitted to Kaggle. The score is a local exact replay, not a competition submission result.
 
 ## Quick start
 

@@ -1,6 +1,6 @@
 # Research sources
 
-Last checked 2026-11-27 10:49 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json.
+Last checked 2026-11-27 10:56 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json.
 
 ## Competition pages and data
 
@@ -25,7 +25,7 @@ Viktor Barbarich’s 2026-11-27 10:45 UTC output replays to 127,334 instructions
 - [Ozertuu — Multi-Engine Frontier, 127,335](https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-335). Kernel output run at 2026-11-27 10:40 UTC; exact replay 127,335.
 - [Viktor Barbarich — Value-Graph LNS, 127,334](https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-334), run at 10:45 UTC; exact replay 127,334.
 - [Ishan Karnick — Frontier Programs, 127,340](https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-340), run at 10:33 UTC.
-- [Goodpjw — Triwalk Live Annealing, 127,340](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-340), run at 10:18 UTC. A later 10:41 run reports 127,338 in its title, but its output had no submission-shaped CSV and was not replayed.
+- [Goodpjw — Triwalk Live Annealing, 127,340](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-340), run at 10:18 UTC and replayed locally. Later runs report 127,338 and 127,333 in their titles, but the output endpoint returned no CSV for those runs, so neither was replayed.
 - [Viktor Barbarich — Value-Graph LNS, 127,340](https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-127-340), run at 10:29 UTC.
 - [Elias Shieh — Where 3,000 Steps Hide, 127,345](https://www.kaggle.com/code/b05204047elias/santa-2026-where-3-000-steps-hide-127-345), run at 09:47 UTC.
 - [ByteTraveller — Verified Frontier, 127,356](https://www.kaggle.com/code/bytetraveller/santa-2026-127356-verified-frontier), run at 08:59 UTC.

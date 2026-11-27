@@ -73,3 +73,8 @@
 - Adding the output to the audited pool reduced the verified total by one instruction. The manifest now pins 92 unique inputs from 117 candidate paths; 25 duplicate paths remain provenance-only.
 - Rebuilt from the manifest after checking the puzzle and every candidate SHA-256. Output SHA-256: E5D330E45C0B9AD355C25CBEFE09C916F385EBFC0A535C096EC2F8B7F6F08120.
 - Kaggle’s leading public score was 124,099 at 10:49 UTC, leaving a 3,235-instruction gap. No Kaggle submission was made.
+
+## 2026-11-27 10:56 UTC — refresh the leaderboard and public runs
+
+- The leaderboard still shows 124,099 at the top; the verified local frontier remains 127,334, a 3,235-instruction gap.
+- Goodpjw’s newest kernel title reports 127,333, but Kaggle’s output endpoint returned no CSV. It was not replayed or added to the verified pool.

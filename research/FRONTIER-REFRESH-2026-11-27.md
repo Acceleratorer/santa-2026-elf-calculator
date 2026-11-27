@@ -107,3 +107,9 @@ Next, refresh newly published candidate outputs before running the next full bui
 - Replayed Goodpjw’s 127,265 Triwalk output and its live-merge artifact. Both are valid and byte-identical; this output is the best new candidate.
 - Rebuilt the public pool at 127,265, two instructions below the 17:11 checkpoint. The manifest has 160 unique inputs across 216 candidate paths and 56 duplicate paths; output SHA-256: 7806F37C9EC4563A59FB6312CBC0E7E6BCE872B42DD1220233D81CEB53104D80.
 - Kaggle CLI showed 124,010 at the top of the public leaderboard at 17:30 UTC, leaving a 3,255-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T1725Z.json.
+
+## Follow-up — 2026-11-27 18:07 UTC
+
+- Replayed the newest Goodpjw, Viktor, and ELDLABL0 kernel outputs. All are valid; Goodpjw’s and Viktor’s 127,263 files are the best new candidates.
+- Rebuilt the public pool at 127,263, two instructions below the 17:30 checkpoint. The manifest has 163 unique inputs across 221 candidate paths and 58 duplicate paths; output SHA-256: 231D72BA7E6CE7E8CE6579C6B3E6C8811019664DEB2EBE87858D40F2AFA695AC.
+- Kaggle CLI showed 124,010 at the top of the public leaderboard at 18:07 UTC, leaving a 3,253-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T1800Z.json.

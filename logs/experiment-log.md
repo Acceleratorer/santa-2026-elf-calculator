@@ -160,3 +160,9 @@
 - Replayed Goodpjw’s 127,265 Triwalk output and its live-merge artifact. Both are valid across all 1,000 puzzles and byte-identical.
 - The 160-file pool across 216 candidate paths (56 duplicate paths) replays validly at 127,265, saving two instructions from the previous 127,267 frontier. Output SHA-256: 7806F37C9EC4563A59FB6312CBC0E7E6BCE872B42DD1220233D81CEB53104D80.
 - Kaggle’s top public score remained 124,010 at 17:30 UTC, leaving a 3,255-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1725Z.json.
+
+## 2026-11-27 18:07 UTC — refresh the public frontier to 127,263
+
+- Replayed Goodpjw’s 127,263, Viktor’s 127,263, and ELDLABL0’s 127,264 outputs. All are valid across all 1,000 puzzles; the Goodpjw live-merge and Viktor animated outputs are byte-identical to their paired candidates.
+- The 163-file pool across 221 candidate paths (58 duplicate paths) replays validly at 127,263, saving two instructions from the previous 127,265 frontier. Output SHA-256: 231D72BA7E6CE7E8CE6579C6B3E6C8811019664DEB2EBE87858D40F2AFA695AC.
+- Kaggle’s top public score remained 124,010 at 18:07 UTC, leaving a 3,253-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1800Z.json.

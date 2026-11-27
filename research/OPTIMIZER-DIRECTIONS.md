@@ -2,8 +2,8 @@
 
 ## Current state
 
-- Verified local frontier: 127,265 instructions over all 1,000 scored puzzles.
-- Best public leaderboard score at the 2026-11-27 17:11 UTC check: 124,010; local gap: 3,255.
+- Verified local frontier: 127,263 instructions over all 1,000 scored puzzles.
+- Best public leaderboard score at the 2026-11-27 17:11 UTC check: 124,010; local gap: 3,253.
 - No Kaggle submission has been made. The local replay score is not a Kaggle submission score.
 - The exact public pool is pinned in evals/public-audit-inputs.json. Raw source files stay under ignored data/raw.
 
@@ -13,7 +13,7 @@ Georgy Mamarin's [Public Frontier Tracker](https://www.kaggle.com/datasets/georg
 
 The tracker ranks puzzles by gap_to_trivial_bound, the difference between the current program length and the number of targets not already present in the starting registers. This is remaining theoretical headroom, not predicted savings. Its largest-headroom examples include scored_0051, scored_0183, scored_0218, scored_0729, and scored_0744.
 
-The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs) contains several distinct C++ stages beyond portfolio merging: window search, target-block rebuilding, shared synthesis, interface closure/relay, and global scheduling. Sargis Khachatryan live-range compactor output replayed at 127,295 and shortened the preceding 127,296 merge by one instruction. Goodpjw subsequent 127,294 output lowered the merged frontier by another instruction, for 16 total savings versus the earlier 127,310 checkpoint. The later Ozertuu 127,290 output lowered it by four more instructions. Goodpjw's 127,265 output lowered it by another 23 instructions. The new block-rebuild pilot found no strict savings on 20 high-headroom practice puzzles at one second per puzzle; the shared-synthesis pilot found none on three puzzles and produced longer candidates. Earlier pilots also tested value-walk, ruin-and-recreate, joint recipes, suffix rebuild, target-branch pruning, and a small CP-SAT probe.
+The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs) contains several distinct C++ stages beyond portfolio merging: window search, target-block rebuilding, shared synthesis, interface closure/relay, and global scheduling. Sargis Khachatryan live-range compactor output replayed at 127,295 and shortened the preceding 127,296 merge by one instruction. Goodpjw subsequent 127,294 output lowered the merged frontier by another instruction, for 16 total savings versus the earlier 127,310 checkpoint. The later Ozertuu 127,290 output lowered it by four more instructions. Goodpjw's 127,263 output lowered it by another 23 instructions. The new block-rebuild pilot found no strict savings on 20 high-headroom practice puzzles at one second per puzzle; the shared-synthesis pilot found none on three puzzles and produced longer candidates. Earlier pilots also tested value-walk, ruin-and-recreate, joint recipes, suffix rebuild, target-branch pruning, and a small CP-SAT probe.
 
 ## Next work
 
@@ -26,6 +26,6 @@ The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpj
 ## Reproducibility
 
 - Latest input hashes, sources, and exact build output: evals/public-audit-inputs.json.
-- Latest frontier and leaderboard comparison: evals/frontier-refresh-2026-11-27T1725Z.json.
+- Latest frontier and leaderboard comparison: evals/frontier-refresh-2026-11-27T1800Z.json.
 - Historical optimizer pilots: evals/README.md and logs/experiment-log.md.
 - Competition resources: [data](https://www.kaggle.com/competitions/santa-2026/data), [code](https://www.kaggle.com/competitions/santa-2026/code), [models](https://www.kaggle.com/competitions/santa-2026/models), and [discussion](https://www.kaggle.com/competitions/santa-2026/discussion).

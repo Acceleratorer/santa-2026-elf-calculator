@@ -1,6 +1,6 @@
 # Santa 2026 frontier refresh — 2026-11-27
 
-## Latest checkpoint — 14:55 UTC
+## 14:55 UTC checkpoint
 
 Kaggle CLI showed a best public score of **124,053**, submitted at 14:18:13 UTC. The exact local portfolio is **127,316** across all 1,000 puzzles, leaving a **3,263-instruction gap**. This is not top 1, and no submission was made.
 

@@ -147,3 +147,10 @@ Next, refresh newly published candidate outputs before running the next full bui
 - Replayed Ozertuu 127,192, Ishan 127,198, and Goodpjw 127,193 outputs. All are valid across 1,000 puzzles.
 - Rebuilt the public pool at 127,192, 7 instructions below the 20:11 checkpoint. The manifest has 186 unique inputs across 247 candidate paths and 61 duplicate paths; output SHA-256: B7E450848FC81CD0E8E56846258BAEE3FD2EB13D5FAC8337DA3F581102AE8DEF.
 - Kaggle CLI showed 123,989 at the top of the public leaderboard at 20:36 UTC, leaving a 3,203-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T2034Z.json.
+
+
+## Follow-up - 2026-11-27 21:09 UTC
+
+- Replayed Ozertuu, Ishan, and Goodpjw's 127,189 kernel outputs, ELDLABL0's structural-analysis output, and Lucifer's X-Ray portfolio files. The three 127,189 portfolios are valid; Goodpjw's regular output is byte-identical to Ozertuu's, while its live-merge output is distinct.
+- Rebuilt the public pool at 127,189, 3 instructions below the 20:36 checkpoint. The manifest has 195 unique inputs across 258 candidate paths and 63 duplicate paths; output SHA-256: 26E9E0C715DC39DE0F5CC84B2EA5CDACC2F882F241D0F7C80709ED5E9B47491B. Changes are scored_0341 (113 to 112), scored_0533 (105 to 104), and scored_0696 (73 to 72).
+- Kaggle CLI showed 123,983 at the top of the public leaderboard at 21:09 UTC, leaving a 3,206-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T2109Z.json.

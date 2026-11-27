@@ -1,0 +1,100 @@
+{
+  "checked_at_utc": "2026-11-27T16:28:25Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 127294,
+  "verified_local_score": 127290,
+  "instruction_savings": 4,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 5,
+  "new_unique_candidate_files": 5,
+  "input_count": 153,
+  "candidate_path_count": 208,
+  "duplicate_paths_omitted": 55,
+  "output_path": "data/processed/frontier-plus-1621Z.csv",
+  "output_sha256": "EF6F455AADE01231A5FCE899C4D56CCBC09246733781396F0EC61806A279CF50",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0297",
+      "previous_instructions": 113,
+      "instructions": 112
+    },
+    {
+      "puzzle_id": "scored_0386",
+      "previous_instructions": 173,
+      "instructions": 172
+    },
+    {
+      "puzzle_id": "scored_0618",
+      "previous_instructions": 98,
+      "instructions": 97
+    },
+    {
+      "puzzle_id": "scored_0907",
+      "previous_instructions": 107,
+      "instructions": 106
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-27T16:28:25Z",
+    "best_score": 124053,
+    "best_submission_time_utc": "2026-11-27T14:18:13.203Z",
+    "best_team_name": "Amin Eb",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 1",
+    "gap_to_snapshot": 3237
+  },
+  "local_gap_to_public_leader": 3237,
+  "top1_reached": false,
+  "submission_made": false,
+  "retrieval_batch": "kaggle-refresh-2026-11-27T1621Z",
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1621Z/eldlabl0-structural/submission.csv",
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "kernel_run_utc": "2026-11-27T16:14:41.547Z",
+      "replay_score": 127293,
+      "selected_rows": 1,
+      "sha256": "225C254E4C02CC444180E19AA902E16F36E7C1CCF0FFEA65DDF1BE2FCB735DDF"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1621Z/goodpjw-127-292/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-292",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-292",
+      "kernel_run_utc": "2026-11-27T16:15:25.517Z",
+      "replay_score": 127292,
+      "selected_rows": 1,
+      "sha256": "9819EED8DFEC475BC42FC2F35B59D0482C01ED7A683DB0F9F0F12D1A8D1DB0F5"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1621Z/goodpjw-127-292/submission_live_merge.csv",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-292",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-292",
+      "kernel_run_utc": "2026-11-27T16:15:25.517Z",
+      "replay_score": 127292,
+      "selected_rows": 1,
+      "sha256": "77A07DC6258831886D1F7CCD85BFA092A75B668326C6558A213E9B94082327C9"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1621Z/ishan-127-293/submission.csv",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-293",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-293",
+      "kernel_run_utc": "2026-11-27T16:09:18.213Z",
+      "replay_score": 127293,
+      "selected_rows": 0,
+      "sha256": "2A7FC52A4EFB3A5570EE4883F506DCCB0F418C652294A630667318B989E5B523"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1621Z/ozertuu-127-290/submission.csv",
+      "source_ref": "ozertuu/santa-2026-verified-frontier-lb-127-290",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-127-290",
+      "kernel_run_utc": "2026-11-27T16:21:04.840Z",
+      "replay_score": 127290,
+      "selected_rows": 2,
+      "sha256": "F37473732188294784B25EBEC0949413C52427906817A8491AB2A55B86182172"
+    }
+  ]
+}

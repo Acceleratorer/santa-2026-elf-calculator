@@ -1,5 +1,19 @@
 # Santa 2026 frontier refresh — 2026-11-27
 
+## 14:55 UTC checkpoint
+
+Kaggle CLI showed a best public score of **124,053**, submitted at 14:18:13 UTC. The exact local portfolio is **127,316** across all 1,000 puzzles, leaving a **3,263-instruction gap**. This is not top 1, and no submission was made.
+
+The merged pool contains 139 unique candidate files across 192 candidate paths; 53 byte-identical paths are provenance-only. The 17 new unique files were downloaded from Kaggle kernels and datasets, replayed locally, and merged with the prior 127,322 frontier. The result is valid with zero invalid programs and SHA-256 34E2FC2B4F5510EC1E999BA8BF53F065A4298EE5960853B90B16817E187EC026.
+
+Goodpjw’s 127,316 output supplies the three rows changed since the 14:43 checkpoint: scored_0334 (212 to 211), scored_0588 (132 to 131), and scored_0591 (113 to 112). The later 127,317 and 127,318 candidates did not shorten the merge. A 14:32 Alex Chilton kernel run had no downloadable output file when queried.
+
+Georgy Mamarin’s public tracker reports that, among 232 analyzed puzzles, two-lineage recombination cannot beat the live program on 228; four remain open. This suggests future search should create new intermediate values instead of repeating the same splice. See research/OPTIMIZER-DIRECTIONS.md for the prioritized experiments.
+
+Machine-readable results: evals/frontier-refresh-2026-11-27T1455Z.json. The input manifest is evals/public-audit-inputs.json.
+
+---
+
 Checked at **11:23 UTC** with the Kaggle CLI. The official competition scores the sum of instructions across 1,000 puzzles; lower is better ([competition code and rules](https://www.kaggle.com/competitions/santa-2026/code)). This checkpoint is **not top 1**.
 
 ## Latest public candidates
@@ -61,3 +75,23 @@ Next, refresh newly published candidate outputs before running the next full bui
 - The manifest now contains 122 unique inputs across 167 candidate paths, with 45 byte-identical duplicates recorded separately. The local gap is 3,223 instructions. No Kaggle submission was made.
 - The target-branch-pruning pass saved one instruction on practice but none on the scored set. The CP-SAT practice probe produced no scheduleable proposals; separate records are in `evals/`.
 - Machine-readable refresh details are in `evals/frontier-refresh-2026-11-27T1319Z.json`.
+
+## Follow-up — 2026-11-27 15:37 UTC
+
+- Downloaded the latest Goodpjw 127,310 and Ishan 127,310 kernel outputs, Goodpjw's alternate live-merge output, and Viktor's 127,311 output. Every CSV replayed validly across all 1,000 scored puzzles; Goodpjw and Ishan's main outputs are byte-identical.
+- Rebuilt the pool from 142 unique inputs across 196 candidate paths, omitting 54 byte-identical copies. The frontier is **127,310**, six instructions shorter than the 14:55 checkpoint. It improves `scored_0048` (138→136), `scored_0229` (138→137), `scored_0230` (201→199), and `scored_0606` (151→150). Output SHA-256: `E21517675DC5A287B7C61875071FA37FB5907C44E01EF966CC9C0716CD2A29DA`.
+- Kaggle CLI showed 124,053 at the top of the public leaderboard at 15:37 UTC, leaving 3,257 instructions between the local replay and first place. No submission was made.
+- The 20-puzzle block-rebuild and three-puzzle shared-synthesis practice pilots found no strict savings at their tested settings. Results and source hashes are in `evals/block-rebuild-practice-pilot-2026-11-27T1520Z.json` and `evals/shared-synthesis-practice-pilot-2026-11-27T1530Z.json`.
+- Machine-readable refresh details are in `evals/frontier-refresh-2026-11-27T1530Z.json`.
+
+## Follow-up — 2026-11-27 16:09 UTC
+
+- Goodpjw’s 16:02 output replays at 127,294; the Sargis live-range compactor output replays at 127,295. The newly refreshed pool validates at 127,294, 16 instructions below the previous 127,310 checkpoint.
+- The input manifest now pins 148 unique files across 203 candidate paths, with 55 byte-identical copies listed separately. The output SHA-256 is 80723BC1FE97BF3B3E817D221B72CC86A752F59A0CD0DE9916F62DF10710A2CB.
+- Kaggle CLI showed 124,053 at the top of the public leaderboard at 16:09 UTC, leaving a 3,241-instruction gap. No submission was made. The detailed replay is in evals/frontier-refresh-2026-11-27T1602Z.json.
+
+## Follow-up — 2026-11-27 16:28 UTC
+
+- Replayed the newest Ozertuu, Goodpjw, Ishan, and ELDLABL0 kernel outputs. All are valid; Ozertuu’s 127,290 file is the best individual candidate.
+- Rebuilt the public pool at 127,290, four instructions below the 16:09 checkpoint. The manifest has 153 unique inputs across 208 candidate paths and 55 duplicate paths; output SHA-256: EF6F455AADE01231A5FCE899C4D56CCBC09246733781396F0EC61806A279CF50.
+- Kaggle CLI showed 124,053 at the top of the public leaderboard at 16:28 UTC, leaving a 3,237-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T1621Z.json.

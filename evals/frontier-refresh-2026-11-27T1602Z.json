@@ -1,0 +1,165 @@
+{
+  "checked_at_utc": "2026-11-27T16:09:00Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 127310,
+  "verified_local_score": 127294,
+  "instruction_savings": 16,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 7,
+  "new_unique_candidate_files": 6,
+  "input_count": 148,
+  "candidate_path_count": 203,
+  "duplicate_paths_omitted": 55,
+  "output_path": "data/processed/frontier-plus-1602Z.csv",
+  "output_sha256": "80723BC1FE97BF3B3E817D221B72CC86A752F59A0CD0DE9916F62DF10710A2CB",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0141",
+      "previous_instructions": 117,
+      "instructions": 116
+    },
+    {
+      "puzzle_id": "scored_0172",
+      "previous_instructions": 153,
+      "instructions": 151
+    },
+    {
+      "puzzle_id": "scored_0223",
+      "previous_instructions": 192,
+      "instructions": 190
+    },
+    {
+      "puzzle_id": "scored_0263",
+      "previous_instructions": 208,
+      "instructions": 206
+    },
+    {
+      "puzzle_id": "scored_0391",
+      "previous_instructions": 187,
+      "instructions": 186
+    },
+    {
+      "puzzle_id": "scored_0592",
+      "previous_instructions": 191,
+      "instructions": 190
+    },
+    {
+      "puzzle_id": "scored_0609",
+      "previous_instructions": 143,
+      "instructions": 142
+    },
+    {
+      "puzzle_id": "scored_0615",
+      "previous_instructions": 102,
+      "instructions": 101
+    },
+    {
+      "puzzle_id": "scored_0817",
+      "previous_instructions": 155,
+      "instructions": 153
+    },
+    {
+      "puzzle_id": "scored_0924",
+      "previous_instructions": 103,
+      "instructions": 102
+    },
+    {
+      "puzzle_id": "scored_0929",
+      "previous_instructions": 108,
+      "instructions": 107
+    },
+    {
+      "puzzle_id": "scored_0940",
+      "previous_instructions": 114,
+      "instructions": 113
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-27T16:09:00Z",
+    "best_score": 124053,
+    "best_submission_time_utc": "2026-11-27T14:18:13.203Z",
+    "best_team_name": "Amin Eb",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 1",
+    "gap_to_snapshot": 3241
+  },
+  "local_gap_to_public_leader": 3241,
+  "top1_reached": false,
+  "submission_made": false,
+  "retrieval_batches": [
+    "kaggle-refresh-2026-11-27T1555Z",
+    "kaggle-refresh-2026-11-27T1600Z",
+    "kaggle-refresh-2026-11-27T1602Z"
+  ],
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1555Z/goodpjw-127-296/submission.csv",
+      "sha256": "C140F8569EEDC64F28641EEF1CDA8A1302F92CA0D01D3E1B10FFA67E455C308F",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-296",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-296",
+      "kernel_run_utc": "2026-11-27T15:47:43.787Z",
+      "replay_score": 127296,
+      "selected_rows": 10
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1555Z/goodpjw-127-296/submission_live_merge.csv",
+      "sha256": "975BF2025B29C8047A0C26ADA6EC631F9199B832F4C2C29D885A1528EC44998C",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-296",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-296",
+      "kernel_run_utc": "2026-11-27T15:47:43.787Z",
+      "replay_score": 127296,
+      "selected_rows": 0,
+      "artifact": "submission_live_merge.csv"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1555Z/ishan-127-296/submission.csv",
+      "sha256": "975BF2025B29C8047A0C26ADA6EC631F9199B832F4C2C29D885A1528EC44998C",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-127-296",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-127-296",
+      "kernel_run_utc": "2026-11-27T15:52:09.817Z",
+      "replay_score": 127296,
+      "selected_rows": 0,
+      "same_submission_bytes_as": "data/raw/kaggle-refresh-2026-11-27T1555Z/goodpjw-127-296/submission_live_merge.csv"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1555Z/ozertuu-127-296/submission.csv",
+      "sha256": "FBB64C6FF9BC5AF72EFD1E386D5F1E448B533B6291452AEB6A9F85EE3926300E",
+      "source_ref": "ozertuu/santa-2026-verified-frontier-lb-127-296",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-127-296",
+      "kernel_run_utc": "2026-11-27T15:44:20.987Z",
+      "replay_score": 127296,
+      "selected_rows": 0
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1600Z/avazaku-live-range-compactor/submission.csv",
+      "sha256": "9A30B898FC971C9A221752E10A6573BB0191054AEAC4457D4764851BFC7D603B",
+      "source_ref": "avazaku/elf-calc-live-range-compactor",
+      "source_url": "https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor",
+      "kernel_run_utc": "2026-11-27T15:59:08.107Z",
+      "replay_score": 127295,
+      "selected_rows": 1
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1602Z/goodpjw-127-294/submission.csv",
+      "sha256": "A13D08379EC404642DDAF091E3BFEE2E76011DA72D92B8D7C87E7833E27D9F4B",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-294",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-294",
+      "kernel_run_utc": "2026-11-27T16:02:05.050Z",
+      "replay_score": 127294,
+      "selected_rows": 1
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-27T1602Z/goodpjw-127-294/submission_live_merge.csv",
+      "sha256": "0BEBD5C3F760A9963DD2ADECBB9C009F4F45EA01E9CE9FDD4A38D424E9DD616D",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-294",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-127-294",
+      "kernel_run_utc": "2026-11-27T16:02:05.050Z",
+      "replay_score": 127294,
+      "selected_rows": 0,
+      "artifact": "submission_live_merge.csv"
+    }
+  ]
+}

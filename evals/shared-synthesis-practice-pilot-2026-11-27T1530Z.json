@@ -1,0 +1,58 @@
+{
+  "checked_at_utc": "2026-11-27T15:30:22Z",
+  "optimizer": "Atakan Aldemir elf_shared_synthesis",
+  "source_dataset": "goodpjw2008/santa-2026-dag-lns-programs",
+  "source_url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+  "license": "Apache-2.0 per bundled NOTICE.md",
+  "compile": {
+    "command": "g++ -O3 -std=c++17 -DNDEBUG elf_shared_synthesis.cpp -o elf_shared_synthesis.exe",
+    "compiler": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r2) 16.1.0"
+  },
+  "parameters": {
+    "hubs": 10,
+    "width": 5,
+    "leaves": 54,
+    "pivots": 2,
+    "order_mode": 15,
+    "alpha": 0.18
+  },
+  "source_sha256": {
+    "elf_shared_synthesis.cpp": "5CF1FB7FF2DBD4A83AC20C721361F9B939E6DD517594297FDF2FD0376D8461AC",
+    "elf_window.cpp": "393C46382E85C9FE78267ABDB35DD2403F6C1014FFB694802DF8E54E005F67A3",
+    "elf_congruence_generated.cpp": "302D82AB7702B72DEC16DEF7E79F59E308552B5760D31B35492F4F287D075894",
+    "santa_factor64.h": "75467477A9633B33249B895967690D6A5032D6C14E0B14FC16C34731C26C3918"
+  },
+  "practice_set": {
+    "puzzles": 200,
+    "sample_size": 3,
+    "selection": "top 3 by current instruction count minus number of targets absent from starting registers; synthesis runs from starts and targets only",
+    "sample_ids": [
+      "practice_0018",
+      "practice_0179",
+      "practice_0138"
+    ],
+    "input_sha256": "4CD343DD2C1D4FF3C3722D5D947DC3EE981CD54CF900222539D5CF45A7A77FB7",
+    "before": {
+      "path": "data/processed/practice-target-branch-2026-11-27.csv",
+      "sha256": "BCC01930E4EFBC3BBC58F14C5B12C3C4557B4FEB27088136A59F227540798FD8",
+      "score": 32649,
+      "valid": true
+    },
+    "after": {
+      "path": "data/processed/practice-target-branch-2026-11-27.csv",
+      "sha256": "BCC01930E4EFBC3BBC58F14C5B12C3C4557B4FEB27088136A59F227540798FD8",
+      "score": 32649,
+      "valid": true
+    },
+    "instruction_delta": 0,
+    "changed_programs": [],
+    "run_seconds": 25.875,
+    "candidate_lengths": {
+      "practice_0018": 370,
+      "practice_0179": 361,
+      "practice_0138": 371
+    },
+    "stderr": "practice_0018 0 0 366\npractice_0179 0 0 361\npractice_0138 0 0 367\n",
+    "output_discarded_as_identical_to_before": true
+  }
+}

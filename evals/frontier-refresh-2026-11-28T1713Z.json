@@ -1,0 +1,188 @@
+{
+  "checked_at_utc": "2026-11-28T17:13:11Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 126825,
+  "verified_local_score": 126819,
+  "instruction_savings": 6,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 9,
+  "new_unique_candidate_files": 9,
+  "input_count": 256,
+  "candidate_path_count": 326,
+  "duplicate_paths_omitted": 70,
+  "output_path": "data/processed/frontier-plus-2026-11-28T1713Z-datasets.csv",
+  "output_sha256": "E14CF247594BF156347275BBE96394C128CC05223AC16283B9E32FE3296B9669",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0114",
+      "previous_instructions": 159,
+      "instructions": 158
+    },
+    {
+      "puzzle_id": "scored_0593",
+      "previous_instructions": 220,
+      "instructions": 219
+    },
+    {
+      "puzzle_id": "scored_0813",
+      "previous_instructions": 210,
+      "instructions": 209
+    },
+    {
+      "puzzle_id": "scored_0844",
+      "previous_instructions": 243,
+      "instructions": 242
+    },
+    {
+      "puzzle_id": "scored_0907",
+      "previous_instructions": 105,
+      "instructions": 104
+    },
+    {
+      "puzzle_id": "scored_0967",
+      "previous_instructions": 98,
+      "instructions": 97
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-28T17:13:11Z",
+    "best_score": 123648,
+    "best_submission_time_utc": "2026-11-28T16:33:21.826Z",
+    "best_team_name": "ghostmaxxx",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 10",
+    "gap_to_snapshot": 3171
+  },
+  "local_gap_to_public_leader": 3171,
+  "top1_reached": false,
+  "submission": {
+    "ref": "59064547",
+    "file": "frontier-plus-2026-11-28T1713Z-datasets.csv",
+    "status": "COMPLETE",
+    "public_score": 126819,
+    "message": "Verified 126819 frontier with latest public datasets"
+  },
+  "retrieval_batch": "kaggle-refresh-2026-11-28T1713Z",
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1713Z/alex-dataset/rudolph_programs.csv",
+      "rows": 1000,
+      "sha256": "34BB3D784956E9DC1996012672BEF94C1167A6584896EFDCC26853E5441D1562",
+      "source_ref": "alexchilton/santa-2026-rudolph-programs",
+      "source_url": "https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1713Z",
+      "source_version": "dataset snapshot retrieved 2026-11-28T17:13Z; version number unavailable",
+      "version_status": "artifact hash pinned; version number unavailable",
+      "score": 126819,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1713Z/asterios-dataset/best_programs.csv",
+      "rows": 1000,
+      "sha256": "28C7EEBD6B93B735D0ED63CA34B6E99BD369693336ABC9B3B6459B099C45584C",
+      "source_ref": "asteriospanoras/santa-2026-elf-programs-and-experiments",
+      "source_url": "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1713Z",
+      "source_version": "dataset snapshot retrieved 2026-11-28T17:13Z; version number unavailable",
+      "version_status": "artifact hash pinned; version number unavailable",
+      "score": 126819,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1713Z/asterios-dataset/public_day_ago.csv",
+      "rows": 1000,
+      "sha256": "24CB106087561AD6952720DB57E659853EFCAF73EFB2656556B0CC6660764D2C",
+      "source_ref": "asteriospanoras/santa-2026-elf-programs-and-experiments",
+      "source_url": "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1713Z",
+      "source_version": "dataset snapshot retrieved 2026-11-28T17:13Z; version number unavailable",
+      "version_status": "artifact hash pinned; version number unavailable",
+      "score": 127239,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1713Z/elias-dataset/submission.csv",
+      "rows": 1000,
+      "sha256": "E61A593BD4507E39E7645F43FFCD0C238616442C50E5EA15981D7FED635D53C7",
+      "source_ref": "b05204047elias/elf-calculator-verified-best-programs",
+      "source_url": "https://www.kaggle.com/datasets/b05204047elias/elf-calculator-verified-best-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1713Z",
+      "source_version": "dataset snapshot retrieved 2026-11-28T17:13Z; version number unavailable",
+      "version_status": "artifact hash pinned; version number unavailable",
+      "score": 126820,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1713Z/evgen-atlas/submission (41).csv",
+      "rows": 1000,
+      "sha256": "B087F01A3466E32C2AC8389A12219152B40E39C48399DEB1096DAF31B1D8A171",
+      "source_ref": "evgendvorkin/santa-2026-arithmetic-program-atlas",
+      "source_url": "https://www.kaggle.com/datasets/evgendvorkin/santa-2026-arithmetic-program-atlas",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1713Z",
+      "source_version": "dataset snapshot retrieved 2026-11-28T17:13Z; version number unavailable",
+      "version_status": "artifact hash pinned; version number unavailable",
+      "score": 126839,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1713Z/georgy-tracker/best_programs.csv",
+      "rows": 1000,
+      "sha256": "FE09561AD496682404E999335F9B3CF147F3CAF362ED187F21A2506544FFA224",
+      "source_ref": "georgymamarin/santa-2026-two-program-lineages",
+      "source_url": "https://www.kaggle.com/datasets/georgymamarin/santa-2026-two-program-lineages",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1713Z",
+      "source_version": "dataset snapshot retrieved 2026-11-28T17:13Z; version number unavailable",
+      "version_status": "artifact hash pinned; version number unavailable",
+      "score": 126839,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1713Z/georgy-tracker/submission.csv",
+      "rows": 1000,
+      "sha256": "2AE53022053A192F778886BA6A0DF80B0A8FB0DA9EB614B1FB83E3E4E9EFC1C3",
+      "source_ref": "georgymamarin/santa-2026-two-program-lineages",
+      "source_url": "https://www.kaggle.com/datasets/georgymamarin/santa-2026-two-program-lineages",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1713Z",
+      "source_version": "dataset snapshot retrieved 2026-11-28T17:13Z; version number unavailable",
+      "version_status": "artifact hash pinned; version number unavailable",
+      "score": 126839,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1713Z/hanif-peephole/submission.csv",
+      "rows": 1000,
+      "sha256": "56A1817BF69629159145A41794301EF419B4F07CEB03C4A1C658560F6231CE4C",
+      "source_ref": "hanifnoerrofiq/santa-2026-elf-calculator-peephole-programs",
+      "source_url": "https://www.kaggle.com/datasets/hanifnoerrofiq/santa-2026-elf-calculator-peephole-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1713Z",
+      "source_version": "dataset snapshot retrieved 2026-11-28T17:13Z; version number unavailable",
+      "version_status": "artifact hash pinned; version number unavailable",
+      "score": 126898,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1713Z/pablo-atlas/verified_programs_seed.csv",
+      "rows": 1000,
+      "sha256": "521A7BC32B39E02B48E90AAF609E29ACE3143E7EB940020ED8B972321710D1F3",
+      "source_ref": "pablodiegoo/santa-2026-puzzle-structure-atlas",
+      "source_url": "https://www.kaggle.com/datasets/pablodiegoo/santa-2026-puzzle-structure-atlas",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1713Z",
+      "source_version": "dataset snapshot retrieved 2026-11-28T17:13Z; version number unavailable",
+      "version_status": "artifact hash pinned; version number unavailable",
+      "score": 131946,
+      "valid": true
+    }
+  ]
+}

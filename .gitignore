@@ -1,6 +1,7 @@
 # Kaggle data, downloaded notebooks, and generated submissions are local artifacts.
 data/raw/
 data/processed/
+work/
 research/notebooks/*.ipynb
 submission.csv
 *.log

@@ -227,3 +227,16 @@
 - Replayed six new public outputs from Ozertuu, Goodpjw, Ishan, ELDLABL0, and Hanif. All are valid across the 1,000 scored puzzles; ELDLABL0 supplies three strict improvements and Ozertuu supplies one.
 - The 218-file pool across 283 candidate paths (65 byte-identical paths) replays validly at 127,167, saving four instructions from the 127,171 checkpoint on `scored_0153` (93 to 91), `scored_0297` (112 to 111), and `scored_0319` (203 to 202). Output SHA-256: `49D544996EFC1A55066FE7B3E5FC1259200DB04103B00AC168A22E8C3111D54A`.
 - Kaggle’s top public score was 123,955 at 22:53 UTC, leaving a 3,212-instruction gap. No Kaggle submission was made. Full hashes and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T2245Z.json`.
+
+## 2026-11-28 14:35 UTC — submit the 127,159 frontier
+
+- Merged the 23:45Z and 23:55Z public refreshes into 230 unique inputs. The exact replay was valid at 127,159 instructions; output SHA-256 was `58C229B7D1A132675CDC76B1C30147DA801790AD9F8E119C1FD06A09796CD2B4`.
+- Submitted `frontier-plus-2355Z-all.csv` as Kaggle submission `59056872`; Kaggle returned public score 127,159.
+
+## 2026-11-28 17:13 UTC — refresh and submit the 126,819 frontier
+
+- Pulled the newest public kernels and nine complete dataset portfolios. Every complete candidate replayed validly across all 1,000 scored puzzles.
+- The merged pool reached 126,825 from the kernel batch, then 126,819 after adding the latest dataset files. Six rows improved: `scored_0114`, `scored_0593`, `scored_0813`, `scored_0844`, `scored_0907`, and `scored_0967`.
+- Final output SHA-256: `E14CF247594BF156347275BBE96394C128CC05223AC16283B9E32FE3296B9669`. The manifest now has 256 unique inputs across 326 candidate paths and 70 duplicate paths.
+- Submitted `frontier-plus-2026-11-28T1713Z-datasets.csv` as Kaggle submission `59064547`; Kaggle returned public score 126,819. The leaderboard snapshot was 123,648, leaving a 3,171-instruction gap.
+- Compiled Goodpjw's `elfopt.cpp` and `triwalk.cpp`. The Windows-safe native runner tested the 250 longest programs for 8–10 seconds each with no strict improvement; both runs remained valid at 127,159 before the newer public refresh.

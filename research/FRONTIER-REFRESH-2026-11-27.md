@@ -178,3 +178,10 @@ Next, refresh newly published candidate outputs before running the next full bui
 - Replayed six new public outputs from Ozertuu, Goodpjw, Ishan, ELDLABL0, and Hanif. All are valid across the 1,000 scored puzzles; ELDLABL0 supplies three strict improvements and Ozertuu supplies one.
 - Rebuilt the public pool at 127,167, four instructions below the 22:35 checkpoint. The manifest has 218 unique inputs across 283 candidate paths and 65 duplicate paths; output SHA-256: `49D544996EFC1A55066FE7B3E5FC1259200DB04103B00AC168A22E8C3111D54A`. Changes are scored_0153 (93 to 91), scored_0297 (112 to 111), and scored_0319 (203 to 202).
 - Kaggle CLI showed 123,955 at the top of the public leaderboard at 22:53 UTC, leaving a 3,212-instruction gap. No submission was made. Details are in evals/frontier-refresh-2026-11-27T2245Z.json.
+
+## Follow-up - 2026-11-28 17:13 UTC
+
+- The latest public kernels and dataset refreshes were replayed with the exact local validator. All complete portfolios were valid across all 1,000 scored puzzles.
+- The pool moved from 127,167 to 127,159, then to 126,825 from the new kernels, and finally to **126,819** after nine complete dataset files. The six strict row changes are `scored_0114` (159→158), `scored_0593` (220→219), `scored_0813` (210→209), `scored_0844` (243→242), `scored_0907` (105→104), and `scored_0967` (98→97).
+- The manifest now pins 256 unique files across 326 candidate paths and 70 duplicate paths. Output SHA-256: `E14CF247594BF156347275BBE96394C128CC05223AC16283B9E32FE3296B9669`.
+- Kaggle submission `59064547` scored 126,819. The public leaderboard snapshot was 123,648, leaving a 3,171-instruction gap. Details are in `evals/frontier-refresh-2026-11-28T1713Z.json`.

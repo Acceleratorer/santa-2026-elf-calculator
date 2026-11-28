@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is 127,167 instructions across all 1,000 scored puzzles. Kaggle’s leading public score was 123,955 at the 2026-11-27 22:53 UTC check, leaving a 3,212-instruction gap. We have not reached top 1 and have not submitted to Kaggle. The local score is an exact replay, not a competition submission result.
+The latest verified local portfolio is **126,819 instructions** across all 1,000 scored puzzles. Kaggle’s leading public score was 123,648 at the 2026-11-28 17:13 UTC check, leaving a 3,171-instruction gap. The candidate was submitted as Kaggle submission `59064547` and scored 126,819; top 1 has not been reached. The local score is an exact replay and the submission score is recorded separately in `evals/current-baseline.json`.
 
 ## Quick start
 
@@ -22,7 +22,7 @@ Replace `data/raw/candidate.csv` with the candidate file you want to evaluate. C
 
 ## Reproduce the recorded frontier
 
-The exact public-input manifest is in evals/public-audit-inputs.json. It pins 218 unique candidate files across 283 candidate paths, lists 65 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
+The exact public-input manifest is in evals/public-audit-inputs.json. It pins 256 unique candidate files across 326 candidate paths, lists 70 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
 
     $manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json
     if ((Get-FileHash -LiteralPath $manifest.puzzles_path -Algorithm SHA256).Hash -ne $manifest.puzzles_sha256) { throw 'Puzzle hash mismatch' }
@@ -40,14 +40,15 @@ The baseline record includes the Kaggle leaderboard snapshot, the input and outp
 
 - src/elfcalc/ — puzzle model, exact referee, CSV I/O, evaluation, and portfolio selection.
 - tests/ — standard-library unit tests for parsing, validation, and portfolio selection.
-- evals/ — current baseline, pinned public inputs, and separate optimizer pilot records.
+- evals/ — current baseline, pinned public inputs, timestamped refreshes, and optimizer pilot records.
 - logs/ — dated experiment results.
 - milestones/ — measurable work plan toward a lower instruction count.
 - research/ — Kaggle sources and optimizer references.
+- module/ — a short map of the implementation modules under `src/elfcalc/`.
 - data/raw/ and data/processed/ — ignored downloads and generated files.
 
 ## Validator rules
 
 Programs use 48 registers. They may add, subtract, multiply, or divide exactly. Every written value must stay positive and within the puzzle limit, and every target must occur in an initial register or a later write. The recorded objective is the total instruction count, so lower is better.
 
-Every candidate is replayed by the local validator before selection or submission-file generation.
+Every candidate is replayed by the local validator before selection or submission-file generation. The reusable native runner in `tools/native_optimize.py` avoids shell redirection issues on Windows and keeps only strict validator-confirmed improvements.

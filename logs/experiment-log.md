@@ -281,3 +281,12 @@
 - Output SHA-256: `75338B9F9B35BA62734CC165F010868736D0A9456B25ED7DD1E39CE8E746AD06`.
 - Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59121492`; Kaggle returned public score 126,593. The public leader remained 123,500, leaving a 3,093-instruction gap. Top 1 was not reached.
 - The added OpPrime artifact is pinned in `evals/public-audit-inputs.json`; the full replay record is `evals/frontier-refresh-2026-11-29T2034Z.json`.
+
+
+## 2026-11-29 21:11 UTC — refresh and submit the 126,586 frontier
+
+- Harvested the newest Ozertuu, Goodpjw, Hillside, Alex, Asterios, Ishan, and Yusuke public artifacts. Ten were byte-new after SHA-256 deduplication; six additional candidate paths were byte-identical duplicates. Every complete candidate was valid across all 1,000 puzzles.
+- The merged pool moved from 126,593 to **126,586** instructions, saving 7 across five puzzles: `scored_0588` (131→130), `scored_0734` (135→134), `scored_0825` (110→108), `scored_0835` (100→98), and `scored_0896` (128→127).
+- The manifest now records 328 unique files across 446 candidate paths (118 duplicate paths). Output SHA-256: `8A01019478C691E635202DA603B460B2EE3587A5470E01BF3732EE357BC576D5`.
+- Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59122830`; Kaggle returned public score 126,586. The public leader remained 123,500, leaving a 3,086-instruction gap. Top 1 was not reached.
+- The full replay record is `evals/frontier-refresh-2026-11-29T2112Z.json`; raw inputs remain outside Git.

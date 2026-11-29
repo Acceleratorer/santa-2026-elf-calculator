@@ -240,3 +240,12 @@
 - Final output SHA-256: `E14CF247594BF156347275BBE96394C128CC05223AC16283B9E32FE3296B9669`. The manifest now has 256 unique inputs across 326 candidate paths and 70 duplicate paths.
 - Submitted `frontier-plus-2026-11-28T1713Z-datasets.csv` as Kaggle submission `59064547`; Kaggle returned public score 126,819. The leaderboard snapshot was 123,648, leaving a 3,171-instruction gap.
 - Compiled Goodpjw's `elfopt.cpp` and `triwalk.cpp`. The Windows-safe native runner tested the 250 longest programs for 8–10 seconds each with no strict improvement; both runs remained valid at 127,159 before the newer public refresh.
+
+
+## 2026-11-28 19:22 UTC — refresh and submit the 126,816 frontier
+
+- Replayed 20 complete portfolio paths from the 19:13 UTC Kaggle refresh. Ten were byte-new after SHA-256 deduplication; all complete portfolios were valid across all 1,000 scored puzzles.
+- The merged pool moved from 126,819 to **126,816** instructions. `scored_0329` shortened from 113 to 111 and `scored_0967` from 97 to 96. The manifest now records 266 unique files across 346 candidate paths and 80 duplicate paths.
+- Output SHA-256: `C2DD694CFBC96A4A66E05DA485DCFF28CA6F1949579D7EA232AA7DA85ABC0C92`.
+- Submitted `frontier-plus-2026-11-28T1913Z.csv` as Kaggle submission `59066772`; Kaggle returned public score 126,816. The leaderboard snapshot remained 123,648, leaving a 3,168-instruction gap. Top 1 was not reached.
+- The next target is new intermediate-value search on the remaining highest-headroom puzzles; the tested native runs remain negative controls.

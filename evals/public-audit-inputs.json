@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-11-29T22:50:23Z",
+  "checked_at_utc": "2026-11-29T23:13:08Z",
   "puzzles_path": "data/raw/puzzles.csv",
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
-  "input_count": 354,
+  "input_count": 359,
   "selection_rule": "Merge candidate files in manifest order, one file per SHA-256. Duplicate paths are retained for provenance and omitted from build inputs. The official sample submission is recorded under excluded_paths and is not a candidate. Each candidate has id and program columns, unique parseable puzzle IDs, and no IDs outside puzzles.csv. Invalid programs are ignored during shortest-valid selection.",
-  "score": 126579,
-  "output_path": "data/processed/frontier-plus-2026-11-29T2245Z.csv",
-  "output_sha256": "18065B4AB6E862DA714A746245FF9F95FBF88761F51F2487DF53103F4BB9FD9F",
+  "score": 126576,
+  "output_path": "data/processed/frontier-plus-2026-11-29T2307Z.csv",
+  "output_sha256": "85629EB1B5DD1182B06C536DDC304AF38BA69E369D2329D2C3FC1CCAB06ABE3D",
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "files": [
     {
@@ -4456,9 +4456,74 @@
       "version_status": "artifact hash pinned; retrieval batch recorded",
       "score": 126579,
       "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2307Z/alex-dataset/rudolph_programs.csv",
+      "rows": 1000,
+      "sha256": "0B7C7D7AEDDEB2B6BE9B45D57D7BB8B5C3E3803335FC921D11F5D7A0F78D5FBD",
+      "source_ref": "alexchilton/santa-2026-rudolph-programs",
+      "source_url": "https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T2307Z",
+      "source_version": "artifact retrieved 2026-11-29T23:07Z",
+      "version_status": "artifact hash pinned; retrieval batch recorded",
+      "score": 126577,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2307Z/asterios-dataset/best_programs.csv",
+      "rows": 1000,
+      "sha256": "395A013CCAAA3C82D4FB3127A41BB675A65D5F1449FAB4F395926E08E42F5396",
+      "source_ref": "asteriospanoras/santa-2026-elf-programs-and-experiments",
+      "source_url": "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T2307Z",
+      "source_version": "artifact retrieved 2026-11-29T23:07Z",
+      "version_status": "artifact hash pinned; retrieval batch recorded",
+      "score": 126576,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2307Z/goodpjw-dataset/our_programs.csv",
+      "rows": 1000,
+      "sha256": "2D4ABF1A3EF3277A6FA3168CACBAC4CD611997321C1E074C9F8D6FBF29BFF069",
+      "source_ref": "goodpjw2008/santa-2026-dag-lns-programs",
+      "source_url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T2307Z",
+      "source_version": "artifact retrieved 2026-11-29T23:07Z",
+      "version_status": "artifact hash pinned; retrieval batch recorded",
+      "score": 126576,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2307Z/goodpjw-dataset/public_frontier.csv",
+      "rows": 1000,
+      "sha256": "61D54F9DC2F970AA2142A521ED6D2EC760202812ECB737D874E9B90330A99EFF",
+      "source_ref": "goodpjw2008/santa-2026-dag-lns-programs",
+      "source_url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T2307Z",
+      "source_version": "artifact retrieved 2026-11-29T23:07Z",
+      "version_status": "artifact hash pinned; retrieval batch recorded",
+      "score": 126577,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2307Z/ishan-dataset/submission.csv",
+      "rows": 1000,
+      "sha256": "91613DC901B328D8EC586D8B7DEAE57118710DC50744D0D7ECFC7641C0C56052",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs",
+      "source_url": "https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T2307Z",
+      "source_version": "artifact retrieved 2026-11-29T23:07Z",
+      "version_status": "artifact hash pinned; retrieval batch recorded",
+      "score": 126576,
+      "valid": true
     }
   ],
-  "candidate_path_count": 484,
+  "candidate_path_count": 493,
   "duplicate_paths_omitted": [
     {
       "path": "data/raw/asterios-1659/public_day_ago.csv",
@@ -6095,6 +6160,58 @@
       "score": 126584,
       "valid": true,
       "duplicate_of": "data/raw/kaggle-refresh-2026-11-29T2134Z/yusuke-dataset/frontier_programs.csv"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2307Z/asterios-dataset/public_day_ago.csv",
+      "sha256": "1C466CF0EEB8A9EBD4B0F317B3EB51B3116B2374EA2675F8AC13DF52924B4225",
+      "source_ref": "asteriospanoras/santa-2026-elf-programs-and-experiments",
+      "source_url": "https://www.kaggle.com/datasets/asteriospanoras/santa-2026-elf-programs-and-experiments",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T2307Z",
+      "source_version": "artifact retrieved 2026-11-29T23:07Z",
+      "version_status": "artifact hash pinned; retrieval batch recorded",
+      "score": 126875,
+      "valid": true,
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-29T1712Z/asterios-dataset/public_day_ago.csv"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2307Z/goodpjw-dataset/frontier_20nov.csv",
+      "sha256": "4523AC0DAEE9866FB007CBACC88ADC8659DE1A2CEDA57247559D992797795C40",
+      "source_ref": "goodpjw2008/santa-2026-dag-lns-programs",
+      "source_url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T2307Z",
+      "source_version": "artifact retrieved 2026-11-29T23:07Z",
+      "version_status": "artifact hash pinned; retrieval batch recorded",
+      "score": 135916,
+      "valid": true,
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1428Z/goodpjw-dataset/frontier_20nov.csv"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2307Z/goodpjw-dataset/frontier_22nov.csv",
+      "sha256": "E1974D11C1B7A27E41846E41C9B168D3578849A769DC107BCB6A218BFBAAA412",
+      "source_ref": "goodpjw2008/santa-2026-dag-lns-programs",
+      "source_url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T2307Z",
+      "source_version": "artifact retrieved 2026-11-29T23:07Z",
+      "version_status": "artifact hash pinned; retrieval batch recorded",
+      "score": 132236,
+      "valid": true,
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-27T1428Z/goodpjw-dataset/frontier_22nov.csv"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2307Z/ozertuu-dataset/best_programs.csv",
+      "sha256": "2D4ABF1A3EF3277A6FA3168CACBAC4CD611997321C1E074C9F8D6FBF29BFF069",
+      "source_ref": "ozertuu/santa-2026-verified-programs",
+      "source_url": "https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T2307Z",
+      "source_version": "artifact retrieved 2026-11-29T23:07Z",
+      "version_status": "artifact hash pinned; retrieval batch recorded",
+      "score": 126576,
+      "valid": true,
+      "duplicate_of": "data/raw/kaggle-refresh-2026-11-29T2307Z/goodpjw-dataset/our_programs.csv"
     }
   ],
   "excluded_paths": [
@@ -6143,6 +6260,6 @@
       "version_status": "run timestamp recorded"
     }
   ],
-  "unique_path_count": 354,
-  "provenance_note": "The 2026-11-29 22:45 UTC refresh adds 8 SHA-256-unique complete public dataset artifacts plus 1 byte-identical path. The exact merge is replay-valid at 126,579 instructions across all 1,000 scored puzzles; scored_0588 improves by 2 instructions."
+  "unique_path_count": 359,
+  "provenance_note": "The 2026-11-29 23:07 UTC refresh adds 6 SHA-256-unique complete public dataset artifacts plus 4 byte-identical paths. The exact merge is replay-valid at 126,576 instructions across all 1,000 scored puzzles; scored_0226 improves by 3 instructions."
 }

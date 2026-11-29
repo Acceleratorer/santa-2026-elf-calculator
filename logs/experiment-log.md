@@ -290,3 +290,12 @@
 - The manifest now records 328 unique files across 446 candidate paths (118 duplicate paths). Output SHA-256: `8A01019478C691E635202DA603B460B2EE3587A5470E01BF3732EE357BC576D5`.
 - Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59122830`; Kaggle returned public score 126,586. The public leader remained 123,500, leaving a 3,086-instruction gap. Top 1 was not reached.
 - The full replay record is `evals/frontier-refresh-2026-11-29T2112Z.json`; raw inputs remain outside Git.
+
+
+## 2026-11-29 21:53 UTC — refresh and submit the 126,583 frontier
+
+- Replayed 17 candidate paths from the 21:34 UTC Kaggle refresh. Ten were SHA-256-unique complete files and seven were byte-identical duplicates; every complete candidate was valid across all 1,000 scored puzzles.
+- The merged pool moved from 126,586 to **126,583** instructions, saving 3 across `scored_0588` (130→129) and `scored_0885` (152→150).
+- The manifest now records 338 unique files across 463 candidate paths (125 duplicate paths). Output SHA-256: `B4FB34857800BED34D2F2952962C08BE383D21E4F0E51CEF99DCE6AE6C835F55`.
+- Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59123856`; Kaggle returned public score 126,583. The public leader remained 123,500, leaving a 3,083-instruction gap. Top 1 was not reached.
+- Full replay provenance is in `evals/frontier-refresh-2026-11-29T2153Z.json`; raw inputs and generated portfolios remain outside Git.

@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **126,586 instructions** across all 1,000 scored puzzles. Kaggle’s leading public score was 123,500 at the 2026-11-29 21:11 UTC check, leaving a 3,086-instruction gap. The candidate was submitted as Kaggle submission `59122830` and scored 126,586; top 1 has not been reached. The local score is an exact replay and the submission score is recorded separately in `evals/current-baseline.json`.
+The latest verified local portfolio is **126,583 instructions** across all 1,000 scored puzzles. Kaggle’s leading public score was 123,500 at the 2026-11-29 21:53 UTC check, leaving a 3,083-instruction gap. The candidate was submitted as Kaggle submission `59123856` and scored 126,583; top 1 has not been reached. The local score is an exact replay and the submission score is recorded separately in `evals/current-baseline.json`.
 
 ## Quick start
 
@@ -22,7 +22,7 @@ Replace `data/raw/candidate.csv` with the candidate file you want to evaluate. C
 
 ## Reproduce the recorded frontier
 
-The exact public-input manifest is in evals/public-audit-inputs.json. It pins 328 unique candidate files across 446 candidate paths, lists 118 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
+The exact public-input manifest is in evals/public-audit-inputs.json. It pins 338 unique candidate files across 463 candidate paths, lists 125 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
 
     $manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json
     if ((Get-FileHash -LiteralPath $manifest.puzzles_path -Algorithm SHA256).Hash -ne $manifest.puzzles_sha256) { throw 'Puzzle hash mismatch' }
@@ -56,9 +56,4 @@ Every candidate is replayed by the local validator before selection or submissio
 
 ## Latest verified refresh
 
-The 2026-11-29 20:34 UTC replay adds the corrected OpPrime artifact and reaches 126,593 instructions. It shortens `scored_0783` from 102 to 100 and `scored_0812` from 94 to 92. The exact output hash is `75338B9F9B35BA62734CC165F010868736D0A9456B25ED7DD1E39CE8E746AD06`; Kaggle submission `59121492` returned public score 126,593. Full provenance is in `evals/frontier-refresh-2026-11-29T2034Z.json`.
-
-
-## Latest verified refresh
-
-The 2026-11-29 21:11 UTC replay adds 10 unique public artifacts and reaches 126,586 instructions. It shortens `scored_0588` (131→130), `scored_0734` (135→134), `scored_0825` (110→108), `scored_0835` (100→98), and `scored_0896` (128→127). The exact output hash is `8A01019478C691E635202DA603B460B2EE3587A5470E01BF3732EE357BC576D5`; Kaggle submission `59122830` returned public score 126,586. Full provenance is in `evals/frontier-refresh-2026-11-29T2112Z.json`.
+The 2026-11-29 21:53 UTC replay adds 10 unique public artifacts and reaches 126,583 instructions. It shortens `scored_0588` from 130 to 129 and `scored_0885` from 152 to 150. The exact output hash is `B4FB34857800BED34D2F2952962C08BE383D21E4F0E51CEF99DCE6AE6C835F55`; Kaggle submission `59123856` returned public score 126,583. Full provenance is in `evals/frontier-refresh-2026-11-29T2153Z.json`.

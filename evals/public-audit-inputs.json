@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-11-29T18:53:49Z",
+  "checked_at_utc": "2026-11-29T20:34:42Z",
   "puzzles_path": "data/raw/puzzles.csv",
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
-  "input_count": 317,
+  "input_count": 318,
   "selection_rule": "Merge candidate files in manifest order, one file per SHA-256. Duplicate paths are retained for provenance and omitted from build inputs. The official sample submission is recorded under excluded_paths and is not a candidate. Each candidate has id and program columns, unique parseable puzzle IDs, and no IDs outside puzzles.csv. Invalid programs are ignored during shortest-valid selection.",
-  "score": 126597,
+  "score": 126593,
   "output_path": "data/processed/frontier-plus-2026-11-30Tcurrent.csv",
-  "output_sha256": "C62C4093FA5EC0431F83E580422AB379554E6F6C3E00D74B0F7D2C9295CD5AC9",
+  "output_sha256": "75338B9F9B35BA62734CC165F010868736D0A9456B25ED7DD1E39CE8E746AD06",
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "files": [
     {
@@ -3975,9 +3975,22 @@
       "version_status": "artifact hash pinned; retrieval time recorded",
       "score": 126600,
       "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30Tcurrent/opprime-dataset/submission.csv",
+      "rows": 1000,
+      "sha256": "F6F6B8087C36A6ABAD1AC688651E054DEBF4757109D2035C7E921F91424D8A82",
+      "source_ref": "farshidamira/opprime-six-public-programs-in-1-place",
+      "source_url": "https://www.kaggle.com/code/farshidamira/opprime-six-public-programs-in-1-place",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T2016Z",
+      "source_version": "kernel output retrieved 2026-11-29T20:16:06Z",
+      "version_status": "artifact hash pinned; retrieval batch recorded",
+      "score": 126593,
+      "valid": true
     }
   ],
-  "candidate_path_count": 429,
+  "candidate_path_count": 430,
   "duplicate_paths_omitted": [
     {
       "path": "data/raw/asterios-1659/public_day_ago.csv",
@@ -5411,6 +5424,6 @@
       "version_status": "run timestamp recorded"
     }
   ],
-  "unique_path_count": 317,
-  "provenance_note": "The 2026-11-29 18:53 UTC refresh adds 7 unique complete candidate files and 4 byte-identical duplicate paths from the latest public dataset versions. The exact merge is replay-valid at 126,597 instructions across all 1,000 scored puzzles; 3 rows improve the 17:41 UTC frontier by 4 instructions."
+  "unique_path_count": 318,
+  "provenance_note": "The 2026-11-29 20:34 UTC refresh adds the corrected OpPrime dataset artifact to the pinned candidate pool. The exact merge is replay-valid at 126,593 instructions across all 1,000 scored puzzles; 2 rows improve the 18:53 UTC frontier by 4 instructions (`scored_0783` 102 to 100 and `scored_0812` 94 to 92)."
 }

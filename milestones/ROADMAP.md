@@ -14,8 +14,8 @@
 
 ## M2 — Reproduce the public frontier · complete
 
-- Pin 310 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 418 candidate paths and mark 108 byte-identical copies separately.
-- Replay the shortest valid portfolio at 126,601 instructions across 1,000 puzzles.
+- Pin 317 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 429 candidate paths and mark 112 byte-identical copies separately.
+- Replay the shortest valid portfolio at 126,597 instructions across 1,000 puzzles.
 - Record the output hash and source counts in evals/current-baseline.json.
 - Keep full inputs and generated portfolios outside Git.
 
@@ -33,17 +33,17 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: 126,601 instructions.
-- Kaggle public leaderboard snapshot at 2026-11-29 17:41 UTC: 123,648.
-- Current gap: 2,953 instructions. Lower scores rank higher.
+- Verified local frontier: 126,597 instructions.
+- Kaggle public leaderboard snapshot at 2026-11-29 18:53 UTC: 123,500.
+- Current gap: 3,097 instructions. Lower scores rank higher.
 - Refresh the leaderboard and public inputs before reporting a new result.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
 ## M5 — Submission · complete
 
 - Prepared a candidate after all 1,000 rows passed exact replay and the output hash was recorded.
-- Submitted `frontier-plus-2026-11-29T1741Z.csv` as Kaggle submission `59116559`.
-- Kaggle public score: 126,601. Keep this separate from the exact local replay score in the baseline record.
+- Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59118139`.
+- Kaggle public score: 126,597. Keep this separate from the exact local replay score in the baseline record.
 
 ## Next experiment sequence
 
@@ -90,3 +90,10 @@
 - Replayed six new public outputs from Ozertuu, Goodpjw, Ishan, ELDLABL0, and Hanif. All are valid across the 1,000 scored puzzles; ELDLABL0 supplies three strict improvements and Ozertuu supplies one.
 - The 218-file pool across 283 candidate paths (65 duplicates) replays validly at 127,167, four instructions below the 22:35 checkpoint. Output SHA-256: `49D544996EFC1A55066FE7B3E5FC1259200DB04103B00AC168A22E8C3111D54A`.
 - Kaggle’s public leaderboard check at 22:53 UTC was 123,955, leaving a 3,212-instruction gap. No submission was made. Full hashes and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T2245Z.json`.
+
+## 2026-11-29 18:53 UTC — public frontier refresh and submission
+
+- Replayed the latest seven unique complete dataset files and four byte-identical paths. Every complete candidate was valid across all 1,000 puzzles.
+- The merged pool moved from 126,601 to **126,597** instructions, saving 4 across three puzzles: `scored_0574` (95→93), `scored_0804` (101→100), and `scored_0888` (112→111).
+- The manifest now pins 317 unique inputs across 429 candidate paths (112 duplicate paths). Output SHA-256: `C62C4093FA5EC0431F83E580422AB379554E6F6C3E00D74B0F7D2C9295CD5AC9`.
+- Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59118139`; Kaggle returned public score 126,597. The public leader was 123,500, leaving a 3,097-instruction gap. Top 1 was not reached.

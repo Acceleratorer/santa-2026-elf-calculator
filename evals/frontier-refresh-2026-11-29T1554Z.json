@@ -1,0 +1,726 @@
+{
+  "checked_at_utc": "2026-11-29T16:37:24Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 126816,
+  "verified_local_score": 126616,
+  "instruction_savings": 200,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 17,
+  "new_unique_candidate_files": 10,
+  "input_count": 276,
+  "candidate_path_count": 363,
+  "duplicate_paths_omitted": 87,
+  "output_path": "data/processed/frontier-plus-2026-11-29T1554Z.csv",
+  "output_sha256": "248E5BD5C42E3E7E23CB7DBA71F584F102726199E48FAD2DFFE5E8093976AC26",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0004",
+      "previous_instructions": 203,
+      "instructions": 202
+    },
+    {
+      "puzzle_id": "scored_0021",
+      "previous_instructions": 37,
+      "instructions": 36
+    },
+    {
+      "puzzle_id": "scored_0023",
+      "previous_instructions": 153,
+      "instructions": 152
+    },
+    {
+      "puzzle_id": "scored_0030",
+      "previous_instructions": 180,
+      "instructions": 177
+    },
+    {
+      "puzzle_id": "scored_0040",
+      "previous_instructions": 166,
+      "instructions": 165
+    },
+    {
+      "puzzle_id": "scored_0054",
+      "previous_instructions": 181,
+      "instructions": 178
+    },
+    {
+      "puzzle_id": "scored_0057",
+      "previous_instructions": 205,
+      "instructions": 204
+    },
+    {
+      "puzzle_id": "scored_0062",
+      "previous_instructions": 140,
+      "instructions": 139
+    },
+    {
+      "puzzle_id": "scored_0071",
+      "previous_instructions": 102,
+      "instructions": 101
+    },
+    {
+      "puzzle_id": "scored_0076",
+      "previous_instructions": 138,
+      "instructions": 137
+    },
+    {
+      "puzzle_id": "scored_0094",
+      "previous_instructions": 240,
+      "instructions": 239
+    },
+    {
+      "puzzle_id": "scored_0107",
+      "previous_instructions": 236,
+      "instructions": 235
+    },
+    {
+      "puzzle_id": "scored_0115",
+      "previous_instructions": 198,
+      "instructions": 197
+    },
+    {
+      "puzzle_id": "scored_0119",
+      "previous_instructions": 201,
+      "instructions": 200
+    },
+    {
+      "puzzle_id": "scored_0121",
+      "previous_instructions": 43,
+      "instructions": 42
+    },
+    {
+      "puzzle_id": "scored_0129",
+      "previous_instructions": 262,
+      "instructions": 261
+    },
+    {
+      "puzzle_id": "scored_0140",
+      "previous_instructions": 156,
+      "instructions": 154
+    },
+    {
+      "puzzle_id": "scored_0146",
+      "previous_instructions": 252,
+      "instructions": 251
+    },
+    {
+      "puzzle_id": "scored_0148",
+      "previous_instructions": 159,
+      "instructions": 158
+    },
+    {
+      "puzzle_id": "scored_0157",
+      "previous_instructions": 152,
+      "instructions": 150
+    },
+    {
+      "puzzle_id": "scored_0161",
+      "previous_instructions": 146,
+      "instructions": 145
+    },
+    {
+      "puzzle_id": "scored_0164",
+      "previous_instructions": 110,
+      "instructions": 108
+    },
+    {
+      "puzzle_id": "scored_0166",
+      "previous_instructions": 197,
+      "instructions": 196
+    },
+    {
+      "puzzle_id": "scored_0197",
+      "previous_instructions": 107,
+      "instructions": 104
+    },
+    {
+      "puzzle_id": "scored_0198",
+      "previous_instructions": 199,
+      "instructions": 198
+    },
+    {
+      "puzzle_id": "scored_0205",
+      "previous_instructions": 122,
+      "instructions": 120
+    },
+    {
+      "puzzle_id": "scored_0208",
+      "previous_instructions": 202,
+      "instructions": 201
+    },
+    {
+      "puzzle_id": "scored_0223",
+      "previous_instructions": 190,
+      "instructions": 189
+    },
+    {
+      "puzzle_id": "scored_0230",
+      "previous_instructions": 199,
+      "instructions": 198
+    },
+    {
+      "puzzle_id": "scored_0251",
+      "previous_instructions": 196,
+      "instructions": 195
+    },
+    {
+      "puzzle_id": "scored_0257",
+      "previous_instructions": 178,
+      "instructions": 176
+    },
+    {
+      "puzzle_id": "scored_0275",
+      "previous_instructions": 139,
+      "instructions": 135
+    },
+    {
+      "puzzle_id": "scored_0292",
+      "previous_instructions": 48,
+      "instructions": 47
+    },
+    {
+      "puzzle_id": "scored_0321",
+      "previous_instructions": 260,
+      "instructions": 259
+    },
+    {
+      "puzzle_id": "scored_0324",
+      "previous_instructions": 158,
+      "instructions": 157
+    },
+    {
+      "puzzle_id": "scored_0329",
+      "previous_instructions": 111,
+      "instructions": 110
+    },
+    {
+      "puzzle_id": "scored_0333",
+      "previous_instructions": 205,
+      "instructions": 203
+    },
+    {
+      "puzzle_id": "scored_0334",
+      "previous_instructions": 208,
+      "instructions": 206
+    },
+    {
+      "puzzle_id": "scored_0337",
+      "previous_instructions": 112,
+      "instructions": 108
+    },
+    {
+      "puzzle_id": "scored_0342",
+      "previous_instructions": 196,
+      "instructions": 195
+    },
+    {
+      "puzzle_id": "scored_0356",
+      "previous_instructions": 77,
+      "instructions": 76
+    },
+    {
+      "puzzle_id": "scored_0363",
+      "previous_instructions": 145,
+      "instructions": 144
+    },
+    {
+      "puzzle_id": "scored_0373",
+      "previous_instructions": 211,
+      "instructions": 205
+    },
+    {
+      "puzzle_id": "scored_0379",
+      "previous_instructions": 108,
+      "instructions": 106
+    },
+    {
+      "puzzle_id": "scored_0415",
+      "previous_instructions": 148,
+      "instructions": 145
+    },
+    {
+      "puzzle_id": "scored_0418",
+      "previous_instructions": 110,
+      "instructions": 107
+    },
+    {
+      "puzzle_id": "scored_0426",
+      "previous_instructions": 136,
+      "instructions": 134
+    },
+    {
+      "puzzle_id": "scored_0440",
+      "previous_instructions": 173,
+      "instructions": 171
+    },
+    {
+      "puzzle_id": "scored_0444",
+      "previous_instructions": 233,
+      "instructions": 232
+    },
+    {
+      "puzzle_id": "scored_0450",
+      "previous_instructions": 262,
+      "instructions": 261
+    },
+    {
+      "puzzle_id": "scored_0454",
+      "previous_instructions": 203,
+      "instructions": 200
+    },
+    {
+      "puzzle_id": "scored_0468",
+      "previous_instructions": 145,
+      "instructions": 144
+    },
+    {
+      "puzzle_id": "scored_0479",
+      "previous_instructions": 109,
+      "instructions": 107
+    },
+    {
+      "puzzle_id": "scored_0488",
+      "previous_instructions": 125,
+      "instructions": 122
+    },
+    {
+      "puzzle_id": "scored_0508",
+      "previous_instructions": 183,
+      "instructions": 182
+    },
+    {
+      "puzzle_id": "scored_0525",
+      "previous_instructions": 99,
+      "instructions": 98
+    },
+    {
+      "puzzle_id": "scored_0528",
+      "previous_instructions": 126,
+      "instructions": 123
+    },
+    {
+      "puzzle_id": "scored_0547",
+      "previous_instructions": 101,
+      "instructions": 98
+    },
+    {
+      "puzzle_id": "scored_0563",
+      "previous_instructions": 96,
+      "instructions": 95
+    },
+    {
+      "puzzle_id": "scored_0565",
+      "previous_instructions": 206,
+      "instructions": 205
+    },
+    {
+      "puzzle_id": "scored_0591",
+      "previous_instructions": 112,
+      "instructions": 111
+    },
+    {
+      "puzzle_id": "scored_0599",
+      "previous_instructions": 116,
+      "instructions": 115
+    },
+    {
+      "puzzle_id": "scored_0601",
+      "previous_instructions": 108,
+      "instructions": 106
+    },
+    {
+      "puzzle_id": "scored_0624",
+      "previous_instructions": 102,
+      "instructions": 99
+    },
+    {
+      "puzzle_id": "scored_0640",
+      "previous_instructions": 191,
+      "instructions": 187
+    },
+    {
+      "puzzle_id": "scored_0641",
+      "previous_instructions": 104,
+      "instructions": 103
+    },
+    {
+      "puzzle_id": "scored_0645",
+      "previous_instructions": 177,
+      "instructions": 173
+    },
+    {
+      "puzzle_id": "scored_0666",
+      "previous_instructions": 145,
+      "instructions": 139
+    },
+    {
+      "puzzle_id": "scored_0680",
+      "previous_instructions": 179,
+      "instructions": 178
+    },
+    {
+      "puzzle_id": "scored_0691",
+      "previous_instructions": 122,
+      "instructions": 121
+    },
+    {
+      "puzzle_id": "scored_0692",
+      "previous_instructions": 186,
+      "instructions": 185
+    },
+    {
+      "puzzle_id": "scored_0706",
+      "previous_instructions": 178,
+      "instructions": 177
+    },
+    {
+      "puzzle_id": "scored_0712",
+      "previous_instructions": 176,
+      "instructions": 175
+    },
+    {
+      "puzzle_id": "scored_0713",
+      "previous_instructions": 92,
+      "instructions": 90
+    },
+    {
+      "puzzle_id": "scored_0719",
+      "previous_instructions": 240,
+      "instructions": 239
+    },
+    {
+      "puzzle_id": "scored_0728",
+      "previous_instructions": 249,
+      "instructions": 245
+    },
+    {
+      "puzzle_id": "scored_0735",
+      "previous_instructions": 98,
+      "instructions": 97
+    },
+    {
+      "puzzle_id": "scored_0737",
+      "previous_instructions": 102,
+      "instructions": 101
+    },
+    {
+      "puzzle_id": "scored_0740",
+      "previous_instructions": 125,
+      "instructions": 117
+    },
+    {
+      "puzzle_id": "scored_0742",
+      "previous_instructions": 174,
+      "instructions": 172
+    },
+    {
+      "puzzle_id": "scored_0754",
+      "previous_instructions": 167,
+      "instructions": 166
+    },
+    {
+      "puzzle_id": "scored_0758",
+      "previous_instructions": 102,
+      "instructions": 97
+    },
+    {
+      "puzzle_id": "scored_0759",
+      "previous_instructions": 169,
+      "instructions": 167
+    },
+    {
+      "puzzle_id": "scored_0764",
+      "previous_instructions": 185,
+      "instructions": 184
+    },
+    {
+      "puzzle_id": "scored_0771",
+      "previous_instructions": 248,
+      "instructions": 247
+    },
+    {
+      "puzzle_id": "scored_0773",
+      "previous_instructions": 40,
+      "instructions": 39
+    },
+    {
+      "puzzle_id": "scored_0778",
+      "previous_instructions": 113,
+      "instructions": 109
+    },
+    {
+      "puzzle_id": "scored_0783",
+      "previous_instructions": 104,
+      "instructions": 102
+    },
+    {
+      "puzzle_id": "scored_0793",
+      "previous_instructions": 191,
+      "instructions": 189
+    },
+    {
+      "puzzle_id": "scored_0797",
+      "previous_instructions": 72,
+      "instructions": 71
+    },
+    {
+      "puzzle_id": "scored_0812",
+      "previous_instructions": 95,
+      "instructions": 94
+    },
+    {
+      "puzzle_id": "scored_0814",
+      "previous_instructions": 117,
+      "instructions": 116
+    },
+    {
+      "puzzle_id": "scored_0824",
+      "previous_instructions": 115,
+      "instructions": 114
+    },
+    {
+      "puzzle_id": "scored_0829",
+      "previous_instructions": 163,
+      "instructions": 162
+    },
+    {
+      "puzzle_id": "scored_0831",
+      "previous_instructions": 84,
+      "instructions": 83
+    },
+    {
+      "puzzle_id": "scored_0856",
+      "previous_instructions": 205,
+      "instructions": 204
+    },
+    {
+      "puzzle_id": "scored_0859",
+      "previous_instructions": 209,
+      "instructions": 208
+    },
+    {
+      "puzzle_id": "scored_0871",
+      "previous_instructions": 103,
+      "instructions": 99
+    },
+    {
+      "puzzle_id": "scored_0876",
+      "previous_instructions": 193,
+      "instructions": 192
+    },
+    {
+      "puzzle_id": "scored_0879",
+      "previous_instructions": 99,
+      "instructions": 96
+    },
+    {
+      "puzzle_id": "scored_0900",
+      "previous_instructions": 153,
+      "instructions": 152
+    },
+    {
+      "puzzle_id": "scored_0903",
+      "previous_instructions": 148,
+      "instructions": 147
+    },
+    {
+      "puzzle_id": "scored_0939",
+      "previous_instructions": 215,
+      "instructions": 208
+    },
+    {
+      "puzzle_id": "scored_0941",
+      "previous_instructions": 227,
+      "instructions": 226
+    },
+    {
+      "puzzle_id": "scored_0942",
+      "previous_instructions": 109,
+      "instructions": 108
+    },
+    {
+      "puzzle_id": "scored_0946",
+      "previous_instructions": 202,
+      "instructions": 201
+    },
+    {
+      "puzzle_id": "scored_0948",
+      "previous_instructions": 118,
+      "instructions": 117
+    },
+    {
+      "puzzle_id": "scored_0964",
+      "previous_instructions": 190,
+      "instructions": 188
+    },
+    {
+      "puzzle_id": "scored_0965",
+      "previous_instructions": 182,
+      "instructions": 180
+    },
+    {
+      "puzzle_id": "scored_0986",
+      "previous_instructions": 164,
+      "instructions": 163
+    },
+    {
+      "puzzle_id": "scored_0998",
+      "previous_instructions": 180,
+      "instructions": 179
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-29T16:37:24Z",
+    "best_score": 123648,
+    "best_submission_time_utc": "2026-11-28T16:33:21.826Z",
+    "best_team_name": "ghostmaxxx",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 10",
+    "gap_to_snapshot": 2968
+  },
+  "local_gap_to_public_leader": 2968,
+  "top1_reached": false,
+  "submission": {
+    "ref": "59112767",
+    "file": "frontier-plus-2026-11-29T1554Z.csv",
+    "status": "COMPLETE",
+    "public_score": 126616,
+    "message": "Verified 126616 frontier from the 2026-11-29 15:54 UTC refresh"
+  },
+  "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/alex/submission.csv",
+      "rows": 1000,
+      "sha256": "8E0AE2F3DE304ABCDA9D7F58885E47771DDEE9BC7017C03BE81715FA2F72A265",
+      "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "source_url": "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+      "source_version": "artifact retrieved 2026-11-29T15:54Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126619,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/alex-dataset/rudolph_programs.csv",
+      "rows": 1000,
+      "sha256": "F75F2AECDE1731D3DAF594419CFF50E6B378AF2F5EA19091CBE10A5F31841300",
+      "source_ref": "alexchilton/santa-2026-rudolph-programs",
+      "source_url": "https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+      "source_version": "artifact retrieved 2026-11-29T15:54Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126619,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/avazaku/submission.csv",
+      "rows": 1000,
+      "sha256": "BAA86FB6C39FF6E2BB1978346AB69467302D52367940D14AFD24B0BEE9D61516",
+      "source_ref": "avazaku/elf-calc-live-range-compactor",
+      "source_url": "https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+      "source_version": "artifact retrieved 2026-11-29T15:54Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126621,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/goodpjw/submission.csv",
+      "rows": 1000,
+      "sha256": "68A33080D86A4B964C10D11BC3F5BD9EF11D05F0355D502332D8FB24F010B289",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-616",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-616",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+      "source_version": "artifact retrieved 2026-11-29T15:54Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126616,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/goodpjw/submission_live_merge.csv",
+      "rows": 1000,
+      "sha256": "E81EA8B356C5CB49402E51B064341F9FD2E03AD6BDC2DE75C89FB329166F1A88",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-616",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-616",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+      "source_version": "artifact retrieved 2026-11-29T15:54Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126616,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/goodpjw-dataset/public_frontier.csv",
+      "rows": 1000,
+      "sha256": "E61DB1D07B111DCACA18E0255BDF735DA1800FB6EB2169BD12A2136C9828A185",
+      "source_ref": "goodpjw2008/santa-2026-dag-lns-programs",
+      "source_url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+      "source_version": "artifact retrieved 2026-11-29T15:54Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126617,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/hillside/submission.csv",
+      "rows": 1000,
+      "sha256": "92B82477643CEB9A00D7EE41FC084B8206EC7FB72CC42A55D5FF692B93D7CAB7",
+      "source_ref": "hillsidecollective/hillside-open-frontier-verified",
+      "source_url": "https://www.kaggle.com/code/hillsidecollective/hillside-open-frontier-verified",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+      "source_version": "artifact retrieved 2026-11-29T15:54Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126619,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/ishan-dataset/submission.csv",
+      "rows": 1000,
+      "sha256": "5E696E9C4D026B848773938EFD210C09AC591D9B75317068B74E487E7F54BB24",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs",
+      "source_url": "https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+      "source_version": "artifact retrieved 2026-11-29T15:54Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126617,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/yusuke/submission.csv",
+      "rows": 1000,
+      "sha256": "94265F3843408D6BC0F811AD64C499E0D53CA36B9B7936EEC42FFA6DC421FC61",
+      "source_ref": "yusuketogashi/santa-2026-hourly-frontier-history-submission",
+      "source_url": "https://www.kaggle.com/code/yusuketogashi/santa-2026-hourly-frontier-history-submission",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+      "source_version": "artifact retrieved 2026-11-29T15:54Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126623,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/zhurunda/submission.csv",
+      "rows": 1000,
+      "sha256": "16CD72BAF0E2B4246497893B89633D32479A464C5C75030A61CD65C230C263E1",
+      "source_ref": "zhurunda/santa-2026-verified-frontier-cf-audit",
+      "source_url": "https://www.kaggle.com/code/zhurunda/santa-2026-verified-frontier-cf-audit",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-29T1554Z",
+      "source_version": "artifact retrieved 2026-11-29T15:54Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126621,
+      "valid": true
+    }
+  ]
+}

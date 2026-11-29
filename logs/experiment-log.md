@@ -249,3 +249,12 @@
 - Output SHA-256: `C2DD694CFBC96A4A66E05DA485DCFF28CA6F1949579D7EA232AA7DA85ABC0C92`.
 - Submitted `frontier-plus-2026-11-28T1913Z.csv` as Kaggle submission `59066772`; Kaggle returned public score 126,816. The leaderboard snapshot remained 123,648, leaving a 3,168-instruction gap. Top 1 was not reached.
 - The next target is new intermediate-value search on the remaining highest-headroom puzzles; the tested native runs remain negative controls.
+
+
+## 2026-11-29 16:37 UTC — refresh and submit the 126,616 frontier
+
+- Replayed 17 complete portfolio paths from the 15:54 UTC Kaggle refresh. Ten were byte-new after SHA-256 deduplication; every complete portfolio was valid across all 1,000 scored puzzles.
+- The merged pool moved from 126,816 to **126,616** instructions, saving 200 across 111 puzzles. The Alex portfolio supplied 109 selected rows and Goodpjw supplied two.
+- The manifest now records 276 unique files across 363 candidate paths and 87 duplicate paths. Output SHA-256: `248E5BD5C42E3E7E23CB7DBA71F584F102726199E48FAD2DFFE5E8093976AC26`.
+- Submitted `frontier-plus-2026-11-29T1554Z.csv` as Kaggle submission `59112767`; Kaggle returned public score 126,616. The leaderboard snapshot remained 123,648, leaving a 2,968-instruction gap. Top 1 was not reached.
+- Continue with new intermediate-value and target-order search on the remaining headroom; public portfolio harvesting remains useful for strict row complements.

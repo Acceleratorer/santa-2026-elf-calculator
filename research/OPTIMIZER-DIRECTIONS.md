@@ -2,9 +2,9 @@
 
 ## Current state
 
-- Verified local frontier: 126,616 instructions over all 1,000 scored puzzles.
-- Best public leaderboard score at the 2026-11-29 16:37 UTC check: 123,648; local gap: 2,968.
-- Kaggle submission `59112767` returned 126,616. The local replay score and submission score are both recorded separately.
+- Verified local frontier: 126,601 instructions over all 1,000 scored puzzles.
+- Best public leaderboard score at the 2026-11-29 17:41 UTC check: 123,648; local gap: 2,953.
+- Kaggle submission `59116559` returned 126,601. The local replay score and submission score are both recorded separately.
 - The exact public pool is pinned in evals/public-audit-inputs.json. Raw source files stay under ignored data/raw.
 
 ## What the latest sources say
@@ -13,11 +13,11 @@ Georgy Mamarin's [Public Frontier Tracker](https://www.kaggle.com/datasets/georg
 
 The tracker ranks puzzles by gap_to_trivial_bound, the difference between the current program length and the number of targets not already present in the starting registers. This is remaining theoretical headroom, not predicted savings. Its largest-headroom examples include scored_0051, scored_0183, scored_0218, scored_0729, and scored_0744.
 
-The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs) contains several distinct C++ stages beyond portfolio merging: window search, target-block rebuilding, shared synthesis, interface closure/relay, and global scheduling. The 15:54 UTC refresh produced an Alex 126,619 portfolio and Goodpjw 126,616 portfolio; merging ten byte-new files into the pinned pool supplied 200 strict row savings across 111 puzzles. A Windows-safe native runner tested Goodpjw's `elfopt.cpp` and `triwalk.cpp` on the 250 longest programs for 8–10 seconds per puzzle without a strict gain; retain this as a negative control. Earlier pilots also tested value-walk, ruin-and-recreate, joint recipes, suffix rebuild, target-branch pruning, and a small CP-SAT probe.
+The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs) contains several distinct C++ stages beyond portfolio merging: window search, target-block rebuilding, shared synthesis, interface closure/relay, and global scheduling. The 17:41 UTC refresh added 34 byte-new complete files and supplied 15 strict row savings across nine puzzles. A Windows-safe native runner tested Goodpjw's `elfopt.cpp` and `triwalk.cpp` on the 100 longest programs for 12 seconds per puzzle without a strict gain; retain these as negative controls. Earlier pilots also tested value-walk, ruin-and-recreate, joint recipes, suffix rebuild, target-branch pruning, and a small CP-SAT probe.
 
 ## Next work
 
-1. Use the latest dataset row lineage to target the six remaining rows and the highest-headroom puzzles; keep the native 250-puzzle run as a negative control.
+1. Use the latest dataset row lineage to target the nine changed rows and the highest-headroom puzzles; keep the native 100-puzzle runs as negative controls.
 2. Test the four open lineage cases separately. Keep the two-lineage CP-SAT bound as a stop condition for cases where it already equals the current frontier.
 3. For the other high-headroom puzzles, search for genuinely new shared intermediate values or a better target order; do not treat the theoretical headroom as an expected gain.
 4. Promote only strict, validator-confirmed savings from practice to a scored holdout, then rebuild and replay the full 1,000-puzzle portfolio.
@@ -26,6 +26,6 @@ The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpj
 ## Reproducibility
 
 - Latest input hashes, sources, and exact build output: evals/public-audit-inputs.json.
-- Latest frontier and leaderboard comparison: evals/frontier-refresh-2026-11-28T1713Z.json.
+- Latest frontier and leaderboard comparison: evals/frontier-refresh-2026-11-29T1741Z.json.
 - Historical optimizer pilots: evals/README.md and logs/experiment-log.md.
 - Competition resources: [data](https://www.kaggle.com/competitions/santa-2026/data), [code](https://www.kaggle.com/competitions/santa-2026/code), [models](https://www.kaggle.com/competitions/santa-2026/models), and [discussion](https://www.kaggle.com/competitions/santa-2026/discussion).

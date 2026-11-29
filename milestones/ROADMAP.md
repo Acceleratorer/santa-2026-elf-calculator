@@ -14,8 +14,8 @@
 
 ## M2 — Reproduce the public frontier · complete
 
-- Pin 346 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 475 candidate paths and mark 129 byte-identical copies separately.
-- Replay the shortest valid portfolio at 126,581 instructions across 1,000 puzzles.
+- Pin 354 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 484 candidate paths and mark 130 byte-identical copies separately.
+- Replay the shortest valid portfolio at 126,579 instructions across 1,000 puzzles.
 - Record the output hash and source counts in evals/current-baseline.json.
 - Keep full inputs and generated portfolios outside Git.
 
@@ -33,17 +33,17 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: 126,581 instructions.
-- Kaggle public leaderboard snapshot at 2026-11-29 22:22 UTC: 123,500.
-- Current gap: 3,081 instructions. Lower scores rank higher.
+- Verified local frontier: 126,579 instructions.
+- Kaggle public leaderboard snapshot at 2026-11-29 22:50 UTC: 123,500.
+- Current gap: 3,079 instructions. Lower scores rank higher.
 - Refresh the leaderboard and public inputs before reporting a new result.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
 ## M5 — Submission · complete
 
 - Prepared a candidate after all 1,000 rows passed exact replay and the output hash was recorded.
-- Submitted `frontier-plus-2026-11-29T2212Z.csv` as Kaggle submission `59125044`.
-- Kaggle public score: 126,581. Keep this separate from the exact local replay score in the baseline record.
+- Submitted `frontier-plus-2026-11-29T2245Z.csv` as Kaggle submission `59125883`.
+- Kaggle public score: 126,579. Keep this separate from the exact local replay score in the baseline record.
 
 ## Next experiment sequence
 
@@ -52,6 +52,14 @@
 - The public two-lineage CP-SAT study proves that 228 of 232 analyzed puzzles cannot improve by splicing those two existing lineages alone. Generate new intermediate values before spending more time on the same splice search; test the four open cases separately.
 - Reproduce one additional optimizer stage from Goodpjw’s Apache-2.0 toolkit on practice puzzles, then carry only replay-valid strict savings to a scored holdout.
 - Keep Kaggle submission score separate from exact local replay and submit only after checking the current public leaderboard and validating all 1,000 rows.
+
+## 2026-11-29 22:45 UTC — public frontier refresh and submission
+
+- Replayed 9 candidate paths from the latest public dataset versions. Eight were SHA-256-unique complete files and one was a byte-identical duplicate; every complete candidate was valid across all 1,000 puzzles.
+- The merged pool moved from 126,581 to **126,579** instructions, saving 2 on `scored_0588` (128→126).
+- The manifest now pins 354 unique files across 484 candidate paths (130 duplicate paths). Output SHA-256: `18065B4AB6E862DA714A746245FF9F95FBF88761F51F2487DF53103F4BB9FD9F`.
+- Submitted `frontier-plus-2026-11-29T2245Z.csv` as Kaggle submission `59125883`; Kaggle returned public score 126,579. The public leader remained 123,500, leaving a 3,079-instruction gap. Top 1 was not reached.
+- Full replay provenance is in `evals/frontier-refresh-2026-11-29T2250Z.json`; raw inputs and generated portfolios remain outside Git.
 
 ## 2026-11-29 16:37 UTC — public frontier refresh and submission
 

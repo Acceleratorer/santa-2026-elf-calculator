@@ -308,3 +308,11 @@
 - The manifest now records 346 unique files across 475 candidate paths (129 duplicate paths). Output SHA-256: `6A7F65B375784C2E8B821245C52A7B9C730A6543ECAECD2B04FFB77FB60762FB`.
 - Submitted `frontier-plus-2026-11-29T2212Z.csv` as Kaggle submission `59125044`; Kaggle returned public score 126,581. The public leader remained 123,500, leaving a 3,081-instruction gap. Top 1 was not reached.
 - Full replay provenance is in `evals/frontier-refresh-2026-11-29T2222Z.json`; raw inputs and generated portfolios remain outside Git.
+
+## 2026-11-29 22:45 UTC — refresh and submit the 126,579 frontier
+
+- Downloaded the latest public versions of the Alex, Asterios, Goodpjw, Hillside, Ishan, Ozertuu, Georgy, and Yusuke datasets. Eight candidate files were SHA-256-unique and one was a byte-identical duplicate; every complete candidate passed exact replay.
+- The merged pool moved from 126,581 to **126,579** instructions, saving 2 on `scored_0588` (128→126). The 126-instruction program is independently present in the latest Alex, Asterios, Goodpjw, Hillside, Ishan, and Ozertuu artifacts.
+- The manifest now records 354 unique files across 484 candidate paths (130 duplicate paths). Output SHA-256: `18065B4AB6E862DA714A746245FF9F95FBF88761F51F2487DF53103F4BB9FD9F`.
+- Submitted `frontier-plus-2026-11-29T2245Z.csv` as Kaggle submission `59125883`; Kaggle returned public score 126,579. The public leader remained 123,500, leaving a 3,079-instruction gap. Top 1 was not reached.
+- Full replay provenance is in `evals/frontier-refresh-2026-11-29T2250Z.json`; raw inputs and generated portfolios remain outside Git.

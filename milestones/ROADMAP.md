@@ -14,8 +14,8 @@
 
 ## M2 — Reproduce the public frontier · complete
 
-- Pin 317 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 429 candidate paths and mark 112 byte-identical copies separately.
-- Replay the shortest valid portfolio at 126,597 instructions across 1,000 puzzles.
+- Pin 318 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 430 candidate paths and mark 112 byte-identical copies separately.
+- Replay the shortest valid portfolio at 126,593 instructions across 1,000 puzzles.
 - Record the output hash and source counts in evals/current-baseline.json.
 - Keep full inputs and generated portfolios outside Git.
 
@@ -33,17 +33,17 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: 126,597 instructions.
-- Kaggle public leaderboard snapshot at 2026-11-29 18:53 UTC: 123,500.
-- Current gap: 3,097 instructions. Lower scores rank higher.
+- Verified local frontier: 126,593 instructions.
+- Kaggle public leaderboard snapshot at 2026-11-29 20:34 UTC: 123,500.
+- Current gap: 3,093 instructions. Lower scores rank higher.
 - Refresh the leaderboard and public inputs before reporting a new result.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
 ## M5 — Submission · complete
 
 - Prepared a candidate after all 1,000 rows passed exact replay and the output hash was recorded.
-- Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59118139`.
-- Kaggle public score: 126,597. Keep this separate from the exact local replay score in the baseline record.
+- Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59121492`.
+- Kaggle public score: 126,593. Keep this separate from the exact local replay score in the baseline record.
 
 ## Next experiment sequence
 
@@ -97,3 +97,11 @@
 - The merged pool moved from 126,601 to **126,597** instructions, saving 4 across three puzzles: `scored_0574` (95→93), `scored_0804` (101→100), and `scored_0888` (112→111).
 - The manifest now pins 317 unique inputs across 429 candidate paths (112 duplicate paths). Output SHA-256: `C62C4093FA5EC0431F83E580422AB379554E6F6C3E00D74B0F7D2C9295CD5AC9`.
 - Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59118139`; Kaggle returned public score 126,597. The public leader was 123,500, leaving a 3,097-instruction gap. Top 1 was not reached.
+
+
+## 2026-11-29 20:34 UTC — public frontier refresh and submission
+
+- The corrected OpPrime artifact moved the exact local frontier from 126,597 to **126,593**, saving 4 instructions on `scored_0783` (102→100) and `scored_0812` (94→92).
+- The manifest now pins 318 unique inputs across 430 candidate paths (112 duplicate paths). Output SHA-256: `75338B9F9B35BA62734CC165F010868736D0A9456B25ED7DD1E39CE8E746AD06`.
+- Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59121492`; Kaggle returned public score 126,593. The public leader remains 123,500, so the gap is 3,093 instructions and top 1 is not reached.
+- Next search work remains focused on new intermediate values and target-order improvements for the highest-headroom puzzles; retain only exact replay-valid strict savings.

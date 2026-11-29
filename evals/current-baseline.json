@@ -1,23 +1,23 @@
 {
-  "checked_at_utc": "2026-11-29T18:53:49Z",
+  "checked_at_utc": "2026-11-29T20:34:42Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 126597,
+  "verified_local_score": 126593,
   "invalid_programs": 0,
   "top1_reached": false,
   "current_frontier": {
-    "score": 126597,
-    "input_count": 317,
+    "score": 126593,
+    "input_count": 318,
     "input_manifest": "public-audit-inputs.json",
     "selected_source_counts": {
       "data\\raw\\kaggle-refresh-2026-11-27T1015Z\\aadigupta-127357\\submission.csv": 93,
       "data\\raw\\alexchilton-1700\\rudolph_programs.csv": 546,
       "data\\raw\\kaggle-refresh-2026-11-28T1417Z\\alex\\submission.csv": 134,
-      "data\\raw\\kaggle-refresh-2026-11-29T1554Z\\alex\\submission.csv": 109,
+      "data\\raw\\kaggle-refresh-2026-11-29T1554Z\\alex\\submission.csv": 107,
       "data\\raw\\kaggle-refresh-2026-11-27T1915Z\\goodpjw-127-209\\submission.csv": 9,
       "data\\raw\\kaggle-refresh-2026-11-27T1530Z\\goodpjw-127-310\\submission.csv": 2,
       "data\\raw\\kaggle-refresh-2026-11-27T1015Z\\bytetraveller-127356\\submission.csv": 1,
@@ -73,35 +73,31 @@
       "data\\raw\\kaggle-refresh-2026-11-29T1712Z\\goodpjw-output\\submission.csv": 2,
       "data\\raw\\kaggle-refresh-2026-11-29T1712Z\\ozertuu-output\\submission.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\alex-dataset\\rudolph_programs.csv": 2,
-      "data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\goodpjw-dataset\\our_programs.csv": 1
+      "data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\goodpjw-dataset\\our_programs.csv": 1,
+      "data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\opprime-dataset\\submission.csv": 2
     },
     "output_path": "data/processed/frontier-plus-2026-11-30Tcurrent.csv",
-    "output_sha256": "C62C4093FA5EC0431F83E580422AB379554E6F6C3E00D74B0F7D2C9295CD5AC9",
-    "candidate_path_count": 429,
+    "output_sha256": "75338B9F9B35BA62734CC165F010868736D0A9456B25ED7DD1E39CE8E746AD06",
+    "candidate_path_count": 430,
     "duplicate_paths_omitted": 112,
     "excluded_non_candidate_paths": 4,
     "newest_improvement": {
-      "source_ref": "goodpjw2008/santa-2026-dag-lns-programs",
-      "source_url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
-      "retrieval_batch": "kaggle-refresh-2026-11-29T1853Z",
-      "exact_replay_score": 126597,
-      "input_sha256": "C62C4093FA5EC0431F83E580422AB379554E6F6C3E00D74B0F7D2C9295CD5AC9",
+      "source_ref": "farshidamira/opprime-six-public-programs-in-1-place",
+      "source_url": "https://www.kaggle.com/code/farshidamira/opprime-six-public-programs-in-1-place",
+      "retrieval_batch": "kaggle-refresh-2026-11-30Tcurrent",
+      "exact_replay_score": 126593,
+      "input_sha256": "75338B9F9B35BA62734CC165F010868736D0A9456B25ED7DD1E39CE8E746AD06",
       "savings_vs_previous_verified_frontier": 4,
       "changed_puzzles": [
         {
-          "puzzle_id": "scored_0574",
-          "previous_instructions": 95,
-          "instructions": 93
-        },
-        {
-          "puzzle_id": "scored_0804",
-          "previous_instructions": 101,
+          "puzzle_id": "scored_0783",
+          "previous_instructions": 102,
           "instructions": 100
         },
         {
-          "puzzle_id": "scored_0888",
-          "previous_instructions": 112,
-          "instructions": 111
+          "puzzle_id": "scored_0812",
+          "previous_instructions": 94,
+          "instructions": 92
         }
       ]
     }
@@ -1770,26 +1766,36 @@
       "sha256": "7E0EC24A341DADEA3ED3806A6EE6A922C47142970C6D4BD5359FDBE7FD21BEAF",
       "path": "data/raw/kaggle-refresh-2026-11-30Tcurrent/yusuke-dataset/frontier_programs.csv",
       "retrieval_batch": "kaggle-refresh-2026-11-29T1853Z"
+    },
+    {
+      "source_ref": "farshidamira/opprime-six-public-programs-in-1-place",
+      "source_url": "https://www.kaggle.com/code/farshidamira/opprime-six-public-programs-in-1-place",
+      "checked_at_utc": "2026-11-29T20:34:42Z",
+      "score": 126593,
+      "valid": true,
+      "sha256": "F6F6B8087C36A6ABAD1AC688651E054DEBF4757109D2035C7E921F91424D8A82",
+      "path": "data/raw/kaggle-refresh-2026-11-30Tcurrent/opprime-dataset/submission.csv",
+      "retrieval_batch": "kaggle-refresh-2026-11-30Tcurrent"
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-11-29T18:53:49Z",
+    "checked_at_utc": "2026-11-29T20:34:42Z",
     "best_score": 123500,
     "best_submission_time_utc": "2026-11-29T18:26:42.056Z",
     "best_team_name": "ghostmaxxx",
     "visibility": "public leaderboard",
     "command": "kaggle competitions leaderboard santa-2026 --show --public --format json --page-size 200",
-    "gap_to_snapshot": 3097
+    "gap_to_snapshot": 3093
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path $files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59118139",
+    "ref": "59121492",
     "file": "frontier-plus-2026-11-30Tcurrent.csv",
     "status": "COMPLETE",
-    "public_score": 126597,
-    "message": "Verified 126597 frontier from the 2026-11-29 18:53 UTC refresh"
+    "public_score": 126593,
+    "message": "Verified 126593 frontier; exact replay across 1000 puzzles"
   },
   "submissions": [
     {
@@ -1838,6 +1844,13 @@
       "status": "COMPLETE",
       "public_score": 126597,
       "message": "Verified 126597 frontier from the 2026-11-29 18:53 UTC refresh"
+    },
+    {
+      "ref": "59121492",
+      "file": "frontier-plus-2026-11-30Tcurrent.csv",
+      "status": "COMPLETE",
+      "public_score": 126593,
+      "message": "Verified 126593 frontier; exact replay across 1000 puzzles"
     }
   ]
 }

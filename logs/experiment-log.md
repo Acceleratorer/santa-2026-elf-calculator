@@ -273,3 +273,11 @@
 - The merged pool moved from 126,601 to **126,597** instructions, saving 4 across three puzzles. Goodpjw supplied `scored_0574` (95→93); Alex supplied `scored_0804` (101→100) and `scored_0888` (112→111).
 - The exact manifest replay used 317 unique files across 429 candidate paths, with 112 duplicate paths omitted from build inputs. Output SHA-256: `C62C4093FA5EC0431F83E580422AB379554E6F6C3E00D74B0F7D2C9295CD5AC9`.
 - Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59118139`; Kaggle returned public score 126,597. The public leaderboard check at 18:53 UTC was 123,500, leaving a 3,097-instruction gap. Top 1 was not reached.
+
+
+## 2026-11-29 20:34 UTC — refresh and submit the 126,593 frontier
+
+- Rebuilt the corrected 318-file pool across 430 candidate paths; all 1,000 selected programs passed exact replay. The merge improved the 126,597 frontier by 4 instructions on `scored_0783` (102→100) and `scored_0812` (94→92).
+- Output SHA-256: `75338B9F9B35BA62734CC165F010868736D0A9456B25ED7DD1E39CE8E746AD06`.
+- Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59121492`; Kaggle returned public score 126,593. The public leader remained 123,500, leaving a 3,093-instruction gap. Top 1 was not reached.
+- The added OpPrime artifact is pinned in `evals/public-audit-inputs.json`; the full replay record is `evals/frontier-refresh-2026-11-29T2034Z.json`.

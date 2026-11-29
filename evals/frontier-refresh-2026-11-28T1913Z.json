@@ -1,0 +1,181 @@
+{
+  "checked_at_utc": "2026-11-28T19:22:39Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count across 1,000 scored puzzles; lower is better",
+  "previous_verified_local_score": 126819,
+  "verified_local_score": 126816,
+  "instruction_savings": 3,
+  "valid": true,
+  "puzzle_count": 1000,
+  "invalid_programs": 0,
+  "new_candidate_paths": 20,
+  "new_unique_candidate_files": 10,
+  "input_count": 266,
+  "candidate_path_count": 346,
+  "duplicate_paths_omitted": 80,
+  "output_path": "data/processed/frontier-plus-2026-11-28T1913Z.csv",
+  "output_sha256": "C2DD694CFBC96A4A66E05DA485DCFF28CA6F1949579D7EA232AA7DA85ABC0C92",
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0329",
+      "previous_instructions": 113,
+      "instructions": 111
+    },
+    {
+      "puzzle_id": "scored_0967",
+      "previous_instructions": 97,
+      "instructions": 96
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-28T19:22:39Z",
+    "best_score": 123648,
+    "best_submission_time_utc": "2026-11-28T16:33:21.826Z",
+    "best_team_name": "ghostmaxxx",
+    "visibility": "public leaderboard",
+    "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 10",
+    "gap_to_snapshot": 3168
+  },
+  "local_gap_to_public_leader": 3168,
+  "top1_reached": false,
+  "submission": {
+    "ref": "59066772",
+    "file": "frontier-plus-2026-11-28T1913Z.csv",
+    "status": "COMPLETE",
+    "public_score": 126816,
+    "message": "Verified 126816 frontier from the 2026-11-28 19:13 UTC refresh"
+  },
+  "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+  "new_sources": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1913Z/goodpjw/submission.csv",
+      "rows": 1000,
+      "sha256": "97D3BCE6EDAE00BB8095EF1582F67A10226812B1A90A8021203274B1D12B1B54",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-816",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-816",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+      "source_version": "artifact retrieved 2026-11-28T19:13Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126816,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1913Z/goodpjw/submission_live_merge.csv",
+      "rows": 1000,
+      "sha256": "81FCEAEE2D0424D19F7A511EDB62B7FB0A721B4AA1B7CA59BB4875A1A353046B",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-816",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-816",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+      "source_version": "artifact retrieved 2026-11-28T19:13Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126816,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1913Z/goodpjw-dataset/public_frontier.csv",
+      "rows": 1000,
+      "sha256": "0B70DB2F7979F57346FFEE2BDF59515437182205A1FB9BC045776D8251797FB2",
+      "source_ref": "goodpjw2008/santa-2026-dag-lns-programs",
+      "source_url": "https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+      "source_version": "artifact retrieved 2026-11-28T19:13Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126817,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1913Z/ishan/submission.csv",
+      "rows": 1000,
+      "sha256": "3569588E42EB372C0311599E603F68BAAD68C63ECC895A1DB7353BD14B337507",
+      "source_ref": "ishankarnick/santa-2026-frontier-programs-126-816",
+      "source_url": "https://www.kaggle.com/code/ishankarnick/santa-2026-frontier-programs-126-816",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+      "source_version": "artifact retrieved 2026-11-28T19:13Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126816,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1913Z/kindasomethin/submission_126871.csv",
+      "rows": 1000,
+      "sha256": "757CD5B67ACC903B88A4750A906C1A2C47D427F46B13CEDA3B658B1B0C5F801E",
+      "source_ref": "kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "source_url": "https://www.kaggle.com/datasets/kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+      "source_version": "artifact retrieved 2026-11-28T19:13Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126871,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1913Z/kindasomethin/submission_126883.csv",
+      "rows": 1000,
+      "sha256": "8DDA021D51304B8D585AA14DF4E1DDD202D9D8C84B36BF3FC448D39526945914",
+      "source_ref": "kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "source_url": "https://www.kaggle.com/datasets/kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+      "source_version": "artifact retrieved 2026-11-28T19:13Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126883,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1913Z/kindasomethin/submission_126884.csv",
+      "rows": 1000,
+      "sha256": "D8385EB261A6D56AEB42B6D1BEAA6F327D6E96C2F339FD55EEA59ED010344BD3",
+      "source_ref": "kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "source_url": "https://www.kaggle.com/datasets/kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+      "source_version": "artifact retrieved 2026-11-28T19:13Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126884,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1913Z/kindasomethin/submission_128173.csv",
+      "rows": 1000,
+      "sha256": "0C9C85AC6EEBE7DDDAE35E6442896105FFD7F4DABFB8836455A89B17C7F6FA2D",
+      "source_ref": "kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "source_url": "https://www.kaggle.com/datasets/kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "source_kind": "dataset_file",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+      "source_version": "artifact retrieved 2026-11-28T19:13Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 128173,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1913Z/opprime/submission.csv",
+      "rows": 1000,
+      "sha256": "DDA614925CE076CA688043DC21B9474E8144C8329F4C65B4ECF1E30CA8D980AD",
+      "source_ref": "farshidamira/opprime-six-public-programs-in-1-place",
+      "source_url": "https://www.kaggle.com/code/farshidamira/opprime-six-public-programs-in-1-place",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+      "source_version": "artifact retrieved 2026-11-28T19:13Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126818,
+      "valid": true
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1913Z/viktor/submission.csv",
+      "rows": 1000,
+      "sha256": "BD7EEA6F7572CD1057D79C11121143E55FFC019740D53950C7E7D19B66E1E77C",
+      "source_ref": "viktorbarbarich/santa-2026-value-graph-lns-in-c-126-818",
+      "source_url": "https://www.kaggle.com/code/viktorbarbarich/santa-2026-value-graph-lns-in-c-126-818",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-28T1913Z",
+      "source_version": "artifact retrieved 2026-11-28T19:13Z; exact upstream version unavailable",
+      "version_status": "artifact hash pinned; retrieval time recorded",
+      "score": 126818,
+      "valid": true
+    }
+  ]
+}

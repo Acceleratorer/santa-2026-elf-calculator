@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **126,819 instructions** across all 1,000 scored puzzles. Kaggle’s leading public score was 123,648 at the 2026-11-28 17:13 UTC check, leaving a 3,171-instruction gap. The candidate was submitted as Kaggle submission `59064547` and scored 126,819; top 1 has not been reached. The local score is an exact replay and the submission score is recorded separately in `evals/current-baseline.json`.
+The latest verified local portfolio is **126,816 instructions** across all 1,000 scored puzzles. Kaggle’s leading public score was 123,648 at the 2026-11-28 19:22 UTC check, leaving a 3,168-instruction gap. The candidate was submitted as Kaggle submission `59066772` and scored 126,816; top 1 has not been reached. The local score is an exact replay and the submission score is recorded separately in `evals/current-baseline.json`.
 
 ## Quick start
 
@@ -22,7 +22,7 @@ Replace `data/raw/candidate.csv` with the candidate file you want to evaluate. C
 
 ## Reproduce the recorded frontier
 
-The exact public-input manifest is in evals/public-audit-inputs.json. It pins 256 unique candidate files across 326 candidate paths, lists 70 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
+The exact public-input manifest is in evals/public-audit-inputs.json. It pins 266 unique candidate files across 346 candidate paths, lists 80 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
 
     $manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json
     if ((Get-FileHash -LiteralPath $manifest.puzzles_path -Algorithm SHA256).Hash -ne $manifest.puzzles_sha256) { throw 'Puzzle hash mismatch' }

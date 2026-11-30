@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T14:28:29Z",
+  "checked_at_utc": "2026-11-30T14:43:36Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -4207,14 +4207,22 @@
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
-  "submission_made": false,
+  "submission_made": true,
   "latest_submission": {
-    "status": "pending",
+    "ref": "59162701",
     "file": "frontier-plus-2026-11-30Tlatest.csv",
-    "local_score": 125289,
-    "message": "Awaiting GitHub provenance merge before Kaggle submission"
+    "status": "COMPLETE",
+    "public_score": 125289,
+    "message": "Latest public refresh; exact replay and Kaggle score agree"
   },
   "submissions": [
+    {
+      "ref": "59162701",
+      "file": "frontier-plus-2026-11-30Tlatest.csv",
+      "status": "COMPLETE",
+      "public_score": 125289,
+      "message": "Latest 125289 frontier; exact replay valid; SHA-256 4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE"
+    },
     {
       "ref": "59148759",
       "file": "frontier-plus-2026-11-30T0600Z.csv",

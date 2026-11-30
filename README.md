@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,289 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,400, leaving a 1,889-instruction gap. The newest candidate passed exact replay and is pending submission; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-11-30T1428Z.json`.
+The latest verified local portfolio is **125,289 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,400, leaving a 1,889-instruction gap. The newest candidate passed exact replay and was submitted as Kaggle `59162701` with matching score 125,289; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-11-30T1428Z.json`.
 
 ## Quick start
 

@@ -173,9 +173,10 @@
     "top1_reached": false
   },
   "submission": {
-    "status": "pending",
+    "ref": "59162701",
+    "status": "COMPLETE",
     "file": "frontier-plus-2026-11-30Tlatest.csv",
-    "local_score": 125289
+    "public_score": 125289
   },
   "excluded_latest_files": [
     "asterios/puzzle_versions.csv",

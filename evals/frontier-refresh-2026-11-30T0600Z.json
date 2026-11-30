@@ -1,0 +1,83 @@
+{
+  "checked_at_utc": "2026-11-30T08:33:27Z",
+  "competition": "santa-2026",
+  "retrieval_batch": "kaggle-refresh-2026-11-30T0600Z",
+  "scored_puzzles": 1000,
+  "metric": "total instruction count; lower is better",
+  "previous_score": 125303,
+  "verified_local_score": 125301,
+  "invalid_programs": 0,
+  "strict_improvements_vs_previous": 2,
+  "changed_puzzles": [
+    "scored_0001",
+    "scored_0002"
+  ],
+  "input_count": 8,
+  "candidate_paths": 8,
+  "output_path": "data/processed/frontier-plus-2026-11-30T0600Z.csv",
+  "output_sha256": "eb03ba4131329a5d0a2d5bee987c10ee6f1938c28418348fe6ec7bb341a0410b",
+  "output_valid": true,
+  "submission": {
+    "ref": "59148759",
+    "status": "COMPLETE",
+    "public_score": 125301,
+    "file": "frontier-plus-2026-11-30T0600Z.csv"
+  },
+  "leaderboard_snapshot": {
+    "best_score": 123456,
+    "best_team_name": "ghostmaxxx",
+    "source": "user-provided screenshot and successful Kaggle CLI check",
+    "top1_reached": false,
+    "gap": 1845
+  },
+  "negative_control": {
+    "method": "Asterios resynth + DAG5 + jointcut",
+    "scope": "top 20 longest frontier programs",
+    "score": 125301,
+    "strict_improvements": 0,
+    "valid": true,
+    "output_sha256": "eb03ba4131329a5d0a2d5bee987c10ee6f1938c28418348fe6ec7bb341a0410b"
+  },
+  "files": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0600Z/alex-dataset/rudolph_programs.csv",
+      "rows": 1000,
+      "sha256": "3dbd0fd3366134f6b409d6443521a0e8a34328878ac06f526f97e495957285c6"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0600Z/alex-kernel/submission.csv",
+      "rows": 1000,
+      "sha256": "e526cef56d1d4aaa899ff88ad369701c8a695ffd9aee74d1d21730609398fe25"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0600Z/asterios-dataset/best_programs.csv",
+      "rows": 1000,
+      "sha256": "b2bccda3e680508e72bcdbd5dea1b458ac53cd80b7b0da4f40c50e2841f99b7e"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0600Z/asterios-dataset/public_day_ago.csv",
+      "rows": 1000,
+      "sha256": "1c466cf0eeb8a9ebd4b0f317b3eb51b3116b2374ea2675f8ac13df52924b4225"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0600Z/dennis-kernel/submission.csv",
+      "rows": 1000,
+      "sha256": "77bf0b3e4f75bbf6afb12c4042eacf32e363f1d80edeb9e9ed48a9198e3ba5e0"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0600Z/hillside-kernel/submission.csv",
+      "rows": 1000,
+      "sha256": "972c1dc2c308f6f692519017e8eb731e011aacb0feef71c9d5f920a86140afcd"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0600Z/ishan-dataset/submission.csv",
+      "rows": 1000,
+      "sha256": "8ed90883539254b433ee0a835d6e357db53a4402b3c7869732928c90a805709d"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0600Z/ozertuu-dataset/best_programs.csv",
+      "rows": 1000,
+      "sha256": "9311c4c260cf4e83da19dc988f27d982c5aa7975140939f6a5927cddbd549c86"
+    }
+  ]
+}

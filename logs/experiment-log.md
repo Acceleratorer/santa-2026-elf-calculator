@@ -358,3 +358,20 @@
 - The exact merge moved from 126,566 to **125,303** instructions, improving 345 puzzles by a total of 1,263 instructions. The output hash is `B663CE340DF92599F516D45FB4E880BCD76D1670DDD1781DB0A69D5E14DF6A6B`.
 - Submitted `frontier-plus-2026-11-30T0203Z.csv` as Kaggle submission `59134871`; Kaggle returned public score 125,303. The public leader remained 123,500, leaving a 1,803-instruction gap. Top 1 was not reached.
 - The manifest now records 380 unique files across 523 candidate paths, with 143 duplicate paths omitted from build inputs. Full hashes, source timestamps, and all changed puzzle deltas are in `evals/frontier-refresh-2026-11-30T0203Z.json`.
+
+
+## 2026-11-30 08:33 UTC — refresh and submit the 125,301 frontier
+
+- Downloaded the latest Alex, Asterios, Elias, Hillside, Ishan, Ozertuu, Dennis, and kernel artifacts. Eight complete candidate CSVs were replayed; the Elias division export was excluded because six puzzle rows were missing.
+- The shortest-valid merge improved the 125,303 frontier by two instructions on `scored_0001` and `scored_0002`, reaching **125,301**. The output SHA-256 is `EB03BA4131329A5D0A2D5BEE987C10EE6F1938C28418348FE6EC7BB341A0410B`.
+- Submitted `frontier-plus-2026-11-30T0600Z.csv` as Kaggle submission `59148759`; Kaggle returned public score 125,301. The current public leader is 123,456, leaving a 1,845-instruction gap.
+- Asterios `resynth`, DAG5, and `jointcut` on the 20 longest programs found zero strict improvements; the output remained valid at 125,301.
+
+
+## 2026-11-30 14:28 UTC — latest public refresh to 125,289
+
+- Downloaded the newest public Kaggle datasets from Alex, Asterios, Georgy, Goodpjw, Hillside, Ishan, Ozertuu, and Yusuke.
+- Merged 14 complete, duplicate-free candidate files with the 125,301 frontier; all 1,000 selected programs passed exact replay.
+- The frontier moved to **125,289 instructions**, saving 12 across 11 puzzles. The largest saving is `scored_0479` (106→104); the remaining ten changes save one instruction each.
+- Output SHA-256: `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`. The public leader at the check was 123,400, leaving a 1,889-instruction gap.
+- Submission is pending until the GitHub provenance PR is merged and the final artifact is revalidated.

@@ -1,0 +1,186 @@
+{
+  "checked_at_utc": "2026-11-30T14:28:29Z",
+  "competition": "santa-2026",
+  "retrieval_batch": "kaggle-refresh-2026-11-30Tlatest",
+  "scored_puzzles": 1000,
+  "metric": "total instruction count; lower is better",
+  "previous_score": 125301,
+  "verified_local_score": 125289,
+  "invalid_programs": 0,
+  "strict_improvements_vs_previous": 12,
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0048",
+      "previous_instructions": 130,
+      "instructions": 129,
+      "saving": 1,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0244",
+      "previous_instructions": 171,
+      "instructions": 170,
+      "saving": 1,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0452",
+      "previous_instructions": 193,
+      "instructions": 192,
+      "saving": 1,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0470",
+      "previous_instructions": 241,
+      "instructions": 240,
+      "saving": 1,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\hillside\\submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0479",
+      "previous_instructions": 106,
+      "instructions": 104,
+      "saving": 2,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0549",
+      "previous_instructions": 103,
+      "instructions": 102,
+      "saving": 1,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0642",
+      "previous_instructions": 109,
+      "instructions": 108,
+      "saving": 1,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0694",
+      "previous_instructions": 146,
+      "instructions": 145,
+      "saving": 1,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0771",
+      "previous_instructions": 243,
+      "instructions": 242,
+      "saving": 1,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0829",
+      "previous_instructions": 161,
+      "instructions": 160,
+      "saving": 1,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0980",
+      "previous_instructions": 117,
+      "instructions": 116,
+      "saving": 1,
+      "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
+    }
+  ],
+  "input_count": 14,
+  "files": [
+    {
+      "path": "data\\processed\\frontier-plus-2026-11-30T0600Z.csv",
+      "bytes": 2006205,
+      "sha256": "eb03ba4131329a5d0a2d5bee987c10ee6f1938c28418348fe6ec7bb341a0410b"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv",
+      "bytes": 2005352,
+      "sha256": "82c8f19d36818a88ed1cdc7ed429ba968849c494c6c43c74d239e94bd14d9238"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\asterios\\best_programs.csv",
+      "bytes": 2073538,
+      "sha256": "c5d5319fdba422d479077ffdd34300578a6168eb5e8a54d9d7ce2dc37b0f2ab8"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\asterios\\public_day_ago.csv",
+      "bytes": 2059301,
+      "sha256": "cfda3579a12f96b27e7078c063ec2238065cbcf9dfdc89d3d95f86d0ae43d0fb"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\georgy\\best_programs.csv",
+      "bytes": 2091543,
+      "sha256": "1ca91fe04c50755e953133616856ada1f752d68a753c3211e702c7c2975921dd"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\georgy\\submission.csv",
+      "bytes": 2004915,
+      "sha256": "4b843468b5f0b062e4c9901800eba374341dd472527f869d255947382469a33f"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\goodpjw\\frontier_20nov.csv",
+      "bytes": 2185979,
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\goodpjw\\frontier_22nov.csv",
+      "bytes": 2133279,
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\goodpjw\\our_programs.csv",
+      "bytes": 2004737,
+      "sha256": "72b01263d989f37a62ab6e84de665de0affa3c4b578f1a96e5441cee1440240a"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\goodpjw\\public_frontier.csv",
+      "bytes": 2004714,
+      "sha256": "d22f86f68b4c460865f47950b3f872ff42df2b7428bb7eaa41e20fb871f626fa"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\hillside\\submission.csv",
+      "bytes": 2003384,
+      "sha256": "67e6b562cfdc27ea952ceacbc03c6d5b3bfb74e83a09c41b973353c6717a8074"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\ishan\\submission.csv",
+      "bytes": 2004692,
+      "sha256": "a0ba5f5fb50450601a7eee0d3ae876221c0127a9ff6ea073368010899e32aa89"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\ozertuu\\best_programs.csv",
+      "bytes": 2004662,
+      "sha256": "48c9abc509dfe2a107540a757ba369a9ab73409b4a200e71257f6c411d9954d4"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\yusuke\\frontier_programs.csv",
+      "bytes": 2005007,
+      "sha256": "f31ff24d83c0d9a0ef9e1ea553445f4a4f48728c4020a740454db96ac1795a2f"
+    }
+  ],
+  "output_path": "data/processed/frontier-plus-2026-11-30Tlatest.csv",
+  "output_sha256": "4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE",
+  "output_valid": true,
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-30T14:28:29Z",
+    "best_score": 123400,
+    "best_team_name": "ghostmaxxx",
+    "visibility": "public leaderboard",
+    "source": "kaggle competitions leaderboard --show --format csv --page-size 20",
+    "gap_to_snapshot": 1889,
+    "top1_reached": false
+  },
+  "submission": {
+    "status": "pending",
+    "file": "frontier-plus-2026-11-30Tlatest.csv",
+    "local_score": 125289
+  },
+  "excluded_latest_files": [
+    "asterios/puzzle_versions.csv",
+    "georgy/bank.csv",
+    "yusuke/pool_programs.csv"
+  ],
+  "notes": "Latest public datasets downloaded through Kaggle CLI; only complete, unique-ID, validator-replayable portfolios were merged."
+}

@@ -33,10 +33,10 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: **125,289 instructions**.
+- Verified local frontier: **125,286 instructions**.
 - Kaggle public leaderboard snapshot at 2026-11-30 14:28 UTC: **123,400**.
 - Current gap: **1,889 instructions**. Lower scores rank higher.
-- Latest source manifest: `evals/frontier-refresh-2026-11-30T1428Z.json`.
+- Latest source manifest: `evals/frontier-refresh-2026-12-01T1710Z.json`.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
 ## M5 — Submission · complete
@@ -174,4 +174,11 @@
 ## 2026-11-30 16:15 UTC — negative-control optimizer pass
 
 - Latest Goodpjw native engine and Atakan frontier/closure/block stages produced no strict savings on longest or high-headroom scored puzzles.
-- Keep the 125,287 frontier and target new public rows or new synthesis states before repeating these profiles.
+- Keep the 125,286 frontier and target new public rows or new synthesis states before repeating these profiles.
+
+## 2026-11-30 17:13 UTC — frontier 125,286
+
+- Goodpjw/Ozertuu supplied a strict one-instruction saving on `scored_0142` (106→105).
+- Exact replay and Kaggle submission `59167865` both report **125,286**; output SHA-256 is `0C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74`.
+- Public leader snapshot was 123,400, leaving a gap of 1,886; later leaderboard refresh shows 123,397, so the current gap is 1,889.
+- PR #41 merged this provenance update into `main` as commit `2f832ae`.

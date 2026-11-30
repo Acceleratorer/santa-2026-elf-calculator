@@ -1,0 +1,44 @@
+{
+  "checked_at_utc": "2026-11-30T22:34:30Z",
+  "competition": "santa-2026",
+  "frontier_before": 125277,
+  "frontier_after": 125276,
+  "scored_puzzles": 1000,
+  "invalid_programs": 0,
+  "candidate_inputs": [
+    "work/merge-jin-20261202.csv",
+    "work/kernel-ozertuu-2229/submission.csv",
+    "work/kernel-dennis-2229/submission.csv"
+  ],
+  "selected_sources": {
+    "work/merge-jin-20261202.csv": 999,
+    "work/kernel-ozertuu-2229/submission.csv": 1
+  },
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0895",
+      "previous_instructions": 108,
+      "instructions": 107,
+      "saving": 1
+    }
+  ],
+  "output_path": "work/merge-ozertuu-2229.csv",
+  "output_sha256": "f6eb748145fea5b8b069464e7428f962f20e46e96ff414d0429386b2f44d65f6",
+  "source_artifact": "ozertuu/santa-2026-verified-frontier-lb-125-276/submission.csv",
+  "source_license": "Apache-2.0",
+  "submission": {
+    "ref": "59177789",
+    "public_score": 125276,
+    "status": "COMPLETE",
+    "exact_replay_matches": true
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-30T22:34:30Z",
+    "best_score": 123378,
+    "second_score": 123380,
+    "best_team_name": "ghostmaxxx",
+    "second_team_name": "wata",
+    "gap": 1898,
+    "top1_reached": false
+  }
+}

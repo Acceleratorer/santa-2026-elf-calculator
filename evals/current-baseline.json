@@ -1,22 +1,21 @@
 {
-  "checked_at_utc": "2026-11-30T22:29:30Z",
+  "checked_at_utc": "2026-11-30T22:34:30Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125277,
+  "verified_local_score": 125276,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/frontier-refresh-2026-12-02T2229Z.json",
+  "latest_refresh": "evals/frontier-refresh-2026-12-02T2234Z.json",
   "current_frontier": {
-    "score": 125277,
-    "output_path": "work/merge-jin-20261202.csv",
-    "output_sha256": "b686ed666273c6dc0a70043dc541bd2ee3d0b12c6aeb126f95113ac79272a824",
-    "strict_improvements": 2,
+    "score": 125276,
+    "output_path": "work/merge-ozertuu-2229.csv",
+    "output_sha256": "f6eb748145fea5b8b069464e7428f962f20e46e96ff414d0429386b2f44d65f6",
+    "strict_improvements": 1,
     "changed_puzzles": [
-      "scored_0081",
       "scored_0895"
     ]
   },
@@ -2377,13 +2376,13 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-11-30T22:29:30Z",
+    "checked_at_utc": "2026-11-30T22:34:30Z",
     "best_score": 123378,
     "second_score": 123380,
     "best_team_name": "ghostmaxxx",
     "second_team_name": "wata",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 1899,
+    "gap_to_snapshot": 1898,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 5 --format json"
   },
@@ -2391,11 +2390,11 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59177557",
-    "file": "merge-jin-20261202.csv",
+    "ref": "59177789",
+    "file": "merge-ozertuu-2229.csv",
     "status": "COMPLETE",
-    "public_score": 125277,
-    "message": "Exact replay and Kaggle score agree; Jin programs improved scored_0081 111->110 and scored_0895 111->108"
+    "public_score": 125276,
+    "message": "Exact replay and Kaggle score agree; Ozertuu kernel improved scored_0895 108->107"
   },
   "submissions": [
     {
@@ -2571,9 +2570,17 @@
       "public_score": 125277,
       "local_score": 125277,
       "exact_replay_matches": true
+    },
+    {
+      "ref": "59177789",
+      "file": "merge-ozertuu-2229.csv",
+      "status": "COMPLETE",
+      "public_score": 125276,
+      "local_score": 125276,
+      "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 1899,
+  "local_gap_to_public_leader": 1898,
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {

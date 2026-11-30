@@ -33,17 +33,22 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: 125,303 instructions.
-- Kaggle public leaderboard snapshot at 2026-11-30 02:54 UTC: 123,500.
-- Current gap: 1,803 instructions. Lower scores rank higher.
-- Refresh the leaderboard and public inputs before reporting a new result.
+- Verified local frontier: **125,289 instructions**.
+- Kaggle public leaderboard snapshot at 2026-11-30 14:28 UTC: **123,400**.
+- Current gap: **1,889 instructions**. Lower scores rank higher.
+- Latest source manifest: `evals/frontier-refresh-2026-11-30T1428Z.json`.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
 ## M5 — Submission · complete
 
-- Prepared a candidate after all 1,000 rows passed exact replay and the output hash was recorded.
-- Submitted `frontier-plus-2026-11-30T0203Z.csv` as Kaggle submission `59134871`.
-- Kaggle public score: 125,303. Keep this separate from the exact local replay score in the baseline record.
+- The prior 125,301 candidate passed exact replay and was submitted as Kaggle submission `59148759`.
+- Kaggle public score: 125,301. Keep this separate from the exact local replay score in the baseline record.
+
+## M6 — Submit the 125,289 frontier · active
+
+- Candidate passed exact replay across all 1,000 rows.
+- Output hash: `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`.
+- Submit after provenance PR merge, then record the returned Kaggle score and refreshed leaderboard.
 
 ## Next experiment sequence
 
@@ -145,3 +150,10 @@
 - The merged pool moved from 126,583 to **126,581** instructions, saving 2 on `scored_0462` (106→105) and `scored_0588` (129→128).
 - The manifest now pins 346 unique inputs across 475 candidate paths (129 duplicate paths). Output SHA-256: `6A7F65B375784C2E8B821245C52A7B9C730A6543ECAECD2B04FFB77FB60762FB`.
 - Submitted `frontier-plus-2026-11-29T2212Z.csv` as Kaggle submission `59125044`; Kaggle returned public score 126,581. The public leader remains 123,500, so the gap is 3,081 instructions and top 1 is not reached.
+
+
+## 2026-11-30 14:28 UTC — latest public refresh
+
+- Merged 14 complete latest public sources to **125,289**, saving 12 instructions across 11 puzzles.
+- Exact replay passed for all 1,000 rows; output hash: `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`.
+- Next gate is Kaggle submission, followed by another leaderboard refresh and continued source harvesting.

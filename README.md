@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,303 instructions** across all 1,000 scored puzzles. Kaggle’s leading public score was 123,500 at the 2026-11-30 02:54 UTC check, leaving a 1,803-instruction gap. The candidate was submitted as Kaggle submission `59134871` and scored 125,303; top 1 has not been reached. The local score is an exact replay and the submission score is recorded separately in `evals/current-baseline.json`.
+The latest verified local portfolio is **125,289 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,400, leaving a 1,889-instruction gap. The newest candidate passed exact replay and is pending submission; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-11-30T1428Z.json`.
 
 ## Quick start
 
@@ -53,7 +53,8 @@ Programs use 48 registers. They may add, subtract, multiply, or divide exactly. 
 
 Every candidate is replayed by the local validator before selection or submission-file generation. The reusable native runner in `tools/native_optimize.py` avoids shell redirection issues on Windows and keeps only strict validator-confirmed improvements.
 
-
 ## Latest verified refresh
 
-The 2026-11-30 02:03 UTC replay adds seven byte-new public dataset/kernel artifacts and reaches 125,303 instructions. It shortens 345 puzzles by a total of 1,263 instructions. The exact output hash is `B663CE340DF92599F516D45FB4E880BCD76D1670DDD1781DB0A69D5E14DF6A6B`; Kaggle submission `59134871` returned public score 125,303. Full provenance is in `evals/frontier-refresh-2026-11-30T0203Z.json`.
+The 2026-11-30 14:28 UTC refresh merged 14 complete public sources and reached **125,289 instructions**, saving 12 across 11 puzzles versus the 125,301 frontier. All 1,000 rows passed exact replay. Output SHA-256: `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`. The current public leader is 123,400, so the verified gap is 1,889 instructions. Full provenance is in `evals/frontier-refresh-2026-11-30T1428Z.json`.
+
+The prior 06:00 UTC frontier was 125,301 (submission `59148759`). The 02:03 UTC frontier was 125,303 (submission `59134871`).

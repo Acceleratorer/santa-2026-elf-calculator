@@ -459,3 +459,15 @@
 - Kaggle CLI leaderboard confirms `ghostmaxxx` at 123,390 and `wata` at 123,392.
 - Searches for public datasets or kernels owned by the leader handles returned no downloadable artifacts; guessed dataset slugs returned 403 or not found.
 - Web search found no row-level leader file. Keep the 125,284 frontier and continue with reproducible public-source search.
+
+
+## 2026-12-01 23:59 UTC — independent SOL and pool-lineage negative controls
+
+- SOL arithmetic optimizer (sol_tape, window_exact, graph_cut) replayed 24 focus puzzles from the 125,284 frontier using Goodpjw and Ozertuu donor programs. All 72 runs passed self-tests; the full exported portfolio replayed validly at 125,284 with zero strict improvements. Details: `evals/optimizer-negative-2026-12-02T0000Z.json`.
+- A separate audit parsed 182,723 valid candidate rows from 18 pool/bank/lineage CSV files. The shortest row per puzzle never beat the frontier, so the merged score remained 125,284. Details: `work/pool-audit-2026-12-02.json`.
+- A 250-puzzle headroom sweep with the independent value-DAG LNS engine also found zero strict improvements after 119 seconds; no candidate was exported.
+
+
+## 2026-11-30 20:14 UTC — live leaderboard refresh
+
+- Kaggle CLI reports `ghostmaxxx` at **123,386** and `wata` at **123,388**. The exact-valid local frontier remains **125,284**, so the current gap is **1,898**. Top 1 is not reached; no submission was made because the optimizer and pool audits found no strict improvement.

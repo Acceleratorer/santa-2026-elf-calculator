@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-11-30T20:00:00Z",
+  "kind": "optimizer-negative-control",
+  "baseline_score": 125284,
+  "candidate": "SOL independent optimizer focus sweep",
+  "input": "data\\processed\\frontier-plus-2026-12-01T2000Z.csv",
+  "input_sha256": "c81cb38fc50eda8ae4d83a56635448c72ae80c74d83eefae569e45f3e2188b1a",
+  "ids": "focus.json (24 puzzles)",
+  "puzzles_tested": 24,
+  "seconds_per_engine": 2,
+  "engines": [
+    "sol_tape",
+    "window_exact",
+    "graph_cut"
+  ],
+  "donor_sources": [
+    "work/refresh/goodpjw/our_programs.csv",
+    "work/refresh/ozertuu/best_programs.csv"
+  ],
+  "output": "work/sol-run-2026-12-02-focus/submission.csv",
+  "output_sha256": "fb8e37847d2142d4c438ea1a8579e3f2e8e694f733ee915970f766b2d2647377",
+  "score": 125284,
+  "valid": true,
+  "strict_improvements": 0,
+  "invalid": 0,
+  "report": "work/sol-run-2026-12-02-focus/optimization_report.json"
+}

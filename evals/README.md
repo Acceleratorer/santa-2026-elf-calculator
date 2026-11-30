@@ -10,6 +10,8 @@ The latest verified frontier is 125,285 instructions over all 1,000 scored puzzl
 
 Kaggle’s current public leaderboard leader is 123,393 at the 2026-11-30 18:08 UTC check. The verified local gap is 1,892 instructions. This is not a top-1 result. Submission `59169264` returned 125,285; the refresh record is `frontier-refresh-2026-12-01T1750Z.json`.
 
+The latest live CLI check at 2026-11-30 20:14 UTC shows `ghostmaxxx` at **123,386** and `wata` at **123,388**. The current verified frontier remains **125,284**, so the live gap is **1,898**; top 1 has not been reached.
+
 ## Replay
 
 All 380 unique merge inputs must exist locally at the paths listed in the manifest. Duplicate paths are listed for provenance but are not required for replay. Verify hashes before building:
@@ -63,3 +65,8 @@ The latest kernel refresh merged four complete candidate files and reached **125
 ## 2026-12-01 18:45 UTC negative control
 
 The post-frontier negative-control wave is recorded in `post-frontier-negative-2026-12-01T1845Z.json`. Fourteen candidate paths were audited: the strongest replay remained 125,285, TKM scored 130,218, Wang's checkpoint scored 133,811, and the Yusuke shortest pool projection scored 125,288. One partial 13-row file was excluded. No submission was made because the exact frontier did not improve.
+
+
+## 2026-12-01 23:59 UTC optimizer negatives
+
+`optimizer-negative-2026-12-02T0000Z.json` records the SOL independent optimizer focus sweep: 24 puzzles, three engines, 72 runs, exact-valid output, and zero strict improvements over 125,284. `work/pool-audit-2026-12-02.json` records a separate 182,723-row pool/bank/lineage audit with the same result.

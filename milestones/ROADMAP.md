@@ -35,7 +35,7 @@
 
 - Verified local frontier: **125,285 instructions**.
 - Kaggle public leaderboard snapshot at 2026-11-30 18:08 UTC: **123,393**.
-- Current gap: **1,892 instructions**. Lower scores rank higher.
+- Current gap at the latest live check: **1,898 instructions**. Lower scores rank higher.
 - Latest source manifest: `evals/frontier-refresh-2026-12-01T1750Z.json`.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
@@ -217,3 +217,11 @@
 ## 2026-11-30 21:20 UTC — triwalk checkpoint
 
 - Goodpjw 	riwalk on the top 250 headroom-ranked scored puzzles produced zero strict savings after exact replay.
+
+
+## 2026-12-01 23:59 UTC — independent optimizer checkpoint
+
+- SOL arithmetic optimizer focus sweep: 24 puzzles × 3 engines × donor lineages, exact-valid at 125,284 with zero strict savings.
+- Pool/lineage audit: 182,723 valid rows across 18 CSV files; no row shorter than the current frontier.
+- Independent value-DAG LNS headroom sweep: 250 puzzles, 119 seconds, zero strict savings.
+- Keep the current frontier and require a genuinely new synthesis state or accessible leader artifact before submitting again.

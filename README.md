@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,285 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,397, leaving a 1,888-instruction gap. The newest candidate passed exact replay and was submitted as Kaggle `59169264` with matching score 125,285; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-01T1750Z.json`.
+The latest verified local portfolio is **125,285 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,393, leaving a 1,892-instruction gap. The newest candidate passed exact replay and was submitted as Kaggle `59169264` with matching score 125,285; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-01T1750Z.json`.
 
 ## Quick start
 
@@ -68,4 +68,4 @@ The 17:20 UTC refresh replayed seven fresh public dataset/kernel outputs without
 
 The 17:36 UTC public refresh replayed five complete outputs from the newest OpPrime, Ishan, Goodpjw, and Ozertuu artifacts. All were valid but produced zero strict improvements; the frontier remains 125,286. Details are in `evals/frontier-refresh-2026-12-01T1737Z.json`.
 
-The 17:53 UTC refresh found a shared one-instruction saving on `scored_0948` (115→114), reaching **125,285**. Exact replay and Kaggle submission `59169264` agree; output SHA-256 is `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`. The public leader is 123,397, so the gap is 1,888. Full provenance is in `evals/frontier-refresh-2026-12-01T1750Z.json`.
+The 17:53 UTC refresh found a shared one-instruction saving on `scored_0948` (115→114), reaching **125,285**. Exact replay and Kaggle submission `59169264` agree; output SHA-256 is `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`. The public leader was 123,393 at the latest check, so the gap is 1,892. Full provenance is in `evals/frontier-refresh-2026-12-01T1750Z.json`.

@@ -14,8 +14,8 @@
 
 ## M2 — Reproduce the public frontier · complete
 
-- Pin 367 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 501 candidate paths and mark 134 byte-identical copies separately.
-- Replay the shortest valid portfolio at 126,568 instructions across 1,000 puzzles.
+- Pin 373 unique public candidate inputs and the official puzzle hash in evals/public-audit-inputs.json; retain 513 candidate paths and mark 140 byte-identical copies separately.
+- Replay the shortest valid portfolio at 126,566 instructions across 1,000 puzzles.
 - Record the output hash and source counts in evals/current-baseline.json.
 - Keep full inputs and generated portfolios outside Git.
 
@@ -33,17 +33,17 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: 126,568 instructions.
-- Kaggle public leaderboard snapshot at 2026-11-30 00:22 UTC: 123,500.
-- Current gap: 3,068 instructions. Lower scores rank higher.
+- Verified local frontier: 126,566 instructions.
+- Kaggle public leaderboard snapshot at 2026-11-30 01:10 UTC: 123,500.
+- Current gap: 3,066 instructions. Lower scores rank higher.
 - Refresh the leaderboard and public inputs before reporting a new result.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
 ## M5 — Submission · complete
 
 - Prepared a candidate after all 1,000 rows passed exact replay and the output hash was recorded.
-- Submitted `frontier-plus-2026-11-30T0010Z.csv` as Kaggle submission `59130036`.
-- Kaggle public score: 126,568. Keep this separate from the exact local replay score in the baseline record.
+- Submitted `frontier-plus-2026-11-30T0052Z.csv` as Kaggle submission `59131504`.
+- Kaggle public score: 126,566. Keep this separate from the exact local replay score in the baseline record.
 
 ## Next experiment sequence
 
@@ -93,7 +93,7 @@
 
 - Kernel pool replay: 126,825. Dataset pool replay: 126,819.
 - Six strict row-level savings are recorded in `evals/frontier-refresh-2026-11-28T1713Z.json`.
-- Native optimizer runner is available in `tools/native_optimize.py`; the bounded Atakan multi-stage probes remain negative controls after the 126,568 refresh.
+- Native optimizer runner is available in `tools/native_optimize.py`; the bounded Atakan multi-stage probes remain negative controls after the 126,566 refresh.
 
 ## 2026-11-27 22:35 UTC — refresh the public frontier to 127,171
 

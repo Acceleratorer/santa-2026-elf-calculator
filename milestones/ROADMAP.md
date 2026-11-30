@@ -193,3 +193,8 @@
 - Exact replay and Kaggle submission `59167865` both report **125,286**; output SHA-256 is `0C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74`.
 - Public leader snapshot was 123,400, leaving a gap of 1,886; later leaderboard refresh shows 123,397, so the current gap is 1,889.
 - PR #41 merged this provenance update into `main` as commit `2f832ae`.
+
+## 2026-12-01 checkpoint
+
+- Post-frontier public harvest produced zero strict savings.
+- Next useful work is a genuinely new synthesis or access to leader bytes; repeating identical public merges is a negative control.

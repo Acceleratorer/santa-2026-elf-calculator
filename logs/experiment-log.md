@@ -532,3 +532,11 @@
 - Submitted as Kaggle **59177557**; Kaggle returned **125,277**, matching exact replay.
 - Live leaderboard shows `ghostmaxxx` **123,378** and `wata` **123,380**; the verified gap is **1,899**. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-02T2229Z.json`.
+
+## 2026-11-30 22:34 UTC — frontier 125,276 and submission 59177789
+
+- Ozertuu's refreshed frontier supplied `scored_0895` at 107 instructions (108→107).
+- Exact replay passed all 1,000 rows at **125,276**. Output SHA-256: `f6eb748145fea5b8b069464e7428f962f20e46e96ff414d0429386b2f44d65f6`.
+- Submitted as Kaggle **59177789**; Kaggle returned **125,276**, matching exact replay.
+- Live leaderboard shows `ghostmaxxx` **123,378** and `wata` **123,380**; the verified gap is **1,898**. Top 1 remains unreached.
+- Machine-readable provenance: `evals/frontier-refresh-2026-12-02T2234Z.json`.

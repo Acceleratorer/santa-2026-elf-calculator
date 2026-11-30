@@ -273,3 +273,9 @@
 - Exact replay and Kaggle submission 59177557 agree at **125,277**.
 - Current CLI leader is `ghostmaxxx` at 123,378; the verified gap is 1,899.
 - Next search target: newly published lineage/annealing states or leader bytes; the excess-0/1 pool itself supplied no strict row.
+
+### 2026-11-30 22:34 UTC — frontier 125,276
+
+- Ozertuu's refreshed frontier saved one instruction on `scored_0895`.
+- Exact replay and Kaggle submission 59177789 agree at **125,276**.
+- Current CLI leader is `ghostmaxxx` at 123,378; the verified gap is 1,898.

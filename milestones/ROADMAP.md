@@ -163,3 +163,9 @@
 
 - Latest public artifacts saved one instruction on `scored_0549`; all 1,000 rows pass exact replay.
 - Submission `59163024` returned 125,288, matching exact replay.
+
+
+## 2026-11-30 15:44 UTC — refresh to 125,287
+
+- Kernel refresh from Goodpjw/Ozertuu saved one instruction on `scored_0948`; exact replay and Kaggle both report 125,287.
+- Public leader is 123,400; local gap is 1,887.

@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,288 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,400, leaving a 1,888-instruction gap. The newest candidate passed exact replay and was submitted as Kaggle `59163024` with matching score 125,288; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-11-30T1450Z.json`.
+The latest verified local portfolio is **125,287 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,400, leaving a 1,887-instruction gap. The newest candidate passed exact replay and was submitted as Kaggle `59164911` with matching score 125,287; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-11-30T1544Z.json`.
 
 ## Quick start
 
@@ -53,8 +53,13 @@ Programs use 48 registers. They may add, subtract, multiply, or divide exactly. 
 
 Every candidate is replayed by the local validator before selection or submission-file generation. The reusable native runner in `tools/native_optimize.py` avoids shell redirection issues on Windows and keeps only strict validator-confirmed improvements.
 
-## Latest verified refresh
+## 2026-11-30 14:50 UTC refresh
 
-The 2026-11-30 14:50 UTC refresh merged newer public artifacts and reached **125,288 instructions**, saving one instruction on `scored_0549` versus 125,289. All 1,000 rows passed exact replay. Output SHA-256: `B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC`. Kaggle submission `59163024` returned public score 125,288. The current public leader is 123,400, so the verified gap is 1,888 instructions. Full provenance is in `evals/frontier-refresh-2026-11-30T1450Z.json`.
+The prior refresh reached **125,288 instructions**, saving one instruction on `scored_0549` versus 125,289. Output SHA-256: `B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC`. Kaggle submission `59163024` returned 125,288. Full provenance is in `evals/frontier-refresh-2026-11-30T1450Z.json`.
 
 The prior 14:28 UTC frontier was 125,289 (submission `59162701`).
+
+
+## Latest verified refresh
+
+The 2026-11-30 15:44 UTC kernel refresh reached **125,287 instructions**, saving one instruction on `scored_0948` versus 125,288. All 1,000 rows passed exact replay. Output SHA-256: `589C56A336677267EABFA1242A8087A3305849FBFAA496C51DE548DBA2A7EBE3`. Kaggle submission `59164911` returned 125,287. The current public leader is 123,400, so the verified gap is 1,887 instructions. Full provenance is in `evals/frontier-refresh-2026-11-30T1544Z.json`.

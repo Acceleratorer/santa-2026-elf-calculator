@@ -2,13 +2,13 @@
 
 Use python -m elfcalc evaluate to validate and score candidate CSV files. Use python -m elfcalc build to select the shortest valid program for each puzzle.
 
-Raw Kaggle inputs and generated portfolios belong under data/raw and data/processed; both are ignored by Git. The current exact-replay result and leaderboard snapshot are in current-baseline.json; the latest timestamped refresh is in frontier-refresh-2026-11-30T1450Z.json. The input audit is in public-audit-inputs.json. It records 523 candidate paths, 380 unique input files, and 143 duplicate paths with matching SHA-256 values. The official sample submission and seed portfolios are recorded separately as excluded inputs.
+Raw Kaggle inputs and generated portfolios belong under data/raw and data/processed; both are ignored by Git. The current exact-replay result and leaderboard snapshot are in current-baseline.json; the latest timestamped refresh is in frontier-refresh-2026-11-30T1544Z.json. The input audit is in public-audit-inputs.json. It records 523 candidate paths, 380 unique input files, and 143 duplicate paths with matching SHA-256 values. The official sample submission and seed portfolios are recorded separately as excluded inputs.
 
 The 2026-11-30 00:10 UTC live probe first checked 13 direct candidate CSVs from the newest public pool plus the Yusuke 15,102-row pool; that negative control stayed at 126,572. The 14:28 UTC public refresh produced the 125,289 frontier; the 14:50 UTC refresh improved it to 125,288 and is recorded in frontier-refresh-2026-11-30T1450Z.json.
 
-The latest verified frontier is 125,288 instructions over all 1,000 scored puzzles, with zero invalid programs. Its latest merge uses 10 complete public candidate files; per-file source hashes, retrieval batch, and row-level deltas are in `frontier-refresh-2026-11-30T1450Z.json`. The generated portfolio SHA-256 is `B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC`. The earlier 125,301 replay used the 380-file historical audit in `public-audit-inputs.json`.
+The latest verified frontier is 125,287 instructions over all 1,000 scored puzzles, with zero invalid programs. Its latest merge uses four complete candidate files; per-file source hashes and the row-level delta are in `frontier-refresh-2026-11-30T1544Z.json`. The generated portfolio SHA-256 is `589C56A336677267EABFA1242A8087A3305849FBFAA496C51DE548DBA2A7EBE3`. The earlier 125,301 replay used the 380-file historical audit in `public-audit-inputs.json`.
 
-Kaggle’s current public leaderboard leader is 123,400 at the 2026-11-30 14:28 UTC check. The verified local gap is 1,888 instructions. This is not a top-1 result. Submission `59163024` returned 125,288; the refresh record is frontier-refresh-2026-11-30T1450Z.json.
+Kaggle’s current public leaderboard leader is 123,400 at the 2026-11-30 15:44 UTC check. The verified local gap is 1,887 instructions. This is not a top-1 result. Submission `59164911` returned 125,287; the refresh record is frontier-refresh-2026-11-30T1544Z.json.
 
 ## Replay
 
@@ -55,3 +55,7 @@ The latest public refresh merged 14 complete sources and reached **125,289 instr
 ## 2026-11-30 14:50 UTC refresh
 
 The latest public refresh merged 10 complete sources and reached **125,288 instructions**, saving one instruction on `scored_0549`. Every selected program is valid; the output hash is `B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC`. Submission `59163024` returned 125,288.
+
+## 2026-11-30 15:44 UTC refresh
+
+The latest kernel refresh merged four complete candidate files and reached **125,287 instructions**, saving one instruction on `scored_0948`. Every selected program is valid; the output hash is `589C56A336677267EABFA1242A8087A3305849FBFAA496C51DE548DBA2A7EBE3`. Submission `59164911` returned 125,287.

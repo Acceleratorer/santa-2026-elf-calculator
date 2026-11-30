@@ -1,0 +1,61 @@
+{
+  "checked_at_utc": "2026-11-30T15:44:30Z",
+  "competition": "santa-2026",
+  "retrieval_batch": "kaggle-refresh-2026-11-30Tlatest3-kernels",
+  "scored_puzzles": 1000,
+  "metric": "total instruction count; lower is better",
+  "previous_score": 125288,
+  "verified_local_score": 125287,
+  "invalid_programs": 0,
+  "strict_improvements_vs_previous": 1,
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0948",
+      "previous_instructions": 116,
+      "instructions": 115,
+      "saving": 1
+    }
+  ],
+  "input_count": 4,
+  "files": [
+    {
+      "path": "data\\processed\\frontier-plus-2026-11-30Tlatest2.csv",
+      "bytes": 2006314,
+      "sha256": "b42543a28997624c137d54ba39ce67bf6e37b96890ff3b66bae5540109c6edbc"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest3\\kernels\\goodpjw\\submission.csv",
+      "bytes": 2029028,
+      "sha256": "03aec55f7ef4d4a6658efe5508d30794b1202abbb8ddd192dd86836f72239c74"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest3\\kernels\\goodpjw\\submission_live_merge.csv",
+      "bytes": 2004690,
+      "sha256": "7daad49e0c5b6d69b859e054bde7d18e874d71beb6cfadc6b29818d38de1e178"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest3\\kernels\\ozertuu\\submission.csv",
+      "bytes": 2004661,
+      "sha256": "27ae96c0e7190e8b812de4962c2ef5d027862ea15fc0ce72d07b246bd0e88714"
+    }
+  ],
+  "output_path": "data/processed/frontier-plus-2026-11-30Tlatest3.csv",
+  "output_sha256": "589C56A336677267EABFA1242A8087A3305849FBFAA496C51DE548DBA2A7EBE3",
+  "output_valid": true,
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-30T15:44:30Z",
+    "best_score": 123400,
+    "best_team_name": "ghostmaxxx",
+    "visibility": "public leaderboard",
+    "source": "kaggle competitions leaderboard --show --format csv --page-size 5",
+    "gap_to_snapshot": 1887,
+    "top1_reached": false
+  },
+  "submission": {
+    "ref": "59164911",
+    "status": "COMPLETE",
+    "file": "frontier-plus-2026-11-30Tlatest3.csv",
+    "public_score": 125287
+  },
+  "excluded_latest_files": []
+}

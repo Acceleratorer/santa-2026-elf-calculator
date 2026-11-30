@@ -46,6 +46,12 @@
 - Zero strict row improvements over the 125,284 frontier. No submission was made.
 - Next useful step requires a genuinely new synthesis state or an accessible leader artifact; repeating the current public banks is exhausted.
 
+### 2026-12-02 frontier refresh
+
+- Latest public kernel refresh supplied one strict saving on `scored_0081` (113→112).
+- Exact replay and Kaggle submission `59174880` both report **125,283** across all 1,000 puzzles.
+- Kaggle CLI leader is 123,386; verified gap is 1,897. Top 1 remains unreached.
+
 ## M5 — Submission · complete
 
 - The prior 125,301 candidate passed exact replay and was submitted as Kaggle submission `59148759`.

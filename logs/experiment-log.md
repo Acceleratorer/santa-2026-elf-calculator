@@ -479,3 +479,10 @@
 - Downloaded newest public kernel outputs from the merger, Alex, OpPrime, Avazaku, Elias, Hillside, ZhuRunda, and Viktor. The best outputs tied at 125,284.
 - The user-provided leaderboard screenshot shows `ghostmaxxx` at 123,456, so the current gap is 1,828. The Kaggle CLI endpoint returned 403 during this check; no conflicting live score is claimed.
 - No Kaggle submission was made. Machine-readable details are in `evals/public-refresh-negative-2026-12-02T0045Z.json`.
+
+## 2026-12-02 00:55 UTC — frontier 125,283
+
+- Latest Asterios/Goodpjw/Ozertuu/OpPrime public outputs replayed validly; the merged frontier saved one instruction on `scored_0081` (113→112).
+- Exact replay passed all 1,000 rows at **125,283**. Output SHA-256: `BBA90F14EF4C0546C92AAD6E355FECD44DFE1724FFDFD408F13B51ED4475EBA3`.
+- Submitted as Kaggle `59174880`; Kaggle returned **125,283**, matching exact replay.
+- Latest CLI leaderboard: `ghostmaxxx` 123,386; `wata` 123,388; gap 1,897. Top 1 not reached.

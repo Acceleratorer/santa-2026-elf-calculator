@@ -63,6 +63,12 @@
 - Five newest complete public outputs were exact-valid and produced zero strict improvements over 125,286.
 - Keep the current frontier and prioritize genuinely new synthesis states or accessible public rows; avoid repeating byte-identical 125,286 lineages.
 
+## 2026-11-30 17:53 UTC — frontier 125,285
+
+- Four refreshed public datasets independently supplied a strict one-instruction saving on `scored_0948`.
+- Exact replay and Kaggle submission `59169264` both report 125,285; current public gap is 1,888.
+- Next search should target new rows or genuinely new synthesis states; the repeated 125,285 lineages are now deduplicated.
+
 ## 2026-11-29 23:07 UTC — public frontier refresh and submission
 
 - Replayed 9 candidate paths from the newest public dataset versions. Five were SHA-256-unique complete files and four were byte-identical paths; every complete candidate was valid across all 1,000 puzzles.

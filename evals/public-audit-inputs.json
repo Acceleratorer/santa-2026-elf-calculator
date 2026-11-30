@@ -5,8 +5,8 @@
   "input_count": 363,
   "selection_rule": "Merge candidate files in manifest order, one file per SHA-256. Duplicate paths are retained for provenance and omitted from build inputs. The official sample submission is recorded under excluded_paths and is not a candidate. Each candidate has id and program columns, unique parseable puzzle IDs, and no IDs outside puzzles.csv. Invalid programs are ignored during shortest-valid selection.",
   "score": 126572,
-  "output_path": "data/processed/frontier-plus-2026-11-29T2348Z.csv",
-  "output_sha256": "F564DE5E65B9360B7F031C6D99743815E9991F49B618F2502CCD69D04ED03B6D",
+  "output_path": "data/processed/frontier-plus-2026-11-30T0010Z.csv",
+  "output_sha256": "3B923115CCC9B649CE6950865ECCD1BDCDA600F629CB7C4DD03ED32FB9A2ACE3",
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "files": [
     {
@@ -4577,9 +4577,65 @@
       "score": 126574,
       "valid": true,
       "checked_at_utc": "2026-11-29T23:51:29Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0010Z/alex/submission.csv",
+      "rows": 1000,
+      "sha256": "AEDB9DAA67C8C080BFFF06B321F23EC5E3C4D20EDED6403A526779DFD2C5B7D3",
+      "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "source_url": "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-30T0010Z",
+      "source_version": "kernel run 2026-11-30T00:02:42.270Z",
+      "version_status": "kernel run timestamp recorded",
+      "score": 126570,
+      "valid": true,
+      "checked_at_utc": "2026-11-30T00:22:43Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0010Z/goodpjw/submission.csv",
+      "rows": 1000,
+      "sha256": "084F0F70780BA21E4C0FC7301AABDAB8FD134C28D3578106C6436FE172781296",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-30T0010Z",
+      "source_version": "kernel run 2026-11-30T00:01:11.383Z",
+      "version_status": "kernel run timestamp recorded",
+      "score": 126568,
+      "valid": true,
+      "checked_at_utc": "2026-11-30T00:22:43Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0010Z/goodpjw/submission_live_merge.csv",
+      "rows": 1000,
+      "sha256": "C87BE253ED208C0BCD0D091998805E2658D0E715BC33E1AC10AB9D169ED16053",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-30T0010Z",
+      "source_version": "kernel run 2026-11-30T00:01:11.383Z",
+      "version_status": "kernel run timestamp recorded",
+      "score": 126568,
+      "valid": true,
+      "checked_at_utc": "2026-11-30T00:22:43Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0010Z/ozertuu/submission.csv",
+      "rows": 1000,
+      "sha256": "C607A00D49F6CEA2F69FE8F8130091746C1CE31708E41264E9881D5EA599F32B",
+      "source_ref": "ozertuu/santa-2026-verified-frontier-lb-126-570",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-126-570",
+      "source_kind": "kernel_output",
+      "retrieval_batch": "kaggle-refresh-2026-11-30T0010Z",
+      "source_version": "kernel run 2026-11-30T00:00:06.727Z",
+      "version_status": "kernel run timestamp recorded",
+      "score": 126568,
+      "valid": true,
+      "checked_at_utc": "2026-11-30T00:22:43Z"
     }
   ],
-  "candidate_path_count": 497,
+  "candidate_path_count": 501,
   "duplicate_paths_omitted": [
     {
       "path": "data/raw/asterios-1659/public_day_ago.csv",
@@ -6316,6 +6372,6 @@
       "version_status": "run timestamp recorded"
     }
   ],
-  "unique_path_count": 363,
-  "provenance_note": "The 2026-11-29 23:48 UTC refresh adds four complete public kernel outputs. The exact merge is replay-valid at 126,572 instructions across all 1,000 scored puzzles; scored_0379 improves by 2 instructions and scored_0936 by 2 instructions."
+  "unique_path_count": 367,
+  "provenance_note": "The 2026-11-30 00:10 UTC refresh adds four complete public kernel outputs. The exact merge is replay-valid at 126,568 instructions across all 1,000 scored puzzles; scored_0373 improves by 1 instruction, scored_0379 by 1, and scored_0734 by 2."
 }

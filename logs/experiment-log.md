@@ -338,3 +338,10 @@
 - Thirteen direct candidate CSVs replayed validly against the 1,000 scored puzzles. The Yusuke pool contributed 15,102 valid rows; its shortest per-puzzle projection scored 126,600.
 - Merging the direct candidates with the 126,572 frontier reproduced the same output hash, `F564DE5E65B9360B7F031C6D99743815E9991F49B618F2502CCD69D04ED03B6D`, with zero strict improvements. No duplicate Kaggle submission was made.
 - The public leader remained 123,500 at the live check, so the verified gap remains 3,072. Full probe hashes and kernel timestamps are in `evals/live-probe-2026-11-30T0010Z.json`.
+
+## 2026-11-30 00:22 UTC — refresh and submit the 126,568 frontier
+
+- Downloaded the newest complete outputs from the Asterios, Alex, Goodpjw, and Ozertuu kernels titled 126,570. All four candidates replayed validly across 1,000 puzzles; Goodpjw's regular and live-merge files and Ozertuu's file each scored 126,568, while Alex's scored 126,570.
+- The exact merge moved from 126,572 to **126,568** instructions, saving four on `scored_0373` (205→204), `scored_0379` (104→103), and `scored_0734` (134→132). The output hash is `3B923115CCC9B649CE6950865ECCD1BDCDA600F629CB7C4DD03ED32FB9A2ACE3`.
+- Submitted `frontier-plus-2026-11-30T0010Z.csv` as Kaggle submission `59130036`; Kaggle returned public score 126,568. The public leader remained 123,500, leaving a 3,068-instruction gap. Top 1 was not reached.
+- The manifest now records 367 unique files across 501 candidate paths, with 134 duplicate paths omitted from build inputs. Full hashes, source timestamps, and row-level changes are in `evals/frontier-refresh-2026-11-30T0010Z.json`.

@@ -2,9 +2,9 @@
 
 ## Current state
 
-- Verified local frontier: 126,572 instructions over all 1,000 scored puzzles.
-- Best public leaderboard score at the 2026-11-30 00:10 UTC check: 123,500; local gap: 3,072.
-- Kaggle submission `59127778` returned 126,572. The local replay score and submission score are both recorded separately.
+- Verified local frontier: 126,568 instructions over all 1,000 scored puzzles.
+- Best public leaderboard score at the 2026-11-30 00:22 UTC check: 123,500; local gap: 3,068.
+- Kaggle submission `59130036` returned 126,568. The local replay score and submission score are both recorded separately.
 - The exact public pool is pinned in evals/public-audit-inputs.json. Raw source files stay under ignored data/raw.
 
 ## What the latest sources say
@@ -13,7 +13,7 @@ Georgy Mamarin's [Public Frontier Tracker](https://www.kaggle.com/datasets/georg
 
 The tracker ranks puzzles by gap_to_trivial_bound, the difference between the current program length and the number of targets not already present in the starting registers. This is remaining theoretical headroom, not predicted savings. Its largest-headroom examples include scored_0051, scored_0183, scored_0218, scored_0729, and scored_0744.
 
-The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs) contains several distinct C++ stages beyond portfolio merging: window search, target-block rebuilding, shared synthesis, interface closure/relay, and global scheduling. The 23:48 UTC refresh added four byte-new complete kernel files and supplied 4 strict row savings on `scored_0379` and `scored_0936`. A Windows-safe native runner tested Goodpjw's `elfopt.cpp` and `triwalk.cpp` on the 100 longest programs for 12 seconds per puzzle without a strict gain; retain these as negative controls. The 00:10 UTC live probe also checked the latest direct submissions and the Yusuke pool; neither produced a strict improvement. Earlier pilots also tested value-walk, ruin-and-recreate, joint recipes, suffix rebuild, target-branch pruning, and a small CP-SAT probe.
+The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs) contains several distinct C++ stages beyond portfolio merging: window search, target-block rebuilding, shared synthesis, interface closure/relay, and global scheduling. The 00:10 UTC refresh added four byte-new complete kernel files and supplied 4 strict row savings on `scored_0373`, `scored_0379`, and `scored_0734`. A Windows-safe native runner tested Goodpjw's `elfopt.cpp` and `triwalk.cpp` on the 100 longest programs for 12 seconds per puzzle without a strict gain; retain these as negative controls. The earlier 00:10 live probe checked the direct submission pool and Yusuke pool without improvement. Earlier pilots also tested value-walk, ruin-and-recreate, joint recipes, suffix rebuild, target-branch pruning, and a small CP-SAT probe.
 
 ## Next work
 
@@ -26,7 +26,7 @@ The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpj
 ## Reproducibility
 
 - Latest input hashes, sources, and exact build output: evals/public-audit-inputs.json.
-- Latest frontier and leaderboard comparison: evals/frontier-refresh-2026-11-29T2348Z.json.
+- Latest frontier and leaderboard comparison: evals/frontier-refresh-2026-11-30T0010Z.json.
 - Latest no-op candidate probe: evals/live-probe-2026-11-30T0010Z.json.
 - Historical optimizer pilots: evals/README.md and logs/experiment-log.md.
 - Competition resources: [data](https://www.kaggle.com/competitions/santa-2026/data), [code](https://www.kaggle.com/competitions/santa-2026/code), [models](https://www.kaggle.com/competitions/santa-2026/models), and [discussion](https://www.kaggle.com/competitions/santa-2026/discussion).

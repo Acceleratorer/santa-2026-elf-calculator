@@ -48,7 +48,7 @@
 
 - Candidate passed exact replay across all 1,000 rows.
 - Output hash: `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`.
-- Submit after provenance PR merge, then record the returned Kaggle score and refreshed leaderboard.
+- Submitted as Kaggle submission `59162701`; Kaggle returned **125,289**, matching exact replay.
 
 ## Next experiment sequence
 

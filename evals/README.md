@@ -6,9 +6,9 @@ Raw Kaggle inputs and generated portfolios belong under data/raw and data/proces
 
 The 2026-11-30 00:10 UTC live probe first checked 13 direct candidate CSVs from the newest public pool plus the Yusuke 15,102-row pool; that negative control stayed at 126,572. The 14:28 UTC public refresh produced the 125,289 frontier; the 14:50 UTC refresh improved it to 125,288 and is recorded in frontier-refresh-2026-11-30T1450Z.json.
 
-The latest verified frontier is 125,287 instructions over all 1,000 scored puzzles, with zero invalid programs. Its latest merge uses four complete candidate files; per-file source hashes and the row-level delta are in `frontier-refresh-2026-11-30T1544Z.json`. The generated portfolio SHA-256 is `589C56A336677267EABFA1242A8087A3305849FBFAA496C51DE548DBA2A7EBE3`. The earlier 125,301 replay used the 380-file historical audit in `public-audit-inputs.json`.
+The latest verified frontier is 125,285 instructions over all 1,000 scored puzzles, with zero invalid programs. Its latest merge uses the newest Asterios, Goodpjw, Ishan, and Ozertuu public datasets; per-file source hashes and the row-level delta are in `frontier-refresh-2026-12-01T1750Z.json`. The generated portfolio SHA-256 is `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`. The earlier 125,301 replay used the 380-file historical audit in `public-audit-inputs.json`.
 
-Kaggle’s current public leaderboard leader is 123,400 at the 2026-11-30 15:44 UTC check. The verified local gap is 1,887 instructions. This is not a top-1 result. Submission `59164911` returned 125,287; the refresh record is frontier-refresh-2026-11-30T1544Z.json.
+Kaggle’s current public leaderboard leader is 123,397 at the 2026-11-30 17:53 UTC check. The verified local gap is 1,888 instructions. This is not a top-1 result. Submission `59169264` returned 125,285; the refresh record is `frontier-refresh-2026-12-01T1750Z.json`.
 
 ## Replay
 

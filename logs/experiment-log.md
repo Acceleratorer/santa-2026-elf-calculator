@@ -416,3 +416,10 @@
 - All five complete CSVs replayed validly across 1,000 puzzles at **125,286**; the exact merge remained byte-identical to the current frontier (`0C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74`).
 - No Kaggle submission was made because there was no strict improvement. The public leader remained 123,397 (`ghostmaxxx`, submission `59168041`); gap 1,889.
 - Machine-readable provenance is in `evals/frontier-refresh-2026-12-01T1737Z.json`.
+
+## 2026-11-30 17:53 UTC — refresh and submit 125,285
+
+- New Asterios, Goodpjw, Ishan, and Ozertuu dataset versions independently supplied a 114-instruction program for `scored_0948`, one shorter than the 125,286 frontier.
+- The exact merge is valid across all 1,000 puzzles at **125,285**; output SHA-256: `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`.
+- Kaggle submission `59169264` returned **125,285**, matching exact replay. The public leader is 123,397, leaving a gap of 1,888; top 1 is not reached.
+- Machine-readable provenance is in `evals/frontier-refresh-2026-12-01T1750Z.json`.

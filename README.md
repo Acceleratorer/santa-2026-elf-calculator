@@ -67,3 +67,5 @@ The 2026-11-30 17:13 UTC refresh reached **125,286 instructions**, saving one in
 The 17:20 UTC refresh replayed seven fresh public dataset/kernel outputs without a strict row improvement. The leader submission `59168041` is publicly scored at 123,397, but Kaggle's submission-download endpoint returned 403, so its row programs could not be inspected or merged. Details are in `evals/frontier-refresh-2026-12-01T1720Z.json` and `evals/public-leader-artifact-2026-12-01T1720Z.json`.
 
 The 17:36 UTC public refresh replayed five complete outputs from the newest OpPrime, Ishan, Goodpjw, and Ozertuu artifacts. All were valid but produced zero strict improvements; the frontier remains 125,286. Details are in `evals/frontier-refresh-2026-12-01T1737Z.json`.
+
+The 17:53 UTC refresh found a shared one-instruction saving on `scored_0948` (115→114), reaching **125,285**. Exact replay and Kaggle submission `59169264` agree; output SHA-256 is `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`. The public leader is 123,397, so the gap is 1,888. Full provenance is in `evals/frontier-refresh-2026-12-01T1750Z.json`.

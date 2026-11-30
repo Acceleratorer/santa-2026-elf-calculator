@@ -1,0 +1,65 @@
+{
+  "checked_at_utc": "2026-11-30T16:15:00Z",
+  "baseline": "data/processed/frontier-plus-2026-11-30Tlatest3.csv",
+  "baseline_score": 125287,
+  "valid": true,
+  "public_leader_snapshot": 123400,
+  "gap": 1887,
+  "strict_improvements": 0,
+  "experiments": [
+    {
+      "name": "native-elfopt-latest",
+      "binary": "work/native/elfopt-latest.exe",
+      "puzzles": 250,
+      "seconds_per_puzzle": 12,
+      "strict_improvements": 0,
+      "score": 125287,
+      "valid": true
+    },
+    {
+      "name": "atakan-frontier-longest",
+      "binary": "work/native/frontier.exe",
+      "puzzles": 50,
+      "args": "10 6000 12 11 13, 4s",
+      "strict_improvements": 0,
+      "score": 125287,
+      "valid": true
+    },
+    {
+      "name": "atakan-interface-closure-longest",
+      "binary": "work/native/closure.exe",
+      "puzzles": 50,
+      "args": "12/20 cuts, width 8/12, 2s/5s",
+      "strict_improvements": 0,
+      "score": 125287,
+      "valid": true
+    },
+    {
+      "name": "atakan-block-rebuild-headroom",
+      "binary": "work/native/blocks.exe",
+      "puzzles": 50,
+      "args": "3 14 10 6 110 4",
+      "strict_improvements": 0,
+      "score": 125287,
+      "valid": true
+    },
+    {
+      "name": "atakan-frontier-headroom",
+      "binary": "work/native/frontier.exe",
+      "puzzles": 50,
+      "args": "10 6000 12 11 13, 4s",
+      "strict_improvements": 0,
+      "score": 125287,
+      "valid": true
+    },
+    {
+      "name": "atakan-closure-headroom",
+      "binary": "work/native/closure.exe",
+      "puzzles": 50,
+      "args": "20 12 9, 5s",
+      "strict_improvements": 0,
+      "score": 125287,
+      "valid": true
+    }
+  ]
+}

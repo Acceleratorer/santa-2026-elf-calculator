@@ -244,3 +244,8 @@
 - Latest kernel refresh and 78-file submission harvest produced zero strict row improvements over 125,283.
 - Leaderboard moved to 123,381 (`ghostmaxxx`), leaving a 1,902-instruction gap.
 - The next useful search requires new synthesis states or leader bytes; public portfolio repetition is now a recorded negative control.
+
+### 2026-11-30 21:29 UTC — local peephole checkpoint
+
+- Target-branch pruning and dead-write scan found zero strict savings on the 125,283 frontier.
+- Keep the frontier unchanged and prioritize genuinely new arithmetic synthesis states.

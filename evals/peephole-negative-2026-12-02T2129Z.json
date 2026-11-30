@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-11-30T21:29:00Z",
+  "scope": "frontier-local peephole and liveness sanity check",
+  "input": "work/frontier-plus-2026-12-02T0045Z.csv",
+  "input_sha256": "BBA90F14EF4C0546C92AAD6E355FECD44DFE1724FFDFD408F13B51ED4475EBA3",
+  "puzzles": 1000,
+  "baseline_score": 125283,
+  "prune_redundant_target_branches": {
+    "valid": true,
+    "score": 125283,
+    "changed_puzzles": 0,
+    "strict_saving": 0
+  },
+  "dead_write_scan": {
+    "candidate_removals": 0,
+    "strict_saving": 0
+  },
+  "decision": "No candidate exported or submitted; no exact-valid strict improvement was found."
+}

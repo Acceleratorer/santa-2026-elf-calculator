@@ -495,3 +495,9 @@
 - Exact replay of `work/frontier-plus-2026-12-02T0045Z.csv` remains valid at **125,283** across 1,000 puzzles. No Kaggle submission was made.
 - Kaggle CLI leaderboard snapshot: `ghostmaxxx` **123,381**, `wata` **123,383**; verified gap **1,902**. Top 1 remains unreached.
 - Machine-readable details: `evals/public-refresh-negative-2026-12-02T2122Z.json`; harvest details: `work/harvest-audit-20261202.json`.
+
+## 2026-11-30 21:29 UTC — frontier peephole negative control
+
+- Ran the existing target-branch pruning pass over all 1,000 frontier rows; exact replay stayed valid at **125,283** with zero changed rows.
+- Ran a sound dead-write/liveness scan; it found **0** removable instructions.
+- No candidate was exported or submitted. Machine-readable details are in `evals/peephole-negative-2026-12-02T2129Z.json`.

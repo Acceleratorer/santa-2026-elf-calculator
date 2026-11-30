@@ -2,9 +2,9 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,283 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,386**, leaving a **1,897-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59174880` with matching score 125,283; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-02T0045Z.json`.
+The latest verified local portfolio is **125,283 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,381**, leaving a **1,902-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59174880` with matching score 125,283; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-02T0045Z.json`.
 
-The 2026-12-02 workspace-wide audit checked 509 unique candidate files and 496 complete valid portfolios (496,000 validated rows). No row was shorter than the frontier, so no duplicate submission was made. Details are in `evals/public-refresh-negative-2026-12-02T0045Z.json`.
+The latest public refresh and harvest audit checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. Details are in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
 
 ## Quick start
 

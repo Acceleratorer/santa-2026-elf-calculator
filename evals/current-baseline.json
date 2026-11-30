@@ -6,41 +6,41 @@
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125285,
+  "verified_local_score": 125284,
   "invalid_programs": 0,
   "top1_reached": false,
   "current_frontier": {
-    "score": 125285,
-    "input_count": 5,
-    "input_manifest": "frontier-refresh-2026-12-01T1750Z.json",
+    "score": 125284,
+    "input_count": 8,
+    "input_manifest": "frontier-refresh-2026-12-01T2000Z.json",
     "selected_source_counts": {
-      "data\\processed\\frontier-plus-2026-12-01T1737Z.csv": 999,
-      "data\\raw\\kaggle-refresh-2026-12-01T1750Z\\asterios\\best_programs.csv": 1
+      "data\\processed\\frontier-plus-2026-12-01T1750Z.csv": 999,
+      "work\\refresh\\goodpjw\\our_programs.csv": 1
     },
-    "output_path": "data/processed/frontier-plus-2026-12-01T1750Z.csv",
-    "output_sha256": "75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF",
-    "candidate_path_count": 5,
+    "output_path": "data/processed/frontier-plus-2026-12-01T2000Z.csv",
+    "output_sha256": "C81CB38FC50EDA8AE4D83A56635448C72AE80C74D83EEFae569E45F3E2188B1A",
+    "candidate_path_count": 8,
     "duplicate_paths_omitted": 0,
     "excluded_non_candidate_paths": 0,
     "newest_improvement": {
-      "source_ref": "asteriospanoras + goodpjw2008 + ishankarnick + ozertuu public refresh",
+      "source_ref": "goodpjw2008 + ozertuu public refresh",
       "source_url": "https://www.kaggle.com/competitions/santa-2026/code",
-      "retrieval_batch": "kaggle-refresh-2026-12-01T1750Z",
-      "exact_replay_score": 125285,
-      "input_sha256": "75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF",
+      "retrieval_batch": "kaggle-refresh-2026-12-01T2000Z",
+      "exact_replay_score": 125284,
+      "input_sha256": "C81CB38FC50EDA8AE4D83A56635448C72AE80C74D83EEFae569E45F3E2188B1A",
       "savings_vs_previous_verified_frontier": 1,
       "changed_puzzles": [
         {
-          "puzzle_id": "scored_0948",
-          "previous_instructions": 115,
-          "instructions": 114,
+          "puzzle_id": "scored_0428",
+          "previous_instructions": 187,
+          "instructions": 186,
           "saving": 1
         }
       ]
     },
     "strict_improvements": 1,
     "changed_puzzles": [
-      "scored_0948"
+      "scored_0428"
     ]
   },
   "public_candidate_replays": [
@@ -2400,27 +2400,34 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-01T18:42:00Z",
-    "best_score": 123393,
-    "best_submission_time_utc": "2026-11-30T18:07:00.176Z",
+    "checked_at_utc": "2026-11-30T19:05:55Z",
+    "best_score": 123390,
+    "best_submission_time_utc": "2026-11-30T18:48:25.750Z",
     "best_team_name": "ghostmaxxx",
     "visibility": "public leaderboard",
     "command": "py -3.12 -m kaggle competitions leaderboard santa-2026 --show --format csv --page-size 20",
     "submission_ref": "59168041",
-    "gap_to_snapshot": 1892,
+    "gap_to_snapshot": 1894,
     "top1_reached": false
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59169264",
-    "file": "frontier-plus-2026-12-01T1750Z.csv",
+    "ref": "59171547",
+    "file": "frontier-plus-2026-12-01T2000Z.csv",
     "status": "COMPLETE",
-    "public_score": 125285,
-    "message": "Exact replay and Kaggle score agree; scored_0948 improved 115->114"
+    "public_score": 125284,
+    "message": "Exact replay and Kaggle score agree; scored_0428 improved 187->186"
   },
   "submissions": [
+    {
+      "ref": "59171547",
+      "file": "frontier-plus-2026-12-01T2000Z.csv",
+      "status": "COMPLETE",
+      "public_score": 125284,
+      "message": "Exact replay and Kaggle score agree; scored_0428 improved 187->186"
+    },
     {
       "ref": "59169264",
       "file": "frontier-plus-2026-12-01T1750Z.csv",
@@ -2574,6 +2581,7 @@
       "message": "Verified 126568 frontier from latest 126570 kernels"
     }
   ],
-  "local_gap_to_public_leader": 1892,
-  "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json"
+  "local_gap_to_public_leader": 1894,
+  "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
+  "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json"
 }

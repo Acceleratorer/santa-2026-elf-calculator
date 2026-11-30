@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,285 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,393, leaving a 1,892-instruction gap. The newest candidate passed exact replay and was submitted as Kaggle `59169264` with matching score 125,285; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-01T1750Z.json`.
+The latest verified local portfolio is **125,284 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,390, leaving a 1,894-instruction gap. The newest candidate passed exact replay and was submitted as Kaggle `59171547` with matching score 125,284; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-01T2000Z.json`.
 
 ## Quick start
 
@@ -69,6 +69,10 @@ The 17:20 UTC refresh replayed seven fresh public dataset/kernel outputs without
 The 17:36 UTC public refresh replayed five complete outputs from the newest OpPrime, Ishan, Goodpjw, and Ozertuu artifacts. All were valid but produced zero strict improvements; the frontier remains 125,286. Details are in `evals/frontier-refresh-2026-12-01T1737Z.json`.
 
 The 17:53 UTC refresh found a shared one-instruction saving on `scored_0948` (115→114), reaching **125,285**. Exact replay and Kaggle submission `59169264` agree; output SHA-256 is `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`. The public leader was 123,393 at the latest check, so the gap is 1,892. Full provenance is in `evals/frontier-refresh-2026-12-01T1750Z.json`.
+
+## Latest verified refresh
+
+The 2026-11-30 19:05 UTC refresh reached **125,284 instructions**, saving one instruction on `scored_0428` versus 125,285. All 1,000 rows passed exact replay. Output SHA-256: `C81CB38FC50EDA8AE4D83A56635448C72AE80C74D83EEFAE569E45F3E2188B1A`. Kaggle submission `59171547` returned 125,284. The current public leader is 123,390, leaving a 1,894-instruction gap. Full provenance is in `evals/frontier-refresh-2026-12-01T2000Z.json`.
 
 ## 2026-12-01 post-frontier audit
 

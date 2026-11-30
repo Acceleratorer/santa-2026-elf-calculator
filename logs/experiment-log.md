@@ -400,7 +400,7 @@
 ## 2026-11-30 17:13 UTC — refresh to 125,286
 
 - Latest Goodpjw/Ozertuu output saved one instruction on scored_0142 (106→105).
-- Exact replay passed all 1,000 rows at **125,286**; SHA-256  C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74.
+- Exact replay passed all 1,000 rows at **125,286**; SHA-256 C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74.
 - Kaggle submission 59167865 returned **125,286**, matching exact replay.
 - Public leader remains 123,400; local gap is 1,886. Top 1 not reached.
 
@@ -430,3 +430,12 @@
 - Every complete Elf Calculator file was exact-replay valid. The best score stayed **125,285**; TKM scored 130,218, Wang scored 133,811, and the Yusuke shortest pool scored 125,288.
 - A 13-row Jeminm file was rejected as incomplete. The downloaded Prvsiyan-square artifact was identified as a different competition and excluded. Alex's 18:30 run had no downloadable CSV; Asterios disabled submission writing.
 - No Kaggle submission was made because there was zero strict improvement. Full hashes and replay results are in `evals/post-frontier-negative-2026-12-01T1845Z.json`.
+
+## 2026-11-30 19:05 UTC — refresh to 125,284
+
+- Downloaded the newest Goodpjw, Ozertuu, Alex, Asterios, Ishan, Georgy, and Yusuke public datasets with Kaggle CLI.
+- Goodpjw and Ozertuu independently supplied `scored_0428` at 186 instructions, one below the 125,285 frontier.
+- Merged portfolio passed exact replay for all 1,000 scored puzzles at **125,284**.
+- Output SHA-256: `C81CB38FC50EDA8AE4D83A56635448C72AE80C74D83EEFAE569E45F3E2188B1A`.
+- Submitted `frontier-plus-2026-12-01T2000Z.csv` as Kaggle submission `59171547`; Kaggle returned **125,284**.
+- Current public leader is 123,390 (`ghostmaxxx`); gap is 1,894.

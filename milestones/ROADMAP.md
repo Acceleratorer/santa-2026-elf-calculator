@@ -198,3 +198,12 @@
 
 - Post-frontier public harvest produced zero strict savings.
 - Next useful work is a genuinely new synthesis or access to leader bytes; repeating identical public merges is a negative control.
+
+
+## 2026-11-30 19:05 UTC — frontier 125,284
+
+- Refreshed Goodpjw, Ozertuu, Alex, Asterios, Ishan, Georgy, and Yusuke datasets with Kaggle CLI.
+- Goodpjw and Ozertuu independently supplied a strict one-instruction saving on `scored_0428` (187→186).
+- Exact replay passed all 1,000 rows at **125,284**; output SHA-256: `C81CB38FC50EDA8AE4D83A56635448C72AE80C74D83EEFAE569E45F3E2188B1A`.
+- Kaggle submission `59171547` returned **125,284**, matching exact replay.
+- Public leader is **123,390** (`ghostmaxxx`); top 1 remains unreached. Full provenance is in `evals/frontier-refresh-2026-12-01T2000Z.json`.

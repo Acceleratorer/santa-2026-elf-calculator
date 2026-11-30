@@ -1,0 +1,89 @@
+{
+  "checked_at_utc": "2026-11-30T19:06:20Z",
+  "competition": "santa-2026",
+  "retrieval_batch": "kaggle-refresh-2026-12-01T2000Z",
+  "previous_frontier": {
+    "score": 125285,
+    "path": "data/processed/frontier-plus-2026-12-01T1750Z.csv",
+    "sha256": "75f9c4dc09ab7cb290b89d3e2d42b20486b46f0987d6fc0f0d4112862b1c39cf"
+  },
+  "verified_local_score": 125284,
+  "invalid_programs": 0,
+  "missing_rows": 0,
+  "extra_rows": 0,
+  "strict_improvements": 1,
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0428",
+      "previous_instructions": 187,
+      "instructions": 186,
+      "saving": 1,
+      "sources": [
+        "goodpjw2008/santa-2026-dag-lns-programs",
+        "ozertuu/santa-2026-verified-programs"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "path": "work/refresh/goodpjw/our_programs.csv",
+      "sha256": "8227f96d9e38b4f1f7da6ee1d0d0bd44684cfaa4c1074a784974fc09b817ee9b",
+      "score": 125284,
+      "valid": true
+    },
+    {
+      "path": "work/refresh/ozertuu/best_programs.csv",
+      "sha256": "7420128a8b7d551b1743dd2a4a921ecc6a0daba798b1ce593bdd6a0f60d0ed9c",
+      "score": 125284,
+      "valid": true
+    },
+    {
+      "path": "work/refresh/alex/rudolph_programs.csv",
+      "sha256": "d0a1396b0020b5f2698cdff891093d2a8293cdc3a8832a89790d2247c8ff4459",
+      "score": 125285,
+      "valid": true
+    },
+    {
+      "path": "work/refresh/asterios/best_programs.csv",
+      "sha256": "9e1cb220f51338252fd5fd57946959299161527b64686a8e5f517e928390472a",
+      "score": 125285,
+      "valid": true
+    },
+    {
+      "path": "work/refresh/ishan/submission.csv",
+      "sha256": "149ed8f0e78234f87a89a7ebcc822a6347e18e51f5af6cb9a9902b3c2dfd6c0d",
+      "score": 125285,
+      "valid": true
+    },
+    {
+      "path": "work/refresh/georgy/best_programs.csv",
+      "sha256": "1ca91fe04c50755e953133616856ada1f752d68a753c3211e702c7c2975921dd",
+      "score": 125299,
+      "valid": true
+    },
+    {
+      "path": "work/refresh/yusuke/frontier_programs.csv",
+      "sha256": "cf402dbcf442ea33eedf68f301706e66e397d44dfafca52b29e1442d73d81d03",
+      "score": 125287,
+      "valid": true
+    }
+  ],
+  "output_path": "data/processed/frontier-plus-2026-12-01T2000Z.csv",
+  "output_sha256": "C81CB38FC50EDA8AE4D83A56635448C72AE80C74D83EEFAE569E45F3E2188B1A",
+  "output_valid": true,
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-30T19:05:55Z",
+    "best_score": 123390,
+    "best_team_name": "ghostmaxxx",
+    "submission_ref": 59168041,
+    "gap": 1894,
+    "top1_reached": false
+  },
+  "submission": {
+    "ref": 59171547,
+    "status": "COMPLETE",
+    "file": "frontier-plus-2026-12-01T2000Z.csv",
+    "public_score": 125284,
+    "exact_replay_match": true
+  }
+}

@@ -254,3 +254,15 @@
 
 - New Alex/Viktor/Ishan artifacts all tie the 125,283 frontier; no row is shorter.
 - Keep the current candidate and continue with genuinely new synthesis or leader artifact access.
+
+### 2026-11-30 21:54 UTC — frontier 125,282
+
+- Public Goodpjw/Ozertuu refresh saved one instruction on `scored_0081` (112→111).
+- Exact replay and Kaggle submission 59176615 agree at **125,282**.
+- Current CLI leader is `wata` at 123,380; top 1 is not reached.
+
+### 2026-11-30 22:11 UTC — frontier 125,281
+
+- Asterios' refreshed portfolio saved one instruction on `scored_0853` (166→165).
+- Exact replay and Kaggle submission 59177126 agree at **125,281**.
+- Current CLI leader is `ghostmaxxx` at 123,378; the verified gap is 1,897.

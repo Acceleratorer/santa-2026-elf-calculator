@@ -1,47 +1,19 @@
 {
-  "checked_at_utc": "2026-11-30T21:22:56Z",
+  "checked_at_utc": "2026-11-30T22:11:32Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125283,
+  "verified_local_score": 125281,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/frontier-refresh-2026-12-02T0045Z.json",
+  "latest_refresh": "evals/frontier-refresh-2026-12-02T2211Z.json",
   "current_frontier": {
-    "score": 125283,
-    "input_count": 5,
-    "input_manifest": "frontier-refresh-2026-12-02T0045Z.json",
-    "selected_source_counts": {
-      "data\\processed\\frontier-plus-2026-12-01T2000Z.csv": 999,
-      "work\\kaggle-live-new-20261202b\\farshidamira__opprime-six-public-programs-in-1-place\\submission.csv": 1
-    },
-    "output_path": "work/frontier-plus-2026-12-02T0045Z.csv",
-    "output_sha256": "BBA90F14EF4C0546C92AAD6E355FECD44DFE1724FFDFD408F13B51ED4475EBA3",
-    "candidate_path_count": 5,
-    "duplicate_paths_omitted": 2,
-    "excluded_non_candidate_paths": 0,
-    "newest_improvement": {
-      "source_ref": "farshidamira / goodpjw2008 / ozertuu public refresh",
-      "source_url": "https://www.kaggle.com/competitions/santa-2026/code",
-      "retrieval_batch": "kaggle-live-new-20261202b",
-      "exact_replay_score": 125283,
-      "savings_vs_previous_verified_frontier": 1,
-      "changed_puzzles": [
-        {
-          "puzzle_id": "scored_0081",
-          "previous_instructions": 113,
-          "instructions": 112,
-          "saving": 1
-        }
-      ]
-    },
-    "strict_improvements": 1,
-    "changed_puzzles": [
-      "scored_0081"
-    ]
+    "score": 125281,
+    "output_path": "work/candidate-125281.csv",
+    "output_sha256": "FD4C8318B1BC8A1F7EA448D9FEF508B8D4674C2270D66CED2C7343C6CE7B15DC"
   },
   "public_candidate_replays": [
     {
@@ -2400,25 +2372,25 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-11-30T21:14:12Z",
-    "best_score": 123381,
-    "second_score": 123383,
+    "checked_at_utc": "2026-11-30T22:11:32Z",
+    "best_score": 123378,
+    "second_score": 123380,
     "best_team_name": "ghostmaxxx",
     "second_team_name": "wata",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 1902,
+    "gap_to_snapshot": 1897,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 200 --format json"
+    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 50 --format json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59174880",
-    "file": "frontier-plus-2026-12-02T0045Z.csv",
+    "ref": "59177126",
+    "file": "candidate-125281.csv",
     "status": "COMPLETE",
-    "public_score": 125283,
-    "message": "Exact replay and Kaggle score agree; scored_0081 improved 113->112"
+    "public_score": 125281,
+    "message": "Exact replay and Kaggle score agree; scored_0853 improved 166->165"
   },
   "submissions": [
     {
@@ -2588,7 +2560,7 @@
       "message": "Verified 126568 frontier from latest 126570 kernels"
     }
   ],
-  "local_gap_to_public_leader": 1902,
+  "local_gap_to_public_leader": 1897,
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -2596,9 +2568,9 @@
     "best_score": 123456,
     "best_team_name": "ghostmaxxx",
     "source": "user-attached leaderboard screenshot",
-    "gap_to_snapshot": 1828,
+    "gap_to_snapshot": 1825,
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/public-refresh-negative-2026-12-02T2122Z.json"
+  "latest_negative_control": "evals/public-refresh-negative-2026-12-02T2143Z.json"
 }

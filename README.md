@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,283 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,381**, leaving a **1,902-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59174880` with matching score 125,283; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-02T0045Z.json`.
+The latest verified local portfolio is **125,281 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,378**, leaving a **1,897-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59177126` with matching score 125,281; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-02T2211Z.json`.
 
 The latest public refresh and harvest audit checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. Details are in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
 
@@ -79,3 +79,7 @@ The 2026-11-30 19:05 UTC refresh reached **125,284 instructions**, saving one in
 ## 2026-12-01 post-frontier audit
 
 The 18:45 UTC post-frontier audit checked 14 newer candidate paths. All complete Elf Calculator files were valid, but none beat 125,285. TKM scored 130,218, Wang's GPU checkpoint 133,811, and the shortest Yusuke pool projection 125,288. Details and hashes are in `evals/post-frontier-negative-2026-12-01T1845Z.json`; no duplicate submission was made.
+
+## 2026-11-30 22:11 UTC — frontier 125,281
+
+The refreshed Asterios portfolio supplied one strict improvement on `scored_0853` (166→165). Exact replay passed all 1,000 rows at **125,281**; Kaggle submission `59177126` returned the same score. The live leader is `ghostmaxxx` at **123,378**, so the verified gap is **1,897**. Full provenance is in `evals/frontier-refresh-2026-12-02T2211Z.json`.

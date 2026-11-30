@@ -409,3 +409,10 @@
 - Replayed seven complete fresh dataset/kernel outputs from Ishan, Alex, Asterios, Goodpjw, and Ozertuu; every file was valid and none beat the 125,286 frontier.
 - Kaggle leaderboard moved to **123,397** (ghostmaxxx, submission `59168041`), leaving a gap of 1,889.
 - Attempted to download the leader submission for row-level crossover; Kaggle API returned **403 Forbidden**, so no leader bytes were obtained or inferred.
+
+## 2026-11-30 17:36 UTC — public refresh negative control
+
+- Downloaded the newest public OpPrime kernel, Ishan dataset, Goodpjw kernel outputs, and Ozertuu kernel output.
+- All five complete CSVs replayed validly across 1,000 puzzles at **125,286**; the exact merge remained byte-identical to the current frontier (`0C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74`).
+- No Kaggle submission was made because there was no strict improvement. The public leader remained 123,397 (`ghostmaxxx`, submission `59168041`); gap 1,889.
+- Machine-readable provenance is in `evals/frontier-refresh-2026-12-01T1737Z.json`.

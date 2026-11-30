@@ -34,8 +34,8 @@
 ## M4 — Close the public leaderboard gap · active
 
 - Verified local frontier: **125,285 instructions**.
-- Kaggle public leaderboard snapshot at 2026-11-30 17:53 UTC: **123,397**.
-- Current gap: **1,888 instructions**. Lower scores rank higher.
+- Kaggle public leaderboard snapshot at 2026-11-30 18:08 UTC: **123,393**.
+- Current gap: **1,892 instructions**. Lower scores rank higher.
 - Latest source manifest: `evals/frontier-refresh-2026-12-01T1750Z.json`.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
@@ -66,7 +66,7 @@
 ## 2026-11-30 17:53 UTC — frontier 125,285
 
 - Four refreshed public datasets independently supplied a strict one-instruction saving on `scored_0948`.
-- Exact replay and Kaggle submission `59169264` both report 125,285; current public gap is 1,888.
+- Exact replay and Kaggle submission `59169264` both report 125,285; the 17:53 UTC public gap was 1,888.
 - Next search should target new rows or genuinely new synthesis states; the repeated 125,285 lineages are now deduplicated.
 
 ## 2026-11-29 23:07 UTC — public frontier refresh and submission

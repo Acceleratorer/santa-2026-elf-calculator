@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,289 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,400, leaving a 1,889-instruction gap. The newest candidate passed exact replay and was submitted as Kaggle `59162701` with matching score 125,289; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-11-30T1428Z.json`.
+The latest verified local portfolio is **125,288 instructions** across all 1,000 scored puzzles. Kaggle’s current public leader is 123,400, leaving a 1,888-instruction gap. The newest candidate passed exact replay and was submitted as Kaggle `59163024` with matching score 125,288; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-11-30T1450Z.json`.
 
 ## Quick start
 
@@ -55,6 +55,6 @@ Every candidate is replayed by the local validator before selection or submissio
 
 ## Latest verified refresh
 
-The 2026-11-30 14:28 UTC refresh merged 14 complete public sources and reached **125,289 instructions**, saving 12 across 11 puzzles versus the 125,301 frontier. All 1,000 rows passed exact replay. Output SHA-256: `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`. The current public leader is 123,400, so the verified gap is 1,889 instructions. Full provenance is in `evals/frontier-refresh-2026-11-30T1428Z.json`.
+The 2026-11-30 14:50 UTC refresh merged newer public artifacts and reached **125,288 instructions**, saving one instruction on `scored_0549` versus 125,289. All 1,000 rows passed exact replay. Output SHA-256: `B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC`. Kaggle submission `59163024` returned public score 125,288. The current public leader is 123,400, so the verified gap is 1,888 instructions. Full provenance is in `evals/frontier-refresh-2026-11-30T1450Z.json`.
 
-The prior 06:00 UTC frontier was 125,301 (submission `59148759`). The 02:03 UTC frontier was 125,303 (submission `59134871`).
+The prior 14:28 UTC frontier was 125,289 (submission `59162701`).

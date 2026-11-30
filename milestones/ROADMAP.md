@@ -157,3 +157,9 @@
 - Merged 14 complete latest public sources to **125,289**, saving 12 instructions across 11 puzzles.
 - Exact replay passed for all 1,000 rows; output hash: `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`.
 - Next gate is Kaggle submission, followed by another leaderboard refresh and continued source harvesting.
+
+
+## 2026-11-30 14:50 UTC — refresh to 125,288
+
+- Latest public artifacts saved one instruction on `scored_0549`; all 1,000 rows pass exact replay.
+- Submission `59163024` returned 125,288, matching exact replay.

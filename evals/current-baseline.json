@@ -1,26 +1,26 @@
 {
-  "checked_at_utc": "2026-11-30T14:43:36Z",
+  "checked_at_utc": "2026-11-30T14:52:52Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125289,
+  "verified_local_score": 125288,
   "invalid_programs": 0,
   "top1_reached": false,
   "current_frontier": {
-    "score": 125289,
-    "input_count": 14,
-    "input_manifest": "frontier-refresh-2026-11-30T1428Z.json",
+    "score": 125288,
+    "input_count": 10,
+    "input_manifest": "frontier-refresh-2026-11-30T1450Z.json",
     "selected_source_counts": {
       "data\\processed\\frontier-plus-2026-11-30T0600Z.csv": 989,
       "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv": 10,
       "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\hillside\\submission.csv": 1
     },
-    "output_path": "data/processed/frontier-plus-2026-11-30Tlatest.csv",
-    "output_sha256": "4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE",
-    "candidate_path_count": 14,
+    "output_path": "data/processed/frontier-plus-2026-11-30Tlatest2.csv",
+    "output_sha256": "B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC",
+    "candidate_path_count": 10,
     "duplicate_paths_omitted": 0,
     "excluded_non_candidate_paths": 3,
     "newest_improvement": {
@@ -1758,85 +1758,9 @@
         }
       ]
     },
-    "strict_improvements": 12,
+    "strict_improvements": 1,
     "changed_puzzles": [
-      {
-        "puzzle_id": "scored_0048",
-        "previous_instructions": 130,
-        "instructions": 129,
-        "saving": 1,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
-      },
-      {
-        "puzzle_id": "scored_0244",
-        "previous_instructions": 171,
-        "instructions": 170,
-        "saving": 1,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
-      },
-      {
-        "puzzle_id": "scored_0452",
-        "previous_instructions": 193,
-        "instructions": 192,
-        "saving": 1,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
-      },
-      {
-        "puzzle_id": "scored_0470",
-        "previous_instructions": 241,
-        "instructions": 240,
-        "saving": 1,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\hillside\\submission.csv"
-      },
-      {
-        "puzzle_id": "scored_0479",
-        "previous_instructions": 106,
-        "instructions": 104,
-        "saving": 2,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
-      },
-      {
-        "puzzle_id": "scored_0549",
-        "previous_instructions": 103,
-        "instructions": 102,
-        "saving": 1,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
-      },
-      {
-        "puzzle_id": "scored_0642",
-        "previous_instructions": 109,
-        "instructions": 108,
-        "saving": 1,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
-      },
-      {
-        "puzzle_id": "scored_0694",
-        "previous_instructions": 146,
-        "instructions": 145,
-        "saving": 1,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
-      },
-      {
-        "puzzle_id": "scored_0771",
-        "previous_instructions": 243,
-        "instructions": 242,
-        "saving": 1,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
-      },
-      {
-        "puzzle_id": "scored_0829",
-        "previous_instructions": 161,
-        "instructions": 160,
-        "saving": 1,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
-      },
-      {
-        "puzzle_id": "scored_0980",
-        "previous_instructions": 117,
-        "instructions": 116,
-        "saving": 1,
-        "source": "data\\raw\\kaggle-refresh-2026-11-30Tlatest\\alex\\rudolph_programs.csv"
-      }
+      "scored_0549"
     ]
   },
   "public_candidate_replays": [
@@ -4209,13 +4133,20 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59162701",
-    "file": "frontier-plus-2026-11-30Tlatest.csv",
+    "ref": "59163024",
+    "file": "frontier-plus-2026-11-30Tlatest2.csv",
     "status": "COMPLETE",
-    "public_score": 125289,
+    "public_score": 125288,
     "message": "Latest public refresh; exact replay and Kaggle score agree"
   },
   "submissions": [
+    {
+      "ref": "59163024",
+      "file": "frontier-plus-2026-11-30Tlatest2.csv",
+      "status": "COMPLETE",
+      "public_score": 125288,
+      "message": "Latest 125288 frontier; exact replay valid; SHA-256 B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC"
+    },
     {
       "ref": "59162701",
       "file": "frontier-plus-2026-11-30Tlatest.csv",
@@ -4348,5 +4279,5 @@
       "message": "Verified 126568 frontier from latest 126570 kernels"
     }
   ],
-  "local_gap_to_public_leader": 1889
+  "local_gap_to_public_leader": 1888
 }

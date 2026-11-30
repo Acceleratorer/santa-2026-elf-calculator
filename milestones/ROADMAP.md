@@ -33,10 +33,10 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: **125,286 instructions**.
-- Kaggle public leaderboard snapshot at 2026-11-30 14:28 UTC: **123,400**.
-- Current gap: **1,889 instructions**. Lower scores rank higher.
-- Latest source manifest: `evals/frontier-refresh-2026-12-01T1710Z.json`.
+- Verified local frontier: **125,285 instructions**.
+- Kaggle public leaderboard snapshot at 2026-11-30 17:53 UTC: **123,397**.
+- Current gap: **1,888 instructions**. Lower scores rank higher.
+- Latest source manifest: `evals/frontier-refresh-2026-12-01T1750Z.json`.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
 ## M5 — Submission · complete
@@ -44,11 +44,11 @@
 - The prior 125,301 candidate passed exact replay and was submitted as Kaggle submission `59148759`.
 - Kaggle public score: 125,301. Keep this separate from the exact local replay score in the baseline record.
 
-## M6 — Submit the 125,289 frontier · active
+## M6 — Submit the 125,285 frontier · complete
 
 - Candidate passed exact replay across all 1,000 rows.
-- Output hash: `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`.
-- Submitted as Kaggle submission `59162701`; Kaggle returned **125,289**, matching exact replay.
+- Output hash: `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`.
+- Submitted as Kaggle submission `59169264`; Kaggle returned **125,285**, matching exact replay.
 
 ## Next experiment sequence
 

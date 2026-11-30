@@ -404,3 +404,8 @@
 - Kaggle submission 59167865 returned **125,286**, matching exact replay.
 - Public leader remains 123,400; local gap is 1,886. Top 1 not reached.
 
+## 2026-11-30 17:20 UTC — latest public refresh and leader artifact check
+
+- Replayed seven complete fresh dataset/kernel outputs from Ishan, Alex, Asterios, Goodpjw, and Ozertuu; every file was valid and none beat the 125,286 frontier.
+- Kaggle leaderboard moved to **123,397** (ghostmaxxx, submission `59168041`), leaving a gap of 1,889.
+- Attempted to download the leader submission for row-level crossover; Kaggle API returned **403 Forbidden**, so no leader bytes were obtained or inferred.

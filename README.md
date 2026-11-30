@@ -63,3 +63,5 @@ The prior 14:28 UTC frontier was 125,289 (submission `59162701`).
 ## Latest verified refresh
 
 The 2026-11-30 17:13 UTC refresh reached **125,286 instructions**, saving one instruction on `scored_0142` versus 125,287. All 1,000 rows passed exact replay. Output SHA-256: `0C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74`. Kaggle submission `59167865` returned 125,286. The current public leader is 123,397, so the verified gap is 1,889 instructions. Full provenance is in `evals/frontier-refresh-2026-12-01T1710Z.json`.
+
+The 17:20 UTC refresh replayed seven fresh public dataset/kernel outputs without a strict row improvement. The leader submission `59168041` is publicly scored at 123,397, but Kaggle's submission-download endpoint returned 403, so its row programs could not be inspected or merged. Details are in `evals/frontier-refresh-2026-12-01T1720Z.json` and `evals/public-leader-artifact-2026-12-01T1720Z.json`.

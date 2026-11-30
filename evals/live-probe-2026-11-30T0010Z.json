@@ -1,0 +1,98 @@
+{
+  "checked_at_utc": "2026-11-30T00:10:49Z",
+  "competition": "santa-2026",
+  "kind": "live_candidate_probe",
+  "baseline_score": 126572,
+  "probe_score": 126572,
+  "invalid_programs": 0,
+  "strict_improvements": 0,
+  "probe_output_path": "data/processed/frontier-probe-all-2026-11-30T0010Z.csv",
+  "probe_output_sha256": "F564DE5E65B9360B7F031C6D99743815E9991F49B618F2502CCD69D04ED03B6D",
+  "direct_candidate_count": 13,
+  "direct_candidates": [
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/bytetraveller/submission.csv",
+      "sha256": "14AB906273F408F87496B7D78EB3FADC005E0D19D8FA0FE21A38446047CC9BAB"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/farshid-opprime/submission.csv",
+      "sha256": "B078CAD752B579AC41781508D1AB8E35C00B62740112B63B2FFD375483680B2B"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/goodpjw-126601/submission.csv",
+      "sha256": "F730D2039A563C1DE32075D5C2A174BEA4B4DCCB2C7498913E34EB088412119A"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/goodpjw-126601/submission_live_merge.csv",
+      "sha256": "C4AA183185277007456B42B1C2A3C76AD1DB74C010F20BC27C36EB7D69621809"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/jeminm/submission.csv",
+      "sha256": "8C08ACD9280A45DDAF3F5BAE6D68F498D52B825156DD1A2E8F294A661ED8995F"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/kindasomethin/submission.csv",
+      "sha256": "757CD5B67ACC903B88A4750A906C1A2C47D427F46B13CEDA3B658B1B0C5F801E"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/mufasasimon/submission.csv",
+      "sha256": "3DA340EB75789854AF93A17506B5422604E7D74EB51F60E2F3646D29C21425D3"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/ozertuu-126601/submission.csv",
+      "sha256": "F730D2039A563C1DE32075D5C2A174BEA4B4DCCB2C7498913E34EB088412119A"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/prvsiyan-live/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "1F7ABF1D272C9B93EE79A0F695E5412C3C0442B51995C243C3BD36EA883E39CD"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/prvsiyan-live/submission.csv",
+      "sha256": "BA73F6C66AB913826E7171AB14E02698DF16CAE5F43CF3FB9C1E74FDDA705BC6"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/vibekaggler/live_v216_demo/cpu_out.csv",
+      "sha256": "E13FF15AB7DD0A97A87BF66BA095E6F55BE62F466FF95BB934ECB51012DF6264"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/vibekaggler/submission.csv",
+      "sha256": "CCA64F3468B02E8A763B9DDF0A9AC67CCDEB9569168F9324AF0EBC79866E1E6A"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T-current/yamakawanin/submission.csv",
+      "sha256": "2ECE678A74C5FC5A8321F59A3A9BDC4E7605DAA25B2154984E17126391399DCD"
+    }
+  ],
+  "pool_probe": {
+    "path": "data/raw/kaggle-refresh-2026-11-30Tcurrent/yusuke-dataset/pool_programs.csv",
+    "sha256": "E1CE607FAC1505AE20E3DE895F44EBEEF92440926CB18EEEFF6ED8BF9AED3174",
+    "valid_rows": 15102,
+    "selected_ids": 1000,
+    "shortest_pool_score": 126600
+  },
+  "leaderboard_snapshot": {
+    "best_score": 123500,
+    "best_team_name": "ghostmaxxx",
+    "checked_at_utc": "2026-11-30T00:10:49Z",
+    "gap_to_snapshot": 3072
+  },
+  "latest_kernel_runs": [
+    {
+      "ref": "asteriospanoras/santa-2026-lb-126-570-and-how-we-reached-here",
+      "last_run_utc": "2026-11-30T00:04:33.490Z"
+    },
+    {
+      "ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "last_run_utc": "2026-11-30T00:02:42.270Z"
+    },
+    {
+      "ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+      "last_run_utc": "2026-11-30T00:01:11.383Z"
+    },
+    {
+      "ref": "ozertuu/santa-2026-verified-frontier-lb-126-570",
+      "last_run_utc": "2026-11-30T00:00:06.727Z"
+    }
+  ],
+  "note": "The latest direct submission files and the Yusuke pool were validator-checked; the existing frontier remained shortest. No new Kaggle submission was made because the exact output is unchanged."
+}

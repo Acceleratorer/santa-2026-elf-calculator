@@ -169,3 +169,9 @@
 
 - Kernel refresh from Goodpjw/Ozertuu saved one instruction on `scored_0948`; exact replay and Kaggle both report 125,287.
 - Public leader is 123,400; local gap is 1,887.
+
+
+## 2026-11-30 16:15 UTC — negative-control optimizer pass
+
+- Latest Goodpjw native engine and Atakan frontier/closure/block stages produced no strict savings on longest or high-headroom scored puzzles.
+- Keep the 125,287 frontier and target new public rows or new synthesis states before repeating these profiles.

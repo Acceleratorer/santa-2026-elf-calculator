@@ -389,3 +389,10 @@
 - Goodpjw and Ozertuu kernel outputs independently supplied a valid 115-instruction program for `scored_0948`, one shorter than the 125,288 frontier.
 - Exact replay is valid across all 1,000 puzzles; output SHA-256: `589C56A336677267EABFA1242A8087A3305849FBFAA496C51DE548DBA2A7EBE3`.
 - Kaggle submission `59164911` returned 125,287.
+
+
+## 2026-11-30 16:15 UTC — optimizer negative controls
+
+- Rebuilt Goodpjw `elfopt.cpp` and ran 250 longest programs for 12 seconds each: zero strict improvements.
+- Compiled Atakan public stages from the latest Goodpjw bundle (`frontier`, `interface_closure`, `target_blocks`) and ran longest/headroom subsets: zero strict improvements across all runs.
+- Every generated portfolio remained exact-referee valid at 125,287; details are in `evals/optimizer-negative-2026-11-30T1615Z.json`.

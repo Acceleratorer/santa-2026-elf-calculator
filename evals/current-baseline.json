@@ -1,17 +1,17 @@
 {
-  "checked_at_utc": "2026-11-29T23:51:29Z",
+  "checked_at_utc": "2026-11-30T00:22:43Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 126572,
+  "verified_local_score": 126568,
   "invalid_programs": 0,
   "top1_reached": false,
   "current_frontier": {
-    "score": 126572,
-    "input_count": 363,
+    "score": 126568,
+    "input_count": 367,
     "input_manifest": "public-audit-inputs.json",
     "selected_source_counts": {
       "data\\raw\\alexchilton-1700\\rudolph_programs.csv": 544,
@@ -32,8 +32,8 @@
       "data\\raw\\kaggle-refresh-2026-11-27T1117Z\\ozertuu\\best_programs.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-27T1205Z\\eldlabl0\\submission.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-27T1226Z\\viktor-127-326\\submission.csv": 2,
-      "data\\raw\\kaggle-refresh-2026-11-27T1235Z\\eldlabl0-latest\\submission.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-27T1235Z\\ishan-127-325\\submission.csv": 1,
+      "data\\raw\\kaggle-refresh-2026-11-27T1235Z\\eldlabl0-latest\\submission.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-27T1257Z\\goodpjw-127-323\\submission.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-27T1319Z\\goodpjw-127-322\\submission.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-27T1424Z\\alexchilton\\submission.csv": 1,
@@ -65,49 +65,58 @@
       "data\\raw\\kaggle-refresh-2026-11-28T1417Z\\eldlabl0\\submission.csv": 2,
       "data\\raw\\kaggle-refresh-2026-11-28T1713Z\\alex-dataset\\rudolph_programs.csv": 5,
       "data\\raw\\kaggle-refresh-2026-11-28T1913Z\\goodpjw\\submission.csv": 1,
-      "data\\raw\\kaggle-refresh-2026-11-29T1554Z\\alex\\submission.csv": 106,
+      "data\\raw\\kaggle-refresh-2026-11-29T1554Z\\alex\\submission.csv": 105,
       "data\\raw\\kaggle-refresh-2026-11-29T1554Z\\goodpjw\\submission.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-29T1712Z\\alex-dataset\\rudolph_programs.csv": 4,
       "data\\raw\\kaggle-refresh-2026-11-29T1712Z\\goodpjw-dataset\\our_programs.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-29T1712Z\\goodpjw-output\\submission.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-29T1712Z\\ozertuu-output\\submission.csv": 1,
-      "data\\raw\\kaggle-refresh-2026-11-29T2052Z\\alex-dataset\\rudolph_programs.csv": 3,
+      "data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\alex-dataset\\rudolph_programs.csv": 2,
+      "data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\goodpjw-dataset\\our_programs.csv": 1,
+      "data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\opprime-dataset\\submission.csv": 2,
+      "data\\raw\\kaggle-refresh-2026-11-29T2052Z\\alex-dataset\\rudolph_programs.csv": 2,
       "data\\raw\\kaggle-refresh-2026-11-29T2052Z\\goodpjw-dataset\\our_programs.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-29T2134Z\\alex-dataset\\rudolph_programs.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-29T2212Z\\asterios-dataset\\best_programs.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-29T2245Z\\alex-dataset\\rudolph_programs.csv": 1,
       "data\\raw\\kaggle-refresh-2026-11-29T2307Z\\asterios-dataset\\best_programs.csv": 1,
-      "data\\raw\\kaggle-refresh-2026-11-29T2348Z\\goodpjw\\submission.csv": 2,
-      "data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\alex-dataset\\rudolph_programs.csv": 2,
-      "data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\goodpjw-dataset\\our_programs.csv": 1,
-      "data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\opprime-dataset\\submission.csv": 2
+      "data\\raw\\kaggle-refresh-2026-11-29T2348Z\\goodpjw\\submission.csv": 1,
+      "data\\raw\\kaggle-refresh-2026-11-30T0010Z\\alex\\submission.csv": 1,
+      "data\\raw\\kaggle-refresh-2026-11-30T0010Z\\goodpjw\\submission.csv": 2
     },
-    "output_path": "data/processed/frontier-plus-2026-11-29T2348Z.csv",
-    "output_sha256": "F564DE5E65B9360B7F031C6D99743815E9991F49B618F2502CCD69D04ED03B6D",
-    "candidate_path_count": 497,
+    "output_path": "data/processed/frontier-plus-2026-11-30T0010Z.csv",
+    "output_sha256": "3B923115CCC9B649CE6950865ECCD1BDCDA600F629CB7C4DD03ED32FB9A2ACE3",
+    "candidate_path_count": 501,
     "duplicate_paths_omitted": 134,
     "excluded_non_candidate_paths": 4,
     "newest_improvement": {
-      "source_ref": "goodpjw2008 + ozertuu + yusuketogashi",
+      "source_ref": "goodpjw2008 + ozertuu + alexchilton",
       "source_url": "https://www.kaggle.com/competitions/santa-2026/code",
-      "retrieval_batch": "kaggle-refresh-2026-11-29T2348Z",
-      "exact_replay_score": 126572,
-      "input_sha256": "F564DE5E65B9360B7F031C6D99743815E9991F49B618F2502CCD69D04ED03B6D",
+      "retrieval_batch": "kaggle-refresh-2026-11-30T0010Z",
+      "exact_replay_score": 126568,
+      "input_sha256": "3B923115CCC9B649CE6950865ECCD1BDCDA600F629CB7C4DD03ED32FB9A2ACE3",
       "savings_vs_previous_verified_frontier": 4,
       "changed_puzzles": [
         {
-          "puzzle_id": "scored_0379",
-          "previous_instructions": 106,
-          "instructions": 104,
-          "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-574",
-          "source_path": "data/raw/kaggle-refresh-2026-11-29T2348Z/goodpjw/submission.csv"
+          "puzzle_id": "scored_0373",
+          "previous_instructions": 205,
+          "instructions": 204,
+          "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+          "source_path": "data/raw/kaggle-refresh-2026-11-30T0010Z/goodpjw/submission.csv"
         },
         {
-          "puzzle_id": "scored_0936",
-          "previous_instructions": 139,
-          "instructions": 137,
-          "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-574",
-          "source_path": "data/raw/kaggle-refresh-2026-11-29T2348Z/goodpjw/submission.csv"
+          "puzzle_id": "scored_0379",
+          "previous_instructions": 104,
+          "instructions": 103,
+          "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+          "source_path": "data/raw/kaggle-refresh-2026-11-30T0010Z/alex/submission.csv"
+        },
+        {
+          "puzzle_id": "scored_0734",
+          "previous_instructions": 134,
+          "instructions": 132,
+          "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+          "source_path": "data/raw/kaggle-refresh-2026-11-30T0010Z/goodpjw/submission.csv"
         }
       ]
     }
@@ -2236,26 +2245,74 @@
       "sha256": "2CA655BB5B34440B97C2CD9361DA414AD65B14BE022E2667B113D72B2E4514D4",
       "path": "data/raw/kaggle-refresh-2026-11-29T2348Z/yusuke/submission.csv",
       "kernel_run_utc": "2026-11-29T23:23:36.673Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0010Z/alex/submission.csv",
+      "rows": 1000,
+      "sha256": "AEDB9DAA67C8C080BFFF06B321F23EC5E3C4D20EDED6403A526779DFD2C5B7D3",
+      "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "source_url": "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
+      "source_version": "kernel run 2026-11-30T00:02:42.270Z",
+      "score": 126570,
+      "valid": true,
+      "checked_at_utc": "2026-11-30T00:22:43Z",
+      "kernel_run_utc": "2026-11-30T00:02:42.270Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0010Z/goodpjw/submission.csv",
+      "rows": 1000,
+      "sha256": "084F0F70780BA21E4C0FC7301AABDAB8FD134C28D3578106C6436FE172781296",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+      "source_version": "kernel run 2026-11-30T00:01:11.383Z",
+      "score": 126568,
+      "valid": true,
+      "checked_at_utc": "2026-11-30T00:22:43Z",
+      "kernel_run_utc": "2026-11-30T00:01:11.383Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0010Z/goodpjw/submission_live_merge.csv",
+      "rows": 1000,
+      "sha256": "C87BE253ED208C0BCD0D091998805E2658D0E715BC33E1AC10AB9D169ED16053",
+      "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+      "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-126-570",
+      "source_version": "kernel run 2026-11-30T00:01:11.383Z",
+      "score": 126568,
+      "valid": true,
+      "checked_at_utc": "2026-11-30T00:22:43Z",
+      "kernel_run_utc": "2026-11-30T00:01:11.383Z"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0010Z/ozertuu/submission.csv",
+      "rows": 1000,
+      "sha256": "C607A00D49F6CEA2F69FE8F8130091746C1CE31708E41264E9881D5EA599F32B",
+      "source_ref": "ozertuu/santa-2026-verified-frontier-lb-126-570",
+      "source_url": "https://www.kaggle.com/code/ozertuu/santa-2026-verified-frontier-lb-126-570",
+      "source_version": "kernel run 2026-11-30T00:00:06.727Z",
+      "score": 126568,
+      "valid": true,
+      "checked_at_utc": "2026-11-30T00:22:43Z",
+      "kernel_run_utc": "2026-11-30T00:00:06.727Z"
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-11-29T23:51:29Z",
+    "checked_at_utc": "2026-11-30T00:22:43Z",
     "best_score": 123500,
     "best_submission_time_utc": "2026-11-29T18:26:42.056Z",
     "best_team_name": "ghostmaxxx",
     "visibility": "public leaderboard",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "gap_to_snapshot": 3072
+    "gap_to_snapshot": 3068
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59127778",
-    "file": "frontier-plus-2026-11-29T2348Z.csv",
+    "ref": "59130036",
+    "file": "frontier-plus-2026-11-30T0010Z.csv",
     "status": "COMPLETE",
-    "public_score": 126572,
-    "message": "Verified 126572 frontier; latest public kernel replay across 1000 puzzles"
+    "public_score": 126568,
+    "message": "Verified 126568 frontier from latest 126570 kernels"
   },
   "submissions": [
     {
@@ -2353,7 +2410,14 @@
       "status": "COMPLETE",
       "public_score": 126572,
       "message": "Verified 126572 frontier; latest public kernel replay across 1000 puzzles"
+    },
+    {
+      "ref": "59130036",
+      "file": "frontier-plus-2026-11-30T0010Z.csv",
+      "status": "COMPLETE",
+      "public_score": 126568,
+      "message": "Verified 126568 frontier from latest 126570 kernels"
     }
   ],
-  "local_gap_to_public_leader": 3072
+  "local_gap_to_public_leader": 3068
 }

@@ -439,3 +439,10 @@
 - Output SHA-256: `C81CB38FC50EDA8AE4D83A56635448C72AE80C74D83EEFAE569E45F3E2188B1A`.
 - Submitted `frontier-plus-2026-12-01T2000Z.csv` as Kaggle submission `59171547`; Kaggle returned **125,284**.
 - Current public leader is 123,390 (`ghostmaxxx`); gap is 1,894.
+
+
+## 2026-11-30 20:20 UTC — elfopt headroom negative control
+
+- Ranked the current 125,284 frontier by program length minus the target-count lower bound and tested the top 250 puzzles with Goodpjw `elfopt` (8 seconds per puzzle, 8 workers).
+- Every generated portfolio remained exact-referee valid at **125,284**; no strict row improvement was found.
+- The output was byte-identical to the frontier. Machine-readable details are in `evals/optimizer-negative-2026-12-01T2020Z.json`.

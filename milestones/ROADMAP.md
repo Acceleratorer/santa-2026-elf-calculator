@@ -207,3 +207,9 @@
 - Exact replay passed all 1,000 rows at **125,284**; output SHA-256: `C81CB38FC50EDA8AE4D83A56635448C72AE80C74D83EEFAE569E45F3E2188B1A`.
 - Kaggle submission `59171547` returned **125,284**, matching exact replay.
 - Public leader is **123,390** (`ghostmaxxx`); top 1 remains unreached. Full provenance is in `evals/frontier-refresh-2026-12-01T2000Z.json`.
+
+
+## 2026-11-30 20:20 UTC — optimizer checkpoint
+
+- Goodpjw `elfopt` on the top 250 headroom-ranked scored puzzles produced zero strict savings after exact replay.
+- Keep the public refresh frontier at 125,284 and prioritize new synthesis states or newly published leader artifacts.

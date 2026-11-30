@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-11-30T22:10:00Z",
+  "kind": "optimizer-negative-control",
+  "baseline_score": 125284,
+  "candidate": "public Atakan elf_window rewrite_graph",
+  "input": "data\\processed\\frontier-plus-2026-12-01T2000Z.csv",
+  "input_sha256": "c81cb38fc50eda8ae4d83a56635448c72ae80c74d83eefae569e45f3e2188b1a",
+  "ids": "work/headroom-top250.ids",
+  "puzzles_tested": 250,
+  "args": [
+    "-10",
+    "8"
+  ],
+  "output": "work\\search\\window-top250.csv",
+  "output_sha256": "c81cb38fc50eda8ae4d83a56635448c72ae80c74d83eefae569e45f3e2188b1a",
+  "score": 125284,
+  "valid": true,
+  "strict_improvements": 0,
+  "invalid": 0
+}

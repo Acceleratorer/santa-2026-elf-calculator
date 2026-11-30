@@ -345,3 +345,9 @@
 - The exact merge moved from 126,572 to **126,568** instructions, saving four on `scored_0373` (205→204), `scored_0379` (104→103), and `scored_0734` (134→132). The output hash is `3B923115CCC9B649CE6950865ECCD1BDCDA600F629CB7C4DD03ED32FB9A2ACE3`.
 - Submitted `frontier-plus-2026-11-30T0010Z.csv` as Kaggle submission `59130036`; Kaggle returned public score 126,568. The public leader remained 123,500, leaving a 3,068-instruction gap. Top 1 was not reached.
 - The manifest now records 367 unique files across 501 candidate paths, with 134 duplicate paths omitted from build inputs. Full hashes, source timestamps, and row-level changes are in `evals/frontier-refresh-2026-11-30T0010Z.json`.
+## 2026-11-30 01:10 UTC — refresh and submit the 126,566 frontier
+
+- Refreshed the newest Alex, Asterios, Goodpjw, Hillside, Ishan, and Ozertuu public datasets. The Goodpjw 126,566 kernel output was also downloaded; its regular and live-merge files are byte-identical. Twelve complete candidate paths were replayed, six were byte-new, and six were duplicate paths retained for provenance.
+- The exact merge moved from 126,568 to **126,566** instructions, saving two on `scored_0451` (108→106). Asterios, Goodpjw, Ishan, and Ozertuu independently contain the selected 106-instruction row. The output hash is `7DAB1AE60885BFCAFB04B2F253E152583A4FC16AC865ECAF9517E863B1FF4402`.
+- Submitted `frontier-plus-2026-11-30T0052Z.csv` as Kaggle submission `59131504`; Kaggle returned public score 126,566. The public leader remained 123,500, leaving a 3,066-instruction gap. Top 1 was not reached.
+- The manifest now records 373 unique files across 513 candidate paths, with 140 duplicate paths omitted from build inputs. Four incomplete Elias exports were recorded as excluded inputs. Full hashes, source timestamps, and row-level changes are in `evals/frontier-refresh-2026-11-30T0052Z.json`.

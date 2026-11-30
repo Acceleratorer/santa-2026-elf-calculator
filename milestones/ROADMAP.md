@@ -266,3 +266,10 @@
 - Asterios' refreshed portfolio saved one instruction on `scored_0853` (166→165).
 - Exact replay and Kaggle submission 59177126 agree at **125,281**.
 - Current CLI leader is `ghostmaxxx` at 123,378; the verified gap is 1,897.
+
+### 2026-11-30 22:29 UTC — frontier 125,277
+
+- Jin's annealing artifact saved four instructions on `scored_0081` and `scored_0895`.
+- Exact replay and Kaggle submission 59177557 agree at **125,277**.
+- Current CLI leader is `ghostmaxxx` at 123,378; the verified gap is 1,899.
+- Next search target: newly published lineage/annealing states or leader bytes; the excess-0/1 pool itself supplied no strict row.

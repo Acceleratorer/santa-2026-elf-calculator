@@ -1,0 +1,38 @@
+{
+  "checked_at_utc": "2026-11-30T21:54:11Z",
+  "competition": "santa-2026",
+  "frontier_before": 125283,
+  "frontier_after": 125282,
+  "scored_puzzles": 1000,
+  "invalid_programs": 0,
+  "candidate_inputs": [
+    "work/frontier-plus-2026-12-02T0045Z.csv",
+    "work/kaggle-live-new-20261202d/0/submission.csv",
+    "work/kaggle-live-new-20261202d/0/submission_live_merge.csv",
+    "work/kaggle-live-new-20261202d/1/submission.csv"
+  ],
+  "selected_sources": {
+    "work/frontier-plus-2026-12-02T0045Z.csv": 999,
+    "work/kaggle-live-new-20261202d/0/submission.csv": 1
+  },
+  "changed_puzzles": [
+    {"puzzle_id":"scored_0081","previous_instructions":112,"instructions":111,"saving":1}
+  ],
+  "output_path": "work/frontier-plus-2026-12-02T2143Z.csv",
+  "output_sha256": "2A969956096A496C59177B3FD23445207BC866E1F722AA7A504320AC7F4D159A",
+  "submission": {
+    "ref": "59176615",
+    "public_score": 125282,
+    "status": "COMPLETE",
+    "exact_replay_matches": true
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-30T21:53:28Z",
+    "best_score": 123380,
+    "second_score": 123381,
+    "best_team_name": "wata",
+    "second_team_name": "ghostmaxxx",
+    "gap": 1902,
+    "top1_reached": false
+  }
+}

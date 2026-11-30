@@ -508,3 +508,19 @@
 - All six complete artifacts replayed exact-valid at **125,283**. Row-wise merge found **0 strict improvements** and remained 125,283.
 - No Kaggle submission was made because every candidate tied the frontier.
 - Machine-readable details: `evals/public-refresh-negative-2026-12-02T2143Z.json`.
+
+## 2026-11-30 21:54 UTC — frontier 125,282 and submission 59176615
+
+- Goodpjw/Ozertuu's new 125,282 artifacts supplied `scored_0081` at 111 instructions, one below the 125,283 frontier.
+- Exact row-wise merge passed all 1,000 puzzles at **125,282**. Output SHA-256: `2A969956096A496C59177B3FD23445207BC866E1F722AA7A504320AC7F4D159A`.
+- Submitted as Kaggle **59176615**; Kaggle returned **125,282**, matching exact replay.
+- Live leaderboard now shows `wata` **123,380**, `ghostmaxxx` **123,381**; verified gap **1,902**. Top 1 remains unreached.
+- Machine-readable provenance: `evals/frontier-refresh-2026-12-02T2154Z.json`.
+
+## 2026-11-30 22:11 UTC — frontier 125,281 and submission 59177126
+
+- Asterios' refreshed `best_programs.csv` supplied `scored_0853` at 165 instructions, one below the 125,282 frontier.
+- Exact replay passed all 1,000 puzzles at **125,281**. Output SHA-256: `FD4C8318B1BC8A1F7EA448D9FEF508B8D4674C2270D66CED2C7343C6CE7B15DC`.
+- Submitted as Kaggle **59177126**; Kaggle returned **125,281**, matching exact replay.
+- Live leaderboard shows `ghostmaxxx` **123,378** and `wata` **123,380**; the verified gap is **1,897**. Top 1 remains unreached.
+- Machine-readable provenance: `evals/frontier-refresh-2026-12-02T2211Z.json`.

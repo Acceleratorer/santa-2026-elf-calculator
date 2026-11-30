@@ -69,3 +69,7 @@ The 17:20 UTC refresh replayed seven fresh public dataset/kernel outputs without
 The 17:36 UTC public refresh replayed five complete outputs from the newest OpPrime, Ishan, Goodpjw, and Ozertuu artifacts. All were valid but produced zero strict improvements; the frontier remains 125,286. Details are in `evals/frontier-refresh-2026-12-01T1737Z.json`.
 
 The 17:53 UTC refresh found a shared one-instruction saving on `scored_0948` (115→114), reaching **125,285**. Exact replay and Kaggle submission `59169264` agree; output SHA-256 is `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`. The public leader was 123,393 at the latest check, so the gap is 1,892. Full provenance is in `evals/frontier-refresh-2026-12-01T1750Z.json`.
+
+## 2026-12-01 post-frontier audit
+
+The 18:45 UTC post-frontier audit checked 14 newer candidate paths. All complete Elf Calculator files were valid, but none beat 125,285. TKM scored 130,218, Wang's GPU checkpoint 133,811, and the shortest Yusuke pool projection 125,288. Details and hashes are in `evals/post-frontier-negative-2026-12-01T1845Z.json`; no duplicate submission was made.

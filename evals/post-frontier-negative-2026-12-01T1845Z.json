@@ -1,0 +1,126 @@
+{
+  "checked_at_utc": "2026-12-01T18:45:00Z",
+  "competition": "santa-2026",
+  "kind": "post-frontier-negative-control",
+  "baseline_score": 125285,
+  "probe_best_score": 125285,
+  "strict_improvements": 0,
+  "invalid_candidates": 1,
+  "candidate_count": 14,
+  "candidates": [
+    {
+      "name": "tkm-factor",
+      "path": "data/raw/kernels/tkm-factor/submission.csv",
+      "sha256": "8b6fa44e0ceeb61918368ac08bc6709cb0711545a57d6ad029a5e0c99437d154",
+      "replay_score": 130218,
+      "valid": true
+    },
+    {
+      "name": "wang-checkpoint",
+      "path": "data/raw/kernels/wang-recipe/.elf_private/checkpoint.csv",
+      "sha256": "0d2e57d26f6de09519cd8878d16763b43a9a07a446aa00081290bba309509f53",
+      "replay_score": 133811,
+      "valid": true
+    },
+    {
+      "name": "ishan-latest",
+      "path": "data/raw/datasets/ishan-latest/submission.csv",
+      "sha256": "149ed8f0e78234f87a89a7ebcc822a6347e18e51f5af6cb9a9902b3c2dfd6c0d",
+      "replay_score": 125285,
+      "valid": true
+    },
+    {
+      "name": "ozertuu-latest",
+      "path": "data/raw/datasets/ozertuu-latest/best_programs.csv",
+      "sha256": "cb9d65a5de09f34b6c8abe14730acd5d4d64947a065759f3596bf59b78736c0f",
+      "replay_score": 125285,
+      "valid": true
+    },
+    {
+      "name": "goodpjw-latest",
+      "path": "data/raw/datasets/goodpjw-latest/our_programs.csv",
+      "sha256": "7fae440080d2fddf74c03da6e8d989f923c53d6d491cbe848028a61dffce4a5a",
+      "replay_score": 125285,
+      "valid": true
+    },
+    {
+      "name": "yusuke-pool-shortest",
+      "path": "work/probe-normalized/yusuke_pool_shortest.csv",
+      "sha256": "0db350c559e16e6ff99c8ef9e639731dc63f7e32fd10973f4b9e892ac3fce21b",
+      "replay_score": 125288,
+      "valid": true
+    },
+    {
+      "name": "georgy-submission",
+      "path": "data/raw/datasets/georgy-two-lineages/submission.csv",
+      "sha256": "4b843468b5f0b062e4c9901800eba374341dd472527f869d255947382469a33f",
+      "replay_score": 125285,
+      "valid": true
+    },
+    {
+      "name": "georgy-best",
+      "path": "data/raw/datasets/georgy-two-lineages/best_programs.csv",
+      "sha256": "1ca91fe04c50755e953133616856ada1f752d68a753c3211e702c7c2975921dd",
+      "replay_score": 125299,
+      "valid": true
+    },
+    {
+      "name": "jeminm-13",
+      "path": "data/raw/datasets/jeminm/our_shorter_programs.csv",
+      "sha256": "4ee72aeaae17065082c269a49b5617d814c2516bc90edb58e3661d3fad9dcf77",
+      "replay_score": 1285,
+      "valid": false
+    },
+    {
+      "name": "evgen-atlas",
+      "path": "data/raw/datasets/evgen-latest/submission (51).csv",
+      "sha256": "7556470059bbf6620c1e8cb5e8a31dc4cff7d2af8a3eac5f7a80972fd6d5c3c3",
+      "replay_score": 125285,
+      "valid": true
+    },
+    {
+      "name": "opprime-latest",
+      "path": "data/raw/kernels/opprime-latest/submission.csv",
+      "sha256": "7fae440080d2fddf74c03da6e8d989f923c53d6d491cbe848028a61dffce4a5a",
+      "replay_score": 125285,
+      "valid": true
+    },
+    {
+      "name": "goodpjw-1748",
+      "path": "data/raw/kernels/goodpjw-1748/submission.csv",
+      "sha256": "7fae440080d2fddf74c03da6e8d989f923c53d6d491cbe848028a61dffce4a5a",
+      "replay_score": 125285,
+      "valid": true
+    },
+    {
+      "name": "goodpjw-1748-live",
+      "path": "data/raw/kernels/goodpjw-1748/submission_live_merge.csv",
+      "sha256": "7fae440080d2fddf74c03da6e8d989f923c53d6d491cbe848028a61dffce4a5a",
+      "replay_score": 125285,
+      "valid": true
+    },
+    {
+      "name": "ozertuu-1747",
+      "path": "data/raw/kernels/ozertuu-1747/submission.csv",
+      "sha256": "cb9d65a5de09f34b6c8abe14730acd5d4d64947a065759f3596bf59b78736c0f",
+      "replay_score": 125285,
+      "valid": true
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-01T18:42:00Z",
+    "best_score": 123393,
+    "best_team_name": "ghostmaxxx",
+    "submission_ref": "59168041",
+    "gap_to_snapshot": 1892,
+    "top1_reached": false
+  },
+  "notes": [
+    "TKM factor search and Wang GPU checkpoint were valid but weaker.",
+    "Newest Ishan/Ozertuu/Goodpjw/OpPrime/Georgy/Evgen outputs replayed at the existing 125285 frontier.",
+    "Yusuke pool shortest projection replayed at 125288.",
+    "Jeminm is a 13-row partial file and was excluded from merge.",
+    "Prvsiyan-square is a different competition artifact and was excluded.",
+    "Alex 18:30 kernel produced no downloadable CSV output; Asterios 17:51 run explicitly disabled submission writing."
+  ]
+}

@@ -423,3 +423,10 @@
 - The exact merge is valid across all 1,000 puzzles at **125,285**; output SHA-256: `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`.
 - Kaggle submission `59169264` returned **125,285**, matching exact replay. The public leader is 123,397, leaving a gap of 1,888; top 1 is not reached.
 - Machine-readable provenance is in `evals/frontier-refresh-2026-12-01T1750Z.json`.
+
+## 2026-12-01 18:45 UTC — post-frontier negative control
+
+- Audited 14 candidate paths published after the 125,285 frontier: TKM factor search, Wang GPU recipe fusion, the newest Ishan/Ozertuu/Goodpjw/OpPrime/Georgy/Evgen outputs, and the Yusuke pool projection.
+- Every complete Elf Calculator file was exact-replay valid. The best score stayed **125,285**; TKM scored 130,218, Wang scored 133,811, and the Yusuke shortest pool scored 125,288.
+- A 13-row Jeminm file was rejected as incomplete. The downloaded Prvsiyan-square artifact was identified as a different competition and excluded. Alex's 18:30 run had no downloadable CSV; Asterios disabled submission writing.
+- No Kaggle submission was made because there was zero strict improvement. Full hashes and replay results are in `evals/post-frontier-negative-2026-12-01T1845Z.json`.

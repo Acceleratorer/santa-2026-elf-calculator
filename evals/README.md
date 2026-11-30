@@ -59,3 +59,7 @@ The latest public refresh merged 10 complete sources and reached **125,288 instr
 ## 2026-11-30 15:44 UTC refresh
 
 The latest kernel refresh merged four complete candidate files and reached **125,287 instructions**, saving one instruction on `scored_0948`. Every selected program is valid; the output hash is `589C56A336677267EABFA1242A8087A3305849FBFAA496C51DE548DBA2A7EBE3`. Submission `59164911` returned 125,287.
+
+## 2026-12-01 18:45 UTC negative control
+
+The post-frontier negative-control wave is recorded in `post-frontier-negative-2026-12-01T1845Z.json`. Fourteen candidate paths were audited: the strongest replay remained 125,285, TKM scored 130,218, Wang's checkpoint scored 133,811, and the Yusuke shortest pool projection scored 125,288. One partial 13-row file was excluded. No submission was made because the exact frontier did not improve.

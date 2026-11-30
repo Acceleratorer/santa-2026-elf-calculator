@@ -249,3 +249,8 @@
 
 - Target-branch pruning and dead-write scan found zero strict savings on the 125,283 frontier.
 - Keep the frontier unchanged and prioritize genuinely new arithmetic synthesis states.
+
+### 2026-11-30 21:43 UTC — public artifact tie checkpoint
+
+- New Alex/Viktor/Ishan artifacts all tie the 125,283 frontier; no row is shorter.
+- Keep the current candidate and continue with genuinely new synthesis or leader artifact access.

@@ -501,3 +501,10 @@
 - Ran the existing target-branch pruning pass over all 1,000 frontier rows; exact replay stayed valid at **125,283** with zero changed rows.
 - Ran a sound dead-write/liveness scan; it found **0** removable instructions.
 - No candidate was exported or submitted. Machine-readable details are in `evals/peephole-negative-2026-12-02T2129Z.json`.
+
+## 2026-11-30 21:43 UTC — Alex/Viktor/Ishan refresh negative control
+
+- Downloaded the newest Alex Chilton and Viktor Barbarich kernel outputs plus current Ishan/Alex/Viktor datasets.
+- All six complete artifacts replayed exact-valid at **125,283**. Row-wise merge found **0 strict improvements** and remained 125,283.
+- No Kaggle submission was made because every candidate tied the frontier.
+- Machine-readable details: `evals/public-refresh-negative-2026-12-02T2143Z.json`.

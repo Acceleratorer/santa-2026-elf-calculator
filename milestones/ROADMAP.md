@@ -213,3 +213,7 @@
 
 - Goodpjw `elfopt` on the top 250 headroom-ranked scored puzzles produced zero strict savings after exact replay.
 - Keep the public refresh frontier at 125,284 and prioritize new synthesis states or newly published leader artifacts.
+
+## 2026-11-30 21:20 UTC — triwalk checkpoint
+
+- Goodpjw 	riwalk on the top 250 headroom-ranked scored puzzles produced zero strict savings after exact replay.

@@ -446,3 +446,9 @@
 - Ranked the current 125,284 frontier by program length minus the target-count lower bound and tested the top 250 puzzles with Goodpjw `elfopt` (8 seconds per puzzle, 8 workers).
 - Every generated portfolio remained exact-referee valid at **125,284**; no strict row improvement was found.
 - The output was byte-identical to the frontier. Machine-readable details are in `evals/optimizer-negative-2026-12-01T2020Z.json`.
+
+## 2026-11-30 21:20 UTC — triwalk headroom negative control
+
+- Compiled the public Goodpjw 	riwalk.cpp source locally and ran 250 headroom-ranked scored puzzles for 8 seconds each with 8 workers.
+- The exact replay remained valid at **125,284** with **0 strict improvements**; the output was byte-identical to the frontier.
+- Details are in vals/optimizer-negative-2026-12-01T2120Z.json.

@@ -396,3 +396,11 @@
 - Rebuilt Goodpjw `elfopt.cpp` and ran 250 longest programs for 12 seconds each: zero strict improvements.
 - Compiled Atakan public stages from the latest Goodpjw bundle (`frontier`, `interface_closure`, `target_blocks`) and ran longest/headroom subsets: zero strict improvements across all runs.
 - Every generated portfolio remained exact-referee valid at 125,287; details are in `evals/optimizer-negative-2026-11-30T1615Z.json`.
+
+## 2026-11-30 17:13 UTC — refresh to 125,286
+
+- Latest Goodpjw/Ozertuu output saved one instruction on scored_0142 (106→105).
+- Exact replay passed all 1,000 rows at **125,286**; SHA-256  C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74.
+- Kaggle submission 59167865 returned **125,286**, matching exact replay.
+- Public leader remains 123,400; local gap is 1,886. Top 1 not reached.
+

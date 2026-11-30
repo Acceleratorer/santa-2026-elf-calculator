@@ -238,3 +238,9 @@
 - Pool/lineage audit: 182,723 valid rows across 18 CSV files; no row shorter than the current frontier.
 - Independent value-DAG LNS headroom sweep: 250 puzzles, 119 seconds, zero strict savings.
 - Keep the current frontier and require a genuinely new synthesis state or accessible leader artifact before submitting again.
+
+### 2026-11-30 21:22 UTC — harvest checkpoint
+
+- Latest kernel refresh and 78-file submission harvest produced zero strict row improvements over 125,283.
+- Leaderboard moved to 123,381 (`ghostmaxxx`), leaving a 1,902-instruction gap.
+- The next useful search requires new synthesis states or leader bytes; public portfolio repetition is now a recorded negative control.

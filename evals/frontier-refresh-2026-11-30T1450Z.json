@@ -1,0 +1,168 @@
+{
+  "checked_at_utc": "2026-11-30T14:50:28Z",
+  "competition": "santa-2026",
+  "retrieval_batch": "kaggle-refresh-2026-11-30Tlatest2",
+  "scored_puzzles": 1000,
+  "metric": "total instruction count; lower is better",
+  "previous_score": 125289,
+  "verified_local_score": 125288,
+  "invalid_programs": 0,
+  "strict_improvements_vs_previous": 1,
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0549",
+      "previous_instructions": 102,
+      "instructions": 101,
+      "saving": 1
+    }
+  ],
+  "input_count": 10,
+  "files": [
+    {
+      "path": "data\\processed\\frontier-plus-2026-11-30Tlatest.csv",
+      "bytes": 2006310,
+      "sha256": "4944a7175ab6033cb1509722ba0f3ff9ca7d366c364dd3ab2fbfcc38c724d5be"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\alex\\rudolph_programs.csv",
+      "bytes": 2005342,
+      "sha256": "ffad4fa9bd6d9af51814d4feb860f49bcc6aeb2efcb4a5cfa6767f2961caf99f"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\best_programs.csv",
+      "bytes": 2073310,
+      "sha256": "b7eda2e42fb769dd78b63490a3c5778d1194497a0d4f13cb792db35bc21e33c7"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\public_day_ago.csv",
+      "bytes": 2059301,
+      "sha256": "cfda3579a12f96b27e7078c063ec2238065cbcf9dfdc89d3d95f86d0ae43d0fb"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\frontier_20nov.csv",
+      "bytes": 2185979,
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\frontier_22nov.csv",
+      "bytes": 2133279,
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\our_programs.csv",
+      "bytes": 2004389,
+      "sha256": "64caad2090448ef29d77c960a7739aa04d13a0fc117414124d314bd06555594f"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\public_frontier.csv",
+      "bytes": 2004385,
+      "sha256": "d39d420d4ca13f946dd021583d49ad43619e18fce7f88e0d34b877ebeabec334"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\ishan\\submission.csv",
+      "bytes": 2004682,
+      "sha256": "8d776724000cca51a9930b010b5dfd0bb0e85d054f45f5717d01888e63ade1a1"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\ozertuu\\best_programs.csv",
+      "bytes": 2004666,
+      "sha256": "bec5c75600cafd1229aaf173cb7fcc891c6cf11982652fa261af64da36f70437"
+    }
+  ],
+  "output_path": "data/processed/frontier-plus-2026-11-30Tlatest2.csv",
+  "output_sha256": "B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC",
+  "output_valid": true,
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-30T14:50:28Z",
+    "best_score": 123400,
+    "best_team_name": "ghostmaxxx",
+    "visibility": "public leaderboard",
+    "source": "kaggle competitions leaderboard --show --format csv --page-size 10",
+    "gap_to_snapshot": 1888,
+    "top1_reached": false
+  },
+  "submission": {
+    "ref": "59163024",
+    "status": "COMPLETE",
+    "file": "frontier-plus-2026-11-30Tlatest2.csv",
+    "public_score": 125288
+  },
+  "excluded_latest_files": [
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\experiments.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\experiments.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\frontier_events.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\frontier_events.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\headroom_independent_build.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\headroom_independent_build.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\history.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\history.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\practice_puzzles.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\practice_puzzles.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\practice_structure_costs.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\practice_structure_costs.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\public_lineage.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\public_lineage.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\puzzle_versions.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\puzzle_versions.csv: duplicate puzzle ID 'scored_0204'"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\puzzles.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\puzzles.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\retention_steps.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\retention_steps.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\retention_summary.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\asterios\\retention_summary.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\families.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\families.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\history.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\history.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\our_notebooks_lb.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\our_notebooks_lb.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\public_history.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\public_history.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\public_history_ts.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\public_history_ts.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\race.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\race.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\search_stats.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\goodpjw\\search_stats.csv: expected id and program columns"
+    },
+    {
+      "path": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\ishan\\sources.csv",
+      "reason": "data\\raw\\kaggle-refresh-2026-11-30Tlatest2\\ishan\\sources.csv: expected id and program columns"
+    }
+  ]
+}

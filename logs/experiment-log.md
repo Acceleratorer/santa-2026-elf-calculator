@@ -375,3 +375,10 @@
 - The frontier moved to **125,289 instructions**, saving 12 across 11 puzzles. The largest saving is `scored_0479` (106→104); the remaining ten changes save one instruction each.
 - Output SHA-256: `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`. The public leader at the check was 123,400, leaving a 1,889-instruction gap.
 - Submission is pending until the GitHub provenance PR is merged and the final artifact is revalidated.
+
+
+## 2026-11-30 14:50 UTC — refresh to 125,288
+
+- New Ishan, Asterios, Alex, Ozertuu, and Goodpjw datasets were merged with the 125,289 frontier.
+- Exact replay stayed valid across 1,000 puzzles and saved one instruction on `scored_0549` (102 to 101).
+- Output SHA-256: `B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC`; Kaggle submission `59163024` returned 125,288.

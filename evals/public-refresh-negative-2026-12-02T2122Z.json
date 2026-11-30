@@ -1,0 +1,49 @@
+{
+  "checked_at_utc": "2026-11-30T21:22:56Z",
+  "competition": "santa-2026",
+  "scope": "latest kernel outputs plus submission-harvest dataset",
+  "frontier": {
+    "path": "work/frontier-plus-2026-12-02T0045Z.csv",
+    "score": 125283,
+    "rows": 1000,
+    "sha256": "BBA90F14EF4C0546C92AAD6E355FECD44DFE1724FFDFD408F13B51ED4475EBA3"
+  },
+  "latest_kernel_outputs": [
+    {"source": "dennis6886/santa-2026-132391-step-public-baseline", "path": "work/kaggle-latest-20261202/1/submission.csv", "score": 125283, "valid": true},
+    {"source": "mahdiseddigh/santa-2026-public-submission-merger", "path": "work/kaggle-latest-20261202/3/submission.csv", "score": 125286, "valid": true},
+    {"source": "prvsiyan/santa-is-not-happy", "path": "work/kaggle-latest-20261202/4/submission.csv", "score": 125284, "valid": true},
+    {"source": "lucifer19/santa-2026-the-elf-calculator-x-ray", "path": "work/kaggle-latest-20261202/5/submission.csv", "score": 125284, "valid": true},
+    {"source": "evgendvorkin/santa-2026-inside-the-elf-s-calculator", "path": "work/kaggle-latest-20261202/6/submission.csv", "score": 125290, "valid": true},
+    {"source": "hillsidecollective/hillside-open-frontier-verified", "path": "work/kaggle-latest-20261202/7/submission.csv", "score": 125289, "valid": true},
+    {"source": "zhurunda/santa-2026-verified-frontier-cf-audit", "path": "work/kaggle-latest-20261202/8/submission.csv", "score": 125290, "valid": true},
+    {"source": "yusuketogashi/santa-2026-lb-125-287-hourly-frontier-history", "path": "work/kaggle-latest-20261202/9/submission.csv", "score": 125287, "valid": true}
+  ],
+  "rowwise_merge": {
+    "candidate_count": 19,
+    "strict_row_improvements": 0,
+    "strict_saving": 0,
+    "merged_score": 125283,
+    "merged_path": "work/frontier-merge-latest-20261202.csv"
+  },
+  "submission_harvest": {
+    "dataset": "mahdiseddigh/santa-2026-submission-harvest",
+    "files": 78,
+    "unique_files": 78,
+    "valid_portfolios": 77,
+    "best_portfolio_score": 125286,
+    "strict_row_improvements": 0,
+    "strict_saving": 0,
+    "audit": "work/harvest-audit-20261202.json"
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-11-30T21:14:12Z",
+    "best_score": 123381,
+    "second_score": 123383,
+    "best_team_name": "ghostmaxxx",
+    "second_team_name": "wata",
+    "source": "Kaggle CLI",
+    "gap": 1902,
+    "top1_reached": false
+  },
+  "decision": "No submission: exact replay found no strict improvement."
+}

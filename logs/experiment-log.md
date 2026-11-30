@@ -486,3 +486,12 @@
 - Exact replay passed all 1,000 rows at **125,283**. Output SHA-256: `BBA90F14EF4C0546C92AAD6E355FECD44DFE1724FFDFD408F13B51ED4475EBA3`.
 - Submitted as Kaggle `59174880`; Kaggle returned **125,283**, matching exact replay.
 - Latest CLI leaderboard: `ghostmaxxx` 123,386; `wata` 123,388; gap 1,897. Top 1 not reached.
+
+## 2026-11-30 21:22 UTC — latest public refresh and harvest negative control
+
+- Replayed eight newest downloadable kernel outputs. `dennis6886` matched the 125,283 frontier; the other complete outputs scored 125,284–125,290.
+- Row-wise merged 19 complete candidate files with the exact-valid frontier. The merge stayed **125,283** with **0 strict row improvements**.
+- Downloaded `mahdiseddigh/santa-2026-submission-harvest`, containing 78 unique historical submissions. 77 portfolios were exact-valid; the best scored 125,286 and no row beat the frontier.
+- Exact replay of `work/frontier-plus-2026-12-02T0045Z.csv` remains valid at **125,283** across 1,000 puzzles. No Kaggle submission was made.
+- Kaggle CLI leaderboard snapshot: `ghostmaxxx` **123,381**, `wata` **123,383**; verified gap **1,902**. Top 1 remains unreached.
+- Machine-readable details: `evals/public-refresh-negative-2026-12-02T2122Z.json`; harvest details: `work/harvest-audit-20261202.json`.

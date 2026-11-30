@@ -39,6 +39,13 @@
 - Latest source manifest: `evals/frontier-refresh-2026-12-01T1750Z.json`.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
+### 2026-12-02 workspace audit checkpoint
+
+- User-provided leaderboard snapshot: `ghostmaxxx` at 123,456; local gap is 1,828 instructions.
+- Scanned 509 unique candidate CSVs; 496 complete portfolios and 496,000 rows passed exact replay.
+- Zero strict row improvements over the 125,284 frontier. No submission was made.
+- Next useful step requires a genuinely new synthesis state or an accessible leader artifact; repeating the current public banks is exhausted.
+
 ## M5 — Submission · complete
 
 - The prior 125,301 candidate passed exact replay and was submitted as Kaggle submission `59148759`.

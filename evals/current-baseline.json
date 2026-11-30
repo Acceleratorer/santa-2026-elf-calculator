@@ -2583,5 +2583,14 @@
   ],
   "local_gap_to_public_leader": 1898,
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
-  "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json"
+  "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
+  "latest_user_provided_leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-02T00:45:09Z",
+    "best_score": 123456,
+    "best_team_name": "ghostmaxxx",
+    "source": "user-attached leaderboard screenshot",
+    "gap_to_snapshot": 1828,
+    "top1_reached": false
+  },
+  "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json"
 }

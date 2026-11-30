@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-12-02T00:45:09Z",
+  "scope": "workspace-wide candidate audit plus newest public kernel outputs",
+  "frontier_before": 125284,
+  "candidate_audit": {
+    "unique_candidate_files": 509,
+    "complete_valid_portfolios": 496,
+    "validated_rows": 496000,
+    "strictly_shorter_rows": 0,
+    "strict_saving": 0,
+    "best_complete_scores": [125284, 125285, 125286]
+  },
+  "newest_kernel_outputs": [
+    {"source": "mahdiseddigh/santa-2026-public-submission-merger", "score": 125286, "valid": true},
+    {"source": "alexchilton/rudolph-the-red-nosed-register-allocator", "score": 125284, "valid": true},
+    {"source": "farshidamira/opprime-six-public-programs-in-1-place", "score": 125284, "valid": true},
+    {"source": "avazaku/elf-calc-live-range-compactor", "score": 125284, "valid": true},
+    {"source": "eldlabl0/elf-calculato-structural-analysis", "score": 125284, "valid": true},
+    {"source": "hillsidecollective/hillside-open-frontier-verified", "score": 125289, "valid": true},
+    {"source": "zhurunda/santa-2026-verified-frontier-cf-audit", "score": 125290, "valid": true},
+    {"source": "b05204047elias/santa-2026-1-in-3-puzzles-overshoot-its-target", "score": 125324, "valid": true},
+    {"source": "b05204047elias/santa-2026-value-dag-guide-eda", "score": 125328, "valid": true},
+    {"source": "viktorbarbarich/santa-2026-value-graph-lns-in-c-125-300", "score": 125300, "valid": true}
+  ],
+  "frontier_after": 125284,
+  "submission_made": false,
+  "leaderboard_snapshot": {
+    "best_score": 123456,
+    "best_team_name": "ghostmaxxx",
+    "source": "user-attached leaderboard screenshot",
+    "gap": 1828,
+    "top1_reached": false
+  },
+  "decision": "No Kaggle submission: no strict exact-replay improvement was found."
+}

@@ -471,3 +471,11 @@
 ## 2026-11-30 20:14 UTC — live leaderboard refresh
 
 - Kaggle CLI reports `ghostmaxxx` at **123,386** and `wata` at **123,388**. The exact-valid local frontier remains **125,284**, so the current gap is **1,898**. Top 1 is not reached; no submission was made because the optimizer and pool audits found no strict improvement.
+
+## 2026-12-02 00:45 UTC — workspace-wide candidate audit
+
+- Scanned 509 unique candidate CSV files already present in the workspace. 496 complete portfolios passed exact replay, covering 496,000 rows.
+- No candidate row was shorter than the exact-valid 125,284 frontier; the strict saving total was zero.
+- Downloaded newest public kernel outputs from the merger, Alex, OpPrime, Avazaku, Elias, Hillside, ZhuRunda, and Viktor. The best outputs tied at 125,284.
+- The user-provided leaderboard screenshot shows `ghostmaxxx` at 123,456, so the current gap is 1,828. The Kaggle CLI endpoint returned 403 during this check; no conflicting live score is claimed.
+- No Kaggle submission was made. Machine-readable details are in `evals/public-refresh-negative-2026-12-02T0045Z.json`.

@@ -10,7 +10,9 @@ The latest verified frontier is 125,285 instructions over all 1,000 scored puzzl
 
 Kaggle’s current public leaderboard leader is 123,393 at the 2026-11-30 18:08 UTC check. The verified local gap is 1,892 instructions. This is not a top-1 result. Submission `59169264` returned 125,285; the refresh record is `frontier-refresh-2026-12-01T1750Z.json`.
 
-The latest live CLI check at 2026-11-30 20:14 UTC shows `ghostmaxxx` at **123,386** and `wata` at **123,388**. The current verified frontier remains **125,284**, so the live gap is **1,898**; top 1 has not been reached.
+The latest user-provided leaderboard snapshot shows `ghostmaxxx` at **123,456**. The current verified frontier remains **125,284**, so the gap is **1,828**; top 1 has not been reached. The Kaggle CLI endpoint later returned 403 in this session, so the screenshot is kept as the source for this snapshot.
+
+The 2026-12-02 workspace-wide audit replayed 509 unique candidate files, including 496 complete valid portfolios and 496,000 rows. It found zero rows shorter than 125,284; the newest public kernel outputs also tied or missed the frontier. See `public-refresh-negative-2026-12-02T0045Z.json`.
 
 ## Replay
 

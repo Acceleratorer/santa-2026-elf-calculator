@@ -382,3 +382,10 @@
 - New Ishan, Asterios, Alex, Ozertuu, and Goodpjw datasets were merged with the 125,289 frontier.
 - Exact replay stayed valid across 1,000 puzzles and saved one instruction on `scored_0549` (102 to 101).
 - Output SHA-256: `B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC`; Kaggle submission `59163024` returned 125,288.
+
+
+## 2026-11-30 15:44 UTC — refresh to 125,287
+
+- Goodpjw and Ozertuu kernel outputs independently supplied a valid 115-instruction program for `scored_0948`, one shorter than the 125,288 frontier.
+- Exact replay is valid across all 1,000 puzzles; output SHA-256: `589C56A336677267EABFA1242A8087A3305849FBFAA496C51DE548DBA2A7EBE3`.
+- Kaggle submission `59164911` returned 125,287.

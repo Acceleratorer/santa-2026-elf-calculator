@@ -58,6 +58,11 @@
 - Reproduce one additional optimizer stage from Goodpjw’s Apache-2.0 toolkit on practice puzzles, then carry only replay-valid strict savings to a scored holdout.
 - Keep Kaggle submission score separate from exact local replay and submit only after checking the current public leaderboard and validating all 1,000 rows.
 
+## 2026-11-30 17:36 UTC — refresh checkpoint
+
+- Five newest complete public outputs were exact-valid and produced zero strict improvements over 125,286.
+- Keep the current frontier and prioritize genuinely new synthesis states or accessible public rows; avoid repeating byte-identical 125,286 lineages.
+
 ## 2026-11-29 23:07 UTC — public frontier refresh and submission
 
 - Replayed 9 candidate paths from the newest public dataset versions. Five were SHA-256-unique complete files and four were byte-identical paths; every complete candidate was valid across all 1,000 puzzles.

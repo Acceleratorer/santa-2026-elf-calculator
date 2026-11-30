@@ -1,0 +1,38 @@
+{
+  "checked_at_utc": "2026-12-02T00:55:36Z",
+  "competition": "santa-2026",
+  "frontier_before": 125284,
+  "frontier_after": 125283,
+  "scored_puzzles": 1000,
+  "invalid_programs": 0,
+  "candidate_inputs": [
+    "data/processed/frontier-plus-2026-12-01T2000Z.csv",
+    "work/kaggle-live-new-20261202b/farshidamira__opprime-six-public-programs-in-1-place/submission.csv",
+    "work/kaggle-live-new-20261202b/goodpjw2008__santa-2026-triwalk-live-annealing-lb-125-283/submission.csv",
+    "work/kaggle-live-new-20261202b/goodpjw2008__santa-2026-triwalk-live-annealing-lb-125-283/submission_live_merge.csv",
+    "work/kaggle-live-new-20261202b/ozertuu__santa-2026-verified-frontier-lb-125-283/submission.csv"
+  ],
+  "selected_sources": {
+    "data/processed/frontier-plus-2026-12-01T2000Z.csv": 999,
+    "work/kaggle-live-new-20261202b/farshidamira__opprime-six-public-programs-in-1-place/submission.csv": 1
+  },
+  "changed_puzzles": [
+    {"puzzle_id": "scored_0081", "previous_instructions": 113, "instructions": 112, "saving": 1}
+  ],
+  "output_path": "work/frontier-plus-2026-12-02T0045Z.csv",
+  "output_sha256": "BBA90F14EF4C0546C92AAD6E355FECD44DFE1724FFDFD408F13B51ED4475EBA3",
+  "submission": {
+    "ref": "59174880",
+    "public_score": 125283,
+    "status": "COMPLETE",
+    "exact_replay_matches": true
+  },
+  "leaderboard_snapshot": {
+    "best_score": 123386,
+    "best_team_name": "ghostmaxxx",
+    "second_score": 123388,
+    "source": "Kaggle CLI",
+    "gap": 1897,
+    "top1_reached": false
+  }
+}

@@ -1,6 +1,6 @@
 # Research sources
 
-Last checked 2026-11-27 22:53 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json and the [latest frontier refresh](FRONTIER-REFRESH-2026-11-27.md).
+Last checked 2026-11-30 00:10 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the [latest frontier refresh](FRONTIER-REFRESH-2026-11-29T2348Z.md).
 
 ## Competition pages and data
 
@@ -13,7 +13,7 @@ Last checked 2026-11-27 22:53 UTC. Kaggle pages and public artifacts change freq
 
 ## Latest public candidates checked
 
-The latest exact public-input merge replays to 127,167 instructions across all 1,000 scored puzzles. The best visible leaderboard score was 123,955 at 22:53 UTC, leaving 3,212 instructions between the local portfolio and first place. This remains a local replay, not a leaderboard submission. The input hashes are in evals/public-audit-inputs.json; recent exact replay checks are in evals/current-baseline.json and the dated frontier refresh report.
+The latest exact public-input merge replays to 126,572 instructions across all 1,000 scored puzzles. The best visible leaderboard score was 123,500 at 00:10 UTC, leaving 3,072 instructions between the local portfolio and first place. Kaggle submission `59127778` returned 126,572. The input hashes are in evals/public-audit-inputs.json; the exact replay and no-op live probe are recorded in evals/current-baseline.json and evals/live-probe-2026-11-30T0010Z.json.
 
 - Earlier snapshot: [Ozertuu — Multi-Engine Frontier, 127,644](https://www.kaggle.com/code/ozertuu/santa-2026-multi-engine-frontier-lb-127-644). The Kaggle CLI reported an unknown license when this version was retrieved; its portfolio remains local and is not redistributed here.
 - [Ozertuu — Verified Programs dataset](https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs).

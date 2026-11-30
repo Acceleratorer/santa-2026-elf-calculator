@@ -324,3 +324,17 @@
 - The manifest now records 359 unique files across 493 candidate paths (134 duplicate paths). Output SHA-256: `85629EB1B5DD1182B06C536DDC304AF38BA69E369D2329D2C3FC1CCAB06ABE3D`.
 - Submitted `frontier-plus-2026-11-29T2307Z.csv` as Kaggle submission `59126621`; Kaggle returned public score 126,576. The public leader remained 123,500, leaving a 3,076-instruction gap. Top 1 was not reached.
 - Full replay provenance is in `evals/frontier-refresh-2026-11-29T2313Z.json`; raw inputs and generated portfolios remain outside Git.
+
+## 2026-11-29 23:48 UTC — refresh and submit the 126,572 frontier
+
+- Harvested the newest Goodpjw Triwalk, Ozertuu verified-frontier, and Yusuke hourly-frontier kernel outputs. Four complete files were byte-new; all replayed validly across 1,000 puzzles.
+- The exact merge moved from 126,576 to **126,572** instructions, saving four on `scored_0379` (106→104) and `scored_0936` (139→137). The output hash is `F564DE5E65B9360B7F031C6D99743815E9991F49B618F2502CCD69D04ED03B6D`.
+- Submitted `frontier-plus-2026-11-29T2348Z.csv` as Kaggle submission `59127778`; Kaggle returned public score 126,572. The public leader remained 123,500, leaving a 3,072-instruction gap. Top 1 was not reached.
+- Atakan's multiplier, interface, joint, whole-graph, product-distance, reverse-bridge, tail-rollout, and cumulative-set probes on the top 20 headroom puzzles were valid but produced zero strict improvements. Full replay and source hashes are in `evals/frontier-refresh-2026-11-29T2348Z.json`.
+
+## 2026-11-30 00:10 UTC — live candidate probe
+
+- Checked the newest public kernel runs and refreshed direct submissions, including Asterios, Alex, Goodpjw, Ozertuu, and the latest public pool artifacts.
+- Thirteen direct candidate CSVs replayed validly against the 1,000 scored puzzles. The Yusuke pool contributed 15,102 valid rows; its shortest per-puzzle projection scored 126,600.
+- Merging the direct candidates with the 126,572 frontier reproduced the same output hash, `F564DE5E65B9360B7F031C6D99743815E9991F49B618F2502CCD69D04ED03B6D`, with zero strict improvements. No duplicate Kaggle submission was made.
+- The public leader remained 123,500 at the live check, so the verified gap remains 3,072. Full probe hashes and kernel timestamps are in `evals/live-probe-2026-11-30T0010Z.json`.

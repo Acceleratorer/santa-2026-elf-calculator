@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-01T17:07:20Z",
+  "competition": "santa-2026",
+  "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-263",
+  "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-263",
+  "baseline_path": "work/merge-refresh-1653.csv",
+  "baseline_score": 125263,
+  "candidate_path": "work/merge-refresh-1705.csv",
+  "candidate_score": 125262,
+  "strict_improvements": 1,
+  "changed_puzzles": [
+    "scored_0294"
+  ],
+  "changes": [
+    {
+      "puzzle_id": "scored_0294",
+      "previous_instructions": 142,
+      "instructions": 141
+    }
+  ],
+  "valid": true,
+  "output_sha256": "b8dd3179c828687d5a2f64287e830c35c02a19ed553910fcdbafdf41d82c2c46",
+  "submission_ref": "59215775",
+  "public_score": 125262,
+  "exact_replay_matches": true,
+  "decision": "new_frontier"
+}

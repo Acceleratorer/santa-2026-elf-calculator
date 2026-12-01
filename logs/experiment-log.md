@@ -665,3 +665,12 @@
 - Output SHA-256: `D849BEBF1490B66DB214728919E53CE38D3AC14444B8CC6E90CBFEDFDA18CA9`.
 - Public CLI leader: `ghostmaxxx` 123,288; verified gap: 1,975. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-01T1657Z.json`.
+
+## 2026-12-01 17:08 UTC — frontier refresh to 125,262
+
+- Goodpjw's newest Triwalk artifact supplied one strict saving: `scored_0294` 142→141.
+- Exact replay passed all 1,000 rows at **125,262 instructions**.
+- Kaggle submission **59215775** returned **125,262**, matching local replay.
+- Output SHA-256: `B8DD3179C828687D5A2F64287E830C35C02A19ED553910FCDBAFDF41D82C2C46`.
+- Public CLI leader: `ghostmaxxx` 123,276; verified gap: 1,976. Top 1 remains unreached.
+- Machine-readable provenance: `evals/frontier-refresh-2026-12-01T1707Z.json`.

@@ -828,3 +828,8 @@
 - A second 50-row probe canonicalized existing frontier programs into value DAGs. One graph-level reduction appeared, but the generic 48-register scheduler could not emit a legal program for any tested high-pressure row; zero valid candidate rows and zero strict updates.
 - Evidence: `evals/goutam-adapter-negative-20261202.json` and `evals/goutam-frontier-canonicalization-negative-20261202.json`.
 - Live Kaggle CLI leader is `ghostmaxxx` at 123,123; exact local frontier remains 125,259, gap 2,136. No duplicate submission was made.
+
+## 2026-12-02 — live leaderboard metadata correction
+
+- Corrected the UTC timestamp on `evals/leaderboard-refresh-20261202T0000Z.json` to the captured Kaggle CLI check at 2026-12-01 23:01:31 UTC.
+- Updated `evals/current-baseline.json` to point at that snapshot: `ghostmaxxx` 123,123, local frontier 125,259, verified gap 2,136, top 1 false.

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T00:00:00Z",
+  "checked_at_utc": "2026-12-01T23:01:31Z",
   "competition": "santa-2026",
   "source": "Kaggle CLI",
   "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20",

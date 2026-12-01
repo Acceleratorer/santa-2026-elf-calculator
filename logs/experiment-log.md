@@ -1,212 +1,212 @@
-## 2026-12-02 � Raunak native LNS negative control
+## 2026-12-02 — Raunak native LNS negative control
 
-- Extracted Raunak Dey�s self-contained C++17 value-DAG LNS from the public notebook and compiled it locally with `g++ -O2 -std=c++17`.
-- Probed the 40 longest frontier rows twice (2�3 seconds per row) and the 100 longest rows (8 seconds per row, 8 workers; pair destroy 25%, KMAX=3, DEEPK=1, beam 40).
+- Extracted Raunak Dey’s self-contained C++17 value-DAG LNS from the public notebook and compiled it locally with `g++ -O2 -std=c++17`.
+- Probed the 40 longest frontier rows twice (2–3 seconds per row) and the 100 longest rows (8 seconds per row, 8 workers; pair destroy 25%, KMAX=3, DEEPK=1, beam 40).
 - All 135 emitted candidate rows were exact-valid; **0 strict improvements**. The probe totals stayed 10,017/10,017 and 27,305/27,305 against the frontier rows.
 - Evidence: `evals/raunak-lns-negative-20261202.json` and `work/raunak-validation-20261202.json`. The exact-valid frontier remains **125,259**; no duplicate Kaggle submission was made.
 
 # Experiment log
 
-## 2026-12-02 — frontier refresh to 125,260
+## 2026-12-02 â€” frontier refresh to 125,260
 
-- Fresh Sefa HYPERWALK and Goodpjw DAG-LNS datasets supplied one strict exact-valid row improvement: `scored_0205` 120→118.
+- Fresh Sefa HYPERWALK and Goodpjw DAG-LNS datasets supplied one strict exact-valid row improvement: `scored_0205` 120â†’118.
 - The rebuilt portfolio passed exact replay for all 1,000 puzzles at **125,260**; SHA-256 is `3FE6D95205850BA9893F90DA9A70328EFD60B02C7F414F20E1BDA2B368D8329`.
 - Kaggle submission **59220344** returned **125,260**, matching local replay. Evidence: `evals/frontier-refresh-20261202T1931Z.json`.
 
-## 2026-12-02 — new-artifact audit at 125,260
+## 2026-12-02 â€” new-artifact audit at 125,260
 
 - Audited 40 unique CSV artifacts from seven newly downloaded Kaggle datasets; one parse error, zero invalid shorter rows, and zero strict candidates.
 - Evidence: `evals/frontier-audit-20261202T1934Z.json`.
 
-## 2026-12-02 — HYPERWALK hotspot negative control
+## 2026-12-02 â€” HYPERWALK hotspot negative control
 
 - Ran Sefa HYPERWALK on 25 manifest hotspot puzzles for 20 seconds per row with 8 workers.
 - Output remained exact-valid and byte-identical at 125,260; zero strict improvements. Evidence: `evals/hyperwalk-hotspots-negative-20261202.json`.
 
-## 2026-12-02 — HYPERWALK MEGA-LNS 10-row negative control
+## 2026-12-02 â€” HYPERWALK MEGA-LNS 10-row negative control
 
 - Ran the native HYPERWALK scheduler on the 10 longest frontier rows for 20 seconds per row with 8 workers and 59 MEGA-LNS value-set candidates.
 - All 1,000 output rows replayed exactly; the output hash stayed `B8DD3179C828687D5A2F64287E830C35C02A19ED553910FCDBAFDF41D82C2C46` at 125,262 instructions.
 - Zero strict row improvements were found, so no Kaggle submission was made. Evidence: `evals/hyperwalk-mega-negative-20261202.json`.
 
-## 2026-12-02 — live leaderboard refresh after HYPERWALK probe
+## 2026-12-02 â€” live leaderboard refresh after HYPERWALK probe
 
 - Kaggle CLI reports `ghostmaxxx` at **123,123**, `Smart Manoj` at **123,263**, and `wata` at **123,298**.
 - The exact-valid local frontier remains **125,262**, leaving a verified gap of **2,139** instructions. Top 1 is not reached.
 - Evidence: `evals/leaderboard-refresh-20261202T1916Z.json`.
 
-## 2026-11-26 — establish a replayable public baseline
+## 2026-11-26 â€” establish a replayable public baseline
 
 - Downloaded the official puzzles, practice puzzles, and sample submission with the Kaggle CLI. The scored set contains 1,000 puzzles; practice contains 200.
 - Downloaded public programs and replayed the full portfolios with the local exact referee.
 - A stratified 20-puzzle DAG-aware exact cone re-synthesis trial found no instruction savings.
-- The retained live-range notebook’s MILP recipe pass reported recipe selections but no instruction savings on its public frontier.
+- The retained live-range notebookâ€™s MILP recipe pass reported recipe selections but no instruction savings on its public frontier.
 - No Kaggle submission was made.
 
-## 2026-11-26 — refresh the frontier and test value-set search
+## 2026-11-26 â€” refresh the frontier and test value-set search
 
 - Replayed public datasets and notebook outputs, then merged the shortest valid programs.
 - A 24-puzzle pilot with triwalk, setwalk, and the slack annealer found no strict savings; details are in evals/value-walk-pilot.json.
 - No Kaggle submission was made.
 
-## 2026-11-26 18:24 UTC — refresh and audit the frontier
+## 2026-11-26 18:24 UTC â€” refresh and audit the frontier
 
-- Replayed Alex Chilton’s Rudolph output and Asterios’s Apache-2.0 dataset. The two-input shortest-valid merge scored 127,670 across all 1,000 puzzles.
+- Replayed Alex Chiltonâ€™s Rudolph output and Asteriosâ€™s Apache-2.0 dataset. The two-input shortest-valid merge scored 127,670 across all 1,000 puzzles.
 - A wider 86-portfolio audit also scored 127,670, but its complete input manifest was not retained.
 - The leaderboard snapshot was 124,413. The local public frontier was 3,257 instructions behind.
 - Rudolph ruin-and-recreate, Asterios jointcut, and suffix-rebuild pilots found no strict savings on their tested samples. See the separate eval records.
 
-## 2026-11-26 18:55 UTC — verify a public program improvement
+## 2026-11-26 18:55 UTC â€” verify a public program improvement
 
-- Asterios’s Apache-2.0 notebook exposed a 104-instruction replacement for scored_0456, attributed to goodpjw2008’s Apache-2.0 triwalk optimizer.
+- Asteriosâ€™s Apache-2.0 notebook exposed a 104-instruction replacement for scored_0456, attributed to goodpjw2008â€™s Apache-2.0 triwalk optimizer.
 - The patch reduced the then-current merge from 127,664 to 127,663. This historical patch is no longer needed for the current frontier.
 - The 79-file audit replayed to 127,664 before that patch. Its manifest was later expanded and superseded by the newer audit.
 
-## 2026-11-26 19:51 UTC — audit the refreshed public pool
+## 2026-11-26 19:51 UTC â€” audit the refreshed public pool
 
 - The exact 93-input audit replayed to 127,646 across all 1,000 puzzles, with output SHA-256 128576524934F45650D78F2828A9466E28982CCF0D62A35398CE680F39F8D9F2.
 - The scored puzzle file hash remained unchanged.
 - The leaderboard snapshot was 124,386. No Kaggle submission was made.
 
-## 2026-11-26 20:11 UTC — update to the latest verified frontier
+## 2026-11-26 20:11 UTC â€” update to the latest verified frontier
 
-- Refreshed Kaggle’s public kernels and datasets, then replayed the new candidates. The latest Ozertuu output and its dataset copy both score 127,644; the refreshed Asterios, Alex Chilton, and Viktor Barbarich files score 127,645, and Ishan Karnick’s file scores 127,647.
+- Refreshed Kaggleâ€™s public kernels and datasets, then replayed the new candidates. The latest Ozertuu output and its dataset copy both score 127,644; the refreshed Asterios, Alex Chilton, and Viktor Barbarich files score 127,645, and Ishan Karnickâ€™s file scores 127,647.
 - The refreshed audit kept the original 93 paths and added seven distinct file contents. The 100 path entries contained 77 unique hashes and 23 byte-identical copies.
 - The merge across those 100 path entries was valid at 127,644 instructions. Selected source counts and input hashes were recorded in evals/public-audit-inputs.json. Output SHA-256: 22007EEF6A4ACCE4155C68A0842CFA02B2292E808B7819B19BE9197B636CB35B.
-- Kaggle’s leaderboard was checked at 20:05 UTC: 124,386. The verified local gap is 3,258 instructions. No Kaggle submission was made.
+- Kaggleâ€™s leaderboard was checked at 20:05 UTC: 124,386. The verified local gap is 3,258 instructions. No Kaggle submission was made.
 
-## 2026-11-26 20:19 UTC — replay the newest Ishan portfolio
+## 2026-11-26 20:19 UTC â€” replay the newest Ishan portfolio
 
-- Ishan Karnick’s dataset updated at 20:12 UTC and its notebook ran at 20:13 UTC. The dataset and kernel output are byte-identical; both validate at 127,645 instructions.
+- Ishan Karnickâ€™s dataset updated at 20:12 UTC and its notebook ran at 20:13 UTC. The dataset and kernel output are byte-identical; both validate at 127,645 instructions.
 - Added that unique file to the 101-path audit. The paths contain 78 unique file hashes and 23 duplicate copies. Rebuilding from 78 unique files remains valid at 127,644 with the same output hash, so the new portfolio adds no shorter rows.
-- Kaggle’s leaderboard check at 20:19 UTC still shows 124,386 at the top, leaving a 3,258-instruction gap. No Kaggle submission was made.
+- Kaggleâ€™s leaderboard check at 20:19 UTC still shows 124,386 at the top, leaving a 3,258-instruction gap. No Kaggle submission was made.
 
-## 2026-11-26 20:25 UTC — refresh the leaderboard
+## 2026-11-26 20:25 UTC â€” refresh the leaderboard
 
 - The public candidate list is unchanged; the best verified local portfolio remains 127,644.
-- Kaggle’s leaderboard now shows 124,367, submitted at 20:24:51 UTC. The local gap is 3,277 instructions. No Kaggle submission was made.
+- Kaggleâ€™s leaderboard now shows 124,367, submitted at 20:24:51 UTC. The local gap is 3,277 instructions. No Kaggle submission was made.
 
-## 2026-11-27 10:17 UTC — replay the latest public frontier
+## 2026-11-27 10:17 UTC â€” replay the latest public frontier
 
 - Downloaded the newest public notebook outputs for Ozertuu, Ishan Karnick, Goodpjw, Viktor Barbarich, Elias Shieh, Alex Chilton, Evgen Dvorkin, ByteTraveller, RoyalAceCat, and AADIGUPTA.
 - All 10 candidate CSVs replayed successfully across 1,000 puzzles. Their individual totals range from 127,341 to 127,361; one Ishan file is byte-identical to a Goodpjw file, and a non-submission analysis CSV was excluded.
 - The exact merge of 86 unique candidates scored 127,341 with zero invalid programs. This is 303 instructions below the previous local frontier. Output SHA-256: A1BCCD0D2D79AEFEFB30E57DE42385587FB4115506C17E27EB38D815B0FC9337.
 - The candidate manifest now records source links and available run/retrieval metadata. Legacy artifact versions that were not captured are marked as unavailable rather than inferred.
-- Kaggle’s leading public score was 124,099 at 10:29 UTC, leaving a 3,242-instruction gap. No Kaggle submission was made.
+- Kaggleâ€™s leading public score was 124,099 at 10:29 UTC, leaving a 3,242-instruction gap. No Kaggle submission was made.
 
-## 2026-11-27 10:43 UTC — update the public frontier to 127,335
+## 2026-11-27 10:43 UTC â€” update the public frontier to 127,335
 
-- Replayed Ozertuu’s 10:40:19 UTC kernel output. It is valid across all 1,000 puzzles at 127,335 instructions.
+- Replayed Ozertuuâ€™s 10:40:19 UTC kernel output. It is valid across all 1,000 puzzles at 127,335 instructions.
 - Merging it with the audited pool reduced the verified total from 127,340 to 127,335. The manifest now pins 91 unique inputs from 116 candidate paths; 25 byte-identical paths are recorded separately.
 - Rebuilt from the manifest after verifying every input and puzzle hash. Output SHA-256: 76C9BBE0D5BF3C9A631D83094398514A64BD5709F67A6BC2813406E1BECA7C2F.
 - A newer Goodpjw run reported 127,338 in its title, but its downloaded output contained no submission-shaped CSV and was not replayed.
-- Kaggle’s leading public score was 124,099 at 10:42 UTC, leaving a 3,236-instruction gap. No Kaggle submission was made.
+- Kaggleâ€™s leading public score was 124,099 at 10:42 UTC, leaving a 3,236-instruction gap. No Kaggle submission was made.
 
-## 2026-11-27 10:50 UTC — update the public frontier to 127,334
+## 2026-11-27 10:50 UTC â€” update the public frontier to 127,334
 
-- Replayed Viktor Barbarich’s 10:45:20 UTC kernel output. It is valid across all 1,000 puzzles at 127,334 instructions.
+- Replayed Viktor Barbarichâ€™s 10:45:20 UTC kernel output. It is valid across all 1,000 puzzles at 127,334 instructions.
 - Adding the output to the audited pool reduced the verified total by one instruction. The manifest now pins 92 unique inputs from 117 candidate paths; 25 duplicate paths remain provenance-only.
 - Rebuilt from the manifest after checking the puzzle and every candidate SHA-256. Output SHA-256: E5D330E45C0B9AD355C25CBEFE09C916F385EBFC0A535C096EC2F8B7F6F08120.
-- Kaggle’s leading public score was 124,099 at 10:49 UTC, leaving a 3,235-instruction gap. No Kaggle submission was made.
+- Kaggleâ€™s leading public score was 124,099 at 10:49 UTC, leaving a 3,235-instruction gap. No Kaggle submission was made.
 
-## 2026-11-27 10:56 UTC — refresh the leaderboard and public runs
+## 2026-11-27 10:56 UTC â€” refresh the leaderboard and public runs
 
 - The leaderboard still shows 124,099 at the top; the verified local frontier remains 127,334, a 3,235-instruction gap.
-- Goodpjw’s newest kernel title reports 127,333, but Kaggle’s output endpoint returned no CSV. It was not replayed or added to the verified pool.
+- Goodpjwâ€™s newest kernel title reports 127,333, but Kaggleâ€™s output endpoint returned no CSV. It was not replayed or added to the verified pool.
 
-## 2026-11-27 11:23 UTC — refresh the public frontier to 127,329
+## 2026-11-27 11:23 UTC â€” refresh the public frontier to 127,329
 
 - Refreshed Alex Chilton, Ozertuu, Goodpjw, Ishan Karnick, and Viktor Barbarich datasets and kernel outputs. Every distinct candidate file replayed validly across all 1,000 scored puzzles. The newest Ozertuu and Goodpjw portfolios each replay at 127,330; merging Ozertuu with the 127,333 local frontier saves three instructions on scored_0230, scored_0456, and scored_0509.
-- Elias Shieh and Viktor Barbarich each published another 127,330 output; neither shortened the merged portfolio. ELDLABL0’s structural-analysis output also replays at 127,330 and shortens scored_0031 from 237 to 236 instructions.
+- Elias Shieh and Viktor Barbarich each published another 127,330 output; neither shortened the merged portfolio. ELDLABL0â€™s structural-analysis output also replays at 127,330 and shortens scored_0031 from 237 to 236 instructions.
 - The final public-input merge is 127,329 instructions with zero invalid programs. It improves the 127,334 checkpoint by five instructions. Output SHA-256: 5167FAFCE4AF9B7B60CD5AE76CE1F75A408304BC6019663829AED413C3DAFBD8.
 - The manifest now records 104 unique candidate inputs from 136 candidate paths; 32 byte-identical paths are provenance-only. Puzzle and input SHA-256 values are pinned in evals/public-audit-inputs.json.
 - The Deterministic Atlas Solver output replayed at 131,946 on scored puzzles and 32,650 on practice; its merge added no savings. Other fresh candidates that tied or scored higher than the current frontier were retained in the audit manifest.
-- Kaggle’s leading visible score remained 124,099 at 11:23 UTC, leaving a 3,230-instruction gap. No Kaggle submission was made.
+- Kaggleâ€™s leading visible score remained 124,099 at 11:23 UTC, leaving a 3,230-instruction gap. No Kaggle submission was made.
 
-## 2026-11-27 11:47 UTC — verify the latest public candidate
+## 2026-11-27 11:47 UTC â€” verify the latest public candidate
 
-- Replayed Viktor Barbarich’s 11:38 UTC output: 127,329 instructions across 1,000 puzzles, zero invalid programs; SHA-256 `48AE9CDBA49644E6398DCA65ED585D6CA26C116ED233FDC3BA11D9C28ABC2062`.
+- Replayed Viktor Barbarichâ€™s 11:38 UTC output: 127,329 instructions across 1,000 puzzles, zero invalid programs; SHA-256 `48AE9CDBA49644E6398DCA65ED585D6CA26C116ED233FDC3BA11D9C28ABC2062`.
 - Rebuilt with 105 unique inputs from 137 candidate paths, omitting 32 byte-identical paths. The verified portfolio stayed at 127,329 with the same output SHA-256, `5167FAFCE4AF9B7B60CD5AE76CE1F75A408304BC6019663829AED413C3DAFBD8`; the new candidate supplied no selected rows.
 - Kaggle CLI public leaderboard check at 11:47 UTC: 124,099, leaving a 3,230-instruction gap. No submission was made. The updated audit is in `evals/public-audit-inputs.json`; the checkpoint is in `evals/frontier-refresh-2026-11-27T1147Z.json`.
 
-## 2026-11-27 12:11 UTC — merge the newest public optimizer outputs
+## 2026-11-27 12:11 UTC â€” merge the newest public optimizer outputs
 
 - Refreshed recent ELDLABL0, Goodpjw, Ishan Karnick, and Viktor Barbarich kernel outputs. All downloaded CSVs replay validly across 1,000 puzzles; the Goodpjw and ELDLABL0 outputs are byte-identical at 127,328.
 - Added three distinct files to the pinned audit. The 108-input merge across 143 candidate paths (35 duplicates) scores 127,328 with zero invalid programs; output SHA-256 `72FDB07A176DDF46D80B52B5D6A518CA87462B32C722D0888950169FD1435A8F`. It saves one instruction on `scored_0463` (96 to 95).
 - Kaggle CLI public leaderboard check at 12:11 UTC: 124,099, leaving a 3,229-instruction gap. No submission was made. Full candidate and score details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T1211Z.json`.
 
-## 2026-11-27 13:19 UTC — verify the 127,322 public frontier
+## 2026-11-27 13:19 UTC â€” verify the 127,322 public frontier
 
-- Refreshed 12:57 UTC candidate outputs, the latest OpPrime output, and Goodpjw’s 13:14 UTC run. The seven unique new files replayed validly; Goodpjw’s latest file scores 127,322, and its two output paths are byte-identical.
+- Refreshed 12:57 UTC candidate outputs, the latest OpPrime output, and Goodpjwâ€™s 13:14 UTC run. The seven unique new files replayed validly; Goodpjwâ€™s latest file scores 127,322, and its two output paths are byte-identical.
 - Rebuilt the portfolio from 122 unique files across 167 candidate paths (45 duplicate paths). The valid merge scores 127,322 across all 1,000 puzzles and shortens `scored_0144` from 105 to 104 instructions. Output SHA-256: `D458A4E3FC322C8CFF95ABD30A7B94E41AC4D606EE3372B18CD238D55AAE2B9D`.
-- Kaggle’s public leaderboard check at 13:19 UTC remained 124,099, leaving a 3,223-instruction gap. No submission was made. The audit and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T1319Z.json`.
+- Kaggleâ€™s public leaderboard check at 13:19 UTC remained 124,099, leaving a 3,223-instruction gap. No submission was made. The audit and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T1319Z.json`.
 
-## 2026-11-27 13:27 UTC — compare two practice-first optimizer pilots
+## 2026-11-27 13:27 UTC â€” compare two practice-first optimizer pilots
 
 - Deterministic target-branch pruning reduced the 200-puzzle practice portfolio from 32,650 to 32,649 by shortening `practice_0098` from four instructions to three. Applying it to the current scored frontier saved nothing; the result remained valid at 127,322.
 - A temporary fix for missing operand producers allowed the public CP-SAT recombination notebook to run on the five longest practice programs. It returned no scheduleable candidate on those puzzles; OR-Tools remained isolated with `uvx` and no project dependency was added.
 - Separate input hashes, puzzle IDs, timing, and results are recorded in `evals/target-branch-prune-practice-pilot-2026-11-27T1327Z.json` and `evals/cpsat-practice-pilot-2026-11-27T1327Z.json`.
 
-## 2026-11-27 14:55 UTC — refresh public frontier to 127,316
+## 2026-11-27 14:55 UTC â€” refresh public frontier to 127,316
 
-- Replayed 25 candidate paths from the 14:24–14:55 Kaggle refreshes; 17 file contents were new after hash deduplication. The refreshed pool has 139 unique inputs across 192 paths, with 53 duplicate paths recorded separately.
+- Replayed 25 candidate paths from the 14:24â€“14:55 Kaggle refreshes; 17 file contents were new after hash deduplication. The refreshed pool has 139 unique inputs across 192 paths, with 53 duplicate paths recorded separately.
 - The valid merge scores 127,316 over all 1,000 puzzles, three instructions below the 127,319 checkpoint. Goodpjw's 127,316 output supplies the changes on scored_0334, scored_0588, and scored_0591; output SHA-256: 34E2FC2B4F5510EC1E999BA8BF53F065A4298EE5960853B90B16817E187EC026.
 - Kaggle CLI leaderboard check at 14:55 UTC: 124,053, leaving a 3,263-instruction local gap. No submission was made.
 - Goodpjw's 14:51 kernel output and 14:49 dataset snapshot agree byte-for-byte at 127,316. The 127,317 Viktor/ELDLABL0 candidates and Ishan's 127,318 candidate were also replayed and did not shorten the merge.
 - Alex Chilton's 14:32 kernel output request returned no downloadable CSV. Its retrieved 127,320 candidate remains in the replay audit.
 - Removed 105 ignored scratch files from data/processed; kept the current frontier and the historical artifacts referenced by evaluation records.
 
-## 2026-11-27 15:27 UTC — test target-block rebuilding on practice
+## 2026-11-27 15:27 UTC â€” test target-block rebuilding on practice
 
 - Compiled Atakan Aldemir's Apache-2.0 `elf_block_rebuild` source from the Goodpjw dataset and ran it for one second each on the 20 practice puzzles with the largest measured headroom. Every returned program replayed; none was strictly shorter than the 32,649-instruction practice baseline.
 - The source hashes, parameters, sample IDs, input hash, and runtime are in `evals/block-rebuild-practice-pilot-2026-11-27T1520Z.json`. The trial output matched the baseline byte-for-byte and was discarded.
 
-## 2026-11-27 15:30 UTC — test shared synthesis on practice
+## 2026-11-27 15:30 UTC â€” test shared synthesis on practice
 
 - Ran the Apache-2.0 from-scratch shared-synthesis stage on the three practice puzzles with the largest measured headroom. It generated longer programs and no strict savings; the 32,649-instruction practice portfolio stayed unchanged.
 - Parameters, source hashes, generated lengths, and replay result are in `evals/shared-synthesis-practice-pilot-2026-11-27T1530Z.json`. The duplicate output was discarded.
 
-## 2026-11-27 15:37 UTC — refresh the public frontier to 127,310
+## 2026-11-27 15:37 UTC â€” refresh the public frontier to 127,310
 
 - Downloaded and replayed the latest Goodpjw, Ishan, and Viktor outputs. Goodpjw and Ishan's 127,310 portfolios are byte-identical; Goodpjw's distinct live-merge output and Viktor's 127,311 output also validate.
 - The 142-input merge across 196 paths (54 duplicates) scores **127,310** and saves six instructions on four puzzles. Output SHA-256: `E21517675DC5A287B7C61875071FA37FB5907C44E01EF966CC9C0716CD2A29DA`.
 - Kaggle's top public score was 124,053 at 15:37 UTC, leaving a 3,257-instruction gap. No Kaggle submission was made. Full hashes and replay results are recorded in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T1530Z.json`.
 
-## 2026-11-27 16:09 UTC — refresh the public frontier to 127,294
+## 2026-11-27 16:09 UTC â€” refresh the public frontier to 127,294
 
-- Downloaded and replayed the latest Goodpjw 127,296, Ishan 127,296, and Ozertuu 127,296 outputs. Ishan’s file is byte-identical to Goodpjw’s live-merge artifact. Sargis Khachatryan’s live-range compactor output replays at 127,295; Goodpjw’s later output replays at 127,294. Alex Chilton’s newest kernel returned no downloadable output.
+- Downloaded and replayed the latest Goodpjw 127,296, Ishan 127,296, and Ozertuu 127,296 outputs. Ishanâ€™s file is byte-identical to Goodpjwâ€™s live-merge artifact. Sargis Khachatryanâ€™s live-range compactor output replays at 127,295; Goodpjwâ€™s later output replays at 127,294. Alex Chiltonâ€™s newest kernel returned no downloadable output.
 - The 148-file pool across 203 candidate paths (55 byte-identical paths) replays validly at 127,294, saving 16 instructions from the previous 127,310 frontier. Output SHA-256: 80723BC1FE97BF3B3E817D221B72CC86A752F59A0CD0DE9916F62DF10710A2CB.
-- Kaggle’s top public score remained 124,053 at 16:09 UTC, leaving a 3,241-instruction gap. No submission was made. The complete hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1602Z.json.
+- Kaggleâ€™s top public score remained 124,053 at 16:09 UTC, leaving a 3,241-instruction gap. No submission was made. The complete hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1602Z.json.
 
-## 2026-11-27 16:28 UTC — refresh the public frontier to 127,290
+## 2026-11-27 16:28 UTC â€” refresh the public frontier to 127,290
 
 - Downloaded and replayed the latest Ozertuu 127,290, Goodpjw 127,292, Ishan 127,293, and ELDLABL0 127,293 outputs. Every CSV was valid across all 1,000 puzzles.
 - The 153-file pool across 208 candidate paths (55 duplicate paths) replays validly at 127,290, saving four instructions from the previous 127,294 frontier. Output SHA-256: EF6F455AADE01231A5FCE899C4D56CCBC09246733781396F0EC61806A279CF50.
-- Kaggle’s top public score remained 124,053 at 16:28 UTC, leaving a 3,237-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1621Z.json.
+- Kaggleâ€™s top public score remained 124,053 at 16:28 UTC, leaving a 3,237-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1621Z.json.
 
-## 2026-11-27 17:11 UTC — refresh the public frontier to 127,267
+## 2026-11-27 17:11 UTC â€” refresh the public frontier to 127,267
 
 - Downloaded and replayed the latest Goodpjw 127,267, Ozertuu 127,268, Ishan 127,269, Elias 127,280, and ELDLABL0 127,288 outputs. Every CSV was valid across all 1,000 puzzles.
 - The 159-file pool across 214 candidate paths (55 duplicate paths) replays validly at 127,267, saving 23 instructions from the previous 127,290 frontier. Output SHA-256: A0D847A789DC66F34CC570DF0CFA3119D7199AA9A054D443C7B37F3FD0D4F2C3.
 - Kaggle's top public score was 124,010 at 17:11 UTC, leaving a 3,257-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1710Z.json.
 
-## 2026-11-27 17:30 UTC — refresh the public frontier to 127,265
+## 2026-11-27 17:30 UTC â€” refresh the public frontier to 127,265
 
-- Replayed Goodpjw’s 127,265 Triwalk output and its live-merge artifact. Both are valid across all 1,000 puzzles and byte-identical.
+- Replayed Goodpjwâ€™s 127,265 Triwalk output and its live-merge artifact. Both are valid across all 1,000 puzzles and byte-identical.
 - The 160-file pool across 216 candidate paths (56 duplicate paths) replays validly at 127,265, saving two instructions from the previous 127,267 frontier. Output SHA-256: 7806F37C9EC4563A59FB6312CBC0E7E6BCE872B42DD1220233D81CEB53104D80.
-- Kaggle’s top public score remained 124,010 at 17:30 UTC, leaving a 3,255-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1725Z.json.
+- Kaggleâ€™s top public score remained 124,010 at 17:30 UTC, leaving a 3,255-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1725Z.json.
 
-## 2026-11-27 18:07 UTC — refresh the public frontier to 127,263
+## 2026-11-27 18:07 UTC â€” refresh the public frontier to 127,263
 
-- Replayed Goodpjw’s 127,263, Viktor’s 127,263, and ELDLABL0’s 127,264 outputs. All are valid across all 1,000 puzzles; the Goodpjw live-merge and Viktor animated outputs are byte-identical to their paired candidates.
+- Replayed Goodpjwâ€™s 127,263, Viktorâ€™s 127,263, and ELDLABL0â€™s 127,264 outputs. All are valid across all 1,000 puzzles; the Goodpjw live-merge and Viktor animated outputs are byte-identical to their paired candidates.
 - The 163-file pool across 221 candidate paths (58 duplicate paths) replays validly at 127,263, saving two instructions from the previous 127,265 frontier. Output SHA-256: 231D72BA7E6CE7E8CE6579C6B3E6C8811019664DEB2EBE87858D40F2AFA695AC.
-- Kaggle’s top public score remained 124,010 at 18:07 UTC, leaving a 3,253-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1800Z.json.
+- Kaggleâ€™s top public score remained 124,010 at 18:07 UTC, leaving a 3,253-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1800Z.json.
 
-## 2026-11-27 18:21 UTC — refresh the public frontier to 127,240
+## 2026-11-27 18:21 UTC â€” refresh the public frontier to 127,240
 
-- Replayed Goodpjw 127,240, Ishan 127,240, ELDLABL0 127,240, and Elias 127,250 outputs. Every CSV was valid across all 1,000 puzzles; Goodpjw’s live-merge artifact is byte-identical to ELDLABL0’s output.
+- Replayed Goodpjw 127,240, Ishan 127,240, ELDLABL0 127,240, and Elias 127,250 outputs. Every CSV was valid across all 1,000 puzzles; Goodpjwâ€™s live-merge artifact is byte-identical to ELDLABL0â€™s output.
 - The 167-file pool across 226 candidate paths (59 duplicate paths) replays validly at 127,240, saving 23 instructions from the previous 127,263 frontier. Output SHA-256: 5B3FCDC9A0E799A51F16329FAF466F7EB94D047004AE98EA6C813CA437268463.
-- Kaggle’s top public score remained 124,010 at 18:21 UTC, leaving a 3,230-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1820Z.json.
+- Kaggleâ€™s top public score remained 124,010 at 18:21 UTC, leaving a 3,230-instruction gap. No submission was made. Full hashes and row-level replay are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T1820Z.json.
 
 ## 2026-11-27 19:18 UTC - refresh the public frontier to 127,209
 
@@ -252,32 +252,32 @@
 - Replayed Goodpjw 127,176 outputs, Ishan 127,178, ELDLABL0 127,180, and Avazaku 127,181. All five complete outputs were valid across all 1,000 puzzles; Goodpjw's regular and live-merge artifacts are distinct.
 - The 206-file pool across 270 candidate paths (64 duplicate paths) replays validly at 127,176, saving 5 instructions from the previous 127,181 frontier on scored_0319 (205 to 204), scored_0704 (108 to 107), scored_0710 (102 to 101), scored_0772 (107 to 106), and scored_0801 (92 to 91). Output SHA-256: 44B7C29FF80354BE956ACAD9948403E2CC804BAE547177F8AC5636CD4865EC53.
 - Kaggle's top public score was 123,974 at 22:10 UTC, leaving a 3,202-instruction gap. No submission was made. Full hashes and replay details are in evals/public-audit-inputs.json and evals/frontier-refresh-2026-11-27T2210Z.json.
-## 2026-11-27 22:35 UTC — refresh the public frontier to 127,171
+## 2026-11-27 22:35 UTC â€” refresh the public frontier to 127,171
 
-- Replayed Ozertuu’s newest verified-frontier output from the 22:30 UTC kernel run. It validates across all 1,000 scored puzzles at 127,171 instructions; Asterios’s paired analysis reports the same strict change on `scored_0898` (77 to 76) but did not emit a submission CSV.
+- Replayed Ozertuuâ€™s newest verified-frontier output from the 22:30 UTC kernel run. It validates across all 1,000 scored puzzles at 127,171 instructions; Asteriosâ€™s paired analysis reports the same strict change on `scored_0898` (77 to 76) but did not emit a submission CSV.
 - The 212-file pool across 277 candidate paths (65 byte-identical paths) replays validly at 127,171, saving one instruction from the 127,172 checkpoint. Output SHA-256: `0069DFA99116EA1CEA48881F87954E40D8D57EF00EDC8B39AB46FC1609D5AA29`.
-- Kaggle’s top public score was 123,964 at 22:35 UTC, leaving a 3,207-instruction gap. No Kaggle submission was made. Full hashes and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T2235Z.json`.
-## 2026-11-27 22:53 UTC — refresh the public frontier to 127,167
+- Kaggleâ€™s top public score was 123,964 at 22:35 UTC, leaving a 3,207-instruction gap. No Kaggle submission was made. Full hashes and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T2235Z.json`.
+## 2026-11-27 22:53 UTC â€” refresh the public frontier to 127,167
 
 - Replayed six new public outputs from Ozertuu, Goodpjw, Ishan, ELDLABL0, and Hanif. All are valid across the 1,000 scored puzzles; ELDLABL0 supplies three strict improvements and Ozertuu supplies one.
 - The 218-file pool across 283 candidate paths (65 byte-identical paths) replays validly at 127,167, saving four instructions from the 127,171 checkpoint on `scored_0153` (93 to 91), `scored_0297` (112 to 111), and `scored_0319` (203 to 202). Output SHA-256: `49D544996EFC1A55066FE7B3E5FC1259200DB04103B00AC168A22E8C3111D54A`.
-- Kaggle’s top public score was 123,955 at 22:53 UTC, leaving a 3,212-instruction gap. No Kaggle submission was made. Full hashes and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T2245Z.json`.
+- Kaggleâ€™s top public score was 123,955 at 22:53 UTC, leaving a 3,212-instruction gap. No Kaggle submission was made. Full hashes and replay details are in `evals/public-audit-inputs.json` and `evals/frontier-refresh-2026-11-27T2245Z.json`.
 
-## 2026-11-28 14:35 UTC — submit the 127,159 frontier
+## 2026-11-28 14:35 UTC â€” submit the 127,159 frontier
 
 - Merged the 23:45Z and 23:55Z public refreshes into 230 unique inputs. The exact replay was valid at 127,159 instructions; output SHA-256 was `58C229B7D1A132675CDC76B1C30147DA801790AD9F8E119C1FD06A09796CD2B4`.
 - Submitted `frontier-plus-2355Z-all.csv` as Kaggle submission `59056872`; Kaggle returned public score 127,159.
 
-## 2026-11-28 17:13 UTC — refresh and submit the 126,819 frontier
+## 2026-11-28 17:13 UTC â€” refresh and submit the 126,819 frontier
 
 - Pulled the newest public kernels and nine complete dataset portfolios. Every complete candidate replayed validly across all 1,000 scored puzzles.
 - The merged pool reached 126,825 from the kernel batch, then 126,819 after adding the latest dataset files. Six rows improved: `scored_0114`, `scored_0593`, `scored_0813`, `scored_0844`, `scored_0907`, and `scored_0967`.
 - Final output SHA-256: `E14CF247594BF156347275BBE96394C128CC05223AC16283B9E32FE3296B9669`. The manifest now has 256 unique inputs across 326 candidate paths and 70 duplicate paths.
 - Submitted `frontier-plus-2026-11-28T1713Z-datasets.csv` as Kaggle submission `59064547`; Kaggle returned public score 126,819. The leaderboard snapshot was 123,648, leaving a 3,171-instruction gap.
-- Compiled Goodpjw's `elfopt.cpp` and `triwalk.cpp`. The Windows-safe native runner tested the 250 longest programs for 8–10 seconds each with no strict improvement; both runs remained valid at 127,159 before the newer public refresh.
+- Compiled Goodpjw's `elfopt.cpp` and `triwalk.cpp`. The Windows-safe native runner tested the 250 longest programs for 8â€“10 seconds each with no strict improvement; both runs remained valid at 127,159 before the newer public refresh.
 
 
-## 2026-11-28 19:22 UTC — refresh and submit the 126,816 frontier
+## 2026-11-28 19:22 UTC â€” refresh and submit the 126,816 frontier
 
 - Replayed 20 complete portfolio paths from the 19:13 UTC Kaggle refresh. Ten were byte-new after SHA-256 deduplication; all complete portfolios were valid across all 1,000 scored puzzles.
 - The merged pool moved from 126,819 to **126,816** instructions. `scored_0329` shortened from 113 to 111 and `scored_0967` from 97 to 96. The manifest now records 266 unique files across 346 candidate paths and 80 duplicate paths.
@@ -286,7 +286,7 @@
 - The next target is new intermediate-value search on the remaining highest-headroom puzzles; the tested native runs remain negative controls.
 
 
-## 2026-11-29 16:37 UTC — refresh and submit the 126,616 frontier
+## 2026-11-29 16:37 UTC â€” refresh and submit the 126,616 frontier
 
 - Replayed 17 complete portfolio paths from the 15:54 UTC Kaggle refresh. Ten were byte-new after SHA-256 deduplication; every complete portfolio was valid across all 1,000 scored puzzles.
 - The merged pool moved from 126,816 to **126,616** instructions, saving 200 across 111 puzzles. The Alex portfolio supplied 109 selected rows and Goodpjw supplied two.
@@ -294,100 +294,100 @@
 - Submitted `frontier-plus-2026-11-29T1554Z.csv` as Kaggle submission `59112767`; Kaggle returned public score 126,616. The leaderboard snapshot remained 123,648, leaving a 2,968-instruction gap. Top 1 was not reached.
 - Continue with new intermediate-value and target-order search on the remaining headroom; public portfolio harvesting remains useful for strict row complements.
 
-## 2026-11-29 17:41 UTC — refresh and submit the 126,601 frontier
+## 2026-11-29 17:41 UTC â€” refresh and submit the 126,601 frontier
 
 - Replayed 55 complete candidate paths from the 17:12, 17:34, and 17:41 UTC retrieval waves. Thirty-four were byte-new after SHA-256 deduplication; every complete candidate was valid across all 1,000 puzzles.
-- The merged pool moved from 126,616 to **126,601** instructions, saving 15 across nine puzzles. The selected changes include `scored_0804` (105→101), `scored_0833` (108→105), `scored_0020` (235→233), `scored_0896` (129→128), and `scored_0703` (161→160).
+- The merged pool moved from 126,616 to **126,601** instructions, saving 15 across nine puzzles. The selected changes include `scored_0804` (105â†’101), `scored_0833` (108â†’105), `scored_0020` (235â†’233), `scored_0896` (129â†’128), and `scored_0703` (161â†’160).
 - The manifest now records 310 unique files across 418 candidate paths (108 duplicate paths). Output SHA-256: `5AB9450EADD4B1AC84C3A77F5EF0CAA6324BA5CC4E567FFA64D2D2C0FA797BDF`.
 - Submitted `frontier-plus-2026-11-29T1741Z.csv` as Kaggle submission `59116559`; Kaggle returned public score 126,601. The public leader remained 123,648, leaving a 2,953-instruction gap. Top 1 was not reached.
 - `elfopt.exe` and `triwalk.exe` each searched the 100 longest programs for 12 seconds per puzzle. Both returned zero strict improvements and replayed validly at 126,601.
 
-## 2026-11-29 18:53 UTC — refresh and submit the 126,597 frontier
+## 2026-11-29 18:53 UTC â€” refresh and submit the 126,597 frontier
 
 - Downloaded the latest public versions of the Alex Chilton, Asterios Panoras, Goodpjw, Ishan Karnick, Ozertuu, Yusuke Togashi, and Hillside Collective datasets. Seven complete files were byte-new; four additional candidate paths were byte-identical duplicates.
-- The merged pool moved from 126,601 to **126,597** instructions, saving 4 across three puzzles. Goodpjw supplied `scored_0574` (95→93); Alex supplied `scored_0804` (101→100) and `scored_0888` (112→111).
+- The merged pool moved from 126,601 to **126,597** instructions, saving 4 across three puzzles. Goodpjw supplied `scored_0574` (95â†’93); Alex supplied `scored_0804` (101â†’100) and `scored_0888` (112â†’111).
 - The exact manifest replay used 317 unique files across 429 candidate paths, with 112 duplicate paths omitted from build inputs. Output SHA-256: `C62C4093FA5EC0431F83E580422AB379554E6F6C3E00D74B0F7D2C9295CD5AC9`.
 - Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59118139`; Kaggle returned public score 126,597. The public leaderboard check at 18:53 UTC was 123,500, leaving a 3,097-instruction gap. Top 1 was not reached.
 
 
-## 2026-11-29 20:34 UTC — refresh and submit the 126,593 frontier
+## 2026-11-29 20:34 UTC â€” refresh and submit the 126,593 frontier
 
-- Rebuilt the corrected 318-file pool across 430 candidate paths; all 1,000 selected programs passed exact replay. The merge improved the 126,597 frontier by 4 instructions on `scored_0783` (102→100) and `scored_0812` (94→92).
+- Rebuilt the corrected 318-file pool across 430 candidate paths; all 1,000 selected programs passed exact replay. The merge improved the 126,597 frontier by 4 instructions on `scored_0783` (102â†’100) and `scored_0812` (94â†’92).
 - Output SHA-256: `75338B9F9B35BA62734CC165F010868736D0A9456B25ED7DD1E39CE8E746AD06`.
 - Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59121492`; Kaggle returned public score 126,593. The public leader remained 123,500, leaving a 3,093-instruction gap. Top 1 was not reached.
 - The added OpPrime artifact is pinned in `evals/public-audit-inputs.json`; the full replay record is `evals/frontier-refresh-2026-11-29T2034Z.json`.
 
 
-## 2026-11-29 21:11 UTC — refresh and submit the 126,586 frontier
+## 2026-11-29 21:11 UTC â€” refresh and submit the 126,586 frontier
 
 - Harvested the newest Ozertuu, Goodpjw, Hillside, Alex, Asterios, Ishan, and Yusuke public artifacts. Ten were byte-new after SHA-256 deduplication; six additional candidate paths were byte-identical duplicates. Every complete candidate was valid across all 1,000 puzzles.
-- The merged pool moved from 126,593 to **126,586** instructions, saving 7 across five puzzles: `scored_0588` (131→130), `scored_0734` (135→134), `scored_0825` (110→108), `scored_0835` (100→98), and `scored_0896` (128→127).
+- The merged pool moved from 126,593 to **126,586** instructions, saving 7 across five puzzles: `scored_0588` (131â†’130), `scored_0734` (135â†’134), `scored_0825` (110â†’108), `scored_0835` (100â†’98), and `scored_0896` (128â†’127).
 - The manifest now records 328 unique files across 446 candidate paths (118 duplicate paths). Output SHA-256: `8A01019478C691E635202DA603B460B2EE3587A5470E01BF3732EE357BC576D5`.
 - Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59122830`; Kaggle returned public score 126,586. The public leader remained 123,500, leaving a 3,086-instruction gap. Top 1 was not reached.
 - The full replay record is `evals/frontier-refresh-2026-11-29T2112Z.json`; raw inputs remain outside Git.
 
 
-## 2026-11-29 21:53 UTC — refresh and submit the 126,583 frontier
+## 2026-11-29 21:53 UTC â€” refresh and submit the 126,583 frontier
 
 - Replayed 17 candidate paths from the 21:34 UTC Kaggle refresh. Ten were SHA-256-unique complete files and seven were byte-identical duplicates; every complete candidate was valid across all 1,000 scored puzzles.
-- The merged pool moved from 126,586 to **126,583** instructions, saving 3 across `scored_0588` (130→129) and `scored_0885` (152→150).
+- The merged pool moved from 126,586 to **126,583** instructions, saving 3 across `scored_0588` (130â†’129) and `scored_0885` (152â†’150).
 - The manifest now records 338 unique files across 463 candidate paths (125 duplicate paths). Output SHA-256: `B4FB34857800BED34D2F2952962C08BE383D21E4F0E51CEF99DCE6AE6C835F55`.
 - Submitted `frontier-plus-2026-11-30Tcurrent.csv` as Kaggle submission `59123856`; Kaggle returned public score 126,583. The public leader remained 123,500, leaving a 3,083-instruction gap. Top 1 was not reached.
 - Full replay provenance is in `evals/frontier-refresh-2026-11-29T2153Z.json`; raw inputs and generated portfolios remain outside Git.
 
 
-## 2026-11-29 22:22 UTC — refresh and submit the 126,581 frontier
+## 2026-11-29 22:22 UTC â€” refresh and submit the 126,581 frontier
 
 - Replayed 12 candidate paths from the 22:12 UTC Kaggle refresh. Eight were SHA-256-unique complete files and four were byte-identical duplicates; every complete candidate was valid across all 1,000 scored puzzles.
-- The merged pool moved from 126,583 to **126,581** instructions, saving 2 across `scored_0462` (106→105) and `scored_0588` (129→128).
+- The merged pool moved from 126,583 to **126,581** instructions, saving 2 across `scored_0462` (106â†’105) and `scored_0588` (129â†’128).
 - The manifest now records 346 unique files across 475 candidate paths (129 duplicate paths). Output SHA-256: `6A7F65B375784C2E8B821245C52A7B9C730A6543ECAECD2B04FFB77FB60762FB`.
 - Submitted `frontier-plus-2026-11-29T2212Z.csv` as Kaggle submission `59125044`; Kaggle returned public score 126,581. The public leader remained 123,500, leaving a 3,081-instruction gap. Top 1 was not reached.
 - Full replay provenance is in `evals/frontier-refresh-2026-11-29T2222Z.json`; raw inputs and generated portfolios remain outside Git.
 
-## 2026-11-29 22:45 UTC — refresh and submit the 126,579 frontier
+## 2026-11-29 22:45 UTC â€” refresh and submit the 126,579 frontier
 
 - Downloaded the latest public versions of the Alex, Asterios, Goodpjw, Hillside, Ishan, Ozertuu, Georgy, and Yusuke datasets. Eight candidate files were SHA-256-unique and one was a byte-identical duplicate; every complete candidate passed exact replay.
-- The merged pool moved from 126,581 to **126,579** instructions, saving 2 on `scored_0588` (128→126). The 126-instruction program is independently present in the latest Alex, Asterios, Goodpjw, Hillside, Ishan, and Ozertuu artifacts.
+- The merged pool moved from 126,581 to **126,579** instructions, saving 2 on `scored_0588` (128â†’126). The 126-instruction program is independently present in the latest Alex, Asterios, Goodpjw, Hillside, Ishan, and Ozertuu artifacts.
 - The manifest now records 354 unique files across 484 candidate paths (130 duplicate paths). Output SHA-256: `18065B4AB6E862DA714A746245FF9F95FBF88761F51F2487DF53103F4BB9FD9F`.
 - Submitted `frontier-plus-2026-11-29T2245Z.csv` as Kaggle submission `59125883`; Kaggle returned public score 126,579. The public leader remained 123,500, leaving a 3,079-instruction gap. Top 1 was not reached.
 - Full replay provenance is in `evals/frontier-refresh-2026-11-29T2250Z.json`; raw inputs and generated portfolios remain outside Git.
 
-## 2026-11-29 23:07 UTC — refresh and submit the 126,576 frontier
+## 2026-11-29 23:07 UTC â€” refresh and submit the 126,576 frontier
 
 - Downloaded the newest public versions of the Asterios, Goodpjw, Ishan, Ozertuu, and Alex datasets. Five candidate files were SHA-256-unique and four were byte-identical duplicates; every complete candidate passed exact replay.
-- The merged pool moved from 126,579 to **126,576** instructions, saving 3 on `scored_0226` (110→107). The 107-instruction program is independently present in the latest Asterios, Goodpjw, Ishan, and Ozertuu artifacts.
+- The merged pool moved from 126,579 to **126,576** instructions, saving 3 on `scored_0226` (110â†’107). The 107-instruction program is independently present in the latest Asterios, Goodpjw, Ishan, and Ozertuu artifacts.
 - The manifest now records 359 unique files across 493 candidate paths (134 duplicate paths). Output SHA-256: `85629EB1B5DD1182B06C536DDC304AF38BA69E369D2329D2C3FC1CCAB06ABE3D`.
 - Submitted `frontier-plus-2026-11-29T2307Z.csv` as Kaggle submission `59126621`; Kaggle returned public score 126,576. The public leader remained 123,500, leaving a 3,076-instruction gap. Top 1 was not reached.
 - Full replay provenance is in `evals/frontier-refresh-2026-11-29T2313Z.json`; raw inputs and generated portfolios remain outside Git.
 
-## 2026-11-29 23:48 UTC — refresh and submit the 126,572 frontier
+## 2026-11-29 23:48 UTC â€” refresh and submit the 126,572 frontier
 
 - Harvested the newest Goodpjw Triwalk, Ozertuu verified-frontier, and Yusuke hourly-frontier kernel outputs. Four complete files were byte-new; all replayed validly across 1,000 puzzles.
-- The exact merge moved from 126,576 to **126,572** instructions, saving four on `scored_0379` (106→104) and `scored_0936` (139→137). The output hash is `F564DE5E65B9360B7F031C6D99743815E9991F49B618F2502CCD69D04ED03B6D`.
+- The exact merge moved from 126,576 to **126,572** instructions, saving four on `scored_0379` (106â†’104) and `scored_0936` (139â†’137). The output hash is `F564DE5E65B9360B7F031C6D99743815E9991F49B618F2502CCD69D04ED03B6D`.
 - Submitted `frontier-plus-2026-11-29T2348Z.csv` as Kaggle submission `59127778`; Kaggle returned public score 126,572. The public leader remained 123,500, leaving a 3,072-instruction gap. Top 1 was not reached.
 - Atakan's multiplier, interface, joint, whole-graph, product-distance, reverse-bridge, tail-rollout, and cumulative-set probes on the top 20 headroom puzzles were valid but produced zero strict improvements. Full replay and source hashes are in `evals/frontier-refresh-2026-11-29T2348Z.json`.
 
-## 2026-11-30 00:10 UTC — live candidate probe
+## 2026-11-30 00:10 UTC â€” live candidate probe
 
 - Checked the newest public kernel runs and refreshed direct submissions, including Asterios, Alex, Goodpjw, Ozertuu, and the latest public pool artifacts.
 - Thirteen direct candidate CSVs replayed validly against the 1,000 scored puzzles. The Yusuke pool contributed 15,102 valid rows; its shortest per-puzzle projection scored 126,600.
 - Merging the direct candidates with the 126,572 frontier reproduced the same output hash, `F564DE5E65B9360B7F031C6D99743815E9991F49B618F2502CCD69D04ED03B6D`, with zero strict improvements. No duplicate Kaggle submission was made.
 - The public leader remained 123,500 at the live check, so the verified gap remains 3,072. Full probe hashes and kernel timestamps are in `evals/live-probe-2026-11-30T0010Z.json`.
 
-## 2026-11-30 00:22 UTC — refresh and submit the 126,568 frontier
+## 2026-11-30 00:22 UTC â€” refresh and submit the 126,568 frontier
 
 - Downloaded the newest complete outputs from the Asterios, Alex, Goodpjw, and Ozertuu kernels titled 126,570. All four candidates replayed validly across 1,000 puzzles; Goodpjw's regular and live-merge files and Ozertuu's file each scored 126,568, while Alex's scored 126,570.
-- The exact merge moved from 126,572 to **126,568** instructions, saving four on `scored_0373` (205→204), `scored_0379` (104→103), and `scored_0734` (134→132). The output hash is `3B923115CCC9B649CE6950865ECCD1BDCDA600F629CB7C4DD03ED32FB9A2ACE3`.
+- The exact merge moved from 126,572 to **126,568** instructions, saving four on `scored_0373` (205â†’204), `scored_0379` (104â†’103), and `scored_0734` (134â†’132). The output hash is `3B923115CCC9B649CE6950865ECCD1BDCDA600F629CB7C4DD03ED32FB9A2ACE3`.
 - Submitted `frontier-plus-2026-11-30T0010Z.csv` as Kaggle submission `59130036`; Kaggle returned public score 126,568. The public leader remained 123,500, leaving a 3,068-instruction gap. Top 1 was not reached.
 - The manifest now records 367 unique files across 501 candidate paths, with 134 duplicate paths omitted from build inputs. Full hashes, source timestamps, and row-level changes are in `evals/frontier-refresh-2026-11-30T0010Z.json`.
-## 2026-11-30 01:10 UTC — refresh and submit the 126,566 frontier
+## 2026-11-30 01:10 UTC â€” refresh and submit the 126,566 frontier
 
 - Refreshed the newest Alex, Asterios, Goodpjw, Hillside, Ishan, and Ozertuu public datasets. The Goodpjw 126,566 kernel output was also downloaded; its regular and live-merge files are byte-identical. Twelve complete candidate paths were replayed, six were byte-new, and six were duplicate paths retained for provenance.
-- The exact merge moved from 126,568 to **126,566** instructions, saving two on `scored_0451` (108→106). Asterios, Goodpjw, Ishan, and Ozertuu independently contain the selected 106-instruction row. The output hash is `7DAB1AE60885BFCAFB04B2F253E152583A4FC16AC865ECAF9517E863B1FF4402`.
+- The exact merge moved from 126,568 to **126,566** instructions, saving two on `scored_0451` (108â†’106). Asterios, Goodpjw, Ishan, and Ozertuu independently contain the selected 106-instruction row. The output hash is `7DAB1AE60885BFCAFB04B2F253E152583A4FC16AC865ECAF9517E863B1FF4402`.
 - Submitted `frontier-plus-2026-11-30T0052Z.csv` as Kaggle submission `59131504`; Kaggle returned public score 126,566. The public leader remained 123,500, leaving a 3,066-instruction gap. Top 1 was not reached.
 - The manifest now records 373 unique files across 513 candidate paths, with 140 duplicate paths omitted from build inputs. Four incomplete Elias exports were recorded as excluded inputs. Full hashes, source timestamps, and row-level changes are in `evals/frontier-refresh-2026-11-30T0052Z.json`.
 
-## 2026-11-30 02:54 UTC — refresh and submit the 125,303 frontier
+## 2026-11-30 02:54 UTC â€” refresh and submit the 125,303 frontier
 
 - Refreshed the newest Alex, ByteTraveller, Georgy, Ishan, Ozertuu, and Suyongan public artifacts. Ten complete candidate paths were replayed, seven were byte-new, and three were duplicate paths retained for provenance. Alex, Ozertuu, and Suyongan independently published complete 125,303 portfolios.
 - The exact merge moved from 126,566 to **125,303** instructions, improving 345 puzzles by a total of 1,263 instructions. The output hash is `B663CE340DF92599F516D45FB4E880BCD76D1670DDD1781DB0A69D5E14DF6A6B`.
@@ -395,7 +395,7 @@
 - The manifest now records 380 unique files across 523 candidate paths, with 143 duplicate paths omitted from build inputs. Full hashes, source timestamps, and all changed puzzle deltas are in `evals/frontier-refresh-2026-11-30T0203Z.json`.
 
 
-## 2026-11-30 08:33 UTC — refresh and submit the 125,301 frontier
+## 2026-11-30 08:33 UTC â€” refresh and submit the 125,301 frontier
 
 - Downloaded the latest Alex, Asterios, Elias, Hillside, Ishan, Ozertuu, Dennis, and kernel artifacts. Eight complete candidate CSVs were replayed; the Elias division export was excluded because six puzzle rows were missing.
 - The shortest-valid merge improved the 125,303 frontier by two instructions on `scored_0001` and `scored_0002`, reaching **125,301**. The output SHA-256 is `EB03BA4131329A5D0A2D5BEE987C10EE6F1938C28418348FE6EC7BB341A0410B`.
@@ -403,70 +403,70 @@
 - Asterios `resynth`, DAG5, and `jointcut` on the 20 longest programs found zero strict improvements; the output remained valid at 125,301.
 
 
-## 2026-11-30 14:28 UTC — latest public refresh to 125,289
+## 2026-11-30 14:28 UTC â€” latest public refresh to 125,289
 
 - Downloaded the newest public Kaggle datasets from Alex, Asterios, Georgy, Goodpjw, Hillside, Ishan, Ozertuu, and Yusuke.
 - Merged 14 complete, duplicate-free candidate files with the 125,301 frontier; all 1,000 selected programs passed exact replay.
-- The frontier moved to **125,289 instructions**, saving 12 across 11 puzzles. The largest saving is `scored_0479` (106→104); the remaining ten changes save one instruction each.
+- The frontier moved to **125,289 instructions**, saving 12 across 11 puzzles. The largest saving is `scored_0479` (106â†’104); the remaining ten changes save one instruction each.
 - Output SHA-256: `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`. The public leader at the check was 123,400, leaving a 1,889-instruction gap.
 - Submission is pending until the GitHub provenance PR is merged and the final artifact is revalidated.
 
 
-## 2026-11-30 14:50 UTC — refresh to 125,288
+## 2026-11-30 14:50 UTC â€” refresh to 125,288
 
 - New Ishan, Asterios, Alex, Ozertuu, and Goodpjw datasets were merged with the 125,289 frontier.
 - Exact replay stayed valid across 1,000 puzzles and saved one instruction on `scored_0549` (102 to 101).
 - Output SHA-256: `B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC`; Kaggle submission `59163024` returned 125,288.
 
 
-## 2026-11-30 15:44 UTC — refresh to 125,287
+## 2026-11-30 15:44 UTC â€” refresh to 125,287
 
 - Goodpjw and Ozertuu kernel outputs independently supplied a valid 115-instruction program for `scored_0948`, one shorter than the 125,288 frontier.
 - Exact replay is valid across all 1,000 puzzles; output SHA-256: `589C56A336677267EABFA1242A8087A3305849FBFAA496C51DE548DBA2A7EBE3`.
 - Kaggle submission `59164911` returned 125,287.
 
 
-## 2026-11-30 16:15 UTC — optimizer negative controls
+## 2026-11-30 16:15 UTC â€” optimizer negative controls
 
 - Rebuilt Goodpjw `elfopt.cpp` and ran 250 longest programs for 12 seconds each: zero strict improvements.
 - Compiled Atakan public stages from the latest Goodpjw bundle (`frontier`, `interface_closure`, `target_blocks`) and ran longest/headroom subsets: zero strict improvements across all runs.
 - Every generated portfolio remained exact-referee valid at 125,287; details are in `evals/optimizer-negative-2026-11-30T1615Z.json`.
 
-## 2026-11-30 17:13 UTC — refresh to 125,286
+## 2026-11-30 17:13 UTC â€” refresh to 125,286
 
-- Latest Goodpjw/Ozertuu output saved one instruction on scored_0142 (106→105).
+- Latest Goodpjw/Ozertuu output saved one instruction on scored_0142 (106â†’105).
 - Exact replay passed all 1,000 rows at **125,286**; SHA-256 C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74.
 - Kaggle submission 59167865 returned **125,286**, matching exact replay.
 - Public leader remains 123,400; local gap is 1,886. Top 1 not reached.
 
-## 2026-11-30 17:20 UTC — latest public refresh and leader artifact check
+## 2026-11-30 17:20 UTC â€” latest public refresh and leader artifact check
 
 - Replayed seven complete fresh dataset/kernel outputs from Ishan, Alex, Asterios, Goodpjw, and Ozertuu; every file was valid and none beat the 125,286 frontier.
 - Kaggle leaderboard moved to **123,397** (ghostmaxxx, submission `59168041`), leaving a gap of 1,889.
 - Attempted to download the leader submission for row-level crossover; Kaggle API returned **403 Forbidden**, so no leader bytes were obtained or inferred.
 
-## 2026-11-30 17:36 UTC — public refresh negative control
+## 2026-11-30 17:36 UTC â€” public refresh negative control
 
 - Downloaded the newest public OpPrime kernel, Ishan dataset, Goodpjw kernel outputs, and Ozertuu kernel output.
 - All five complete CSVs replayed validly across 1,000 puzzles at **125,286**; the exact merge remained byte-identical to the current frontier (`0C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74`).
 - No Kaggle submission was made because there was no strict improvement. The public leader remained 123,397 (`ghostmaxxx`, submission `59168041`); gap 1,889.
 - Machine-readable provenance is in `evals/frontier-refresh-2026-12-01T1737Z.json`.
 
-## 2026-11-30 17:53 UTC — refresh and submit 125,285
+## 2026-11-30 17:53 UTC â€” refresh and submit 125,285
 
 - New Asterios, Goodpjw, Ishan, and Ozertuu dataset versions independently supplied a 114-instruction program for `scored_0948`, one shorter than the 125,286 frontier.
 - The exact merge is valid across all 1,000 puzzles at **125,285**; output SHA-256: `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`.
 - Kaggle submission `59169264` returned **125,285**, matching exact replay. The public leader is 123,397, leaving a gap of 1,888; top 1 is not reached.
 - Machine-readable provenance is in `evals/frontier-refresh-2026-12-01T1750Z.json`.
 
-## 2026-12-01 18:45 UTC — post-frontier negative control
+## 2026-12-01 18:45 UTC â€” post-frontier negative control
 
 - Audited 14 candidate paths published after the 125,285 frontier: TKM factor search, Wang GPU recipe fusion, the newest Ishan/Ozertuu/Goodpjw/OpPrime/Georgy/Evgen outputs, and the Yusuke pool projection.
 - Every complete Elf Calculator file was exact-replay valid. The best score stayed **125,285**; TKM scored 130,218, Wang scored 133,811, and the Yusuke shortest pool scored 125,288.
 - A 13-row Jeminm file was rejected as incomplete. The downloaded Prvsiyan-square artifact was identified as a different competition and excluded. Alex's 18:30 run had no downloadable CSV; Asterios disabled submission writing.
 - No Kaggle submission was made because there was zero strict improvement. Full hashes and replay results are in `evals/post-frontier-negative-2026-12-01T1845Z.json`.
 
-## 2026-11-30 19:05 UTC — refresh to 125,284
+## 2026-11-30 19:05 UTC â€” refresh to 125,284
 
 - Downloaded the newest Goodpjw, Ozertuu, Alex, Asterios, Ishan, Georgy, and Yusuke public datasets with Kaggle CLI.
 - Goodpjw and Ozertuu independently supplied `scored_0428` at 186 instructions, one below the 125,285 frontier.
@@ -476,38 +476,38 @@
 - Current public leader is 123,390 (`ghostmaxxx`); gap is 1,894.
 
 
-## 2026-11-30 20:20 UTC — elfopt headroom negative control
+## 2026-11-30 20:20 UTC â€” elfopt headroom negative control
 
 - Ranked the current 125,284 frontier by program length minus the target-count lower bound and tested the top 250 puzzles with Goodpjw `elfopt` (8 seconds per puzzle, 8 workers).
 - Every generated portfolio remained exact-referee valid at **125,284**; no strict row improvement was found.
 - The output was byte-identical to the frontier. Machine-readable details are in `evals/optimizer-negative-2026-12-01T2020Z.json`.
 
-## 2026-11-30 21:20 UTC — triwalk headroom negative control
+## 2026-11-30 21:20 UTC â€” triwalk headroom negative control
 
 - Compiled the public Goodpjw triwalk.cpp source locally and ran 250 headroom-ranked scored puzzles for 8 seconds each with 8 workers.
 - The exact replay remained valid at **125,284** with **0 strict improvements**; the output was byte-identical to the frontier.
 - Details are in vals/optimizer-negative-2026-12-01T2120Z.json.
 
 
-## 2026-11-30 21:45 UTC — leader artifact access audit
+## 2026-11-30 21:45 UTC â€” leader artifact access audit
 
 - Kaggle CLI leaderboard confirms `ghostmaxxx` at 123,390 and `wata` at 123,392.
 - Searches for public datasets or kernels owned by the leader handles returned no downloadable artifacts; guessed dataset slugs returned 403 or not found.
 - Web search found no row-level leader file. Keep the 125,284 frontier and continue with reproducible public-source search.
 
 
-## 2026-12-01 23:59 UTC — independent SOL and pool-lineage negative controls
+## 2026-12-01 23:59 UTC â€” independent SOL and pool-lineage negative controls
 
 - SOL arithmetic optimizer (sol_tape, window_exact, graph_cut) replayed 24 focus puzzles from the 125,284 frontier using Goodpjw and Ozertuu donor programs. All 72 runs passed self-tests; the full exported portfolio replayed validly at 125,284 with zero strict improvements. Details: `evals/optimizer-negative-2026-12-02T0000Z.json`.
 - A separate audit parsed 182,723 valid candidate rows from 18 pool/bank/lineage CSV files. The shortest row per puzzle never beat the frontier, so the merged score remained 125,284. Details: `work/pool-audit-2026-12-02.json`.
 - A 250-puzzle headroom sweep with the independent value-DAG LNS engine also found zero strict improvements after 119 seconds; no candidate was exported.
 
 
-## 2026-11-30 20:14 UTC — live leaderboard refresh
+## 2026-11-30 20:14 UTC â€” live leaderboard refresh
 
 - Kaggle CLI reports `ghostmaxxx` at **123,386** and `wata` at **123,388**. The exact-valid local frontier remains **125,284**, so the current gap is **1,898**. Top 1 is not reached; no submission was made because the optimizer and pool audits found no strict improvement.
 
-## 2026-12-02 00:45 UTC — workspace-wide candidate audit
+## 2026-12-02 00:45 UTC â€” workspace-wide candidate audit
 
 - Scanned 509 unique candidate CSV files already present in the workspace. 496 complete portfolios passed exact replay, covering 496,000 rows.
 - No candidate row was shorter than the exact-valid 125,284 frontier; the strict saving total was zero.
@@ -515,36 +515,36 @@
 - The user-provided leaderboard screenshot shows `ghostmaxxx` at 123,456, so the current gap is 1,828. The Kaggle CLI endpoint returned 403 during this check; no conflicting live score is claimed.
 - No Kaggle submission was made. Machine-readable details are in `evals/public-refresh-negative-2026-12-02T0045Z.json`.
 
-## 2026-12-02 00:55 UTC — frontier 125,283
+## 2026-12-02 00:55 UTC â€” frontier 125,283
 
-- Latest Asterios/Goodpjw/Ozertuu/OpPrime public outputs replayed validly; the merged frontier saved one instruction on `scored_0081` (113→112).
+- Latest Asterios/Goodpjw/Ozertuu/OpPrime public outputs replayed validly; the merged frontier saved one instruction on `scored_0081` (113â†’112).
 - Exact replay passed all 1,000 rows at **125,283**. Output SHA-256: `BBA90F14EF4C0546C92AAD6E355FECD44DFE1724FFDFD408F13B51ED4475EBA3`.
 - Submitted as Kaggle `59174880`; Kaggle returned **125,283**, matching exact replay.
 - Latest CLI leaderboard: `ghostmaxxx` 123,386; `wata` 123,388; gap 1,897. Top 1 not reached.
 
-## 2026-11-30 21:22 UTC — latest public refresh and harvest negative control
+## 2026-11-30 21:22 UTC â€” latest public refresh and harvest negative control
 
-- Replayed eight newest downloadable kernel outputs. `dennis6886` matched the 125,283 frontier; the other complete outputs scored 125,284–125,290.
+- Replayed eight newest downloadable kernel outputs. `dennis6886` matched the 125,283 frontier; the other complete outputs scored 125,284â€“125,290.
 - Row-wise merged 19 complete candidate files with the exact-valid frontier. The merge stayed **125,283** with **0 strict row improvements**.
 - Downloaded `mahdiseddigh/santa-2026-submission-harvest`, containing 78 unique historical submissions. 77 portfolios were exact-valid; the best scored 125,286 and no row beat the frontier.
 - Exact replay of `work/frontier-plus-2026-12-02T0045Z.csv` remains valid at **125,283** across 1,000 puzzles. No Kaggle submission was made.
 - Kaggle CLI leaderboard snapshot: `ghostmaxxx` **123,381**, `wata` **123,383**; verified gap **1,902**. Top 1 remains unreached.
 - Machine-readable details: `evals/public-refresh-negative-2026-12-02T2122Z.json`; harvest details: `work/harvest-audit-20261202.json`.
 
-## 2026-11-30 21:29 UTC — frontier peephole negative control
+## 2026-11-30 21:29 UTC â€” frontier peephole negative control
 
 - Ran the existing target-branch pruning pass over all 1,000 frontier rows; exact replay stayed valid at **125,283** with zero changed rows.
 - Ran a sound dead-write/liveness scan; it found **0** removable instructions.
 - No candidate was exported or submitted. Machine-readable details are in `evals/peephole-negative-2026-12-02T2129Z.json`.
 
-## 2026-11-30 21:43 UTC — Alex/Viktor/Ishan refresh negative control
+## 2026-11-30 21:43 UTC â€” Alex/Viktor/Ishan refresh negative control
 
 - Downloaded the newest Alex Chilton and Viktor Barbarich kernel outputs plus current Ishan/Alex/Viktor datasets.
 - All six complete artifacts replayed exact-valid at **125,283**. Row-wise merge found **0 strict improvements** and remained 125,283.
 - No Kaggle submission was made because every candidate tied the frontier.
 - Machine-readable details: `evals/public-refresh-negative-2026-12-02T2143Z.json`.
 
-## 2026-11-30 21:54 UTC — frontier 125,282 and submission 59176615
+## 2026-11-30 21:54 UTC â€” frontier 125,282 and submission 59176615
 
 - Goodpjw/Ozertuu's new 125,282 artifacts supplied `scored_0081` at 111 instructions, one below the 125,283 frontier.
 - Exact row-wise merge passed all 1,000 puzzles at **125,282**. Output SHA-256: `2A969956096A496C59177B3FD23445207BC866E1F722AA7A504320AC7F4D159A`.
@@ -552,7 +552,7 @@
 - Live leaderboard now shows `wata` **123,380**, `ghostmaxxx` **123,381**; verified gap **1,902**. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-02T2154Z.json`.
 
-## 2026-11-30 22:11 UTC — frontier 125,281 and submission 59177126
+## 2026-11-30 22:11 UTC â€” frontier 125,281 and submission 59177126
 
 - Asterios' refreshed `best_programs.csv` supplied `scored_0853` at 165 instructions, one below the 125,282 frontier.
 - Exact replay passed all 1,000 puzzles at **125,281**. Output SHA-256: `FD4C8318B1BC8A1F7EA448D9FEF508B8D4674C2270D66CED2C7343C6CE7B15DC`.
@@ -560,31 +560,31 @@
 - Live leaderboard shows `ghostmaxxx` **123,378** and `wata` **123,380**; the verified gap is **1,897**. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-02T2211Z.json`.
 
-## 2026-11-30 22:29 UTC — frontier 125,277 and submission 59177557
+## 2026-11-30 22:29 UTC â€” frontier 125,277 and submission 59177557
 
-- Jin's `our_programs.csv` supplied `scored_0081` at 110 instructions (111→110) and `scored_0895` at 108 (111→108).
+- Jin's `our_programs.csv` supplied `scored_0081` at 110 instructions (111â†’110) and `scored_0895` at 108 (111â†’108).
 - Exact replay passed all 1,000 rows at **125,277**. Output SHA-256: `b686ed666273c6dc0a70043dc541bd2ee3d0b12c6aeb126f95113ac79272a824`.
 - Submitted as Kaggle **59177557**; Kaggle returned **125,277**, matching exact replay.
 - Live leaderboard shows `ghostmaxxx` **123,378** and `wata` **123,380**; the verified gap is **1,899**. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-02T2229Z.json`.
 
-## 2026-11-30 22:34 UTC — frontier 125,276 and submission 59177789
+## 2026-11-30 22:34 UTC â€” frontier 125,276 and submission 59177789
 
-- Ozertuu's refreshed frontier supplied `scored_0895` at 107 instructions (108→107).
+- Ozertuu's refreshed frontier supplied `scored_0895` at 107 instructions (108â†’107).
 - Exact replay passed all 1,000 rows at **125,276**. Output SHA-256: `f6eb748145fea5b8b069464e7428f962f20e46e96ff414d0429386b2f44d65f6`.
 - Submitted as Kaggle **59177789**; Kaggle returned **125,276**, matching exact replay.
 - Live leaderboard shows `ghostmaxxx` **123,378** and `wata` **123,380**; the verified gap is **1,898**. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-02T2234Z.json`.
 
-## 2026-12-01 08:42 UTC — frontier 125,269 and submission 59197798
+## 2026-12-01 08:42 UTC â€” frontier 125,269 and submission 59197798
 
-- Fresh public kernels supplied `scored_0206` at 145 (149→145), `scored_0488` at 121 (122→121), `scored_0632` at 171 (172→171), and `scored_0853` at 164 (165→164).
+- Fresh public kernels supplied `scored_0206` at 145 (149â†’145), `scored_0488` at 121 (122â†’121), `scored_0632` at 171 (172â†’171), and `scored_0853` at 164 (165â†’164).
 - Exact replay passed all 1,000 rows at **125,269**. Output SHA-256: `b94fc7f6d07c8444c491ff26a4abce3bec736ad2ba988fa89b430c88658a2e8c`.
 - Submitted as Kaggle **59197798**; Kaggle returned **125,269**, matching exact replay.
 - Leaderboard snapshot shows `ghostmaxxx` **123,378** and `wata` **123,380**; verified gap **1,891**. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-01T0842Z.json`.
 
-## 2026-12-01 09:18 UTC — whole-workspace harvest negative control
+## 2026-12-01 09:18 UTC â€” whole-workspace harvest negative control
 
 - Audited 450 SHA-256-unique loadable candidate CSVs from `data/raw` and `work/kaggle-refresh`; 12 duplicate-ID bank/pool files were skipped and recorded.
 - The exact validator found zero invalid improving rows and zero strict row updates over 125,269.
@@ -593,16 +593,16 @@
 - Machine-readable details: `evals/harvest-all-20261201.json`.
 
 
-## 2026-12-01 13:11 UTC — frontier 125,264 and submission 59207665
+## 2026-12-01 13:11 UTC â€” frontier 125,264 and submission 59207665
 
-- Fresh public Kaggle artifacts supplied four strict savings over 125,269: `scored_0238` 133→131, `scored_0076` 136→135, `scored_0273` 167→166, and `scored_0316` 101→100.
+- Fresh public Kaggle artifacts supplied four strict savings over 125,269: `scored_0238` 133â†’131, `scored_0076` 136â†’135, `scored_0273` 167â†’166, and `scored_0316` 101â†’100.
 - Exact replay passed all 1,000 rows at **125,264**. Output SHA-256: `1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`.
 - Submitted `merge-current-1210.csv` as Kaggle **59207665**; Kaggle returned **125,264**, matching exact replay.
 - Kaggle CLI leader snapshot: `ghostmaxxx` **123,300**, `wata` **123,331**; verified gap **1,964**. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-01T1311Z.json`.
 
 
-## 2026-12-01 13:28 UTC — public refresh negative control
+## 2026-12-01 13:28 UTC â€” public refresh negative control
 
 - Replayed 12 fresh Kaggle kernel/dataset artifacts from Ishan, Jtheyogi Apex, Hillside, Sefa, Atlas, Elias, Alex, Evgen, Prvsiyan, and the public merger.
 - Ishan, Apex, Hillside, Alex, and Prvsiyan tied the exact frontier at **125,264**; Sefa, Atlas, Evgen, and the merger scored 125,265; Elias scored 125,267; Raunak scored 175,817.
@@ -611,14 +611,14 @@
 - Machine-readable details: `evals/public-refresh-negative-2026-12-01T1328Z.json`.
 
 
-## 2026-12-01 13:40 UTC — native optimizer negative control
+## 2026-12-01 13:40 UTC â€” native optimizer negative control
 
 - Ran the downloaded HYPERWALK v3 engine for 2 seconds per puzzle and the Triwalk engine for 8 seconds per puzzle on the 148 saturated/headroom-ranked scored puzzles.
 - Both outputs were exact-referee valid at **125,264** with zero strict improvements; neither output changed the frontier.
 - No submission was made. Details and output hashes are in `evals/optimizer-negative-2026-12-01T1340Z.json`.
 
 
-## 2026-12-01 13:45 UTC — workspace-wide harvest audit
+## 2026-12-01 13:45 UTC â€” workspace-wide harvest audit
 
 - Audited **461 SHA-256-unique complete candidate CSVs** across official raw data, all fresh Kaggle refresh folders, downloaded kernels, and the tracked public frontier archives.
 - Twelve malformed bank/pool files with duplicate IDs were skipped; there were **0 invalid improving rows** and **0 strict row updates** over 125,264.
@@ -626,14 +626,14 @@
 - No duplicate Kaggle submission was made. Details: `evals/harvest-current-20261201.json`.
 
 
-## 2026-12-01 13:50 UTC — full workspace harvest checkpoint
+## 2026-12-01 13:50 UTC â€” full workspace harvest checkpoint
 
 - Final audit scanned **571 SHA-256-unique complete CSV candidates** across all of `data/raw` and `work/`, including research archives and downloaded optimizer outputs.
 - Twelve duplicate-ID bank/pool files were skipped; **0 invalid improving rows** and **0 strict row updates** were found over the 125,264 frontier.
 - The rebuilt portfolio remained exact-valid at **125,264**. No duplicate Kaggle submission was made.
 - Machine-readable details: `evals/harvest-workspace-20261201.json`.
 
-## 2026-12-02 00:15 UTC — row-format audit wave
+## 2026-12-02 00:15 UTC â€” row-format audit wave
 
 - Duplicate-bank audit scanned 1,200 unique files and 732,086 rows; no shorter valid row and no strict improvement.
 - Partial-row audit scanned 783 CSV files and 732,086 rows; no shorter valid row and no strict improvement.
@@ -642,14 +642,14 @@
 - No submission was made. Machine-readable evidence: `evals/duplicate-bank-audit-20261202.json`, `evals/partial-row-audit-20261202.json`, `evals/json-program-audit-20261202.json`, `evals/noncsv-program-audit-20261202.json`, and `evals/latest-batch-audit-20261202.json`.
 - The user-provided screenshot snapshot shows `ghostmaxxx` at 123,456; it is preserved separately from the 123,300 Kaggle CLI snapshot because the timestamps differ.
 
-## 2026-12-02 02:30 UTC — congruence synthesis and fresh-kernel checkpoint
+## 2026-12-02 02:30 UTC â€” congruence synthesis and fresh-kernel checkpoint
 
 - Fresh kernels from Kalidenaiarys, Nikhil, and Rishabh were replayed exactly. Scores were 125,270, 125,301, 127,213, and 126,597; all were valid and supplied zero strict rows below the 125,264 frontier.
 - `elfopt-latest` on the top 250 frontier rows at 4 seconds per row returned 250 valid rows, zero strict improvements, and score 125,264.
 - `elf_congruence_generated` was run on the 50 longest rows with three configurations: `(width=4, order=2)`, `(width=3, order=0)`, and `(width=5, order=1)`. Each produced 50 valid rows, zero strict improvements, and score 125,264.
 - No submission was made; the exact frontier remains unchanged. Machine-readable record: `evals/congruence-and-fresh-kernel-audit-20261202.json`.
 
-## 2026-12-02 03:10 UTC — LNS and relink negative control
+## 2026-12-02 03:10 UTC â€” LNS and relink negative control
 
 - Ran Prvsiyan's `lns.cpp` on the current frontier, not its older embedded bank: 30 longest rows, 20 seconds per row, four workers, deep mode, equal-cost probability 0.3. Result: 0 programs improved and 0 instructions saved.
 - Ran the accompanying `relink.py` and `relink2.py` rewrite passes on the 50 longest current rows. All 50 outputs passed the exact validator; 0 errors and 0 strict improvements.
@@ -675,7 +675,7 @@
 - The rebuilt output remained byte-identical at 125,264 with hash `1EE339AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`. No duplicate Kaggle submission was made.
 - Evidence: `evals/new-artifacts-audit-20261202.json`.
 
-## 2026-12-01 16:42 UTC — HyperWalk lineage crossover negative control
+## 2026-12-01 16:42 UTC â€” HyperWalk lineage crossover negative control
 
 - Compiled Jtheyogi's newer HyperWalk source with lineage crossover support.
 - Converted 36 variant blocks from 31 saturated puzzles and 148 verified lineage programs into the engine's `V` value-set format.
@@ -684,7 +684,7 @@
 - Every rebuilt CSV was byte-identical to the baseline (`1EE339AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`), so no Kaggle submission was made.
 - Machine-readable evidence: `evals/hyperwalk-lineage-audit-20261201.json`.
 
-## 2026-12-01 16:52 UTC — post-1645 public refresh negative control
+## 2026-12-01 16:52 UTC â€” post-1645 public refresh negative control
 
 - Downloaded the new `ishankarnick/santa-2026-frontier-programs` dataset published at 16:45 UTC and replayed its 1,000-row submission.
 - Downloaded the newest public kernel outputs from Alex Chilton's Rudolph allocator, Mahdi's public merger, and Farshid/OpPrime's six-program collection.
@@ -692,18 +692,18 @@
 - The rebuilt portfolio stayed byte-identical to baseline (`1EE339AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`). No duplicate Kaggle submission was made.
 - Machine-readable evidence: `evals/refresh-1645-audit-20261201.json` and `evals/refresh-1645-all-audit-20261201.json`.
 
-## 2026-12-01 17:05 UTC — frontier refresh to 125,263
+## 2026-12-01 17:05 UTC â€” frontier refresh to 125,263
 
-- Asterios's newest public kernel artifact supplied one strict improvement: `scored_0294` 143→142.
+- Asterios's newest public kernel artifact supplied one strict improvement: `scored_0294` 143â†’142.
 - Exact replay passed all 1,000 rows at **125,263 instructions**.
 - Kaggle submission **59215390** returned **125,263**, matching local replay.
 - Output SHA-256: `D849BEBF1490B66DB214728919E53CE38D3AC14444B8CC6E90CBFEDFDA18CA9`.
 - Public CLI leader: `ghostmaxxx` 123,288; verified gap: 1,975. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-01T1657Z.json`.
 
-## 2026-12-01 17:08 UTC — frontier refresh to 125,262
+## 2026-12-01 17:08 UTC â€” frontier refresh to 125,262
 
-- Goodpjw's newest Triwalk artifact supplied one strict saving: `scored_0294` 142→141.
+- Goodpjw's newest Triwalk artifact supplied one strict saving: `scored_0294` 142â†’141.
 - Exact replay passed all 1,000 rows at **125,262 instructions**.
 - Kaggle submission **59215775** returned **125,262**, matching local replay.
 - Output SHA-256: `B8DD3179C828687D5A2F64287E830C35C02A19ED553910FCDBAFDF41D82C2C46`.
@@ -716,7 +716,7 @@
 - The frontier remains 125,262; no duplicate Kaggle submission was made.
 - Evidence: `evals/triwalk-1713-audit-20261202.json` and `evals/scored-0294-all-files-audit-20261202.json`.
 
-## 2026-12-02 — Hansen compressed JSON audit
+## 2026-12-02 â€” Hansen compressed JSON audit
 
 - Decompressed and recursively scanned all 261 `work/external-research/hansen/**/*.json.gz` artifacts.
 - Walked 4,413,679 JSON nodes and detected 1,026 program-shaped values, including nested `scored_####` maps and row records.
@@ -724,88 +724,88 @@
 - Revalidated the unchanged portfolio across all 1,000 puzzles at 125,262 (SHA-256 `B8DD3179C828687D5A2F64287E830C35C02A19ED553910FCDBAFDF41D82C2C46`).
 - No Kaggle submission was made. Evidence: `evals/hansen-json-gz-audit-20261202.json`.
 
-## 2026-12-02 — live leaderboard refresh after Hansen audit
+## 2026-12-02 â€” live leaderboard refresh after Hansen audit
 
 - Kaggle CLI reports `ghostmaxxx` at **123,265** and `Smart Manoj` at **123,275**.
 - The exact-valid local frontier remains **125,262**, leaving a verified gap of **1,997** instructions.
 - Top 1 is not reached; no submission was made because the Hansen compressed-JSON scan found zero strict row updates.
 - Evidence: `evals/leaderboard-refresh-20261202T1821Z.json`.
 
-## 2026-12-02 — frontier refresh to 125,260
+## 2026-12-02 â€” frontier refresh to 125,260
 
-- Fresh Sefa HYPERWALK and Goodpjw DAG-LNS datasets supplied one strict exact-valid row improvement: `scored_0205` 120→118.
+- Fresh Sefa HYPERWALK and Goodpjw DAG-LNS datasets supplied one strict exact-valid row improvement: `scored_0205` 120â†’118.
 - The rebuilt portfolio passed exact replay for all 1,000 puzzles at **125,260**; SHA-256 is `3FE6D95205850BA9893F90DA9A70328EFD60B02C7F414F20E1BDA2B368D8329`.
 - Kaggle submission **59220344** returned **125,260**, matching local replay. Evidence: `evals/frontier-refresh-20261202T1931Z.json`.
 
-## 2026-12-02 — new-artifact audit at 125,260
+## 2026-12-02 â€” new-artifact audit at 125,260
 
 - Audited 40 unique CSV artifacts from seven newly downloaded Kaggle datasets; one parse error, zero invalid shorter rows, and zero strict candidates.
 - Evidence: `evals/frontier-audit-20261202T1934Z.json`.
 
-## 2026-12-02 — HYPERWALK hotspot negative control
+## 2026-12-02 â€” HYPERWALK hotspot negative control
 
 - Ran Sefa HYPERWALK on 25 manifest hotspot puzzles for 20 seconds per row with 8 workers.
 - Output remained exact-valid and byte-identical at 125,260; zero strict improvements. Evidence: `evals/hyperwalk-hotspots-negative-20261202.json`.
 
-## 2026-12-02 — frontier refresh to 125,259
+## 2026-12-02 â€” frontier refresh to 125,259
 
-- Latest Asterios and Goodpjw datasets supplied one strict exact-valid row improvement: `scored_0205` 118→117.
+- Latest Asterios and Goodpjw datasets supplied one strict exact-valid row improvement: `scored_0205` 118â†’117.
 - The rebuilt portfolio passed exact replay for all 1,000 puzzles at **125,259**; SHA-256 is `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`.
 - Kaggle submission **59221226** returned **125,259**, matching local replay. Evidence: `evals/frontier-refresh-20261202T1955Z.json`.
 - Kaggle CLI leader remains `ghostmaxxx` at **123,123**; verified gap is **2,136**. Top 1 remains unreached.
 
-## 2026-12-02 — RB-WRS negative control after 125,259
+## 2026-12-02 â€” RB-WRS negative control after 125,259
 
 - Ran the native RB-WRS optimizer on the 100 longest rows for 20 seconds per row with 8 workers.
 - Output was exact-valid at 125,260 and contained zero strict improvements over the 125,259 frontier; no submission was made. Evidence: `evals/rb-wrs-negative-20261202.json`.
 
-## 2026-12-02 — new public artifact audit after 125,259
+## 2026-12-02 â€” new public artifact audit after 125,259
 
 - Downloaded five newly listed Kaggle datasets: Arithmetic Atlas, Hillside Frontier, X-Ray Programs, Submission Harvest, and Viktor's explained programs.
 - Audited 116 SHA-256-unique complete portfolios and 116,000 candidate rows against the exact-valid 125,259 frontier.
 - All candidate rows were valid; zero strict row updates were found. The rebuilt output stayed byte-identical at 125,259. Evidence: `evals/new-public-audit-20261202.json`.
 
-## 2026-12-02 — new kernel artifact audit after 125,259
+## 2026-12-02 â€” new kernel artifact audit after 125,259
 
 - Downloaded ten newly listed Kaggle kernel outputs, including the latest Asterios, Goodpjw, Prvsiyan, Sefa, Hillside, Mahdi, OpPrime, and Viktor runs.
 - Audited 9 SHA-256-unique complete portfolios and 9,000 candidate rows against the exact-valid 125,259 frontier.
 - All candidate rows were valid; zero strict row updates were found. The rebuilt output stayed byte-identical at 125,259. Evidence: `evals/new-kernels-audit-20261202.json`.
 
-## 2026-12-02 — Deterministic Atlas optimizer negative control
+## 2026-12-02 â€” Deterministic Atlas optimizer negative control
 
 - Compiled Pablo Diego Pereira's new deterministic Atlas Solver locally with GCC 16.1.0 and `-O3 -march=native`.
 - Ran its multi-bank optimizer on the 250 longest frontier rows for 626.33 seconds using one thread; all 250 emitted programs were exact-valid.
 - The candidate matched the 125,259 frontier on every tested row: zero strict improvements and zero instructions saved. Evidence: `evals/atlas-optimizer-negative-20261202.json`.
 
 
-## 2026-12-02 — Jtheyogi CO-BEAM and MEGA-LNS bounded probe
+## 2026-12-02 â€” Jtheyogi CO-BEAM and MEGA-LNS bounded probe
 
 - Compiled the newly exposed Jtheyogi `co_beam.cpp` and `mega_lns.cpp` engines with GCC 16.1.0, `-O3 -std=c++20 -march=native`.
 - CO-BEAM was run on the 40 longest frontier rows at width 16; all 40 emitted programs were exact-valid, but every candidate was longer than the 125,259 frontier.
 - MEGA-LNS was run on the 20 longest rows with 12 coordinated rip trials; it emitted no candidate value set at or below the current instruction count (`best_delta` was 0 or positive on every row).
 - No portfolio change and no Kaggle submission. Evidence: `evals/co-beam-negative-20261202.json`.
 
-## 2026-12-02 — fresh public artifact audit
+## 2026-12-02 â€” fresh public artifact audit
 
 - Replayed the refreshed Ozertuu submission, Ishan dataset submission, and Ozertuu best-program dataset against the exact-valid 125,259 frontier.
 - All 1,000 candidate rows were valid; zero strict row updates were found.
 - The rebuilt output stayed byte-identical to the frontier (SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`). No duplicate Kaggle submission was made.
 - Evidence: `evals/fresh-public-audit-20261202.json`.
 
-## 2026-12-02 — Ishan 21:23 UTC refresh audit
+## 2026-12-02 â€” Ishan 21:23 UTC refresh audit
 
 - Replayed the newly updated `ishankarnick/santa-2026-frontier-programs` dataset against the exact-valid 125,259 frontier.
 - All 1,000 candidate rows were valid; zero strict row updates were found.
 - The rebuilt output stayed byte-identical to the frontier (SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`). No duplicate Kaggle submission was made.
 - Evidence: `evals/fresh-ishan-2123-audit-20261202.json`.
 
-## 2026-12-02 — Hansen native synthesis negative controls
+## 2026-12-02 â€” Hansen native synthesis negative controls
 
 - Compiled Hansen's `guided_helpers.cpp` and ran 30 forward beam trials across ten high-headroom rows with at most 16 targets, using variants 0, 1, and 2 at width 160. The solver expanded 598,317,982 nodes and found zero strict improvements; warm mode was excluded after the native guard rejected the full warm graph. Evidence: `evals/guided-helpers-negative-20261202.json`.
 - Compiled Hansen's `offset_closure.cpp` and ran the bounded graph resynthesis adapter on ten rows. It explored 190 cases, including 138 full one-helper explorations; all ten rows replayed validly, with zero closure or graph improvements. Evidence: `evals/offset-closure-negative-20261202.json`.
 - The exact-valid frontier remains 125,259 instructions with SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`. No Kaggle submission was made.
 
-## 2026-12-02 — Hansen cluster, factor, and hypergraph negative controls
+## 2026-12-02 â€” Hansen cluster, factor, and hypergraph negative controls
 
 - `cluster_exchange.cpp` examined 160 groups across the five longest rows with width 6 and depth 3; 78 native synthesis attempts produced no candidate patches. Evidence: `evals/cluster-exchange-negative-20261202.json`.
 - `factor_resynthesis.cpp` generated 83 patches across ten multiplication-heavy rows. All ten rows remained exact-valid, but no patch shortened its parent. Evidence: `evals/factor-resynthesis-negative-20261202.json`.
@@ -813,7 +813,7 @@
 - The exact-valid frontier remains 125,259 instructions with SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`. No Kaggle submission was made.
 
 
-## 2026-12-02 — Ishan 22:12 UTC refresh negative control
+## 2026-12-02 â€” Ishan 22:12 UTC refresh negative control
 
 - Downloaded the newly updated `ishankarnick/santa-2026-frontier-programs` dataset (artifact timestamp 2026-12-01 22:12:55 UTC).
 - Replayed all 1,000 candidate rows against the exact-valid 125,259 frontier; all improving candidates were valid, but there were **0 strict row updates**.
@@ -821,22 +821,22 @@
 - No Kaggle submission was made. Evidence: `evals/ishan-refresh-2212-negative-20261202.json`.
 
 
-## 2026-12-02 — Ishan 22:29 UTC refresh negative control
+## 2026-12-02 â€” Ishan 22:29 UTC refresh negative control
 
 - Re-downloaded the superseding `ishankarnick/santa-2026-frontier-programs` artifact (updated 2026-12-01 22:29:15 UTC).
 - Replayed all 1,000 candidate rows against the exact-valid 125,259 frontier; all rows were valid and there were **0 strict row updates**.
 - The rebuilt portfolio stayed byte-identical at 125,259 with SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`.
 - No Kaggle submission was made. Evidence: `evals/ishan-refresh-2229-negative-20261202.json`.
 
-## 2026-12-02 — Goutam decoupled SLP adapter negative controls
+## 2026-12-02 â€” Goutam decoupled SLP adapter negative controls
 
 - Safely extracted the reusable generator/scheduler from `work/kernel-source-20261202/goutam/decoupled-slp-synthesisandregisterconstrained-dag.py`, excluding Kaggle bootstrap imports and top-level execution.
-- The direct shared-base/factor synthesis probe covered the 20 longest frontier rows. All 20 candidates were exact-valid, but every candidate was longer than the frontier (630–685 versus 232–266 instructions); zero strict updates.
+- The direct shared-base/factor synthesis probe covered the 20 longest frontier rows. All 20 candidates were exact-valid, but every candidate was longer than the frontier (630â€“685 versus 232â€“266 instructions); zero strict updates.
 - A second 50-row probe canonicalized existing frontier programs into value DAGs. One graph-level reduction appeared, but the generic 48-register scheduler could not emit a legal program for any tested high-pressure row; zero valid candidate rows and zero strict updates.
 - Evidence: `evals/goutam-adapter-negative-20261202.json` and `evals/goutam-frontier-canonicalization-negative-20261202.json`.
 - Live Kaggle CLI leader is `ghostmaxxx` at 123,123; exact local frontier remains 125,259, gap 2,136. No duplicate submission was made.
 
-## 2026-12-02 — live leaderboard metadata correction
+## 2026-12-02 â€” live leaderboard metadata correction
 
 - Corrected the UTC timestamp on `evals/leaderboard-refresh-20261202T0000Z.json` to the captured Kaggle CLI check at 2026-12-01 23:01:31 UTC.
 - Updated `evals/current-baseline.json` to point at that snapshot: `ghostmaxxx` 123,123, local frontier 125,259, verified gap 2,136, top 1 false.

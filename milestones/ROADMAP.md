@@ -45,6 +45,8 @@
 - Scanned 509 unique candidate CSVs; 496 complete portfolios and 496,000 rows passed exact replay.
 - Zero strict row improvements over the 125,284 frontier. No submission was made.
 - Next useful step requires a genuinely new synthesis state or an accessible leader artifact; repeating the current public banks is exhausted.
+- Hansen compressed-JSON coverage is now exhausted for the checked checkout: 261/261 files decompressed, 1,026 program-shaped values inspected, and zero strict row updates.
+- Latest Kaggle CLI refresh: `ghostmaxxx` 123,265; local frontier 125,262; verified gap 1,997; top 1 remains unreached.
 
 ### 2026-12-02 frontier refresh
 

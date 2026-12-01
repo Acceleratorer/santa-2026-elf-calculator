@@ -680,3 +680,18 @@
 - Ran the notebook profile for eight seconds on 80 longest frontier rows, including `scored_0294`; all 80 runs completed without an invalid emitted candidate and **0 strict improvements** were found.
 - The frontier remains 125,262; no duplicate Kaggle submission was made.
 - Evidence: `evals/triwalk-1713-audit-20261202.json` and `evals/scored-0294-all-files-audit-20261202.json`.
+
+## 2026-12-02 — Hansen compressed JSON audit
+
+- Decompressed and recursively scanned all 261 `work/external-research/hansen/**/*.json.gz` artifacts.
+- Walked 4,413,679 JSON nodes and detected 1,026 program-shaped values, including nested `scored_####` maps and row records.
+- Zero strict candidates were shorter than the exact-valid frontier of 125,262; zero valid row updates and zero instructions were saved.
+- Revalidated the unchanged portfolio across all 1,000 puzzles at 125,262 (SHA-256 `B8DD3179C828687D5A2F64287E830C35C02A19ED553910FCDBAFDF41D82C2C46`).
+- No Kaggle submission was made. Evidence: `evals/hansen-json-gz-audit-20261202.json`.
+
+## 2026-12-02 — live leaderboard refresh after Hansen audit
+
+- Kaggle CLI reports `ghostmaxxx` at **123,265** and `Smart Manoj` at **123,275**.
+- The exact-valid local frontier remains **125,262**, leaving a verified gap of **1,997** instructions.
+- Top 1 is not reached; no submission was made because the Hansen compressed-JSON scan found zero strict row updates.
+- Evidence: `evals/leaderboard-refresh-20261202T1821Z.json`.

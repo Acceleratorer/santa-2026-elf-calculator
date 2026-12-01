@@ -791,3 +791,9 @@
 - All 1,000 candidate rows were valid; zero strict row updates were found.
 - The rebuilt output stayed byte-identical to the frontier (SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`). No duplicate Kaggle submission was made.
 - Evidence: `evals/fresh-ishan-2123-audit-20261202.json`.
+
+## 2026-12-02 — Hansen native synthesis negative controls
+
+- Compiled Hansen's `guided_helpers.cpp` and ran 30 forward beam trials across ten high-headroom rows with at most 16 targets, using variants 0, 1, and 2 at width 160. The solver expanded 598,317,982 nodes and found zero strict improvements; warm mode was excluded after the native guard rejected the full warm graph. Evidence: `evals/guided-helpers-negative-20261202.json`.
+- Compiled Hansen's `offset_closure.cpp` and ran the bounded graph resynthesis adapter on ten rows. It explored 190 cases, including 138 full one-helper explorations; all ten rows replayed validly, with zero closure or graph improvements. Evidence: `evals/offset-closure-negative-20261202.json`.
+- The exact-valid frontier remains 125,259 instructions with SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`. No Kaggle submission was made.

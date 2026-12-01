@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-12-01T19:55:06Z",
+  "competition": "santa-2026",
+  "sources": [
+    "asteriospanoras/santa-2026-elf-programs-and-experiments",
+    "goodpjw2008/santa-2026-dag-lns-programs"
+  ],
+  "baseline_path": "work/new-frontier/merge-125260.csv",
+  "baseline_score": 125260,
+  "candidate_path": "work/refresh-125260/merge-125259.csv",
+  "candidate_sha256": "5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D",
+  "candidate_score": 125259,
+  "strict_improvements": 1,
+  "strict_saved_instructions": 1,
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0205",
+      "previous_instructions": 118,
+      "instructions": 117,
+      "source": "asteriospanoras/santa-2026-elf-programs-and-experiments/best_programs.csv"
+    }
+  ],
+  "valid": true,
+  "submission_ref": "59221226",
+  "public_score": 125259,
+  "exact_replay_matches": true,
+  "decision": "new_frontier"
+}

@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-12-01T19:55:45Z",
+  "scope": "latest Asterios, Goodpjw, Ishan, and Evgen dataset refreshes",
+  "frontier_path": "work/new-frontier/merge-125260.csv",
+  "frontier_score": 125260,
+  "csv_files_audited": 8,
+  "strict_valid_candidates": 2,
+  "strict_saved_instructions": 2,
+  "unique_row_update": "scored_0205 118->117",
+  "result_path": "work/refresh-125260/merge-125259.csv",
+  "result_score": 125259,
+  "conclusion": "Latest public refresh supplied one unique exact-valid strict row improvement."
+}

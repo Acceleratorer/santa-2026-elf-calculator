@@ -2,11 +2,13 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,260 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,123**, leaving a **2,137-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59220344` with matching score 125,260; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-20261202T1931Z.json`.
+The latest verified local portfolio is **125,259 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,123**, leaving a **2,136-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59221226` with matching score 125,259; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-20261202T1955Z.json`.
 
 The latest public refresh and harvest audit checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. Details are in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
 
 A read-only scan of all 261 Hansen `*.json.gz` artifacts decompressed successfully, walked 4,413,679 JSON nodes, and found 1,026 program-shaped values. None was a strict, validator-valid improvement over 125,262; details are in `evals/hansen-json-gz-audit-20261202.json`. A fresh public HYPERWALK/DAG-LNS merge then reached 125,260; a 25-row HYPERWALK hotspot probe found no further strict improvement.
+
+The latest Asterios/Goodpjw refresh improved `scored_0205` from 118 to 117, reaching the current 125,259 frontier. The subsequent 100-row RB-WRS pass found no further strict row improvement.
 
 ## Latest verified refresh — 2026-12-01 16:57 UTC
 

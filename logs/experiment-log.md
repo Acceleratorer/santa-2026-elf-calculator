@@ -739,3 +739,15 @@
 
 - Ran Sefa HYPERWALK on 25 manifest hotspot puzzles for 20 seconds per row with 8 workers.
 - Output remained exact-valid and byte-identical at 125,260; zero strict improvements. Evidence: `evals/hyperwalk-hotspots-negative-20261202.json`.
+
+## 2026-12-02 — frontier refresh to 125,259
+
+- Latest Asterios and Goodpjw datasets supplied one strict exact-valid row improvement: `scored_0205` 118→117.
+- The rebuilt portfolio passed exact replay for all 1,000 puzzles at **125,259**; SHA-256 is `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`.
+- Kaggle submission **59221226** returned **125,259**, matching local replay. Evidence: `evals/frontier-refresh-20261202T1955Z.json`.
+- Kaggle CLI leader remains `ghostmaxxx` at **123,123**; verified gap is **2,136**. Top 1 remains unreached.
+
+## 2026-12-02 — RB-WRS negative control after 125,259
+
+- Ran the native RB-WRS optimizer on the 100 longest rows for 20 seconds per row with 8 workers.
+- Output was exact-valid at 125,260 and contained zero strict improvements over the 125,259 frontier; no submission was made. Evidence: `evals/rb-wrs-negative-20261202.json`.

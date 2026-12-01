@@ -1,6 +1,6 @@
 # Evaluations
 
-Use python -m elfcalc evaluate to validate and score candidate CSV files. Use python -m elfcalc build to select the shortest valid program for each puzzle.
+Use `python -m elfcalc evaluate` to validate and score candidate CSV files. Use `python -m elfcalc build` to select the shortest valid program for each puzzle. Use `python tools/harvest_audit.py` to deduplicate local candidate files and audit only rows that could strictly improve the current frontier.
 
 Raw Kaggle inputs and generated portfolios belong under data/raw and data/processed; both are ignored by Git. The current exact-replay result and leaderboard snapshot are in current-baseline.json; the latest timestamped refresh is in frontier-refresh-2026-11-30T1544Z.json. The input audit is in public-audit-inputs.json. It records 523 candidate paths, 380 unique input files, and 143 duplicate paths with matching SHA-256 values. The official sample submission and seed portfolios are recorded separately as excluded inputs.
 
@@ -10,7 +10,9 @@ The latest verified frontier is 125,285 instructions over all 1,000 scored puzzl
 
 Kaggle’s current public leaderboard leader is 123,393 at the 2026-11-30 18:08 UTC check. The verified local gap is 1,892 instructions. This is not a top-1 result. Submission `59169264` returned 125,285; the refresh record is `frontier-refresh-2026-12-01T1750Z.json`.
 
-The latest verified frontier is **125,283**. Kaggle CLI now reports `ghostmaxxx` at **123,386** and `wata` at **123,388**, leaving a **1,897-instruction gap**. Top 1 has not been reached.
+The latest verified frontier is **125,269**. Kaggle CLI currently reports `ghostmaxxx` at **123,300**, leaving a **1,969-instruction gap**. Top 1 has not been reached.
+
+The 2026-12-01 whole-workspace harvest checked 450 SHA-256-unique loadable candidate CSVs from `data/raw` and `work/kaggle-refresh`; 12 bank/pool files with duplicate IDs were skipped and recorded. It found zero invalid improving rows and zero strict improvements; the rebuilt output remained valid at 125,269. See `harvest-all-20261201.json`.
 
 The 2026-12-02 workspace-wide audit replayed 509 unique candidate files, including 496 complete valid portfolios and 496,000 rows. It found zero rows shorter than 125,284; the newest public kernel outputs also tied or missed the frontier. See `public-refresh-negative-2026-12-02T0045Z.json`.
 

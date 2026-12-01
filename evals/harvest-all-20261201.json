@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-01T09:54:16Z",
+  "frontier_path": "work/merge-current-1201.csv",
+  "frontier_score": 125269,
+  "candidate_files_unique": 450,
+  "skipped_files": [
+    {
+      "path": "data/raw/datasets/georgy-two-lineages/bank.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\datasets\\georgy-two-lineages\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/datasets/yusuke-latest/pool_programs.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\datasets\\yusuke-latest\\pool_programs.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-28T1713Z/georgy-tracker/bank.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\kaggle-refresh-2026-11-28T1713Z\\georgy-tracker\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1554Z/yusuke-dataset/pool_programs.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\kaggle-refresh-2026-11-29T1554Z\\yusuke-dataset\\pool_programs.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1712Z/yusuke-dataset/pool_programs.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\kaggle-refresh-2026-11-29T1712Z\\yusuke-dataset\\pool_programs.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T1741Z/georgy-dataset-latest/bank.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\kaggle-refresh-2026-11-29T1741Z\\georgy-dataset-latest\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2052Z/yusuke-dataset/pool_programs.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\kaggle-refresh-2026-11-29T2052Z\\yusuke-dataset\\pool_programs.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2134Z/yusuke-dataset/pool_programs.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\kaggle-refresh-2026-11-29T2134Z\\yusuke-dataset\\pool_programs.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-29T2245Z/georgy-dataset/bank.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\kaggle-refresh-2026-11-29T2245Z\\georgy-dataset\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30T0203Z/georgy/bank.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\kaggle-refresh-2026-11-30T0203Z\\georgy\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30Tcurrent/yusuke-dataset/pool_programs.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\kaggle-refresh-2026-11-30Tcurrent\\yusuke-dataset\\pool_programs.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "data/raw/kaggle-refresh-2026-11-30Tlatest/yusuke/pool_programs.csv",
+      "reason": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\data\\raw\\kaggle-refresh-2026-11-30Tlatest\\yusuke\\pool_programs.csv: duplicate puzzle ID 'scored_0001'"
+    }
+  ],
+  "skipped_file_count": 12,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125269,
+  "valid": true,
+  "output_path": "work/harvest-all-20261201.csv",
+  "output_sha256": "b94fc7f6d07c8444c491ff26a4abce3bec736ad2ba988fa89b430c88658a2e8c",
+  "changes": []
+}

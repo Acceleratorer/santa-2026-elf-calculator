@@ -548,3 +548,11 @@
 - Submitted as Kaggle **59197798**; Kaggle returned **125,269**, matching exact replay.
 - Leaderboard snapshot shows `ghostmaxxx` **123,378** and `wata` **123,380**; verified gap **1,891**. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-01T0842Z.json`.
+
+## 2026-12-01 09:18 UTC — whole-workspace harvest negative control
+
+- Audited 450 SHA-256-unique loadable candidate CSVs from `data/raw` and `work/kaggle-refresh`; 12 duplicate-ID bank/pool files were skipped and recorded.
+- The exact validator found zero invalid improving rows and zero strict row updates over 125,269.
+- The rebuilt output stayed valid at 125,269; no duplicate Kaggle submission was made.
+- Kaggle CLI leader snapshot: `ghostmaxxx` 123,300; verified local gap 1,969.
+- Machine-readable details: `evals/harvest-all-20261201.json`.

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-01T08:42:30Z",
+  "checked_at_utc": "2026-12-01T09:43:53Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2379,15 +2379,15 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-01T08:42:30Z",
-    "best_score": 123378,
-    "second_score": 123380,
+    "checked_at_utc": "2026-12-01T09:10:20Z",
+    "best_score": 123300,
+    "second_score": 123331,
     "best_team_name": "ghostmaxxx",
     "second_team_name": "wata",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 1891,
+    "gap_to_snapshot": 1969,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json"
+    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 30"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -2591,7 +2591,17 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 1891,
+  "local_gap_to_public_leader": 1969,
+  "latest_harvest_audit": {
+    "record": "evals/harvest-all-20261201.json",
+    "candidate_files_unique": 450,
+    "skipped_file_count": 12,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "score": 125269,
+    "valid": true,
+    "output_sha256": "b94fc7f6d07c8444c491ff26a4abce3bec736ad2ba988fa89b430c88658a2e8c"
+  },
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {

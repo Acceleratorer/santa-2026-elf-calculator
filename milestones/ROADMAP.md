@@ -437,3 +437,7 @@ A full workspace scan found no `scored_0294` candidate below 141 across 1,282 un
 ## 2026-12-02 — fresh public artifact checkpoint
 
 The refreshed Ozertuu and Ishan artifacts were exact-replayed against the 125,259 frontier. All 1,000 rows were valid and supplied zero strict updates; the output remained byte-identical. Evidence: `evals/fresh-public-audit-20261202.json`. The next useful move still requires a new synthesis family, public lineage bytes, or an accessible leader artifact.
+
+## 2026-12-02 — Ishan 21:23 UTC refresh checkpoint
+
+The post-audit Ishan dataset refresh was exact-replayed against the 125,259 frontier. All 1,000 rows were valid and supplied zero strict updates; the output remained byte-identical. Evidence: `evals/fresh-ishan-2123-audit-20261202.json`. Continue only with a genuinely new synthesis family or newly exposed lineage bytes.

@@ -581,3 +581,11 @@
 - Ran the downloaded HYPERWALK v3 engine for 2 seconds per puzzle and the Triwalk engine for 8 seconds per puzzle on the 148 saturated/headroom-ranked scored puzzles.
 - Both outputs were exact-referee valid at **125,264** with zero strict improvements; neither output changed the frontier.
 - No submission was made. Details and output hashes are in `evals/optimizer-negative-2026-12-01T1340Z.json`.
+
+
+## 2026-12-01 13:45 UTC — workspace-wide harvest audit
+
+- Audited **461 SHA-256-unique complete candidate CSVs** across official raw data, all fresh Kaggle refresh folders, downloaded kernels, and the tracked public frontier archives.
+- Twelve malformed bank/pool files with duplicate IDs were skipped; there were **0 invalid improving rows** and **0 strict row updates** over 125,264.
+- The rebuilt portfolio stayed exact-valid at **125,264** with output hash `1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c`.
+- No duplicate Kaggle submission was made. Details: `evals/harvest-current-20261201.json`.

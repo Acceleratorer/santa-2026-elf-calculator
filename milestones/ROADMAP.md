@@ -279,3 +279,10 @@
 - Ozertuu's refreshed frontier saved one instruction on `scored_0895`.
 - Exact replay and Kaggle submission 59177789 agree at **125,276**.
 - Current CLI leader is `ghostmaxxx` at 123,378; the verified gap is 1,898.
+
+### 2026-12-01 08:42 UTC — frontier 125,269
+
+- Fresh public kernels saved seven instructions across four puzzles; `scored_0206` supplied the four-instruction jump.
+- Exact replay and Kaggle submission 59197798 agree at **125,269**.
+- Current CLI leader is `ghostmaxxx` at 123,378; the verified gap is 1,891.
+- Next search target: kernels newer than the 08:03 UTC refresh and genuinely new synthesis states.

@@ -1,22 +1,25 @@
 {
-  "checked_at_utc": "2026-11-30T22:34:30Z",
+  "checked_at_utc": "2026-12-01T08:42:30Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125276,
+  "verified_local_score": 125269,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/frontier-refresh-2026-12-02T2234Z.json",
+  "latest_refresh": "evals/frontier-refresh-2026-12-01T0842Z.json",
   "current_frontier": {
-    "score": 125276,
-    "output_path": "work/merge-ozertuu-2229.csv",
-    "output_sha256": "f6eb748145fea5b8b069464e7428f962f20e46e96ff414d0429386b2f44d65f6",
-    "strict_improvements": 1,
+    "score": 125269,
+    "output_path": "work/merge-current-1201.csv",
+    "output_sha256": "b94fc7f6d07c8444c491ff26a4abce3bec736ad2ba988fa89b430c88658a2e8c",
+    "strict_improvements": 4,
     "changed_puzzles": [
-      "scored_0895"
+      "scored_0206",
+      "scored_0488",
+      "scored_0632",
+      "scored_0853"
     ]
   },
   "public_candidate_replays": [
@@ -2376,25 +2379,25 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-11-30T22:34:30Z",
+    "checked_at_utc": "2026-12-01T08:42:30Z",
     "best_score": 123378,
     "second_score": 123380,
     "best_team_name": "ghostmaxxx",
     "second_team_name": "wata",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 1898,
+    "gap_to_snapshot": 1891,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 5 --format json"
+    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59177789",
-    "file": "merge-ozertuu-2229.csv",
+    "ref": "59197798",
+    "file": "merge-current-1201.csv",
     "status": "COMPLETE",
-    "public_score": 125276,
-    "message": "Exact replay and Kaggle score agree; Ozertuu kernel improved scored_0895 108->107"
+    "public_score": 125269,
+    "message": "Exact replay and Kaggle score agree; fresh public kernels improved four rows: scored_0206 149->145, scored_0488 122->121, scored_0632 172->171, scored_0853 165->164"
   },
   "submissions": [
     {
@@ -2578,9 +2581,17 @@
       "public_score": 125276,
       "local_score": 125276,
       "exact_replay_matches": true
+    },
+    {
+      "ref": "59197798",
+      "file": "merge-current-1201.csv",
+      "status": "COMPLETE",
+      "public_score": 125269,
+      "local_score": 125269,
+      "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 1898,
+  "local_gap_to_public_leader": 1891,
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {

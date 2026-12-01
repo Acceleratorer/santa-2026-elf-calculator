@@ -447,3 +447,9 @@ The post-audit Ishan dataset refresh was exact-replayed against the 125,259 fron
 - The guided forward beam completed 30 trials across ten high-headroom rows with zero strict savings after exact replay. Evidence: `evals/guided-helpers-negative-20261202.json`.
 - The offset closure adapter explored 190 bounded resynthesis cases across ten rows, replayed all rows validly, and found zero strict graph improvements. Evidence: `evals/offset-closure-negative-20261202.json`.
 - Keep the exact-valid frontier at 125,259. Do not repeat these configurations without new inputs; the next useful move requires a genuinely different synthesis state, new public lineage bytes, or accessible leader artifacts.
+
+## 2026-12-02 — Hansen cluster, factor, and hypergraph checkpoint
+
+- Cluster exchange, factor resynthesis, and hypergraph rebuild were each probed on hard multiplication-heavy rows; all exact-valid outputs produced zero strict savings.
+- Evidence: `evals/cluster-exchange-negative-20261202.json`, `evals/factor-resynthesis-negative-20261202.json`, and `evals/hypergraph-negative-20261202.json`.
+- Keep 125,259 as the frontier and do not repeat these configurations without new inputs. Remaining useful directions are a new public lineage, leader artifact access, or a structurally different synthesis family.

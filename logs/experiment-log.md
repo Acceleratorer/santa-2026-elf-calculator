@@ -797,3 +797,10 @@
 - Compiled Hansen's `guided_helpers.cpp` and ran 30 forward beam trials across ten high-headroom rows with at most 16 targets, using variants 0, 1, and 2 at width 160. The solver expanded 598,317,982 nodes and found zero strict improvements; warm mode was excluded after the native guard rejected the full warm graph. Evidence: `evals/guided-helpers-negative-20261202.json`.
 - Compiled Hansen's `offset_closure.cpp` and ran the bounded graph resynthesis adapter on ten rows. It explored 190 cases, including 138 full one-helper explorations; all ten rows replayed validly, with zero closure or graph improvements. Evidence: `evals/offset-closure-negative-20261202.json`.
 - The exact-valid frontier remains 125,259 instructions with SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`. No Kaggle submission was made.
+
+## 2026-12-02 — Hansen cluster, factor, and hypergraph negative controls
+
+- `cluster_exchange.cpp` examined 160 groups across the five longest rows with width 6 and depth 3; 78 native synthesis attempts produced no candidate patches. Evidence: `evals/cluster-exchange-negative-20261202.json`.
+- `factor_resynthesis.cpp` generated 83 patches across ten multiplication-heavy rows. All ten rows remained exact-valid, but no patch shortened its parent. Evidence: `evals/factor-resynthesis-negative-20261202.json`.
+- `hypergraph.cpp` ran 36 trials with core 96, bridges 24, and six variants on ten multiplication-heavy rows. All rows were exact-valid with zero physical gains and zero logical graph potential. Evidence: `evals/hypergraph-negative-20261202.json`.
+- The exact-valid frontier remains 125,259 instructions with SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`. No Kaggle submission was made.

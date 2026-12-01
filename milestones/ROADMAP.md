@@ -365,3 +365,9 @@
 - Replayed Ishan's refreshed dataset, Mahdi's 77 complete harvested submissions, and Alex's latest kernel output.
 - 79 unique portfolios and 79,000 rows were exact-valid; zero strict row improvements beat 125,264.
 - No submission was made. Evidence: `evals/new-artifacts-audit-20261202.json`.
+
+## 2026-12-01 HyperWalk lineage crossover checkpoint
+
+The newer Jtheyogi HyperWalk engine was compiled and exercised with both program variants and correctly converted `V` seed value sets. Three 148-puzzle runs and a 12-row hard probe produced zero strict savings; all portfolios stayed exact-valid at 125,264 and byte-identical to the baseline. No duplicate submission was made. Evidence: `evals/hyperwalk-lineage-audit-20261201.json`.
+
+The next useful move requires a genuinely different synthesis family, a new public lineage artifact, or accessible leader bytes; repeating this engine family is not scheduled without new inputs.

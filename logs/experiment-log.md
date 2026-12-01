@@ -589,3 +589,11 @@
 - Twelve malformed bank/pool files with duplicate IDs were skipped; there were **0 invalid improving rows** and **0 strict row updates** over 125,264.
 - The rebuilt portfolio stayed exact-valid at **125,264** with output hash `1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c`.
 - No duplicate Kaggle submission was made. Details: `evals/harvest-current-20261201.json`.
+
+
+## 2026-12-01 13:50 UTC — full workspace harvest checkpoint
+
+- Final audit scanned **571 SHA-256-unique complete CSV candidates** across all of `data/raw` and `work/`, including research archives and downloaded optimizer outputs.
+- Twelve duplicate-ID bank/pool files were skipped; **0 invalid improving rows** and **0 strict row updates** were found over the 125,264 frontier.
+- The rebuilt portfolio remained exact-valid at **125,264**. No duplicate Kaggle submission was made.
+- Machine-readable details: `evals/harvest-workspace-20261201.json`.

@@ -2601,8 +2601,8 @@
   ],
   "local_gap_to_public_leader": 1964,
   "latest_harvest_audit": {
-    "record": "evals/harvest-current-20261201.json",
-    "candidate_files_unique": 461,
+    "record": "evals/harvest-workspace-20261201.json",
+    "candidate_files_unique": 571,
     "skipped_file_count": 12,
     "invalid_candidate_rows": 0,
     "strict_row_updates": 0,

@@ -96,3 +96,8 @@ HYPERWALK v3 (2 seconds per puzzle) and Triwalk (8 seconds per puzzle) were repl
 ## 2026-12-01 13:45 UTC workspace harvest
 
 The expanded harvest audited 461 unique complete CSV candidates, including fresh Kaggle datasets, kernels, and public frontier archives. Twelve duplicate-ID bank/pool files were skipped; zero invalid improving rows and zero strict updates were found. The rebuilt frontier stayed valid at 125,264. See `harvest-current-20261201.json`.
+
+
+## 2026-12-01 full workspace checkpoint
+
+The final full-workspace harvest scanned 571 unique complete candidate CSVs from `data/raw` and `work/`. It found no strict row below 125,264; the rebuilt output stayed valid and no duplicate submission was made. See `harvest-workspace-20261201.json`.

@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-01T14:12:35Z",
+  "roots": [
+    "work/kaggle-latest-20261202",
+    "work/kaggle-live-new-20261202",
+    "work/live-125283-all"
+  ],
+  "unique_hashes": 37,
+  "csv_files": 37,
+  "rows": 28286,
+  "strict_improvements": 0,
+  "updates": [],
+  "output": "work\\latest-batch-improvements-20261202.csv"
+}

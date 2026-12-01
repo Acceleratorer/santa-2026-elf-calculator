@@ -101,3 +101,15 @@ The expanded harvest audited 461 unique complete CSV candidates, including fresh
 ## 2026-12-01 full workspace checkpoint
 
 The final full-workspace harvest scanned 571 unique complete candidate CSVs from `data/raw` and `work/`. It found no strict row below 125,264; the rebuilt output stayed valid and no duplicate submission was made. See `harvest-workspace-20261201.json`.
+
+## 2026-12-02 row-format audit wave
+
+The post-frontier audit covered duplicate-ID banks, partial-row CSVs, JSON program maps, Parquet/JSONL exports, and the latest Kaggle batch. Across 1,200 unique bank files, 783 CSV files, 924 JSON files, 37 latest-batch CSVs, and the listed non-CSV exports, every candidate shorter than the exact frontier was either absent or invalid; **0 strict improvements** beat 125,264. These are negative controls, not new submissions:
+
+- `duplicate-bank-audit-20261202.json` — 732,086 rows scanned; 0 shorter rows.
+- `partial-row-audit-20261202.json` — 732,086 rows scanned; 0 shorter rows.
+- `json-program-audit-20261202.json` — 2,130 program rows; 0 shorter rows.
+- `noncsv-program-audit-20261202.json` — Parquet/JSONL inventory; 0 strict improvements.
+- `latest-batch-audit-20261202.json` — 28,286 rows across 37 unique CSVs; 0 strict improvements.
+
+The user-provided leaderboard screenshot is recorded separately in `current-baseline.json` at 123,456 for `ghostmaxxx` (checked 2026-12-02 00:45 UTC). The Kaggle CLI snapshot in the same baseline remains 123,300 from its own check time; the two values are time-stamped observations and are not merged.

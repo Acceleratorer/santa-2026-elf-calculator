@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-01T14:08:03Z",
+  "frontier": "work/merge-current-1210.csv",
+  "unique_hashes": 1201,
+  "candidate_csvs": 783,
+  "rows_scanned": 732086,
+  "parsed_short_candidates": 568658,
+  "shorter_rows_seen": 0,
+  "invalid_shorter_rows": 0,
+  "strict_improvements": 0,
+  "updates": [],
+  "source_counts": {},
+  "output": "work\\partial-row-improvements-20261202.csv"
+}

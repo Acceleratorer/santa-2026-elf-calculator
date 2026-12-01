@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-01T14:09:04Z",
+  "frontier": "work/merge-current-1210.csv",
+  "unique_json_hashes": 924,
+  "json_files": 924,
+  "program_maps": 359,
+  "program_rows": 2130,
+  "shorter_candidates": 0,
+  "invalid_shorter_rows": 0,
+  "strict_improvements": 0,
+  "updates": []
+}

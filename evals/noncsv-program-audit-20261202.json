@@ -1,0 +1,68 @@
+{
+  "checked_at_utc": "2026-12-01T14:15:00Z",
+  "frontier": "work/merge-current-1210.csv",
+  "reports": [
+    {
+      "path": "work\\kaggle-latest-20261202\\3\\submission.parquet",
+      "rows": 1000,
+      "columns": [
+        "id",
+        "program"
+      ]
+    },
+    {
+      "path": "work\\kaggle-live-new-20261202\\mahdiseddigh-extra\\submission.parquet",
+      "rows": 1000,
+      "columns": [
+        "id",
+        "program"
+      ]
+    },
+    {
+      "path": "work\\kaggle-live-new-20261202\\mahdiseddigh__santa-2026-public-submission-merger\\submission.parquet",
+      "rows": 1000,
+      "columns": [
+        "id",
+        "program"
+      ]
+    },
+    {
+      "path": "work\\kernels-1315\\merger\\submission.parquet",
+      "rows": 1000,
+      "columns": [
+        "id",
+        "program"
+      ]
+    },
+    {
+      "path": "work\\live-125283-all\\mahdiseddigh__santa-2026-public-submission-merger\\submission.parquet",
+      "rows": 1000,
+      "columns": [
+        "id",
+        "program"
+      ]
+    },
+    {
+      "path": "work\\lns-improved-2026-12-02.jsonl",
+      "rows": 0
+    },
+    {
+      "path": "work\\datasets-after\\verified_lineages.jsonl",
+      "rows": 551
+    },
+    {
+      "path": "work\\new-excess\\verified_lineages.jsonl",
+      "rows": 551
+    },
+    {
+      "path": "work\\external-research\\hansen\\work\\creative\\matrix-scored.jsonl",
+      "rows": 742
+    },
+    {
+      "path": "work\\external-research\\hansen\\work\\virtual\\confident-models.jsonl",
+      "rows": 530
+    }
+  ],
+  "strict_improvements": 0,
+  "updates": []
+}

@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-01T14:03:23Z",
+  "files_unique": 1200,
+  "duplicate_files": 24,
+  "rows_scanned": 732086,
+  "parsed_rows": 731679,
+  "shorter_rows_seen": 0,
+  "invalid_shorter_rows": 0,
+  "strict_improvements": 0,
+  "improvements": [],
+  "output": "work\\duplicate-bank-improvements-20261202.csv"
+}

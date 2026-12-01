@@ -613,3 +613,9 @@
 - `elfopt-latest` on the top 250 frontier rows at 4 seconds per row returned 250 valid rows, zero strict improvements, and score 125,264.
 - `elf_congruence_generated` was run on the 50 longest rows with three configurations: `(width=4, order=2)`, `(width=3, order=0)`, and `(width=5, order=1)`. Each produced 50 valid rows, zero strict improvements, and score 125,264.
 - No submission was made; the exact frontier remains unchanged. Machine-readable record: `evals/congruence-and-fresh-kernel-audit-20261202.json`.
+
+## 2026-12-02 03:10 UTC — LNS and relink negative control
+
+- Ran Prvsiyan's `lns.cpp` on the current frontier, not its older embedded bank: 30 longest rows, 20 seconds per row, four workers, deep mode, equal-cost probability 0.3. Result: 0 programs improved and 0 instructions saved.
+- Ran the accompanying `relink.py` and `relink2.py` rewrite passes on the 50 longest current rows. All 50 outputs passed the exact validator; 0 errors and 0 strict improvements.
+- Frontier remains 125,264; no submission was made. Machine-readable record: `evals/lns-relink-audit-20261202.json`.

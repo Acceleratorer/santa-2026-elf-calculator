@@ -119,3 +119,7 @@ The user-provided leaderboard screenshot is recorded separately in `current-base
 Fresh public kernels downloaded after the prior harvest were exact-valid but weaker than or tied with 125,264; none contained a strict row improvement. Three independent configurations of the congruence-generated solver were then run on the 50 longest frontier puzzles (150 exact-valid row replays total): target-order modes 0, 1, and 2 with widths 3, 4, and 5. All returned portfolios stayed at 125,264 with **0 strict improvements**. The 250-row `elfopt-latest` run at 4 seconds per row also stayed at 125,264.
 
 Evidence: `congruence-and-fresh-kernel-audit-20261202.json`.
+
+## 2026-12-02 post-portfolio rewrite checkpoint
+
+Prvsiyan's value-DAG LNS was run against the current 125,264 frontier (30 longest rows, 20 seconds per row, four workers) and returned zero strict improvements. Its `relink.py` + `relink2.py` post-optimizer was then run against the 50 longest current rows; all 50 rewrites were valid, with zero errors and zero strict improvements. No submission was made. Evidence: `lns-relink-audit-20261202.json`.

@@ -342,3 +342,8 @@
 - Fresh post-harvest public kernels and a 250-row `elfopt-latest` pass yielded zero strict improvements.
 - Congruence-generated synthesis with three width/order configurations yielded zero strict improvements on the 50 longest rows.
 - Keep 125,264 as the submission frontier; the next useful move requires a new synthesis family, a new public lineage, or accessible leader bytes.
+
+### 2026-12-02 post-portfolio rewrite checkpoint
+
+- Current-frontier LNS and relink passes both returned zero strict savings.
+- Keep 125,264 as the exact-valid frontier; prioritize new public lineage bytes or a genuinely different synthesis family.

@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-12-02T03:10:00Z",
+  "baseline": "work/merge-current-1210.csv",
+  "baseline_score": 125264,
+  "scope": "frontier-top-30 and frontier-top-50",
+  "lns": {
+    "engine": "prvsiyan lns.cpp",
+    "rows": 30,
+    "seconds_per_row": 20,
+    "workers": 4,
+    "deep": 1,
+    "equal_cost_probability": 0.3,
+    "seed": 20261202,
+    "seconds": 200,
+    "strict_improvements": 0,
+    "saved_instructions": 0,
+    "output": "work/search/prvsiyan-lns-current-top30.jsonl"
+  },
+  "relink": {
+    "engine": "prvsiyan relink.py + relink2.py",
+    "rows": 50,
+    "workers": 8,
+    "exact_valid_rows": 50,
+    "errors": 0,
+    "strict_improvements": 0,
+    "score": 125264,
+    "output": "work/search/relink-top50.csv"
+  },
+  "conclusion": "Both new post-portfolio rewrite paths were exact-valid and produced no strict savings. Keep the 125264 frontier."
+}

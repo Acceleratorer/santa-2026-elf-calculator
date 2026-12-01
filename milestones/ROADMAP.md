@@ -353,3 +353,9 @@
 - Audited 143 unique Hansen CSVs (5,266 rows) and 10 complete outputs from 11 newly listed Kaggle kernels.
 - Both exact-valid audits produced **0 strict improvements** over 125,264.
 - The next useful move still requires a genuinely new synthesis family, a new public lineage, or accessible leader bytes.
+
+### 2026-12-02 Hansen native search checkpoint
+
+- Compiled and ran the external `virtual.cpp` planner on 250 longest frontier rows: 0 strict savings.
+- Ran anchored matrix reconstruction on 250 confident model rows: 0 strict savings.
+- Exact frontier remains 125,264; next gate is a new synthesis family, new public lineage, or accessible leader artifact.

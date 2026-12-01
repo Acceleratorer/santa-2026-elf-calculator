@@ -130,3 +130,12 @@ The Hansen external research checkout contributed 143 unique CSVs and 5,266 part
 
 - `hansen-partial-audit-20261202.json` — 0 strict row updates; 125,264 valid output.
 - `kaggle-refresh-audit-20261202.json` — 0 strict row updates; 125,264 valid output.
+
+## 2026-12-02 Hansen native search audit
+
+Two native search families from the external Hansen checkout were run against the exact 125,264 frontier:
+
+- `hansen_virtual_search`: 250 longest rows, 250 valid, 0 strict improvements.
+- `hansen_matrix_construct_anchored`: 250 confident model rows, 250 valid, 0 strict improvements.
+
+No submission was made. Machine-readable evidence is `hansen-native-search-audit-20261202.json`.

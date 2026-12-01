@@ -17,9 +17,10 @@
     "pu1": 0.0005,
     "cycles": 2
   },
-  "rows": 0,
+  "rows_attempted": 80,
+  "emitted_candidate_rows": 0,
   "strict_row_updates": 0,
-  "valid_candidate_rows": 0,
+  "invalid_candidate_rows": 0,
   "changes": [],
   "result_file": "work/triwalk-1713-results.json",
   "result_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",

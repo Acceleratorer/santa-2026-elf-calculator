@@ -674,11 +674,9 @@
 - Output SHA-256: `B8DD3179C828687D5A2F64287E830C35C02A19ED553910FCDBAFDF41D82C2C46`.
 - Public CLI leader: `ghostmaxxx` 123,276; verified gap: 1,976. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-01T1707Z.json`.
--
-
 ## 2026-12-02 Goodpjw Triwalk hard-row audit
 
 - Compiled the refreshed Goodpjw Triwalk source with `-O3 -march=native -std=c++20` using a work-copy `<cassert>` include.
-- Ran the notebook profile for eight seconds on 80 longest frontier rows, including `scored_0294`; all returned rows were exact-valid and **0 strict improvements** were found.
+- Ran the notebook profile for eight seconds on 80 longest frontier rows, including `scored_0294`; all 80 runs completed without an invalid emitted candidate and **0 strict improvements** were found.
 - The frontier remains 125,262; no duplicate Kaggle submission was made.
 - Evidence: `evals/triwalk-1713-audit-20261202.json` and `evals/scored-0294-all-files-audit-20261202.json`.

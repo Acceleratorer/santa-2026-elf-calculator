@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-12-01T22:34:00Z",
+  "source": "ishankarnick/santa-2026-frontier-programs",
+  "artifact_updated": "2026-12-01T22:12:55Z",
+  "frontier_score": 125259,
+  "candidate_score": 125259,
+  "strict_row_updates": 0,
+  "invalid_improving_rows": 0,
+  "merged_score": 125259,
+  "valid": true,
+  "output_sha256": "5b8bac737f4ed12b55f0ceb37f3e25cc138b6989385947ad1405c50743a0577d",
+  "changes": []
+}

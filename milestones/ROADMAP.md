@@ -453,3 +453,10 @@ The post-audit Ishan dataset refresh was exact-replayed against the 125,259 fron
 - Cluster exchange, factor resynthesis, and hypergraph rebuild were each probed on hard multiplication-heavy rows; all exact-valid outputs produced zero strict savings.
 - Evidence: `evals/cluster-exchange-negative-20261202.json`, `evals/factor-resynthesis-negative-20261202.json`, and `evals/hypergraph-negative-20261202.json`.
 - Keep 125,259 as the frontier and do not repeat these configurations without new inputs. Remaining useful directions are a new public lineage, leader artifact access, or a structurally different synthesis family.
+
+
+### 2026-12-02 checkpoint
+
+- Ishan 22:12 UTC frontier refresh replayed: 0 strict row updates; frontier unchanged at 125,259.
+- Donor-walk and neutral-walk Hansen native pilots were stopped after reproducible access violations before any output; do not count them as solver evidence.
+- Next useful work requires a new public lineage or a repaired native input adapter.

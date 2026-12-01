@@ -1,0 +1,67 @@
+{
+  "checked_at_utc": "2026-12-01T08:42:30Z",
+  "competition": "santa-2026",
+  "frontier_before": 125276,
+  "frontier_after": 125269,
+  "scored_puzzles": 1000,
+  "invalid_programs": 0,
+  "candidate_inputs": [
+    "work/merge-ozertuu-2229.csv",
+    "work/kernel-goodpjw-1201/submission.csv",
+    "work/kernel-ozertuu-1201/submission.csv",
+    "work/kernel-zhurunda-1201/submission.csv"
+  ],
+  "selected_sources": {
+    "work/merge-ozertuu-2229.csv": 996,
+    "work/kernel-goodpjw-1201/submission.csv": 4
+  },
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0206",
+      "previous_instructions": 149,
+      "instructions": 145,
+      "saving": 4
+    },
+    {
+      "puzzle_id": "scored_0488",
+      "previous_instructions": 122,
+      "instructions": 121,
+      "saving": 1
+    },
+    {
+      "puzzle_id": "scored_0632",
+      "previous_instructions": 172,
+      "instructions": 171,
+      "saving": 1
+    },
+    {
+      "puzzle_id": "scored_0853",
+      "previous_instructions": 165,
+      "instructions": 164,
+      "saving": 1
+    }
+  ],
+  "output_path": "work/merge-current-1201.csv",
+  "output_sha256": "b94fc7f6d07c8444c491ff26a4abce3bec736ad2ba988fa89b430c88658a2e8c",
+  "source_artifacts": [
+    "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-269",
+    "ozertuu/santa-2026-verified-frontier-lb-125-269",
+    "zhurunda/santa-2026-verified-frontier-cf-audit"
+  ],
+  "source_license": "Apache-2.0",
+  "submission": {
+    "ref": "59197798",
+    "public_score": 125269,
+    "status": "COMPLETE",
+    "exact_replay_matches": true
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-01T08:42:30Z",
+    "best_score": 123378,
+    "second_score": 123380,
+    "best_team_name": "ghostmaxxx",
+    "second_team_name": "wata",
+    "gap": 1891,
+    "top1_reached": false
+  }
+}

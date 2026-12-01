@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,276 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,378**, leaving a **1,898-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59177789` with matching score 125,276; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-02T2234Z.json`.
+The latest verified local portfolio is **125,269 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,378**, leaving a **1,891-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59197798` with matching score 125,269; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-01T0842Z.json`.
 
 The latest public refresh and harvest audit checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. Details are in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
 
@@ -91,3 +91,7 @@ Jin's `our_programs.csv` supplied two strict improvements: `scored_0081` 111→1
 ## 2026-11-30 22:34 UTC — frontier 125,276
 
 Ozertuu's refreshed frontier artifact supplied `scored_0895` at 107 instructions (108→107). Exact replay passed all 1,000 rows at **125,276**; Kaggle submission `59177789` returned the same score. The live leader is `ghostmaxxx` at `123,378`, so the verified gap is `1,898`. Full provenance is in `evals/frontier-refresh-2026-12-02T2234Z.json`.
+
+## 2026-12-01 08:42 UTC — frontier 125,269
+
+Fresh Goodpjw/Ozertuu/Zhurunda artifacts supplied four strict improvements: `scored_0206` 149→145, `scored_0488` 122→121, `scored_0632` 172→171, and `scored_0853` 165→164. Exact replay passed all 1,000 rows at **125,269**; Kaggle submission `59197798` returned the same score. The live leader is `ghostmaxxx` at `123,378`, so the verified gap is `1,891`. Full provenance is in `evals/frontier-refresh-2026-12-01T0842Z.json`.

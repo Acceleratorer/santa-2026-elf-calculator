@@ -336,3 +336,9 @@
 - All audit groups yielded **zero strict improvements** over the exact-valid 125,264 frontier.
 - Keep the frontier unchanged; the next meaningful score move requires a new synthesis state or accessible leader artifact.
 - Preserve the two leaderboard observations as time-stamped snapshots: Kaggle CLI 123,300 and user screenshot 123,456.
+
+### 2026-12-02 synthesis checkpoint
+
+- Fresh post-harvest public kernels and a 250-row `elfopt-latest` pass yielded zero strict improvements.
+- Congruence-generated synthesis with three width/order configurations yielded zero strict improvements on the 50 longest rows.
+- Keep 125,264 as the submission frontier; the next useful move requires a new synthesis family, a new public lineage, or accessible leader bytes.

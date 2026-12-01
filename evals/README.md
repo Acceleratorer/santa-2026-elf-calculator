@@ -113,3 +113,9 @@ The post-frontier audit covered duplicate-ID banks, partial-row CSVs, JSON progr
 - `latest-batch-audit-20261202.json` — 28,286 rows across 37 unique CSVs; 0 strict improvements.
 
 The user-provided leaderboard screenshot is recorded separately in `current-baseline.json` at 123,456 for `ghostmaxxx` (checked 2026-12-02 00:45 UTC). The Kaggle CLI snapshot in the same baseline remains 123,300 from its own check time; the two values are time-stamped observations and are not merged.
+
+## 2026-12-02 synthesis and fresh-kernel checkpoint
+
+Fresh public kernels downloaded after the prior harvest were exact-valid but weaker than or tied with 125,264; none contained a strict row improvement. Three independent configurations of the congruence-generated solver were then run on the 50 longest frontier puzzles (150 exact-valid row replays total): target-order modes 0, 1, and 2 with widths 3, 4, and 5. All returned portfolios stayed at 125,264 with **0 strict improvements**. The 250-row `elfopt-latest` run at 4 seconds per row also stayed at 125,264.
+
+Evidence: `congruence-and-fresh-kernel-audit-20261202.json`.

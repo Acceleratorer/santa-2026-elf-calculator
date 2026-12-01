@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-01T19:12:33Z",
+  "competition": "santa-2026",
+  "method": "HYPERWALK native scheduler with MEGA-LNS value sets",
+  "baseline_path": "work/merge-refresh-1705.csv",
+  "baseline_sha256": "B8DD3179C828687D5A2F64287E830C35C02A19ED553910FCDBAFDF41D82C2C46",
+  "baseline_score": 125262,
+  "optimized_puzzles": 10,
+  "seconds_per_row": 20,
+  "jobs": 8,
+  "command": "python tools/native_optimize.py --puzzles data/raw/puzzles.csv --input work/merge-refresh-1705.csv --output work/refresh-20261202/sefa/mega_hyperwalk10.csv --binary work/refresh-20261202/sefa/hyperwalk.exe --ids work/refresh-20261202/sefa/rb_ids10.txt --seconds 20 --jobs 8 --extra '--seed-sets work/refresh-20261202/sefa/mega_vsets10.txt --pu0 0.02 --pu1 0.0005 --cycles 3 --deep 0.4 --rb 0.8 --pair 0.3 --sched-tries 30 --sched-iters 180000'",
+  "output_path": "work/refresh-20261202/sefa/mega_hyperwalk10.csv",
+  "output_sha256": "B8DD3179C828687D5A2F64287E830C35C02A19ED553910FCDBAFDF41D82C2C46",
+  "valid": true,
+  "score": 125262,
+  "strict_improvements": 0,
+  "strict_saved_instructions": 0,
+  "submission_made": false,
+  "conclusion": "The 10-row HYPERWALK probe produced an exact-valid portfolio byte-identical to the 125262 frontier. No Kaggle submission was made."
+}

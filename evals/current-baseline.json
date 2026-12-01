@@ -1,19 +1,19 @@
 {
-  "checked_at_utc": "2026-12-01T19:31:07Z",
+  "checked_at_utc": "2026-12-01T19:55:06Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125260,
+  "verified_local_score": 125259,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/frontier-refresh-20261202T1931Z.json",
+  "latest_refresh": "evals/frontier-refresh-20261202T1955Z.json",
   "current_frontier": {
-    "score": 125260,
-    "output_path": "work/new-frontier/merge-125260.csv",
-    "output_sha256": "3FE6D95205850BAA9893F90DA9A70328EFD60B02C7F414F20E1BDA2B368D8329",
+    "score": 125259,
+    "output_path": "work/refresh-125260/merge-125259.csv",
+    "output_sha256": "5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D",
     "strict_improvements": 1,
     "changed_puzzles": [
       "scored_0205"

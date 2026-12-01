@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-01T19:55:45Z",
+  "competition": "santa-2026",
+  "command": "uvx --python 3.12 --with kaggle --with six kaggle competitions leaderboard santa-2026 --show --format json --page-size 10",
+  "best_score": 123123,
+  "second_score": 123263,
+  "third_score": 123298,
+  "best_team_name": "ghostmaxxx",
+  "second_team_name": "Smart Manoj",
+  "third_team_name": "wata",
+  "verified_local_score": 125259,
+  "gap_to_verified_local": 2136,
+  "top1_reached": false,
+  "submission_ref": "59221226"
+}

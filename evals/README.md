@@ -1,6 +1,6 @@
 # Evaluations
 
-The current exact-valid frontier is **125,260 instructions** across all 1,000 scored puzzles. Kaggle submission `59220344` returned 125,260; provenance is in `frontier-refresh-20261202T1931Z.json`, and the current portfolio hash is `3FE6D95205850BA9893F90DA9A70328EFD60B02C7F414F20E1BDA2B368D8329`.
+The current exact-valid frontier is **125,259 instructions** across all 1,000 scored puzzles. Kaggle submission `59221226` returned 125,259; provenance is in `frontier-refresh-20261202T1955Z.json`, and the current portfolio hash is `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`.
 
 Use `python -m elfcalc evaluate` to validate and score candidate CSV files. Use `python -m elfcalc build` to select the shortest valid program for each puzzle. Use `python tools/harvest_audit.py` to deduplicate local candidate files and audit only rows that could strictly improve the current frontier.
 

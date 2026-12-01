@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-12-01T19:58:03Z",
+  "method": "Sefa RB-WRS native optimizer",
+  "frontier_path": "work/refresh-125260/merge-125259.csv",
+  "frontier_score": 125259,
+  "optimized_puzzles": 100,
+  "seconds_per_row": 20,
+  "jobs": 8,
+  "strict_improvements": 0,
+  "output_path": "work/new-frontier/rb-wrs100-20s.csv",
+  "output_sha256": "3FE6D95205850BAA9893F90DA9A70328EFD60B02C7F414F20E1BDA2B368D8329",
+  "output_score": 125260,
+  "valid": true,
+  "submission_made": false,
+  "conclusion": "RB-WRS found no strict improvement on the 100 longest rows; the output tied the prior 125260 portfolio and was not submitted."
+}

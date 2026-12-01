@@ -409,3 +409,11 @@ A full workspace scan found no `scored_0294` candidate below 141 across 1,282 un
 - Sefa HYPERWALK and Goodpjw DAG-LNS public artifacts produced a strict 2-instruction saving on `scored_0205`; exact frontier is now **125,260** and Kaggle submission `59220344` matches.
 - A 40-file new-artifact harvest and a 25-puzzle HYPERWALK hotspot probe found zero further strict rows.
 - Next search target: a genuinely new crossover or modular shared-trunk synthesis; the current HYPERWALK hotspot configuration is a recorded negative control.
+
+### 2026-12-02 live checkpoint — frontier 125,259
+
+- Latest Asterios and Goodpjw public refreshes reduced `scored_0205` from 118 to 117; exact frontier is now **125,259** and Kaggle submission `59221226` matches.
+- The verified gap to the current CLI leader `ghostmaxxx` (123,123) is **2,136**. Top 1 remains unreached.
+- Next search target: new public lineage or a genuinely different shared-trunk/crossover synthesis; repeated RB-WRS and HYPERWALK hotspot passes are recorded negative controls.
+
+- RB-WRS was run on the 100 longest rows after this refresh and found zero strict savings; preserve it as a negative control.

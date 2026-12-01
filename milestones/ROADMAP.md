@@ -375,3 +375,7 @@ The next useful move requires a genuinely different synthesis family, a new publ
 ## 2026-12-01 post-1645 refresh checkpoint
 
 The 16:45 UTC frontier dataset and newest public kernels were exact-replayed against 125,264. No strict row update was found across 4,000 candidate rows. The next useful move still requires a new synthesis family or an accessible leader artifact.
+
+## 2026-12-01 frontier refresh — 125,263
+
+Asterios's latest public artifact yielded one strict saving on `scored_0294` (143→142). The exact-valid frontier is now 125,263, and Kaggle submission 59215390 matches. The next target is a genuinely new strict row or synthesis family; current verified gap is 1,975.

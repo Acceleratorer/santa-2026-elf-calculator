@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-01T16:57:20Z",
+  "competition": "santa-2026",
+  "source_ref": "asteriospanoras/santa-2026-lb-125-264-and-how-we-reached-here",
+  "source_url": "https://www.kaggle.com/code/asteriospanoras/santa-2026-lb-125-264-and-how-we-reached-here",
+  "baseline_path": "work/merge-current-1210.csv",
+  "baseline_score": 125264,
+  "candidate_path": "work/merge-refresh-1653.csv",
+  "candidate_score": 125263,
+  "strict_improvements": 1,
+  "changed_puzzles": [
+    "scored_0294"
+  ],
+  "changes": [
+    {
+      "puzzle_id": "scored_0294",
+      "previous_instructions": 143,
+      "instructions": 142
+    }
+  ],
+  "valid": true,
+  "output_sha256": "d849bebf1490b66db214728919e53ce38d3ac14444b8cc6e90cbfedfdda18ca9",
+  "submission_ref": "59215390",
+  "public_score": 125263,
+  "exact_replay_matches": true,
+  "decision": "new_frontier"
+}

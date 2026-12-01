@@ -804,3 +804,19 @@
 - `factor_resynthesis.cpp` generated 83 patches across ten multiplication-heavy rows. All ten rows remained exact-valid, but no patch shortened its parent. Evidence: `evals/factor-resynthesis-negative-20261202.json`.
 - `hypergraph.cpp` ran 36 trials with core 96, bridges 24, and six variants on ten multiplication-heavy rows. All rows were exact-valid with zero physical gains and zero logical graph potential. Evidence: `evals/hypergraph-negative-20261202.json`.
 - The exact-valid frontier remains 125,259 instructions with SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`. No Kaggle submission was made.
+
+
+## 2026-12-02 — Ishan 22:12 UTC refresh negative control
+
+- Downloaded the newly updated `ishankarnick/santa-2026-frontier-programs` dataset (artifact timestamp 2026-12-01 22:12:55 UTC).
+- Replayed all 1,000 candidate rows against the exact-valid 125,259 frontier; all improving candidates were valid, but there were **0 strict row updates**.
+- The rebuilt portfolio stayed byte-identical at 125,259 with SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`.
+- No Kaggle submission was made. Evidence: `evals/ishan-refresh-2212-negative-20261202.json`.
+
+
+## 2026-12-02 — Ishan 22:29 UTC refresh negative control
+
+- Re-downloaded the superseding `ishankarnick/santa-2026-frontier-programs` artifact (updated 2026-12-01 22:29:15 UTC).
+- Replayed all 1,000 candidate rows against the exact-valid 125,259 frontier; all rows were valid and there were **0 strict row updates**.
+- The rebuilt portfolio stayed byte-identical at 125,259 with SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`.
+- No Kaggle submission was made. Evidence: `evals/ishan-refresh-2229-negative-20261202.json`.

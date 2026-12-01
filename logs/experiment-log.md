@@ -777,3 +777,10 @@
 - CO-BEAM was run on the 40 longest frontier rows at width 16; all 40 emitted programs were exact-valid, but every candidate was longer than the 125,259 frontier.
 - MEGA-LNS was run on the 20 longest rows with 12 coordinated rip trials; it emitted no candidate value set at or below the current instruction count (`best_delta` was 0 or positive on every row).
 - No portfolio change and no Kaggle submission. Evidence: `evals/co-beam-negative-20261202.json`.
+
+## 2026-12-02 — fresh public artifact audit
+
+- Replayed the refreshed Ozertuu submission, Ishan dataset submission, and Ozertuu best-program dataset against the exact-valid 125,259 frontier.
+- All 1,000 candidate rows were valid; zero strict row updates were found.
+- The rebuilt output stayed byte-identical to the frontier (SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`). No duplicate Kaggle submission was made.
+- Evidence: `evals/fresh-public-audit-20261202.json`.

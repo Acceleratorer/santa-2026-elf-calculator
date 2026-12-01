@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-12-01T21:13:17Z",
+  "frontier_score": 125259,
+  "score": 125259,
+  "valid": true,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "files": [
+    {
+      "path": "work\\fresh-ozertuu\\submission.csv",
+      "sha256": "506bcee3206fb87fcc0b6828f2a9a4b2ff568ca41ad6b8e48391a0b3da048b89"
+    },
+    {
+      "path": "work\\fresh-ishan-dataset\\submission.csv",
+      "sha256": "caf2f4a7bf1bbaa0f28c55cd95c47b135e293e9007a571f304c17810ba5a30b1"
+    },
+    {
+      "path": "work\\fresh-ozertuu-dataset\\best_programs.csv",
+      "sha256": "506bcee3206fb87fcc0b6828f2a9a4b2ff568ca41ad6b8e48391a0b3da048b89"
+    }
+  ],
+  "changes": [],
+  "output_sha256": "5b8bac737f4ed12b55f0ceb37f3e25cc138b6989385947ad1405c50743a0577d",
+  "output_path": "work\\fresh-public-merge-20261202.csv"
+}

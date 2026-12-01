@@ -820,3 +820,11 @@
 - Replayed all 1,000 candidate rows against the exact-valid 125,259 frontier; all rows were valid and there were **0 strict row updates**.
 - The rebuilt portfolio stayed byte-identical at 125,259 with SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`.
 - No Kaggle submission was made. Evidence: `evals/ishan-refresh-2229-negative-20261202.json`.
+
+## 2026-12-02 — Goutam decoupled SLP adapter negative controls
+
+- Safely extracted the reusable generator/scheduler from `work/kernel-source-20261202/goutam/decoupled-slp-synthesisandregisterconstrained-dag.py`, excluding Kaggle bootstrap imports and top-level execution.
+- The direct shared-base/factor synthesis probe covered the 20 longest frontier rows. All 20 candidates were exact-valid, but every candidate was longer than the frontier (630–685 versus 232–266 instructions); zero strict updates.
+- A second 50-row probe canonicalized existing frontier programs into value DAGs. One graph-level reduction appeared, but the generic 48-register scheduler could not emit a legal program for any tested high-pressure row; zero valid candidate rows and zero strict updates.
+- Evidence: `evals/goutam-adapter-negative-20261202.json` and `evals/goutam-frontier-canonicalization-negative-20261202.json`.
+- Live Kaggle CLI leader is `ghostmaxxx` at 123,123; exact local frontier remains 125,259, gap 2,136. No duplicate submission was made.

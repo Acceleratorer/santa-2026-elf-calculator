@@ -460,3 +460,7 @@ The post-audit Ishan dataset refresh was exact-replayed against the 125,259 fron
 - Ishan 22:12 UTC frontier refresh replayed: 0 strict row updates; frontier unchanged at 125,259.
 - Donor-walk and neutral-walk Hansen native pilots were stopped after reproducible access violations before any output; do not count them as solver evidence.
 - Next useful work requires a new public lineage or a repaired native input adapter.
+
+### 2026-12-02 — Goutam decoupled SLP adapter negative controls
+
+The reusable Goutam generator was isolated with AST extraction and validated against the local referee. Direct synthesis and generic frontier DAG canonicalization produced no valid strict row improvement. Existing public programs remain the source of truth; future DAG work needs a register-aware schedule-preserving rewrite or a genuinely new intermediate-value search state.

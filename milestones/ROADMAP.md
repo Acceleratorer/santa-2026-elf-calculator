@@ -417,3 +417,10 @@ A full workspace scan found no `scored_0294` candidate below 141 across 1,282 un
 - Next search target: new public lineage or a genuinely different shared-trunk/crossover synthesis; repeated RB-WRS and HYPERWALK hotspot passes are recorded negative controls.
 
 - RB-WRS was run on the 100 longest rows after this refresh and found zero strict savings; preserve it as a negative control.
+
+## 2026-12-02 — post-frontier public harvest
+
+- Five newly listed Kaggle datasets yielded 116 unique complete portfolios and 116,000 rows; all were exact-valid and supplied zero strict updates over 125,259.
+- Ten newly listed Kaggle kernels yielded 9 unique complete portfolios and 9,000 rows; all were exact-valid and supplied zero strict updates over 125,259.
+- Evidence: `evals/new-public-audit-20261202.json` and `evals/new-kernels-audit-20261202.json`.
+- The next useful move remains a genuinely new synthesis family, public lineage bytes, or accessible leader artifact; no duplicate submission was made.

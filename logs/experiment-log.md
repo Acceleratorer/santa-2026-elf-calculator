@@ -751,3 +751,15 @@
 
 - Ran the native RB-WRS optimizer on the 100 longest rows for 20 seconds per row with 8 workers.
 - Output was exact-valid at 125,260 and contained zero strict improvements over the 125,259 frontier; no submission was made. Evidence: `evals/rb-wrs-negative-20261202.json`.
+
+## 2026-12-02 — new public artifact audit after 125,259
+
+- Downloaded five newly listed Kaggle datasets: Arithmetic Atlas, Hillside Frontier, X-Ray Programs, Submission Harvest, and Viktor's explained programs.
+- Audited 116 SHA-256-unique complete portfolios and 116,000 candidate rows against the exact-valid 125,259 frontier.
+- All candidate rows were valid; zero strict row updates were found. The rebuilt output stayed byte-identical at 125,259. Evidence: `evals/new-public-audit-20261202.json`.
+
+## 2026-12-02 — new kernel artifact audit after 125,259
+
+- Downloaded ten newly listed Kaggle kernel outputs, including the latest Asterios, Goodpjw, Prvsiyan, Sefa, Hillside, Mahdi, OpPrime, and Viktor runs.
+- Audited 9 SHA-256-unique complete portfolios and 9,000 candidate rows against the exact-valid 125,259 frontier.
+- All candidate rows were valid; zero strict row updates were found. The rebuilt output stayed byte-identical at 125,259. Evidence: `evals/new-kernels-audit-20261202.json`.

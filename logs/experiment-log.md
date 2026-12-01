@@ -639,3 +639,12 @@
 - The audit covered 79 SHA-256-unique complete portfolios and 79,000 rows. All improving candidates were valid; zero strict row updates were found.
 - The rebuilt output remained byte-identical at 125,264 with hash `1EE339AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`. No duplicate Kaggle submission was made.
 - Evidence: `evals/new-artifacts-audit-20261202.json`.
+
+## 2026-12-01 16:42 UTC — HyperWalk lineage crossover negative control
+
+- Compiled Jtheyogi's newer HyperWalk source with lineage crossover support.
+- Converted 36 variant blocks from 31 saturated puzzles and 148 verified lineage programs into the engine's `V` value-set format.
+- Ran 148 saturated puzzles with variants at 1 second/puzzle, combined variants plus lineage programs at 3 seconds/puzzle, and corrected seed sets at 2 seconds/puzzle; each run produced **0 strict improvements** and an exact-valid **125,264** portfolio.
+- A 12-puzzle hard-row probe at 10 seconds/puzzle with alternative cooling and spare-value settings also produced **0 strict improvements**.
+- Every rebuilt CSV was byte-identical to the baseline (`1EE339AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`), so no Kaggle submission was made.
+- Machine-readable evidence: `evals/hyperwalk-lineage-audit-20261201.json`.

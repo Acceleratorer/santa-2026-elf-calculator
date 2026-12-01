@@ -1,0 +1,73 @@
+{
+  "checked_at_utc": "2026-12-01T16:42:00Z",
+  "baseline": {
+    "path": "work/merge-current-1210.csv",
+    "score": 125264,
+    "valid": true,
+    "sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c"
+  },
+  "engine": {
+    "source": "work/new-datasets-20261202/jtheyogi/hyperwalk.cpp",
+    "binary": "work/bin/hyperwalk-jtheyogi.exe",
+    "binary_sha256": "9c7ebd88d1dd9bf6d751889db0f443f599d9c218ae3a7a8b62b328ce665a2820",
+    "compile": "g++ -O3 -std=c++17 -pipe work/new-datasets-20261202/jtheyogi/hyperwalk.cpp -o work/bin/hyperwalk-jtheyogi.exe"
+  },
+  "inputs": {
+    "ids": "work/saturated-148.ids",
+    "puzzles": "work/frontier-148.pfmt",
+    "variants": "work/variants-148.pfmt",
+    "combined_variants": "work/variants-combined-148.pfmt",
+    "seed_values": "work/seed-values-148.vfmt",
+    "variant_blocks": 36,
+    "variant_unique_puzzles": 31,
+    "seed_value_sets": 148
+  },
+  "runs": [
+    {
+      "name": "variants-1s",
+      "seconds_per_puzzle": 1,
+      "puzzles": 148,
+      "jobs": 8,
+      "strict_improvements": 0,
+      "score": 125264,
+      "valid": true,
+      "output": "work/hyperwalk-variants-148-1s.csv",
+      "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c"
+    },
+    {
+      "name": "variants-plus-lineage-3s",
+      "seconds_per_puzzle": 3,
+      "puzzles": 148,
+      "jobs": 8,
+      "strict_improvements": 0,
+      "score": 125264,
+      "valid": true,
+      "output": "work/hyperwalk-variants-combined-148-3s.csv",
+      "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c"
+    },
+    {
+      "name": "seed-sets-2s",
+      "seconds_per_puzzle": 2,
+      "puzzles": 148,
+      "jobs": 8,
+      "strict_improvements": 0,
+      "score": 125264,
+      "valid": true,
+      "output": "work/hyperwalk-seedsets-148-2s.csv",
+      "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c"
+    },
+    {
+      "name": "hard-12-config-probe",
+      "seconds_per_puzzle": 10,
+      "puzzles": 12,
+      "jobs": 1,
+      "strict_improvements": 0,
+      "score": 125264,
+      "valid": true,
+      "output": "work/hyperwalk-hard-12-10s.stdout",
+      "stderr": "work/hyperwalk-hard-12-10s.stderr"
+    }
+  ],
+  "decision": "negative_control_no_submission",
+  "conclusion": "New HyperWalk lineage crossover and correctly converted V seed sets did not beat the exact 125264 frontier. All rebuilt CSVs were byte-identical to baseline."
+}

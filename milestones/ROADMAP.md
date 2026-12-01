@@ -389,3 +389,10 @@ A new Goodpjw Triwalk artifact yielded one strict saving on `scored_0294` (142â†
 ## 2026-12-02 Goodpjw Triwalk hard-row audit
 
 A full workspace scan found no `scored_0294` candidate below 141 across 1,282 unique files. The refreshed Triwalk run on 80 longest rows was exact-valid with zero strict improvements. The frontier stays at 125,262; next work should use a new synthesis family, lineage, or leader artifact.
+
+### 2026-12-02 live checkpoint â€” HYPERWALK MEGA-LNS probe
+
+- The 10-row native HYPERWALK probe was exact-valid but produced zero strict savings; keep the 125,262 frontier unchanged.
+- Kaggle CLI now shows 123,123 for `ghostmaxxx`; the verified gap is 2,139. Top 1 remains unreached.
+- Next useful move: a genuinely new synthesis family, new public lineage bytes, or an accessible leader artifact; do not repeat this identical HYPERWALK configuration without new inputs.
+

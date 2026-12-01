@@ -1,5 +1,17 @@
 # Experiment log
 
+## 2026-12-02 — HYPERWALK MEGA-LNS 10-row negative control
+
+- Ran the native HYPERWALK scheduler on the 10 longest frontier rows for 20 seconds per row with 8 workers and 59 MEGA-LNS value-set candidates.
+- All 1,000 output rows replayed exactly; the output hash stayed `B8DD3179C828687D5A2F64287E830C35C02A19ED553910FCDBAFDF41D82C2C46` at 125,262 instructions.
+- Zero strict row improvements were found, so no Kaggle submission was made. Evidence: `evals/hyperwalk-mega-negative-20261202.json`.
+
+## 2026-12-02 — live leaderboard refresh after HYPERWALK probe
+
+- Kaggle CLI reports `ghostmaxxx` at **123,123**, `Smart Manoj` at **123,263**, and `wata` at **123,298**.
+- The exact-valid local frontier remains **125,262**, leaving a verified gap of **2,139** instructions. Top 1 is not reached.
+- Evidence: `evals/leaderboard-refresh-20261202T1916Z.json`.
+
 ## 2026-11-26 — establish a replayable public baseline
 
 - Downloaded the official puzzles, practice puzzles, and sample submission with the Kaggle CLI. The scored set contains 1,000 puzzles; practice contains 200.

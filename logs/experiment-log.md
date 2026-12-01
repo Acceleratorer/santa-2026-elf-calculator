@@ -648,3 +648,11 @@
 - A 12-puzzle hard-row probe at 10 seconds/puzzle with alternative cooling and spare-value settings also produced **0 strict improvements**.
 - Every rebuilt CSV was byte-identical to the baseline (`1EE339AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`), so no Kaggle submission was made.
 - Machine-readable evidence: `evals/hyperwalk-lineage-audit-20261201.json`.
+
+## 2026-12-01 16:52 UTC — post-1645 public refresh negative control
+
+- Downloaded the new `ishankarnick/santa-2026-frontier-programs` dataset published at 16:45 UTC and replayed its 1,000-row submission.
+- Downloaded the newest public kernel outputs from Alex Chilton's Rudolph allocator, Mahdi's public merger, and Farshid/OpPrime's six-program collection.
+- Four complete portfolios and 4,000 rows were exact-valid; **0 strict row updates** beat the 125,264 frontier.
+- The rebuilt portfolio stayed byte-identical to baseline (`1EE339AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`). No duplicate Kaggle submission was made.
+- Machine-readable evidence: `evals/refresh-1645-audit-20261201.json` and `evals/refresh-1645-all-audit-20261201.json`.

@@ -371,3 +371,7 @@
 The newer Jtheyogi HyperWalk engine was compiled and exercised with both program variants and correctly converted `V` seed value sets. Three 148-puzzle runs and a 12-row hard probe produced zero strict savings; all portfolios stayed exact-valid at 125,264 and byte-identical to the baseline. No duplicate submission was made. Evidence: `evals/hyperwalk-lineage-audit-20261201.json`.
 
 The next useful move requires a genuinely different synthesis family, a new public lineage artifact, or accessible leader bytes; repeating this engine family is not scheduled without new inputs.
+
+## 2026-12-01 post-1645 refresh checkpoint
+
+The 16:45 UTC frontier dataset and newest public kernels were exact-replayed against 125,264. No strict row update was found across 4,000 candidate rows. The next useful move still requires a new synthesis family or an accessible leader artifact.

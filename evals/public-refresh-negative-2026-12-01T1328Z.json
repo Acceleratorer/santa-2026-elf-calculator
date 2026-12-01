@@ -1,0 +1,120 @@
+{
+  "checked_at_utc": "2026-12-01T13:28:07Z",
+  "competition": "santa-2026",
+  "frontier_before": 125264,
+  "frontier_after": 125264,
+  "scored_puzzles": 1000,
+  "invalid_programs": 0,
+  "strict_row_updates": 0,
+  "submission_made": false,
+  "candidate_count": 12,
+  "candidates": [
+    {
+      "source_ref": "ishankarnick/santa-2026-frontier-programs",
+      "path": "work/kaggle-refresh-1315/ishan-new/submission.csv",
+      "score": 125264,
+      "sha256": "75c831cb1f95b7082824096c98abe679edfa41b4cd01c7d5c5ad079559e7eedb",
+      "rows": 1000
+    },
+    {
+      "source_ref": "jtheyogi/santa-2026-apex-lineage-bank:submission",
+      "path": "work/kaggle-refresh-1315/apex/submission.csv",
+      "score": 125264,
+      "sha256": "06dd7e475ae5d2e6d1f9769d7522401a02caeef184fda8ee813aa1989c508db5",
+      "rows": 1000
+    },
+    {
+      "source_ref": "jtheyogi/santa-2026-apex-lineage-bank:alts",
+      "path": "work/merge-current-1315-apexalts.csv",
+      "score": 125264,
+      "sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c",
+      "rows": 1000
+    },
+    {
+      "source_ref": "raunakdey07/santa-2026-solver",
+      "path": "work/kaggle-refresh-1315/raunak/elf_solver_programs.csv",
+      "score": 175817,
+      "sha256": "b300171b7b472c68c64d49bb7d3c6343592b987455fe52e20c451752cdf2dc9c",
+      "rows": 1000
+    },
+    {
+      "source_ref": "hillsidecollective/hillside-santa-2026-frontier",
+      "path": "work/kaggle-refresh-1315/hillside/submission.csv",
+      "score": 125264,
+      "sha256": "fed4bc3686bd707ba26d4d04dcb537949163e87ac0754f2eb52b27d2c2e8e6de",
+      "rows": 1000
+    },
+    {
+      "source_ref": "sefacicek46/santa-2026-hyperwalk-programs-127988",
+      "path": "work/kaggle-refresh-1315/sefa/best_programs.csv",
+      "score": 125265,
+      "sha256": "23516ea4bb5b6eb44aad033198ed108ecfe1a3362b96e4417c42be32e21d4f3d",
+      "rows": 1000
+    },
+    {
+      "source_ref": "evgendvorkin/santa-2026-arithmetic-program-atlas",
+      "path": "work/kaggle-refresh-1315/atlas/submission (55).csv",
+      "score": 125265,
+      "sha256": "6630ea60c5ceb7edc3a42dd87eb32e83f22ca04416600f0d44086b27575112f2",
+      "rows": 1000
+    },
+    {
+      "source_ref": "b05204047elias/santa-2026-1-in-3-puzzles-overshoot-its-target",
+      "path": "work/kernels-1315/elias/submission.csv",
+      "score": 125267,
+      "sha256": "056953e1afaf73f330e7adc0298b43776b914d0ec35ce545c617d853c72181e2",
+      "rows": 1000
+    },
+    {
+      "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "path": "work/kernels-1315/alexkernel/submission.csv",
+      "score": 125264,
+      "sha256": "4974a6a3d70989c5575a152053cbbed7f0e4dc6a162c49695b1837ede8492edf",
+      "rows": 1000
+    },
+    {
+      "source_ref": "evgendvorkin/santa-2026-inside-the-elf-s-calculator",
+      "path": "work/kernels-1315/evgen/submission.csv",
+      "score": 125265,
+      "sha256": "6630ea60c5ceb7edc3a42dd87eb32e83f22ca04416600f0d44086b27575112f2",
+      "rows": 1000
+    },
+    {
+      "source_ref": "mahdiseddigh/santa-2026-public-submission-merger",
+      "path": "work/kernels-1315/merger/submission.csv",
+      "score": 125265,
+      "sha256": "d74c6a413236c7630285c609de0d725ded59368433bb6cadd2a80b75fbde7b01",
+      "rows": 1000
+    },
+    {
+      "source_ref": "prvsiyan/santa-is-not-happy",
+      "path": "work/kernels-1315/prvsiyan/programs.csv",
+      "score": 127518,
+      "sha256": "03a8288fcd2e011701cc54f922c5f023313336f049ef1464358612de47b20e5f",
+      "rows": 1000
+    }
+  ],
+  "special_checks": [
+    {
+      "artifact": "jtheyogi/santa-2026-apex-lineage-bank/lineage_bank_50_150.json",
+      "rows": 511,
+      "alternatives_split": 3,
+      "result": "no row shorter than frontier"
+    },
+    {
+      "artifact": "prvsiyan/santa-is-not-happy/programs.json.xz",
+      "rows": 1000,
+      "result": "valid at 127518; no row shorter than frontier"
+    }
+  ],
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-01T13:28:07Z",
+    "best_score": 123300,
+    "second_score": 123331,
+    "best_team_name": "ghostmaxxx",
+    "second_team_name": "wata",
+    "gap": 1964,
+    "top1_reached": false,
+    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 30"
+  }
+}

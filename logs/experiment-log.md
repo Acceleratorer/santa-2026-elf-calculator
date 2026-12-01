@@ -565,3 +565,12 @@
 - Submitted `merge-current-1210.csv` as Kaggle **59207665**; Kaggle returned **125,264**, matching exact replay.
 - Kaggle CLI leader snapshot: `ghostmaxxx` **123,300**, `wata` **123,331**; verified gap **1,964**. Top 1 remains unreached.
 - Machine-readable provenance: `evals/frontier-refresh-2026-12-01T1311Z.json`.
+
+
+## 2026-12-01 13:28 UTC — public refresh negative control
+
+- Replayed 12 fresh Kaggle kernel/dataset artifacts from Ishan, Jtheyogi Apex, Hillside, Sefa, Atlas, Elias, Alex, Evgen, Prvsiyan, and the public merger.
+- Ishan, Apex, Hillside, Alex, and Prvsiyan tied the exact frontier at **125,264**; Sefa, Atlas, Evgen, and the merger scored 125,265; Elias scored 125,267; Raunak scored 175,817.
+- Split and replayed the Apex 511-row lineage bank plus three alternative portfolios; no row was shorter than 125,264. Decompressed Prvsiyan's 1,000-row program bank; it was valid at 127,518 and supplied no strict row update.
+- The merged portfolio stayed valid at **125,264** with zero strict row updates. No duplicate Kaggle submission was made.
+- Machine-readable details: `evals/public-refresh-negative-2026-12-01T1328Z.json`.

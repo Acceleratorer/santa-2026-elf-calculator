@@ -379,3 +379,7 @@ The 16:45 UTC frontier dataset and newest public kernels were exact-replayed aga
 ## 2026-12-01 frontier refresh — 125,263
 
 Asterios's latest public artifact yielded one strict saving on `scored_0294` (143→142). The exact-valid frontier is now 125,263, and Kaggle submission 59215390 matches. The next target is a genuinely new strict row or synthesis family; current verified gap is 1,975.
+
+## 2026-12-01 frontier refresh — 125,262
+
+A new Goodpjw Triwalk artifact yielded one strict saving on `scored_0294` (142→141). The exact-valid frontier is now 125,262, and Kaggle submission 59215775 matches. The current verified gap is 1,976.

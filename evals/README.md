@@ -155,3 +155,7 @@ The newest frontier dataset and three newest public kernel outputs were replayed
 ## 2026-12-01 frontier refresh — 125,263
 
 The newest Asterios public artifact shortened `scored_0294` from 143 to 142 instructions. Exact replay and Kaggle submission 59215390 both returned 125,263. The verified public gap is 1,975 instructions; top 1 remains unreached. Evidence: `evals/frontier-refresh-2026-12-01T1657Z.json`.
+
+## 2026-12-01 frontier refresh — 125,262
+
+Goodpjw's latest Triwalk artifact shortened `scored_0294` from 142 to 141 instructions. Exact replay and Kaggle submission 59215775 both returned 125,262. Evidence: `evals/frontier-refresh-2026-12-01T1707Z.json`.

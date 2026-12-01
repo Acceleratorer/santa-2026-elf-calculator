@@ -1,0 +1,499 @@
+{
+  "checked_at_utc": "2026-12-01T21:07:18Z",
+  "engine": "Jtheyogi CO-BEAM",
+  "source": "work/new-datasets-20261202/jtheyogi/co_beam.cpp",
+  "binary_sha256": "bbffd341ecb65eaa308620156167ba895c5d4f6bf7192a7cf5796de2db814e4c",
+  "rows": [
+    {
+      "id": "scored_0183",
+      "base": 266,
+      "candidate": 334,
+      "delta": 68,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0218",
+      "base": 263,
+      "candidate": 334,
+      "delta": 71,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0069",
+      "base": 262,
+      "candidate": 328,
+      "delta": 66,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0744",
+      "base": 262,
+      "candidate": 332,
+      "delta": 70,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0051",
+      "base": 261,
+      "candidate": 332,
+      "delta": 71,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0729",
+      "base": 261,
+      "candidate": 335,
+      "delta": 74,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0269",
+      "base": 259,
+      "candidate": 327,
+      "delta": 68,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0321",
+      "base": 259,
+      "candidate": 323,
+      "delta": 64,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0405",
+      "base": 259,
+      "candidate": 324,
+      "delta": 65,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0450",
+      "base": 259,
+      "candidate": 328,
+      "delta": 69,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0774",
+      "base": 259,
+      "candidate": 329,
+      "delta": 70,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0255",
+      "base": 257,
+      "candidate": 325,
+      "delta": 68,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0129",
+      "base": 256,
+      "candidate": 318,
+      "delta": 62,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0258",
+      "base": 256,
+      "candidate": 320,
+      "delta": 64,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0168",
+      "base": 255,
+      "candidate": 321,
+      "delta": 66,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0982",
+      "base": 255,
+      "candidate": 324,
+      "delta": 69,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0610",
+      "base": 252,
+      "candidate": 321,
+      "delta": 69,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0762",
+      "base": 252,
+      "candidate": 318,
+      "delta": 66,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0638",
+      "base": 250,
+      "candidate": 317,
+      "delta": 67,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0146",
+      "base": 249,
+      "candidate": 306,
+      "delta": 57,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0370",
+      "base": 249,
+      "candidate": 319,
+      "delta": 70,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0058",
+      "base": 248,
+      "candidate": 311,
+      "delta": 63,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0067",
+      "base": 248,
+      "candidate": 311,
+      "delta": 63,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0682",
+      "base": 248,
+      "candidate": 313,
+      "delta": 65,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0690",
+      "base": 247,
+      "candidate": 313,
+      "delta": 66,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0306",
+      "base": 245,
+      "candidate": 310,
+      "delta": 65,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0992",
+      "base": 245,
+      "candidate": 308,
+      "delta": 63,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0279",
+      "base": 244,
+      "candidate": 310,
+      "delta": 66,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0612",
+      "base": 244,
+      "candidate": 303,
+      "delta": 59,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0780",
+      "base": 244,
+      "candidate": 311,
+      "delta": 67,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0075",
+      "base": 242,
+      "candidate": 301,
+      "delta": 59,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0771",
+      "base": 242,
+      "candidate": 306,
+      "delta": 64,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0844",
+      "base": 242,
+      "candidate": 297,
+      "delta": 55,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0060",
+      "base": 241,
+      "candidate": 304,
+      "delta": 63,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0249",
+      "base": 240,
+      "candidate": 307,
+      "delta": 67,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0470",
+      "base": 240,
+      "candidate": 306,
+      "delta": 66,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0655",
+      "base": 240,
+      "candidate": 306,
+      "delta": 66,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0581",
+      "base": 239,
+      "candidate": 296,
+      "delta": 57,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0719",
+      "base": 239,
+      "candidate": 296,
+      "delta": 57,
+      "valid": true,
+      "error": null
+    },
+    {
+      "id": "scored_0728",
+      "base": 238,
+      "candidate": 303,
+      "delta": 65,
+      "valid": true,
+      "error": null
+    }
+  ],
+  "strict_row_updates": 0,
+  "valid_rows": 40,
+  "base_score": 125259,
+  "mega_lns": {
+    "source": "work/new-datasets-20261202/jtheyogi/mega_lns.cpp",
+    "binary_sha256": "c68fd253348ef2cc279d2e2c10ff8d58e889955cf7e318863456073d490ea6a3",
+    "rows": [
+      {
+        "id": "scored_0183",
+        "base": 266,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0218",
+        "base": 263,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0069",
+        "base": 262,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0744",
+        "base": 262,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0051",
+        "base": 261,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0729",
+        "base": 261,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0269",
+        "base": 259,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 2,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0321",
+        "base": 259,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 0,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0405",
+        "base": 259,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 2,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0450",
+        "base": 259,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0774",
+        "base": 259,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 2,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0255",
+        "base": 257,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 0,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0129",
+        "base": 256,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0258",
+        "base": 256,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 2,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0168",
+        "base": 255,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0982",
+        "base": 255,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0610",
+        "base": 252,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0762",
+        "base": 252,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 2,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0638",
+        "base": 250,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 1,
+        "emitted": 0
+      },
+      {
+        "id": "scored_0146",
+        "base": 249,
+        "trials": 12,
+        "width": 16,
+        "best_delta": 2,
+        "emitted": 0
+      }
+    ],
+    "strict_or_better_rows": 0,
+    "nonpositive_rows": 2
+  }
+}

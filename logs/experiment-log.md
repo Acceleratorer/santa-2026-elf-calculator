@@ -769,3 +769,11 @@
 - Compiled Pablo Diego Pereira's new deterministic Atlas Solver locally with GCC 16.1.0 and `-O3 -march=native`.
 - Ran its multi-bank optimizer on the 250 longest frontier rows for 626.33 seconds using one thread; all 250 emitted programs were exact-valid.
 - The candidate matched the 125,259 frontier on every tested row: zero strict improvements and zero instructions saved. Evidence: `evals/atlas-optimizer-negative-20261202.json`.
+
+
+## 2026-12-02 — Jtheyogi CO-BEAM and MEGA-LNS bounded probe
+
+- Compiled the newly exposed Jtheyogi `co_beam.cpp` and `mega_lns.cpp` engines with GCC 16.1.0, `-O3 -std=c++20 -march=native`.
+- CO-BEAM was run on the 40 longest frontier rows at width 16; all 40 emitted programs were exact-valid, but every candidate was longer than the 125,259 frontier.
+- MEGA-LNS was run on the 20 longest rows with 12 coordinated rip trials; it emitted no candidate value set at or below the current instruction count (`best_delta` was 0 or positive on every row).
+- No portfolio change and no Kaggle submission. Evidence: `evals/co-beam-negative-20261202.json`.

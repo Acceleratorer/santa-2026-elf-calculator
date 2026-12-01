@@ -431,3 +431,5 @@ A full workspace scan found no `scored_0294` candidate below 141 across 1,282 un
 - All 250 outputs were exact-valid; zero strict row updates were found after 626.33 seconds.
 - Evidence: `evals/atlas-optimizer-negative-20261202.json`.
 - The next search should use a different synthesis state or newly exposed leader lineage; no full Atlas run or submission is justified by this negative control.
+
+- **2026-12-02:** Jtheyogi CO-BEAM/MEGA-LNS bounded probe was exact-valid but yielded zero strict savings; continue toward a genuinely new synthesis state or accessible leader artifact.

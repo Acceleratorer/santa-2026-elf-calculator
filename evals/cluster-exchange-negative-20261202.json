@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-01T22:12:05Z",
+  "engine": "Hansen cluster_exchange",
+  "source": "work/external-research/hansen/solvers/native/cluster_exchange.cpp",
+  "source_sha256": "935D24E49E947D1013DA7AADD0EFD3F1BE9A721A17099A8B410F6F0DA061FFE8",
+  "binary_sha256": "716D5A6C8774B516F323DE58677B7767DA68657FEF13C5D634C7CBAEA2F7B070",
+  "frontier_path": "work/refresh-125260/merge-125259.csv",
+  "frontier_sha256": "5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D",
+  "frontier_score": 125259,
+  "scope_ids": ["scored_0183", "scored_0218", "scored_0744", "scored_0069", "scored_0729"],
+  "scope_rows": 5,
+  "groups_per_row": 32,
+  "width": 6,
+  "depth": 3,
+  "attempted_synthesis": 78,
+  "native_candidates": 0,
+  "strict_improvements": 0,
+  "submission_made": false,
+  "conclusion": "Cluster exchange examined 160 groups across five longest rows and produced no candidate patch, so no row required replay merge."
+}

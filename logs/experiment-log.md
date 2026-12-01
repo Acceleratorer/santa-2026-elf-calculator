@@ -606,3 +606,10 @@
 - Parquet/JSONL inventory and latest-batch audit (37 unique CSVs, 28,286 rows) likewise produced zero strict improvements.
 - No submission was made. Machine-readable evidence: `evals/duplicate-bank-audit-20261202.json`, `evals/partial-row-audit-20261202.json`, `evals/json-program-audit-20261202.json`, `evals/noncsv-program-audit-20261202.json`, and `evals/latest-batch-audit-20261202.json`.
 - The user-provided screenshot snapshot shows `ghostmaxxx` at 123,456; it is preserved separately from the 123,300 Kaggle CLI snapshot because the timestamps differ.
+
+## 2026-12-02 02:30 UTC — congruence synthesis and fresh-kernel checkpoint
+
+- Fresh kernels from Kalidenaiarys, Nikhil, and Rishabh were replayed exactly. Scores were 125,270, 125,301, 127,213, and 126,597; all were valid and supplied zero strict rows below the 125,264 frontier.
+- `elfopt-latest` on the top 250 frontier rows at 4 seconds per row returned 250 valid rows, zero strict improvements, and score 125,264.
+- `elf_congruence_generated` was run on the 50 longest rows with three configurations: `(width=4, order=2)`, `(width=3, order=0)`, and `(width=5, order=1)`. Each produced 50 valid rows, zero strict improvements, and score 125,264.
+- No submission was made; the exact frontier remains unchanged. Machine-readable record: `evals/congruence-and-fresh-kernel-audit-20261202.json`.

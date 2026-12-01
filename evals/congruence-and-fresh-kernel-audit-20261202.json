@@ -1,0 +1,98 @@
+{
+  "checked_at_utc": "2026-12-02T02:30:00Z",
+  "baseline": "work/merge-current-1210.csv",
+  "baseline_score": 125264,
+  "baseline_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c",
+  "public_kernel_audits": [
+    {
+      "source": "kalidenaiarys/santa-2026-register-rewrites-lb-125-270",
+      "path": "work/kernels-new/kalidenaiarys__santa-2026-register-rewrites-lb-125-270/submission.csv",
+      "score": 125270,
+      "valid": true,
+      "strict_rows": 0
+    },
+    {
+      "source": "nikhilkhetan/santa-2026-division-window-search",
+      "path": "work/kernels-new/nikhilkhetan__santa-2026-division-window-search/submission.csv",
+      "score": 125301,
+      "valid": true,
+      "strict_rows": 0
+    },
+    {
+      "source": "rishabhbafnaiiitd/arithmetic-dag-synthesis-and-register-allocation",
+      "path": "work/kernels-new/rishabhbafnaiiitd__arithmetic-dag-synthesis-and-register-allocation/submission.csv",
+      "score": 127213,
+      "valid": true,
+      "strict_rows": 0
+    },
+    {
+      "source": "rishabhbafnaiiitd/combinatorial-arithmetic-synthesis-made-easy",
+      "path": "work/kernels-new/rishabhbafnaiiitd__combinatorial-arithmetic-synthesis-made-easy/submission.csv",
+      "score": 126597,
+      "valid": true,
+      "strict_rows": 0
+    }
+  ],
+  "congruence_runs": [
+    {
+      "label": "congruence-top50-w4-o2",
+      "config": [
+        4,
+        ".18",
+        52,
+        56,
+        20,
+        2,
+        1
+      ],
+      "rows": 50,
+      "score": 125264,
+      "valid": true,
+      "strict_improvements": 0,
+      "seconds": 72.87
+    },
+    {
+      "label": "congruence-w3-o0-top50",
+      "config": [
+        3,
+        ".18",
+        52,
+        56,
+        20,
+        0,
+        1
+      ],
+      "rows": 50,
+      "score": 125264,
+      "valid": true,
+      "strict_improvements": 0,
+      "seconds": 66.6
+    },
+    {
+      "label": "congruence-w5-o1-top50",
+      "config": [
+        5,
+        ".18",
+        52,
+        56,
+        20,
+        1,
+        1
+      ],
+      "rows": 50,
+      "score": 125264,
+      "valid": true,
+      "strict_improvements": 0,
+      "seconds": 68.12
+    }
+  ],
+  "strict_improvements": 0,
+  "output_score": 125264,
+  "output_valid": true,
+  "outputs": [
+    "work/search/congruence-top50-w4-o2.csv",
+    "work/search/congruence-w3-o0-top50.csv",
+    "work/search/congruence-w5-o1-top50.csv",
+    "work/search/elfopt-current-top250-4s.csv"
+  ]
+}

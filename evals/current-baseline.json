@@ -2623,6 +2623,7 @@
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
   "latest_negative_control": "evals/optimizer-negative-2026-12-01T1340Z.json",
   "latest_optimizer_audit": "evals/congruence-and-fresh-kernel-audit-20261202.json",
+  "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
     "duplicate_bank": "evals/duplicate-bank-audit-20261202.json",
     "partial_rows": "evals/partial-row-audit-20261202.json",

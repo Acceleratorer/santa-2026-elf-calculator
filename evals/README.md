@@ -151,3 +151,7 @@ The latest negative-control audit compiled the newer Jtheyogi HyperWalk source a
 ## 2026-12-01 post-1645 refresh checkpoint
 
 The newest frontier dataset and three newest public kernel outputs were replayed after the previous audit. Four complete portfolios and 4,000 rows supplied zero strict improvements; the exact-valid frontier remains 125,264 with the baseline hash. No duplicate submission was made. Evidence: `evals/refresh-1645-audit-20261201.json` and `evals/refresh-1645-all-audit-20261201.json`.
+
+## 2026-12-01 frontier refresh — 125,263
+
+The newest Asterios public artifact shortened `scored_0294` from 143 to 142 instructions. Exact replay and Kaggle submission 59215390 both returned 125,263. The verified public gap is 1,975 instructions; top 1 remains unreached. Evidence: `evals/frontier-refresh-2026-12-01T1657Z.json`.

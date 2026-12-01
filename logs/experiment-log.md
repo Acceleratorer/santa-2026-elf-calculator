@@ -656,3 +656,12 @@
 - Four complete portfolios and 4,000 rows were exact-valid; **0 strict row updates** beat the 125,264 frontier.
 - The rebuilt portfolio stayed byte-identical to baseline (`1EE339AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`). No duplicate Kaggle submission was made.
 - Machine-readable evidence: `evals/refresh-1645-audit-20261201.json` and `evals/refresh-1645-all-audit-20261201.json`.
+
+## 2026-12-01 17:05 UTC — frontier refresh to 125,263
+
+- Asterios's newest public kernel artifact supplied one strict improvement: `scored_0294` 143→142.
+- Exact replay passed all 1,000 rows at **125,263 instructions**.
+- Kaggle submission **59215390** returned **125,263**, matching local replay.
+- Output SHA-256: `D849BEBF1490B66DB214728919E53CE38D3AC14444B8CC6E90CBFEDFDA18CA9`.
+- Public CLI leader: `ghostmaxxx` 123,288; verified gap: 1,975. Top 1 remains unreached.
+- Machine-readable provenance: `evals/frontier-refresh-2026-12-01T1657Z.json`.

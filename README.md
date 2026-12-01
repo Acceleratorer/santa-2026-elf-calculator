@@ -2,11 +2,15 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,264 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,288**, leaving a **1,976-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59207665` with matching score 125,264; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-01T1311Z.json.
+The latest verified local portfolio is **125,263 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,288**, leaving a **1,975-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59215390` with matching score 125,263; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-01T1657Z.json.
 
 The latest public refresh and harvest audit checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. Details are in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
 
-## Latest verified refresh — 2026-12-01 13:11 UTC
+## Latest verified refresh — 2026-12-01 16:57 UTC
+
+A fresh Asterios public kernel artifact supplied one strict row improvement: `scored_0294` (143 → 142). Exact replay passed all 1,000 rows at **125,263 instructions**. Kaggle submission `59215390` returned **125,263**, matching local replay. The public leader is `ghostmaxxx` at 123,288, so the verified gap is 1,975 instructions. Full provenance is in `evals/frontier-refresh-2026-12-01T1657Z.json`.
+
+## Previous verified refresh — 2026-12-01 13:11 UTC
 
 Fresh public Kaggle artifacts supplied four strict row improvements over the 125,269 frontier:
 

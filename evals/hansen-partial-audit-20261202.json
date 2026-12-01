@@ -1,0 +1,733 @@
+{
+  "checked_at_utc": "2026-12-01T15:17:37Z",
+  "frontier_path": "work/merge-current-1210.csv",
+  "frontier_score": 125264,
+  "candidate_files_unique": 143,
+  "rows_scanned": 5266,
+  "valid_strict_rows": 0,
+  "invalid_rows": 0,
+  "skipped_files": [],
+  "score": 125264,
+  "valid": true,
+  "output_path": "work/hansen-partial-merge-20261202.csv",
+  "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c",
+  "strict_row_updates": 0,
+  "updates": [],
+  "files": [
+    {
+      "path": "work/external-research/hansen/submission.csv",
+      "sha256": "e220858ae43bf1348132c91d562c38f69286a270458768dc14875f134c5ae74f",
+      "rows": 1000
+    },
+    {
+      "path": "work/external-research/hansen/improve/submission.csv",
+      "sha256": "e2224fdc160fe82dd4c1b3951dc704cd7ca451fb1806367153d793c87b815551",
+      "rows": 1000
+    },
+    {
+      "path": "work/external-research/hansen/public-assisted/submission.csv",
+      "sha256": "c0beeedba7c233dad326161c5e2af4b899aadd4cf997357272d40bb3287eca1a",
+      "rows": 1000
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/affine-elimination/control-wins.csv",
+      "sha256": "55598f425c0f8a6284065abdbb44b7e9ea7a73d45a06643e9da6e323847ffd04",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/anneal-current-parent/rows.csv",
+      "sha256": "572e31b39a18e5c6f206f6a0efbae9b73e5de77f27ab51eeb476cebabfd0161f",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/annealing/active-pairs-recipes.csv",
+      "sha256": "383d9ff3ab97508416d7b15068848db362b9027c1d63b6666c73012235f1048a",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/annealing/assisted-recipes.csv",
+      "sha256": "f2b53467bd56db775974eb7a97e0fc4f52da69c55ae31fff4ae22594a324a9a0",
+      "rows": 12
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/annealing/assisted-seven.csv",
+      "sha256": "db11788caaa1a2cc5a4245068877786fe66ed0661a2767e66d9726518b8a8794",
+      "rows": 7
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/annealing/assisted160-recipes.csv",
+      "sha256": "cdc81560c456f6a8fd3a876733b3933560d87f73f779825ca50843f2c5d35080",
+      "rows": 34
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/annealing/fresh134422-recipes.csv",
+      "sha256": "481ef4fa3885b34edbb66c427750fbc373194150ce0e7369565cfaa52d1c03a7",
+      "rows": 7
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/annealing/independent-wide-recipes.csv",
+      "sha256": "2fe8ce1c6d02381bedf177ca1cb8c1b965b14b14cd2043aa5a72b33d4d8ca1a5",
+      "rows": 79
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/annealing/independent1000-final-recipe.csv",
+      "sha256": "7fd6cc09821d3d8cb6a38c9ac48f1ccdd3c10f06fd9961779e160ef1adb7d230",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/annealing/prospective-recipes.csv",
+      "sha256": "4003cd05b2e4e92924d05a7335944c843451e2df0f017ed0f94c4269ff72aab8",
+      "rows": 14
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/annealing/public-diversity-recipes.csv",
+      "sha256": "b69ca71b4c566ba4e2304860253ef220d7d60a7e50968c85066323e825b51d26",
+      "rows": 22
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/annealing/three-before.csv",
+      "sha256": "35243ed057e35846fd946693f3def44d1c8dad949e68edfdbae0a9efbfc7e6d4",
+      "rows": 3
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/atakan-frontier/independent-shorter.csv",
+      "sha256": "6956ab9a369ce2b91e70b383687a0328c80c35f9ebbc319f2f0147307b5b3b61",
+      "rows": 8
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/borrowed-starts/reverse-targets-independent-wins.csv",
+      "sha256": "90c3f4945d9958299351955b9262de1db2c8b3e594ceed3de428879b46df2d89",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/circuit-cuts/concurrent-edits-independent-wins.csv",
+      "sha256": "e9a418b3383e50ffd2c03c0b421fd7881bac2983f61ce29b8bca38baae878dcc",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/circuit-cuts/power-products-independent-wins.csv",
+      "sha256": "8ddfa6d606cd767f59542338d274550f9281b6918f27e291a56111f68f2276f5",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/circuit-cuts/product-join-independent-wins.csv",
+      "sha256": "d7b24d98011f6a180bb181dc46b62c1d6d586d24d88aa45e873bef5052ec4cbd",
+      "rows": 3
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/circuit-cuts/propagation-independent-wins.csv",
+      "sha256": "e025235d657c2c893944f3f4234a3c914427045d5cdd5c73a70581d6f09463aa",
+      "rows": 20
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/circuit-cuts/transposed-independent-wins.csv",
+      "sha256": "48925c5d2ccc4aa03c1e809a8648783b83f78ecf4ae795a7bd93ba88b81bc926",
+      "rows": 18
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/cross-method-order/shorter.csv",
+      "sha256": "12bbe53bfa545f11f0587ea524e9ce8c2778b11e8a247cdca5d1e81d6fd148f6",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/cross-puzzle-templates/foreign-circuit-independent-wins.csv",
+      "sha256": "fd7b93f515d0696c7b2fcc76f2e76e6afe14c71306d9ab83d09afa58848a11e9",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/cross-puzzle-templates/scaled-fragments-independent-wins.csv",
+      "sha256": "5eafde4b1bca5793c8d48c01f80e3d17dbc0b049bf7827099cb382a68d79e25a",
+      "rows": 3
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/evidence/random-dictionary-wins.csv",
+      "sha256": "28d929383923c43fed0bc68c13cc89757a46e75a6b0b74a04d164af9fe2bb5b6",
+      "rows": 3
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/exact-boundary/forward-pressure-independent-wins.csv",
+      "sha256": "8d0b96a7ca6649194b296b6af1cbb06f51a4734d39d6a13bbb1887438a050534",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/factor/parent.csv",
+      "sha256": "1f239452d6d5748102f1fb5c814fd25e6fb4ba3d67cbcd2912558be71069ea0c",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/factor/shorter.csv",
+      "sha256": "847941c4213c79143b16f21fc5ff124390054f2c3ad17def27a2846934b3cb4d",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/fresh-public-recombination/shorter.csv",
+      "sha256": "877db334ad8df69fcb631c9794343a334bc18d7b5f367d56a0963646c8127dc5",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/frontier-134285/good11-wins.csv",
+      "sha256": "c3eb284abdfbdc26fda5cdad3abb73d4fda4fc76eaf9148bbd1eecc442d6ec2b",
+      "rows": 67
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/goodpjw-incremental/winners.csv",
+      "sha256": "828dc44c732a98bbe06a46db4bcb9dfce9e8f6b9a76fdb2809445c8a86dbb745",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/polish/programs.csv",
+      "sha256": "c99b5c3cf6fb051654f8810e66b5a6159d7a8dc69ea90501608bb1b20cf9426e",
+      "rows": 8
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/witness.csv",
+      "sha256": "b278a3e3545cc0e4d32b90846101c1f2d33c41762819d2d50e32cfe1a348b9da",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0882-diversity/novelty-25.csv",
+      "sha256": "4abb84d1014b4204cb53b3ed062d5dfd60070e62270c9d5957929ef123010a0b",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/reactive-tabu/assisted-development.csv",
+      "sha256": "0c2b2460e13db9950dc9ce0d21b6a65a8129d2b6410b10f3a7fe181728ba15f7",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/reactive-tabu/pure-holdout.csv",
+      "sha256": "aa05e2e9c72ae5a6dacd4ba290b0cf56a29e25b3ea3048e0c2507da2a4468139",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/asterios414-0678-alternate.csv",
+      "sha256": "22812b2c352a6cde5b82453bc52a5308aaa8c2b5113c6dd9e60ed4db54d74078",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/asterios414-0678-win.csv",
+      "sha256": "b935d84bf87b9983b4a54c823f05610fdfca5f92aa8864c9eca99b3cfe2ddff0",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/backward-beam-own-wins.csv",
+      "sha256": "f235a0c8215c1f7bacb87d4b3675a4a1298e2320fc7932e9068afdeea1a205dd",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/cross-born-independent-wins.csv",
+      "sha256": "daad89e345aa4215c47994c58a7f060670f5e44c7531200026b441cfa4b27069",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/cut-parents-independent-wins.csv",
+      "sha256": "2622268fb1403c130bcfa122571431eaa1bada53ea8412dd2f4a8953a7b4fdbc",
+      "rows": 9
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/exclude-shared-independent-wins.csv",
+      "sha256": "47e1d2975c6cd63b674ecdf3db3c760e3258f8644d71fcb9793fbb454907bc9b",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/forced-alternates-own-wins.csv",
+      "sha256": "c45bb12e4b954365f2793dd5785255ee10c50b7f6460209262bd9d4d3ba2616a",
+      "rows": 36
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/full-union-independent-wins.csv",
+      "sha256": "6c57253d439bb6a95baa2401d87c504f25ec3a16d3bc319f0748d0bd4f459107",
+      "rows": 5
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/interleaved-orders-combined-wins.csv",
+      "sha256": "d5b5af6b398c1e1203b938041836d7db55ed854e43530314d769e7ffc8954dd0",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/novelty-portfolio-independent-wins.csv",
+      "sha256": "37a3bdd9572a39b7d50e772dddb200ab7412196f86e41660cf6b32aa7c7143f1",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/paired-splice-independent-wins.csv",
+      "sha256": "2d3043ac5dd6f11bab8dc08d5b1b2aaf0f7c19002c069c15adec551b25331243",
+      "rows": 19
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/paired-splice-public-wins.csv",
+      "sha256": "209a0c7fdfe78dbf173c92ce17d63fcd6e509f927c4749859b906b02bbefd9ac",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/recipe-union/shared-outputs-independent-wins.csv",
+      "sha256": "795ee8129ca265c97919596771c15c2566647eb6eacef67ddac5308007d0495d",
+      "rows": 3
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/assisted-wins.csv",
+      "sha256": "feba941ef22dc6f11701e2b1d6d03380a3a6e519509a0fe2d891c720fba9bec2",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/helper-triangles-independent-wins.csv",
+      "sha256": "1518cfc6dc7743bc140fa106c3f43fed0715d59ce72a8886ef10a09b7a22496d",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/interior-band-assisted-wins.csv",
+      "sha256": "8ccd18b979e9092b67e915477e4177b27770be7b8a476e730c3698410ca54a81",
+      "rows": 3
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/interior-band-independent-wins.csv",
+      "sha256": "c8940f3b279e189764892645a6c78f9bbbd7b035d70f7ef2a7b406e775fbec3f",
+      "rows": 23
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/inverse-proximity-independent-wins.csv",
+      "sha256": "6b4d73d04a00e2a91ff39f6734fd2237519b65bf5ea973f02144f8543bc9f1b5",
+      "rows": 10
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/merged-pivots-independent-wins.csv",
+      "sha256": "6c9d147ab47d734c797af0c7d9031994669b88c3a396058adc23a876e7f5399b",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/own-wins.csv",
+      "sha256": "942f7dd806e97b8d2e15688f5bd5480bf8e928f56aca5ac01b518679477d8693",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/pair-exclusive-cuts-independent-wins.csv",
+      "sha256": "3226bcb4b9df525e72c59118016bc14ac781ba84c55874cf1956d33051391a48",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/pivot-neighborhood-0107-win.csv",
+      "sha256": "6cf862caa38ab175c1b7aa3a433bac995583b0b811351fe6fcb4b8a72603d3e9",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/pivot-neighborhood-independent-wins.csv",
+      "sha256": "9de05fdc708c1fdf6414868364a881edbc407c5db30bf7a2f2557a4aef92eb53",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/quotient-chains-independent-wins.csv",
+      "sha256": "818d20dddeb22df3805506dd1c9aecba59fd1268f0eb06868f65803a6d70511e",
+      "rows": 51
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/scored-0493.csv",
+      "sha256": "cf211089548cd46c5e5832932dff4f0b39d154c013393f7afae35094a10d1a8f",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/shared-levels-independent-wins.csv",
+      "sha256": "2d138977cc91262d42bf70413c16c40968a755cc2672ea2dce69f1e773620f15",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/spectral-regions-own-wins.csv",
+      "sha256": "a5f374a6405307f49598fc8c1a076988a8291fa5b5d3c99fee46e762a18e7113",
+      "rows": 3
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/spectral-regions-public-wins.csv",
+      "sha256": "85cfa7af40d16eeb4917e1d702d104f3d0765c4543ef3252d52b9984847d7945",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/stitch-independent-wins.csv",
+      "sha256": "72356d5e311901120e503ef807c8ee6dfa85ede4bdde56826ebfbd42a42e8794",
+      "rows": 19
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/suffix-independent-wins.csv",
+      "sha256": "864cf6112743b70ada8d1913c57d0e089c72380ca79fe0ac720aefe601b27504",
+      "rows": 38
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/target-frontier-independent-wins.csv",
+      "sha256": "5accbe5f8039d9043653205cbcc10b6ff64df2354762b3f489390e942b735f59",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/target-support-combined-wins.csv",
+      "sha256": "45afbc7512b81f2d9b03e92d1dda24e313d546c8a853b256a8a8e49a0538d561",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/target-support-independent-wins.csv",
+      "sha256": "ed1771b6ca3b423c656be47c1485d2299a6ece5b93c715e264c9df630c9f2b04",
+      "rows": 3
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/tight-register-independent-wins.csv",
+      "sha256": "f36ba2feedcaa637d2f54bf980af1de0cbe05b4eb4788bd217c439d8ac6b832a",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/register-search/two-sided-chains-independent-wins.csv",
+      "sha256": "9a8825d3e11387ef5a86e7c77c21d4688372e74724b0667f5f71bf02eff62186",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/retained-pool/shorter.csv",
+      "sha256": "68cb9800ec8b95352b756d890580c40435c0f3bfecc1ecb25aede1498aa959a7",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/retained-pool/v42-shorter.csv",
+      "sha256": "6c869802809a71a280d6eeced4dbe00725b09658e3b5af0f79349cbd3eec3ec8",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/shared-quotients/assisted-combined.csv",
+      "sha256": "dc882a296b156b1bb2534b0e9247f711ce0d8fed047bb90b8f0316c7df1a9726",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/shared-quotients/own-combined.csv",
+      "sha256": "82bba31978346b15897027fd2f2cff5296fef9d936175107b5dc7a4f56e0ef46",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/shared-recipe-branch/bank-dev-win.csv",
+      "sha256": "726003fd2a233dcef83742d2dfec9f5d26ff258931ae1935da2134eaddc798f3",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/shared-recipe-branch/bank-production-win.csv",
+      "sha256": "2a6d00c21c6e190079d670d20ed538ea6e4ac3afbf04ff5713c0c69f63cae362",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/shared-recipe-branch/multiple-wins.csv",
+      "sha256": "ded4ad9bc0b6a5f28e0eb969370c4666004501c09da6e578a1cf127349a9a790",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/short-program-comparison/independent.csv",
+      "sha256": "a11744c9c5c3b2da42e411205520f2fdc6d60822efd60112fd7802629348ce4a",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/synthetic-temporary-targets/development-own.csv",
+      "sha256": "5004a08ae0f9d60ec62c11df797f841247821c1182da4e45e2c9945b30b3cae0",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/synthetic-temporary-targets/extension-own.csv",
+      "sha256": "d05ca798153319935b944d62f9f8a4c2d2e6e9456ad0a8daa5fcf3af5c67fb8f",
+      "rows": 6
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/synthetic-temporary-targets/holdout-own.csv",
+      "sha256": "ef889a015b5144dfa4059c83545ed26a3b4a79f0869cfb61dd813960f1a839e2",
+      "rows": 5
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/target-partition/donor-mask-independent-wins.csv",
+      "sha256": "0c7b69e63d216b3c611f7e529203cd8889db36d9966e00c840794d18e93a0311",
+      "rows": 39
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/target-partition/holdout-independent.csv",
+      "sha256": "b3632ef898d7e93ee55e9ca8146af2dc05104e9318b3c07d5d149c38bc595bd8",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/target-partition/local-leads-assisted-wins.csv",
+      "sha256": "cda1b02b0bbc75fb609022b802e2503e13a08aaf0313b52847bbc31b4906e167",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/target-partition/local-leads-independent-wins.csv",
+      "sha256": "a6307a3cf1f5a543c23e14816c88fd5910b0e7ed18961956fbb61c1aff22d135",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/target-partition/near-tie-own-wins.csv",
+      "sha256": "5abf5c93cccf72c74c55ceb98bd7099de0e062f6c64a2ef8d35a69706f24d5c3",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/temporary-targets/development-own.csv",
+      "sha256": "269b2d92260b19291f6218d7903347663a7c885906a38a9b63342c48c2acb2ca",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/temporary-targets/development-public.csv",
+      "sha256": "fa3030178c00f799858b21c4a0915a7f1460118cbbeefb0ce871db841a21b7f0",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/temporary-targets/holdout-own.csv",
+      "sha256": "f0bfd298667ee1829a9766f6bae369c5410689ac5b8677bd246d565a6da6b2be",
+      "rows": 7
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/three-parents/after-group.csv",
+      "sha256": "944d1865f27731a555690277599ab0fc876701eddd0299bb3a52d382dfc7132a",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/three-parents/programs.csv",
+      "sha256": "2583866d332a0af78bbdf8a26919e9e4dc206acaa894abcf9d79359f79c4762b",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wang-polish/assisted-pilot.csv",
+      "sha256": "93b654325ea12c61d0c0e12050fcbe481af3e5d0c29db898742e5c4283189216",
+      "rows": 5
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wang-polish/own-holdout.csv",
+      "sha256": "e247cbd79ecb7a602e72137147a1244692d00091a020eb64cf61b7ea4d7331b8",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wang-polish/own-pilot.csv",
+      "sha256": "21e6cabd04737c23f7fd22a02e44c79ef2a8a1ee5e8c2882cf763fa1d71b92ba",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wang-polish/own-remaining.csv",
+      "sha256": "f27d04a9f7dcda1a563bdf612164c9bef56a89ee77bd5361b11859ac889d8f0a",
+      "rows": 16
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/window-search/parent-0025.csv",
+      "sha256": "373140c93bf1729c3340ab271424d56b03259e2ca0393d0b56d1cd67e6d52ef6",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/withheld-targets/development-own.csv",
+      "sha256": "377bf4f672d95f06bd7ba57a8654698e94815f5c143c9b9fc1593444a459e6f4",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/withheld-targets/holdout-own.csv",
+      "sha256": "3f34538f3789c33bfc4e8469ca1ae58834dffca96ce730084183a63bdfedd880",
+      "rows": 7
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/frontier-134285/diverse-134083/merged-wins.csv",
+      "sha256": "67168d3f5e3c5700c8705d356a47e4c6c8a30bf2a0a9374e8a4248c26bd08bd6",
+      "rows": 13
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/frontier-134285/diverse-134083/wins.csv",
+      "sha256": "6a9f4a3a8e8995f6e9e13d126dbc02dacf089fa9b6d644b33e4f402a613365ff",
+      "rows": 7
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/frontier-134285/public-134079/wins.csv",
+      "sha256": "0786fd57522db5c06c49529b92dc5940d6c7a5bff073c8350e87352799165fa3",
+      "rows": 27
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/frontier-134285/retained/public-shorter.csv",
+      "sha256": "d2e464523608cfae416bccb169ed5c645a8d0034afa879c3e62939274aa4c7df",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/frontier-134285/retained-134183/own-shorter.csv",
+      "sha256": "cb6b94312677295f09d063074bf142ffb712de97b4c604f678cd3ca0896c17e1",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/frontier-134285/retained-134183/public-shorter.csv",
+      "sha256": "c437ec12595f6ffe49c4d19eec39299ce2013d80ece9d8f432e8bdf19d17eaea",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/frontier-134285/retained48/public-shorter.csv",
+      "sha256": "78e573727934b97af8238f1acaab21774fa44f699ab02dea65ce416a642d9c49",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/frontier-134285/roman-134125/wins.csv",
+      "sha256": "029d566085a24444cc785d119b41ba5f1a4e4ab09fbb6e1f01c3e7e13aef9dc2",
+      "rows": 47
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/goodpjw-incremental/extension/batch-01/winners.csv",
+      "sha256": "87c13c11fd5410e5fc7d1092dcc8b276f0a21b4e9fdb3bd350cde6b715adbf8d",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/goodpjw-incremental/extension/batch-02/winners.csv",
+      "sha256": "365c01a678938cdd10323ea0199a62c100dacb7dca73cfb5686408bc9ee2d867",
+      "rows": 6
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/goodpjw-incremental/extension/batch-03/winners.csv",
+      "sha256": "70637a8e6d085220282275183e704bd7bbe18f7c456b8f0a76f18c9619ea2197",
+      "rows": 6
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/goodpjw-incremental/extension/batch-04/winners.csv",
+      "sha256": "e8c6a3fed6484e1dd0f56d12e9e35d27a13ffecc3a5594e16341b8d845834aac",
+      "rows": 3
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/goodpjw-incremental/extension/batch-05/winners.csv",
+      "sha256": "58d7e67e9c7b260365d59b0c2f0165d3c0961420267808e9865826ca45b3c672",
+      "rows": 7
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/goodpjw-incremental/extension/batch-06/winners.csv",
+      "sha256": "95c5f6198a3294f390f31daab3c48fc02758a4d123687dd252dcd4396d117d62",
+      "rows": 5
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/goodpjw-incremental/extension/batch-07/winners.csv",
+      "sha256": "d796e23f945a841d12545b93c5e1aa894b39e7743d636c2446f076329ea20da5",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/goodpjw-incremental/extension/batch-08/winners.csv",
+      "sha256": "e9460288f2dbc1c7d045dbe317da1074bf99b4801c8c9761347578e202c1abaa",
+      "rows": 9
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/goodpjw-incremental/extension/batch-09/winners.csv",
+      "sha256": "aa5fdcacee17e088448df066b4fd74cf08c71d84e2ff74577f9ac0de1312d36b",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/siblings/0250/witness.csv",
+      "sha256": "2a60ae5d3d734b24f5d263439ca14ed90b9a312add130fa33ef08b4592dca168",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/siblings/0387/witness.csv",
+      "sha256": "a067065841e5071bc1ee1f7c59569188d860aa256214db492b5616682f04f533",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/siblings/0818/witness.csv",
+      "sha256": "7c103bfeafdc5fe54ef968a02e1d097982d6722791b8ce34ebaefa645ed03595",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/wide/wins/scored_0019.csv",
+      "sha256": "c6e4d5c518a2751684cf3b9710da92f972412f440241c034df8bb06119e8a91b",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/wide/wins/scored_0091.csv",
+      "sha256": "244dab76de5cb86d11e85a7094a70860df01fe29255470c897409ec735321610",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/wide/wins/scored_0130.csv",
+      "sha256": "84de04eb7a475b6df0186dc6c7902edfbefd81a09779d0e236715c001c52ecb5",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/wide/wins/scored_0393.csv",
+      "sha256": "5b8021ecd58906a9eb8653b4e2776f61a6a1061cbf556c1a37ee605edbbb9e78",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/wide/wins/scored_0401.csv",
+      "sha256": "4b214a5975a642c9d2dd64c3edfa8b92e5c1597c58975bf22b85e033562db792",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/wide/wins/scored_0455.csv",
+      "sha256": "027e13fac18f873cf0cf2665a49af04f7a1fb8e13eceb861da4ac1cd9a95b4e5",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/wide/wins/scored_0487.csv",
+      "sha256": "0ebda20530d1a98de6f88b1f2b263ce13ed913bea2fd0a891c5c944a058bc55f",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/wide/wins/scored_0492.csv",
+      "sha256": "f5458612acae4d4c892863f5c5c7c0d7eee0d7c74293d3cbc202fc09083dc4c2",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/wide/wins/scored_0863.csv",
+      "sha256": "e5af753915ce7775d49f013d85c7ae2147ef2f69c103dba1c9c0c3670fe7fb4e",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/puzzle-0711/wide/wins/scored_0958.csv",
+      "sha256": "dbf4e49537fceb21d2f80846b09670472e85f866c10490ea49250711752c28c9",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/retained-pool/v43/shorter.csv",
+      "sha256": "668b51609082d8b9035d7d05d49e817ae9d9aca78403fb368482f64be4edb1a1",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/temporary-targets/extension/extension-wins.csv",
+      "sha256": "ff42f0e73390e88cc574b37eea69328d876caba00475c9d11f8083d87a13df1c",
+      "rows": 8
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wb-contributions/round-2/wins.csv",
+      "sha256": "f96da864d26df9a272dd3d3954f8b16233decccb7edcd54d38ce171bfed750d8",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wb-contributions/round-3/wins.csv",
+      "sha256": "69d2b70dd520e27a7c474affefcaa27c3664753b0686a3f3c70656ec4a695fea",
+      "rows": 2
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wb-contributions/round-4/independent-wins.csv",
+      "sha256": "78fc28551da8d79251500148ab6855112dbc0069914749f9bda017d8e03c6127",
+      "rows": 27
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wb-contributions/round-4/public-wins.csv",
+      "sha256": "220f53fcc61d14c879807e8e1935a0d81a1537cbb4ec02eaef0fac1043f99031",
+      "rows": 5
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wb-contributions/round-5/independent-wins.csv",
+      "sha256": "1fa396b60e9d60d4d7a1acd43ff39781fc40d2c90bd3c709bb5cf413340c024d",
+      "rows": 20
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wb-contributions/round-5/public-wins.csv",
+      "sha256": "c918533b4e62846aebafe683c9e4de8b86dcf957e7aacbef3997b6422eed0d08",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/collaboration/wb-contributions/round-6/independent-wins.csv",
+      "sha256": "44ab5356c880021d6ea062cbcc267067e46ca10bbb81021650efccae963ba7e7",
+      "rows": 24
+    },
+    {
+      "path": "work/external-research/hansen/improve/merged/submission.csv",
+      "sha256": "dcf3328edf576b8d607e41f0fe06f6bd65f18f3b247c6e0b2ebe082be221eba0",
+      "rows": 1000
+    },
+    {
+      "path": "work/external-research/hansen/proofs/local/work/gpu/closest-36729/upper-own-input.csv",
+      "sha256": "7ae5aeaec24b04999c015fcd151c3810b7a32c4f1026d1e9597e65c1f740fbee",
+      "rows": 4
+    },
+    {
+      "path": "work/external-research/hansen/public-assisted/releases/v182-search-wins.csv",
+      "sha256": "b56c922fad06c72a700c3449a53b55e85009cee774e5f3d9e9975ebd4865918e",
+      "rows": 1
+    },
+    {
+      "path": "work/external-research/hansen/work/gpu/domain-independent.csv",
+      "sha256": "707bc49f04fd462da86cdfdc4d35adc2ab5396611fa53c1beb67d6730384e04b",
+      "rows": 289
+    }
+  ]
+}

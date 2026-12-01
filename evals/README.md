@@ -123,3 +123,10 @@ Evidence: `congruence-and-fresh-kernel-audit-20261202.json`.
 ## 2026-12-02 post-portfolio rewrite checkpoint
 
 Prvsiyan's value-DAG LNS was run against the current 125,264 frontier (30 longest rows, 20 seconds per row, four workers) and returned zero strict improvements. Its `relink.py` + `relink2.py` post-optimizer was then run against the 50 longest current rows; all 50 rewrites were valid, with zero errors and zero strict improvements. No submission was made. Evidence: `lns-relink-audit-20261202.json`.
+
+## 2026-12-02 external lineage and latest kernel audit
+
+The Hansen external research checkout contributed 143 unique CSVs and 5,266 partial/winner rows; none beat the exact-valid 125,264 frontier. Eleven newly listed Kaggle kernels yielded ten complete candidate files and 10,000 rows; none beat the frontier. Both audits are negative controls and produced no submission:
+
+- `hansen-partial-audit-20261202.json` — 0 strict row updates; 125,264 valid output.
+- `kaggle-refresh-audit-20261202.json` — 0 strict row updates; 125,264 valid output.

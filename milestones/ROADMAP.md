@@ -347,3 +347,9 @@
 
 - Current-frontier LNS and relink passes both returned zero strict savings.
 - Keep 125,264 as the exact-valid frontier; prioritize new public lineage bytes or a genuinely different synthesis family.
+
+### 2026-12-02 external lineage checkpoint
+
+- Audited 143 unique Hansen CSVs (5,266 rows) and 10 complete outputs from 11 newly listed Kaggle kernels.
+- Both exact-valid audits produced **0 strict improvements** over 125,264.
+- The next useful move still requires a genuinely new synthesis family, a new public lineage, or accessible leader bytes.

@@ -1,0 +1,65 @@
+{
+  "checked_at_utc": "2026-12-01T15:20:22Z",
+  "frontier_score": 125264,
+  "candidate_files_unique": 10,
+  "rows_scanned": 10000,
+  "invalid_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125264,
+  "valid": true,
+  "output_path": "work/merge-kaggle-refresh-20261202.csv",
+  "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c",
+  "updates": [],
+  "files": [
+    {
+      "path": "work/kaggle-refresh-20261202/b05204047elias__santa-2026-1-in-3-puzzles-overshoot-its-target/submission.csv",
+      "sha256": "056953e1afaf73f330e7adc0298b43776b914d0ec35ce545c617d853c72181e2",
+      "rows": 1000
+    },
+    {
+      "path": "work/kaggle-refresh-20261202/eldlabl0__elf-calculato-structural-analysis/submission.csv",
+      "sha256": "86372a38f092e34c1d48f72394367140f42ee9a0b0db22ac5a1d4df245e79ee1",
+      "rows": 1000
+    },
+    {
+      "path": "work/kaggle-refresh-20261202/farshidamira__opprime-six-public-programs-in-1-place/submission.csv",
+      "sha256": "05ae4f767fc76f2e97271584112ea3b1f59fb81e2a940e6f0719be8c32c9cff5",
+      "rows": 1000
+    },
+    {
+      "path": "work/kaggle-refresh-20261202/hillsidecollective__hillside-open-frontier-verified/submission.csv",
+      "sha256": "fed4bc3686bd707ba26d4d04dcb537949163e87ac0754f2eb52b27d2c2e8e6de",
+      "rows": 1000
+    },
+    {
+      "path": "work/kaggle-refresh-20261202/jinusun__santa-2026-lb-125-264-verified-reproduction/submission.csv",
+      "sha256": "4974a6a3d70989c5575a152053cbbed7f0e4dc6a162c49695b1837ede8492edf",
+      "rows": 1000
+    },
+    {
+      "path": "work/kaggle-refresh-20261202/kalidenaiarys__santa-2026-register-rewrites-lb-125-270/submission.csv",
+      "sha256": "89f0a7d1ec94b79488400ef992a750ebcf0e10cd9eefcee86c05d49a995c5670",
+      "rows": 1000
+    },
+    {
+      "path": "work/kaggle-refresh-20261202/mahdiseddigh__santa-2026-public-submission-merger/submission.csv",
+      "sha256": "d74c6a413236c7630285c609de0d725ded59368433bb6cadd2a80b75fbde7b01",
+      "rows": 1000
+    },
+    {
+      "path": "work/kaggle-refresh-20261202/nikhilkhetan__santa-2026-division-window-search/submission.csv",
+      "sha256": "4d3837ae82c8b0d68fc6233957b0a2312c202440a1d23b209d4e80ccf8df419e",
+      "rows": 1000
+    },
+    {
+      "path": "work/kaggle-refresh-20261202/pragyanandsaho__santa-2026-lb-125-270-verified-visual-guide/submission.csv",
+      "sha256": "35bb0bb876466ea52fd0a71859b5ef74edaa36e5e51b21f6bfcd802881364641",
+      "rows": 1000
+    },
+    {
+      "path": "work/kaggle-refresh-20261202/viktorbarbarich__search-animated-in-3blue1brown-style-125-264/submission.csv",
+      "sha256": "88b1007d0d83bbf56f3bea2a6ba7317cb2fa181d4f499fc22d7d6691d3fc7337",
+      "rows": 1000
+    }
+  ]
+}

@@ -2621,5 +2621,12 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/optimizer-negative-2026-12-01T1340Z.json"
+  "latest_negative_control": "evals/optimizer-negative-2026-12-01T1340Z.json",
+  "latest_audits": {
+    "duplicate_bank": "evals/duplicate-bank-audit-20261202.json",
+    "partial_rows": "evals/partial-row-audit-20261202.json",
+    "json_programs": "evals/json-program-audit-20261202.json",
+    "noncsv_programs": "evals/noncsv-program-audit-20261202.json",
+    "latest_batch": "evals/latest-batch-audit-20261202.json"
+  }
 }

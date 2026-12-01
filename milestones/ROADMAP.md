@@ -329,3 +329,10 @@
 - Audited 571 unique complete CSV candidates across all raw and work folders.
 - Zero strict updates beat the exact-valid 125,264 frontier; no submission was made.
 - Details: `evals/harvest-workspace-20261201.json`.
+
+### 2026-12-02 row-format audit checkpoint
+
+- Audited duplicate banks, partial rows, JSON program maps, Parquet/JSONL exports, and the latest Kaggle batch.
+- All audit groups yielded **zero strict improvements** over the exact-valid 125,264 frontier.
+- Keep the frontier unchanged; the next meaningful score move requires a new synthesis state or accessible leader artifact.
+- Preserve the two leaderboard observations as time-stamped snapshots: Kaggle CLI 123,300 and user screenshot 123,456.

@@ -597,3 +597,12 @@
 - Twelve duplicate-ID bank/pool files were skipped; **0 invalid improving rows** and **0 strict row updates** were found over the 125,264 frontier.
 - The rebuilt portfolio remained exact-valid at **125,264**. No duplicate Kaggle submission was made.
 - Machine-readable details: `evals/harvest-workspace-20261201.json`.
+
+## 2026-12-02 00:15 UTC — row-format audit wave
+
+- Duplicate-bank audit scanned 1,200 unique files and 732,086 rows; no shorter valid row and no strict improvement.
+- Partial-row audit scanned 783 CSV files and 732,086 rows; no shorter valid row and no strict improvement.
+- JSON audit scanned 924 unique JSON files, 359 program maps, and 2,130 rows; no shorter candidate.
+- Parquet/JSONL inventory and latest-batch audit (37 unique CSVs, 28,286 rows) likewise produced zero strict improvements.
+- No submission was made. Machine-readable evidence: `evals/duplicate-bank-audit-20261202.json`, `evals/partial-row-audit-20261202.json`, `evals/json-program-audit-20261202.json`, `evals/noncsv-program-audit-20261202.json`, and `evals/latest-batch-audit-20261202.json`.
+- The user-provided screenshot snapshot shows `ghostmaxxx` at 123,456; it is preserved separately from the 123,300 Kaggle CLI snapshot because the timestamps differ.

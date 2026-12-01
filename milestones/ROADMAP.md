@@ -424,3 +424,10 @@ A full workspace scan found no `scored_0294` candidate below 141 across 1,282 un
 - Ten newly listed Kaggle kernels yielded 9 unique complete portfolios and 9,000 rows; all were exact-valid and supplied zero strict updates over 125,259.
 - Evidence: `evals/new-public-audit-20261202.json` and `evals/new-kernels-audit-20261202.json`.
 - The next useful move remains a genuinely new synthesis family, public lineage bytes, or accessible leader artifact; no duplicate submission was made.
+
+## 2026-12-02 — Deterministic Atlas optimizer checkpoint
+
+- A newly published Atlas Solver was compiled and run on the 250 longest rows with the current 125,259 bank.
+- All 250 outputs were exact-valid; zero strict row updates were found after 626.33 seconds.
+- Evidence: `evals/atlas-optimizer-negative-20261202.json`.
+- The next search should use a different synthesis state or newly exposed leader lineage; no full Atlas run or submission is justified by this negative control.

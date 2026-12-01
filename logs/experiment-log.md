@@ -763,3 +763,9 @@
 - Downloaded ten newly listed Kaggle kernel outputs, including the latest Asterios, Goodpjw, Prvsiyan, Sefa, Hillside, Mahdi, OpPrime, and Viktor runs.
 - Audited 9 SHA-256-unique complete portfolios and 9,000 candidate rows against the exact-valid 125,259 frontier.
 - All candidate rows were valid; zero strict row updates were found. The rebuilt output stayed byte-identical at 125,259. Evidence: `evals/new-kernels-audit-20261202.json`.
+
+## 2026-12-02 — Deterministic Atlas optimizer negative control
+
+- Compiled Pablo Diego Pereira's new deterministic Atlas Solver locally with GCC 16.1.0 and `-O3 -march=native`.
+- Ran its multi-bank optimizer on the 250 longest frontier rows for 626.33 seconds using one thread; all 250 emitted programs were exact-valid.
+- The candidate matched the 125,259 frontier on every tested row: zero strict improvements and zero instructions saved. Evidence: `evals/atlas-optimizer-negative-20261202.json`.

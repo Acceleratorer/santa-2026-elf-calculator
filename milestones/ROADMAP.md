@@ -433,3 +433,7 @@ A full workspace scan found no `scored_0294` candidate below 141 across 1,282 un
 - The next search should use a different synthesis state or newly exposed leader lineage; no full Atlas run or submission is justified by this negative control.
 
 - **2026-12-02:** Jtheyogi CO-BEAM/MEGA-LNS bounded probe was exact-valid but yielded zero strict savings; continue toward a genuinely new synthesis state or accessible leader artifact.
+
+## 2026-12-02 — fresh public artifact checkpoint
+
+The refreshed Ozertuu and Ishan artifacts were exact-replayed against the 125,259 frontier. All 1,000 rows were valid and supplied zero strict updates; the output remained byte-identical. Evidence: `evals/fresh-public-audit-20261202.json`. The next useful move still requires a new synthesis family, public lineage bytes, or an accessible leader artifact.

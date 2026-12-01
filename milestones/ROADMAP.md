@@ -33,10 +33,10 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: **125,285 instructions**.
+- Verified local frontier: **125,264 instructions**.
 - Kaggle public leaderboard snapshot at 2026-11-30 18:08 UTC: **123,393**.
-- Current gap at the latest live check: **1,898 instructions**. Lower scores rank higher.
-- Latest source manifest: `evals/frontier-refresh-2026-12-01T1750Z.json`.
+- Current gap at the latest live check: **1,964 instructions**. Lower scores rank higher.
+- Latest source manifest: `evals/frontier-refresh-2026-12-01T1311Z.json`.
 - Keep local exact-replay scores separate from Kaggle submission scores.
 
 ### 2026-12-02 workspace audit checkpoint
@@ -293,3 +293,11 @@
 - Exact validator found zero invalid improving rows and zero strict improvements over the 125,269 frontier.
 - Rebuilt output stayed valid at 125,269; the next score move requires a genuinely new synthesis state or leader artifact.
 - Kaggle CLI leader is `ghostmaxxx` at 123,300; verified gap is 1,969 and top 1 remains unreached.
+
+
+### 2026-12-01 frontier refresh — 125,264
+
+- Fresh public artifacts supplied four strict savings: `scored_0238` (133→131), `scored_0076` (136→135), `scored_0273` (167→166), and `scored_0316` (101→100).
+- Exact replay passed all 1,000 rows at **125,264**; Kaggle submission `59207665` returned the same score.
+- Output SHA-256: `1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`.
+- Kaggle CLI leader is `ghostmaxxx` at 123,300; verified gap is 1,964. Top 1 remains unreached.

@@ -556,3 +556,12 @@
 - The rebuilt output stayed valid at 125,269; no duplicate Kaggle submission was made.
 - Kaggle CLI leader snapshot: `ghostmaxxx` 123,300; verified local gap 1,969.
 - Machine-readable details: `evals/harvest-all-20261201.json`.
+
+
+## 2026-12-01 13:11 UTC — frontier 125,264 and submission 59207665
+
+- Fresh public Kaggle artifacts supplied four strict savings over 125,269: `scored_0238` 133→131, `scored_0076` 136→135, `scored_0273` 167→166, and `scored_0316` 101→100.
+- Exact replay passed all 1,000 rows at **125,264**. Output SHA-256: `1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`.
+- Submitted `merge-current-1210.csv` as Kaggle **59207665**; Kaggle returned **125,264**, matching exact replay.
+- Kaggle CLI leader snapshot: `ghostmaxxx` **123,300**, `wata` **123,331**; verified gap **1,964**. Top 1 remains unreached.
+- Machine-readable provenance: `evals/frontier-refresh-2026-12-01T1311Z.json`.

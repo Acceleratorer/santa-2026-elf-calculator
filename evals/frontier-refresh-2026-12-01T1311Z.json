@@ -1,0 +1,72 @@
+{
+  "checked_at_utc": "2026-12-01T13:11:41Z",
+  "competition": "santa-2026",
+  "frontier_before": 125269,
+  "frontier_after": 125264,
+  "scored_puzzles": 1000,
+  "invalid_programs": 0,
+  "candidate_inputs": [
+    "work/merge-current-1201.csv",
+    "work/kaggle-refresh-1210/ishan/submission.csv",
+    "work/kaggle-refresh-1210/alex/rudolph_programs.csv",
+    "work/kaggle-refresh-1210/goodpjw/our_programs.csv",
+    "work/kaggle-refresh-1210/goodpjw/public_frontier.csv",
+    "work/kaggle-refresh-1210/asterios/best_programs.csv",
+    "work/kaggle-refresh-1210/ozertuu/best_programs.csv"
+  ],
+  "selected_sources": {
+    "work/merge-current-1201.csv": 996,
+    "work/kaggle-refresh-1210/ishan/submission.csv": 4
+  },
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0076",
+      "previous_instructions": 136,
+      "instructions": 135,
+      "saving": 1
+    },
+    {
+      "puzzle_id": "scored_0238",
+      "previous_instructions": 133,
+      "instructions": 131,
+      "saving": 2
+    },
+    {
+      "puzzle_id": "scored_0273",
+      "previous_instructions": 167,
+      "instructions": 166,
+      "saving": 1
+    },
+    {
+      "puzzle_id": "scored_0316",
+      "previous_instructions": 101,
+      "instructions": 100,
+      "saving": 1
+    }
+  ],
+  "output_path": "work/merge-current-1210.csv",
+  "output_sha256": "1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C",
+  "source_artifacts": [
+    "ishankarnick/santa-2026-frontier-programs",
+    "alexchilton/santa-2026-rudolph-programs",
+    "goodpjw2008/santa-2026-dag-lns-programs",
+    "asteriospanoras/santa-2026-elf-programs-and-experiments",
+    "ozertuu/santa-2026-verified-programs"
+  ],
+  "source_license": "public Kaggle artifacts; source licenses recorded at retrieval",
+  "submission": {
+    "ref": "59207665",
+    "public_score": 125264,
+    "status": "COMPLETE",
+    "exact_replay_matches": true
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-01T13:11:41Z",
+    "best_score": 123300,
+    "second_score": 123331,
+    "best_team_name": "ghostmaxxx",
+    "second_team_name": "wata",
+    "gap": 1964,
+    "top1_reached": false
+  }
+}

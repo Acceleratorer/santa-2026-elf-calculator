@@ -286,3 +286,10 @@
 - Exact replay and Kaggle submission 59197798 agree at **125,269**.
 - Current CLI leader is `ghostmaxxx` at 123,378; the verified gap is 1,891.
 - Next search target: kernels newer than the 08:03 UTC refresh and genuinely new synthesis states.
+
+### 2026-12-01 09:18 UTC — whole-workspace harvest audit
+
+- Deduplicated 450 loadable candidate CSVs from the local Kaggle banks and fresh refresh workspace; 12 duplicate-ID bank/pool files were skipped and recorded.
+- Exact validator found zero invalid improving rows and zero strict improvements over the 125,269 frontier.
+- Rebuilt output stayed valid at 125,269; the next score move requires a genuinely new synthesis state or leader artifact.
+- Kaggle CLI leader is `ghostmaxxx` at 123,300; verified gap is 1,969 and top 1 remains unreached.

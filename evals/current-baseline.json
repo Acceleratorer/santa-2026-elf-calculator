@@ -2643,15 +2643,15 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-01T17:08:00Z",
-    "best_score": 123276,
-    "second_score": 123286,
+    "checked_at_utc": "2026-12-01T17:53:29Z",
+    "best_score": 123265,
+    "second_score": 123275,
     "best_team_name": "ghostmaxxx",
     "second_team_name": "Smart Manoj",
     "source": "Kaggle CLI",
-    "gap_to_verified_local": 1976,
+    "gap_to_verified_local": 1997,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 30"
+    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 10"
   },
   "latest_new_artifacts_audit": "evals/new-artifacts-audit-20261202.json"
 }

@@ -322,3 +322,10 @@
 - Expanded the harvest to 461 unique complete candidate CSVs across all local Kaggle sources and public frontier archives.
 - Zero strict row updates beat 125,264; output remained exact-valid.
 - Details: `evals/harvest-current-20261201.json`.
+
+
+### 2026-12-01 full workspace checkpoint
+
+- Audited 571 unique complete CSV candidates across all raw and work folders.
+- Zero strict updates beat the exact-valid 125,264 frontier; no submission was made.
+- Details: `evals/harvest-workspace-20261201.json`.

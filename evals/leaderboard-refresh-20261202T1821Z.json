@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-01T18:21:20Z",
+  "competition": "santa-2026",
+  "command": "kaggle competitions leaderboard -c santa-2026 --show",
+  "best_score": 123265,
+  "second_score": 123275,
+  "best_team_name": "ghostmaxxx",
+  "second_team_name": "Smart Manoj",
+  "verified_local_score": 125262,
+  "gap_to_verified_local": 1997,
+  "top1_reached": false
+}

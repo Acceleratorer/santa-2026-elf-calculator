@@ -315,3 +315,10 @@
 - HYPERWALK v3 and Triwalk were run on 148 saturated/headroom-ranked scored puzzles.
 - Both exact-valid outputs stayed at 125,264 with zero strict improvements; no submission was made.
 - Details: `evals/optimizer-negative-2026-12-01T1340Z.json`.
+
+
+### 2026-12-01 13:45 UTC workspace harvest
+
+- Expanded the harvest to 461 unique complete candidate CSVs across all local Kaggle sources and public frontier archives.
+- Zero strict row updates beat 125,264; output remained exact-valid.
+- Details: `evals/harvest-current-20261201.json`.

@@ -2601,14 +2601,14 @@
   ],
   "local_gap_to_public_leader": 1964,
   "latest_harvest_audit": {
-    "record": "evals/harvest-all-20261201.json",
-    "candidate_files_unique": 450,
+    "record": "evals/harvest-current-20261201.json",
+    "candidate_files_unique": 461,
     "skipped_file_count": 12,
     "invalid_candidate_rows": 0,
     "strict_row_updates": 0,
-    "score": 125269,
+    "score": 125264,
     "valid": true,
-    "output_sha256": "b94fc7f6d07c8444c491ff26a4abce3bec736ad2ba988fa89b430c88658a2e8c"
+    "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c"
   },
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -2621,5 +2621,5 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/public-refresh-negative-2026-12-02T2143Z.json"
+  "latest_negative_control": "evals/optimizer-negative-2026-12-01T1340Z.json"
 }

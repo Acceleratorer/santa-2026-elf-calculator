@@ -147,3 +147,7 @@ The refreshed Ishan dataset, Mahdi submission harvest, and Alex latest kernel ou
 ## HyperWalk lineage audit
 
 The latest negative-control audit compiled the newer Jtheyogi HyperWalk source and tested lineage crossover plus `V` seed value sets on the 148 saturated puzzles. All runs remained exact-valid at 125,264 with zero strict savings. See `evals/hyperwalk-lineage-audit-20261201.json` and the dated experiment log.
+
+## 2026-12-01 post-1645 refresh checkpoint
+
+The newest frontier dataset and three newest public kernel outputs were replayed after the previous audit. Four complete portfolios and 4,000 rows supplied zero strict improvements; the exact-valid frontier remains 125,264 with the baseline hash. No duplicate submission was made. Evidence: `evals/refresh-1645-audit-20261201.json` and `evals/refresh-1645-all-audit-20261201.json`.

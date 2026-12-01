@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-01T16:52:00Z",
+  "frontier_score": 125264,
+  "candidate_files": [
+    {
+      "file": "work/refresh-1645/submission.csv",
+      "rows": 1000,
+      "strict_updates": 0
+    },
+    {
+      "file": "work/refresh-1645/alex/submission.csv",
+      "rows": 1000,
+      "strict_updates": 0
+    },
+    {
+      "file": "work/refresh-1645/merger/submission.csv",
+      "rows": 1000,
+      "strict_updates": 0
+    },
+    {
+      "file": "work\\refresh-1645\\merger\\winners.csv",
+      "error": "work\\refresh-1645\\merger\\winners.csv: expected id and program columns"
+    },
+    {
+      "file": "work/refresh-1645/opprime/submission.csv",
+      "rows": 1000,
+      "strict_updates": 0
+    }
+  ],
+  "invalid_improving_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125264,
+  "valid": true,
+  "output": "work/merge-refresh-1645-all.csv",
+  "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c",
+  "changes": []
+}

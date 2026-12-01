@@ -2,9 +2,20 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,269 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,300**, leaving a **1,969-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59197798` with matching score 125,269; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-01T0842Z.json`.
+The latest verified local portfolio is **125,264 instructions** across all 1,000 scored puzzles. Kaggle's latest CLI leaderboard check shows `ghostmaxxx` at **123,300**, leaving a **1,964-instruction gap**. The newest candidate passed exact replay and was submitted as Kaggle `59207665` with matching score 125,264; local score and provenance are recorded in `evals/current-baseline.json` and `evals/frontier-refresh-2026-12-01T1311Z.json.
 
 The latest public refresh and harvest audit checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. Details are in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
+
+## Latest verified refresh — 2026-12-01 13:11 UTC
+
+Fresh public Kaggle artifacts supplied four strict row improvements over the 125,269 frontier:
+
+- `scored_0238`: 133 → 131
+- `scored_0076`: 136 → 135
+- `scored_0273`: 167 → 166
+- `scored_0316`: 101 → 100
+
+Exact replay passed all 1,000 rows at **125,264 instructions**. The output SHA-256 is `1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`. Kaggle submission `59207665` returned **125,264**, matching local replay. The public leader remains `ghostmaxxx` at 123,300, so top 1 has not been reached. Full provenance is in `evals/frontier-refresh-2026-12-01T1311Z.json`.
 
 ## Quick start
 

@@ -10,7 +10,7 @@ The latest verified frontier is 125,285 instructions over all 1,000 scored puzzl
 
 Kaggle’s current public leaderboard leader is 123,393 at the 2026-11-30 18:08 UTC check. The verified local gap is 1,892 instructions. This is not a top-1 result. Submission `59169264` returned 125,285; the refresh record is `frontier-refresh-2026-12-01T1750Z.json`.
 
-The latest verified frontier is **125,269**. Kaggle CLI currently reports `ghostmaxxx` at **123,300**, leaving a **1,969-instruction gap**. Top 1 has not been reached.
+The latest verified frontier is **125,264**. Kaggle CLI currently reports `ghostmaxxx` at **123,300**, leaving a **1,964-instruction gap**. Top 1 has not been reached.
 
 The 2026-12-01 whole-workspace harvest checked 450 SHA-256-unique loadable candidate CSVs from `data/raw` and `work/kaggle-refresh`; 12 bank/pool files with duplicate IDs were skipped and recorded. It found zero invalid improving rows and zero strict improvements; the rebuilt output remained valid at 125,269. See `harvest-all-20261201.json`.
 
@@ -76,3 +76,8 @@ The post-frontier negative-control wave is recorded in `post-frontier-negative-2
 ## 2026-12-01 23:59 UTC optimizer negatives
 
 `optimizer-negative-2026-12-02T0000Z.json` records the SOL independent optimizer focus sweep: 24 puzzles, three engines, 72 runs, exact-valid output, and zero strict improvements over 125,284. `work/pool-audit-2026-12-02.json` records a separate 182,723-row pool/bank/lineage audit with the same result.
+
+
+## 2026-12-01 13:11 UTC refresh
+
+Fresh public artifacts supplied four strict row savings: `scored_0238` (133→131), `scored_0076` (136→135), `scored_0273` (167→166), and `scored_0316` (101→100). Exact replay and Kaggle submission `59207665` both report **125,264** across all 1,000 scored puzzles. Output SHA-256: `1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`. The public leader is `ghostmaxxx` at 123,300; the verified gap is 1,964. Top 1 remains unreached.

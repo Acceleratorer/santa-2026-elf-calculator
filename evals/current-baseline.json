@@ -1,25 +1,25 @@
 {
-  "checked_at_utc": "2026-12-01T09:43:53Z",
+  "checked_at_utc": "2026-12-01T13:11:41Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125269,
+  "verified_local_score": 125264,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/frontier-refresh-2026-12-01T0842Z.json",
+  "latest_refresh": "evals/frontier-refresh-2026-12-01T1311Z.json",
   "current_frontier": {
-    "score": 125269,
-    "output_path": "work/merge-current-1201.csv",
-    "output_sha256": "b94fc7f6d07c8444c491ff26a4abce3bec736ad2ba988fa89b430c88658a2e8c",
+    "score": 125264,
+    "output_path": "work/merge-current-1210.csv",
+    "output_sha256": "1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C",
     "strict_improvements": 4,
     "changed_puzzles": [
-      "scored_0206",
-      "scored_0488",
-      "scored_0632",
-      "scored_0853"
+      "scored_0076",
+      "scored_0238",
+      "scored_0273",
+      "scored_0316"
     ]
   },
   "public_candidate_replays": [
@@ -2379,13 +2379,13 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-01T09:10:20Z",
+    "checked_at_utc": "2026-12-01T13:11:41Z",
     "best_score": 123300,
     "second_score": 123331,
     "best_team_name": "ghostmaxxx",
     "second_team_name": "wata",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 1969,
+    "gap_to_snapshot": 1964,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 30"
   },
@@ -2393,11 +2393,11 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59197798",
-    "file": "merge-current-1201.csv",
+    "ref": "59207665",
+    "file": "merge-current-1210.csv",
     "status": "COMPLETE",
-    "public_score": 125269,
-    "message": "Exact replay and Kaggle score agree; fresh public kernels improved four rows: scored_0206 149->145, scored_0488 122->121, scored_0632 172->171, scored_0853 165->164"
+    "public_score": 125264,
+    "message": "Exact replay and Kaggle score agree; fresh public artifacts improved scored_0238 133->131, scored_0076 136->135, scored_0273 167->166, scored_0316 101->100"
   },
   "submissions": [
     {
@@ -2589,9 +2589,17 @@
       "public_score": 125269,
       "local_score": 125269,
       "exact_replay_matches": true
+    },
+    {
+      "ref": "59207665",
+      "file": "merge-current-1210.csv",
+      "status": "COMPLETE",
+      "public_score": 125264,
+      "local_score": 125264,
+      "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 1969,
+  "local_gap_to_public_leader": 1964,
   "latest_harvest_audit": {
     "record": "evals/harvest-all-20261201.json",
     "candidate_files_unique": 450,

@@ -308,3 +308,10 @@
 - Audited 12 fresh Kaggle artifacts, the 511-row Apex lineage bank with three alternative portfolios, and Prvsiyan's compressed 1,000-row program bank.
 - All complete candidates were exact-valid; zero strict row updates beat the 125,264 frontier. No duplicate submission was made.
 - Details: `evals/public-refresh-negative-2026-12-01T1328Z.json`.
+
+
+### 2026-12-01 13:40 UTC optimizer negative control
+
+- HYPERWALK v3 and Triwalk were run on 148 saturated/headroom-ranked scored puzzles.
+- Both exact-valid outputs stayed at 125,264 with zero strict improvements; no submission was made.
+- Details: `evals/optimizer-negative-2026-12-01T1340Z.json`.

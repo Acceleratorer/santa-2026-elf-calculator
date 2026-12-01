@@ -1,0 +1,49 @@
+{
+  "checked_at_utc": "2026-12-01T13:40:14Z",
+  "competition": "santa-2026",
+  "kind": "native-optimizer-negative-control",
+  "baseline_score": 125264,
+  "puzzles_tested": 148,
+  "ids": "work/saturated-148.ids",
+  "input": "work/merge-current-1210.csv",
+  "input_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c",
+  "runs": [
+    {
+      "optimizer": "HYPERWALK v3",
+      "source": "sefacicek46/santa-2026-hyperwalk-programs-127988",
+      "binary": "work/bin/hyperwalk.exe",
+      "seconds_per_puzzle": 2,
+      "jobs": 8,
+      "parameters": "--cap 2 --T 0.25 --rb 0.55 --pair 0.25 --deep 0.65 --cycles 1 --chk 400 --cross 5000",
+      "output": "work/hyperwalk-1315.csv",
+      "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c",
+      "score": 125264,
+      "valid": true,
+      "strict_improvements": 0
+    },
+    {
+      "optimizer": "Triwalk",
+      "source": "ishankarnick/santa-2026-frontier-programs",
+      "binary": "work/bin/triwalk.exe",
+      "seconds_per_puzzle": 8,
+      "jobs": 8,
+      "parameters": "--cap 2 --T 0.2 --rb 0.85 --deep 0.4 --cycles 1",
+      "output": "work/triwalk-1315.csv",
+      "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c",
+      "score": 125264,
+      "valid": true,
+      "strict_improvements": 0
+    }
+  ],
+  "frontier_after": 125264,
+  "submission_made": false,
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-01T13:40:14Z",
+    "best_score": 123300,
+    "second_score": 123331,
+    "best_team_name": "ghostmaxxx",
+    "second_team_name": "wata",
+    "gap": 1964,
+    "top1_reached": false
+  }
+}

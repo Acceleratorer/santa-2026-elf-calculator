@@ -359,3 +359,9 @@
 - Compiled and ran the external `virtual.cpp` planner on 250 longest frontier rows: 0 strict savings.
 - Ran anchored matrix reconstruction on 250 confident model rows: 0 strict savings.
 - Exact frontier remains 125,264; next gate is a new synthesis family, new public lineage, or accessible leader artifact.
+
+### 2026-12-02 newly listed artifact checkpoint
+
+- Replayed Ishan's refreshed dataset, Mahdi's 77 complete harvested submissions, and Alex's latest kernel output.
+- 79 unique portfolios and 79,000 rows were exact-valid; zero strict row improvements beat 125,264.
+- No submission was made. Evidence: `evals/new-artifacts-audit-20261202.json`.

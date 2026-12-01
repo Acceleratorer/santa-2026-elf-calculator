@@ -2599,7 +2599,7 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 1964,
+  "local_gap_to_public_leader": 1976,
   "latest_harvest_audit": {
     "record": "evals/harvest-workspace-20261201.json",
     "candidate_files_unique": 571,
@@ -2630,6 +2630,17 @@
     "json_programs": "evals/json-program-audit-20261202.json",
     "noncsv_programs": "evals/noncsv-program-audit-20261202.json",
     "latest_batch": "evals/latest-batch-audit-20261202.json"
-  }
+  },
+  "latest_cli_leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-01T16:00:00Z",
+    "best_score": 123288,
+    "second_score": 123298,
+    "best_team_name": "ghostmaxxx",
+    "second_team_name": "wata",
+    "source": "Kaggle CLI",
+    "gap_to_verified_local": 1976,
+    "top1_reached": false,
+    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 30"
+  },
+  "latest_new_artifacts_audit": "evals/new-artifacts-audit-20261202.json"
 }
-

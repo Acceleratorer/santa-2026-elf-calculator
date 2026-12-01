@@ -1,0 +1,47 @@
+{
+  "checked_at_utc": "2026-12-01T15:48:32Z",
+  "frontier_path": "work/merge-current-1210.csv",
+  "frontier_score": 125264,
+  "puzzles": 1000,
+  "methods": [
+    {
+      "name": "hansen_virtual_search",
+      "scope": "250 longest frontier rows",
+      "configuration": {
+        "leaves": 120,
+        "width": 8,
+        "scan": 2,
+        "joins": 15949,
+        "style": 4,
+        "tail": 8,
+        "jobs": 8
+      },
+      "rows_processed": 250,
+      "rows_valid": 250,
+      "errors": 0,
+      "strict_improvements": 0,
+      "output_path": "work/virtual-hansen-top250.csv",
+      "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c",
+      "metrics_path": "work/virtual-hansen-top250.metrics.csv"
+    },
+    {
+      "name": "hansen_matrix_construct_anchored",
+      "scope": "250 confident matrix model rows",
+      "configuration": {
+        "variants": 6,
+        "workers": 8,
+        "anchored": true
+      },
+      "rows_processed": 250,
+      "rows_valid": 250,
+      "errors": 0,
+      "strict_improvements": 0,
+      "output_path": "work/matrix-hansen-top250.csv",
+      "output_sha256": "29f06c977e628f96c3f6de933fa18a43dd9a4c5036d81cffbcc869eeac72086a",
+      "models_path": "work/external-research/hansen/work/virtual/confident-models.jsonl"
+    }
+  ],
+  "result": "negative_control",
+  "submission_made": false,
+  "next_gate": "new synthesis family, new public lineage, or accessible leader artifact"
+}

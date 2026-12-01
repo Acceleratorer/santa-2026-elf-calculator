@@ -626,3 +626,9 @@
 - Downloaded 11 newly listed Kaggle kernel outputs (10 complete candidate files, 10,000 rows) from the current competition refresh. All candidates were exact-valid; **0 strict row updates** were found.
 - Rebuilt portfolios stayed at **125,264** with output SHA-256 `1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`. No duplicate submission was made.
 - Evidence: `evals/hansen-partial-audit-20261202.json` and `evals/kaggle-refresh-audit-20261202.json`.
+
+## 2026-12-02 Hansen native search checkpoint
+
+- Compiled Hansen's Apache-2.0 `virtual.cpp` planner with MinGW GCC 16.1.0 and ran warm-start virtual search on the 250 longest current-frontier rows (`leaves=120`, `width=8`, `scan=2`, `joins=15949`, `style=4`, `tail=8`, 8 workers). All 250 outputs were valid; **0 strict improvements** and 0 instructions saved.
+- Ran the anchored matrix reconstruction on 250 confident model rows (`variants=6`, 8 workers). All 250 outputs were valid; **0 strict improvements** and 0 instructions saved.
+- Both outputs byte-replay to the existing 125,264 frontier; no submission was made. Evidence: `evals/hansen-native-search-audit-20261202.json`.

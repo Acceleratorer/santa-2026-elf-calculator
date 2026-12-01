@@ -574,3 +574,10 @@
 - Split and replayed the Apex 511-row lineage bank plus three alternative portfolios; no row was shorter than 125,264. Decompressed Prvsiyan's 1,000-row program bank; it was valid at 127,518 and supplied no strict row update.
 - The merged portfolio stayed valid at **125,264** with zero strict row updates. No duplicate Kaggle submission was made.
 - Machine-readable details: `evals/public-refresh-negative-2026-12-01T1328Z.json`.
+
+
+## 2026-12-01 13:40 UTC — native optimizer negative control
+
+- Ran the downloaded HYPERWALK v3 engine for 2 seconds per puzzle and the Triwalk engine for 8 seconds per puzzle on the 148 saturated/headroom-ranked scored puzzles.
+- Both outputs were exact-referee valid at **125,264** with zero strict improvements; neither output changed the frontier.
+- No submission was made. Details and output hashes are in `evals/optimizer-negative-2026-12-01T1340Z.json`.

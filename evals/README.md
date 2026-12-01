@@ -86,3 +86,8 @@ Fresh public artifacts supplied four strict row savings: `scored_0238` (133→13
 ## 2026-12-01 13:28 UTC negative control
 
 The fresh post-submission artifact wave replayed 12 candidate files plus the Apex lineage bank alternatives and Prvsiyan's compressed program bank. Every complete portfolio was exact-valid; none supplied a row shorter than 125,264. The merged frontier stayed 125,264 and no duplicate submission was made. Details are in `public-refresh-negative-2026-12-01T1328Z.json`.
+
+
+## 2026-12-01 13:40 UTC optimizer negative control
+
+HYPERWALK v3 (2 seconds per puzzle) and Triwalk (8 seconds per puzzle) were replayed on 148 saturated scored puzzles. Both were valid at 125,264 with zero strict improvements; no submission was made. See `optimizer-negative-2026-12-01T1340Z.json`.

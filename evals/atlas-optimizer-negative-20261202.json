@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-12-02T03:42:00Z",
+  "method": "Pablo Diego Pereira Deterministic Atlas Solver, compiled locally from solver.cpp",
+  "source_url": "https://www.kaggle.com/code/pablodiegoo/santa-2026-deterministic-atlas-solver",
+  "binary_sha256": "60FE24C1A79378E2C050C1E2665C6F7DD6E4E8F890173226FD26F47020FB076C",
+  "frontier_path": "work/refresh-125260/merge-125259.csv",
+  "frontier_score": 125259,
+  "scope": "250 longest frontier rows",
+  "seconds_wall": 626.33,
+  "threads": 1,
+  "banks": [
+    "work/refresh-125260/merge-125259.csv"
+  ],
+  "candidate_path": "work/refresh-125260/live-kernels/atlas/atlas-long250-1t.csv",
+  "candidate_rows": 250,
+  "valid_rows": 250,
+  "invalid_rows": 0,
+  "strict_improvements": 0,
+  "saved_instructions": 0,
+  "candidate_total_on_scope": 51330,
+  "frontier_total_on_scope": 51330,
+  "submission_made": false,
+  "conclusion": "The new deterministic Atlas optimizer was exact-valid on all tested rows but found no strict reduction over the current frontier."
+}

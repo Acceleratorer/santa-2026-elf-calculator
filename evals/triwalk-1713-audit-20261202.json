@@ -1,0 +1,29 @@
+{
+  "checked_at_utc": "2026-12-01T17:41:24Z",
+  "baseline": "work/merge-refresh-1705.csv",
+  "baseline_score": 125262,
+  "engine": "Goodpjw triwalk source from refresh-1713",
+  "source": "work/refresh-1713/goodpjw/triwalk.cpp",
+  "source_sha256": "e9d8ac4e95dfa35dfb87d61662ca927e81a0da5713dd78880eeb7f9b50781dc6",
+  "patched_source_sha256": "00bf355f433f7661b8c72aa32ab02a6ab72f212dcc909ea00a4fe8761b3928f0",
+  "compile_command": "g++ -O3 -march=native -std=c++20",
+  "parameters": {
+    "rows": 80,
+    "seconds_per_row": 8,
+    "seed_base": 170301,
+    "rb": 0.85,
+    "deep": 0.4,
+    "pu0": 0.02,
+    "pu1": 0.0005,
+    "cycles": 2
+  },
+  "rows_attempted": 80,
+  "emitted_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "invalid_candidate_rows": 0,
+  "changes": [],
+  "result_file": "work/triwalk-1713-results.json",
+  "result_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "submission_made": false,
+  "score": 125262
+}

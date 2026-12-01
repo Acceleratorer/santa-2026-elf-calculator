@@ -1,0 +1,10 @@
+{
+  "checked_at_utc": "2026-12-01T17:40:42Z",
+  "target": "scored_0294",
+  "baseline_instructions": 141,
+  "unique_files_scanned": 1282,
+  "target_rows_found": 696,
+  "strict_hits": [],
+  "errors": [],
+  "strict_improvements": 0
+}

@@ -383,3 +383,7 @@ Asterios's latest public artifact yielded one strict saving on `scored_0294` (14
 ## 2026-12-01 frontier refresh — 125,262
 
 A new Goodpjw Triwalk artifact yielded one strict saving on `scored_0294` (142→141). The exact-valid frontier is now 125,262, and Kaggle submission 59215775 matches. The current verified gap is 1,976.
+
+## 2026-12-02 Goodpjw Triwalk hard-row audit
+
+A full workspace scan found no `scored_0294` candidate below 141 across 1,282 unique files. The refreshed Triwalk run on 80 longest rows was exact-valid with zero strict improvements. The frontier stays at 125,262; next work should use a new synthesis family, lineage, or leader artifact.

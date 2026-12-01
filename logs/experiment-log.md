@@ -784,3 +784,10 @@
 - All 1,000 candidate rows were valid; zero strict row updates were found.
 - The rebuilt output stayed byte-identical to the frontier (SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`). No duplicate Kaggle submission was made.
 - Evidence: `evals/fresh-public-audit-20261202.json`.
+
+## 2026-12-02 — Ishan 21:23 UTC refresh audit
+
+- Replayed the newly updated `ishankarnick/santa-2026-frontier-programs` dataset against the exact-valid 125,259 frontier.
+- All 1,000 candidate rows were valid; zero strict row updates were found.
+- The rebuilt output stayed byte-identical to the frontier (SHA-256 `5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D`). No duplicate Kaggle submission was made.
+- Evidence: `evals/fresh-ishan-2123-audit-20261202.json`.

@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-01T21:28:48Z",
+  "source": "work\\fresh-ishan-2123\\submission.csv",
+  "frontier_score": 125259,
+  "score": 125259,
+  "valid": true,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "changes": [],
+  "output_sha256": "5b8bac737f4ed12b55f0ceb37f3e25cc138b6989385947ad1405c50743a0577d",
+  "output_path": "work\\fresh-ishan-2123-merge.csv"
+}

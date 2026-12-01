@@ -1,0 +1,62 @@
+{
+  "experiment": "raunak-native-lns-frontier-probe",
+  "checked_at_utc": "2026-12-01T23:52:40Z",
+  "competition": "santa-2026",
+  "frontier": {
+    "score": 125259,
+    "path": "work/refresh-125260/merge-125259.csv",
+    "sha256": "5b8bac737f4ed12b55f0ceb37f3e25cc138b6989385947ad1405c50743a0577d"
+  },
+  "source": {
+    "notebook": "work/source-pulls-20261202-latest/raunakdey07__santa-2026-elf-calculator/santa-2026-elf-calculator.ipynb",
+    "cpp": "work/raunak-lns-20261202.cpp",
+    "cpp_sha256": "e522a7665cb352c197fe4796c5a3999db830fb290421624bb702ba02e2d090da",
+    "binary_sha256": "d1145eb0b47bd57c6780881778ece4942bfcb24013909fc51531cb3dcb9b6a8c",
+    "compiler": "g++ -O2 -std=c++17"
+  },
+  "runs": [
+    {
+      "name": "top40",
+      "rows": 40,
+      "seconds_per_row": 2,
+      "pair_percent": 20,
+      "kmax": 3,
+      "deepk": 1,
+      "beam": 30,
+      "strict_improvements": 0,
+      "score_on_probe": 10017
+    },
+    {
+      "name": "top40_repeat",
+      "rows": 40,
+      "seconds_per_row": 3,
+      "pair_percent": 35,
+      "kmax": 3,
+      "deepk": 1,
+      "beam": 30,
+      "strict_improvements": 0,
+      "score_on_probe": 10017
+    },
+    {
+      "name": "top100",
+      "rows": 100,
+      "seconds_per_row": 8,
+      "pair_percent": 25,
+      "kmax": 3,
+      "deepk": 1,
+      "beam": 40,
+      "workers": 8,
+      "strict_improvements": 0,
+      "score_on_probe": 27305
+    }
+  ],
+  "validation": {
+    "candidate_rows": 135,
+    "invalid_rows": 0,
+    "strict_improvements": 0,
+    "candidate_instructions": 27305,
+    "baseline_instructions": 27305,
+    "evidence": "work/raunak-validation-20261202.json"
+  },
+  "conclusion": "Exact-valid negative control; no portfolio rebuild or Kaggle submission."
+}

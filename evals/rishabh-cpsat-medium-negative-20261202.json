@@ -1,0 +1,115 @@
+{
+  "experiment": "rishabh-cpsat-medium-row-probe",
+  "frontier_score": 125259,
+  "rows": [
+    {
+      "id": "scored_0183",
+      "baseline": 266,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0218",
+      "baseline": 263,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0069",
+      "baseline": 262,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0744",
+      "baseline": 262,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0051",
+      "baseline": 261,
+      "candidate": null,
+      "status": "REGISTER_LIMIT",
+      "valid": false
+    },
+    {
+      "id": "scored_0729",
+      "baseline": 261,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0405",
+      "baseline": 259,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0269",
+      "baseline": 259,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0321",
+      "baseline": 259,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0450",
+      "baseline": 259,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0774",
+      "baseline": 259,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0255",
+      "baseline": 257,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0258",
+      "baseline": 256,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0129",
+      "baseline": 256,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    },
+    {
+      "id": "scored_0168",
+      "baseline": 255,
+      "candidate": null,
+      "status": "UNKNOWN",
+      "valid": false
+    }
+  ],
+  "strict_row_updates": 0,
+  "total_saved": 0,
+  "runtime_seconds": 76.42129330000171,
+  "candidate_files_unique": 773
+}

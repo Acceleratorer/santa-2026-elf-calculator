@@ -632,3 +632,10 @@
 - Compiled Hansen's Apache-2.0 `virtual.cpp` planner with MinGW GCC 16.1.0 and ran warm-start virtual search on the 250 longest current-frontier rows (`leaves=120`, `width=8`, `scan=2`, `joins=15949`, `style=4`, `tail=8`, 8 workers). All 250 outputs were valid; **0 strict improvements** and 0 instructions saved.
 - Ran the anchored matrix reconstruction on 250 confident model rows (`variants=6`, 8 workers). All 250 outputs were valid; **0 strict improvements** and 0 instructions saved.
 - Both outputs byte-replay to the existing 125,264 frontier; no submission was made. Evidence: `evals/hansen-native-search-audit-20261202.json`.
+
+## 2026-12-02 newly listed artifact audit
+
+- Replayed the refreshed Ishan frontier dataset, 77 complete Mahdi harvest portfolios, and Alex's latest kernel output against `work/merge-current-1210.csv`.
+- The audit covered 79 SHA-256-unique complete portfolios and 79,000 rows. All improving candidates were valid; zero strict row updates were found.
+- The rebuilt output remained byte-identical at 125,264 with hash `1EE339AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`. No duplicate Kaggle submission was made.
+- Evidence: `evals/new-artifacts-audit-20261202.json`.

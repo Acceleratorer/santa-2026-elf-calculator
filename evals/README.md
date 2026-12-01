@@ -139,3 +139,7 @@ Two native search families from the external Hansen checkout were run against th
 - `hansen_matrix_construct_anchored`: 250 confident model rows, 250 valid, 0 strict improvements.
 
 No submission was made. Machine-readable evidence is `hansen-native-search-audit-20261202.json`.
+
+## 2026-12-02 newly listed artifact audit
+
+The refreshed Ishan dataset, Mahdi submission harvest, and Alex latest kernel output were replayed against the exact-valid 125,264 frontier. The audit covered **79 SHA-256-unique complete portfolios and 79,000 rows**; every candidate row was valid and **0 strict row improvements** were found. The merged output stayed byte-identical at 125,264 (`1EE339AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`). No duplicate submission was made. Evidence: `new-artifacts-audit-20261202.json`.

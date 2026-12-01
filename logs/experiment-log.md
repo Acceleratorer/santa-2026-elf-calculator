@@ -619,3 +619,10 @@
 - Ran Prvsiyan's `lns.cpp` on the current frontier, not its older embedded bank: 30 longest rows, 20 seconds per row, four workers, deep mode, equal-cost probability 0.3. Result: 0 programs improved and 0 instructions saved.
 - Ran the accompanying `relink.py` and `relink2.py` rewrite passes on the 50 longest current rows. All 50 outputs passed the exact validator; 0 errors and 0 strict improvements.
 - Frontier remains 125,264; no submission was made. Machine-readable record: `evals/lns-relink-audit-20261202.json`.
+
+## 2026-12-02 external-lineage and latest-kernel negative controls
+
+- Audited 143 SHA-256-unique CSVs from the Hansen external research checkout, covering 5,266 partial/winner rows. Every row that could have beaten the 125,264 frontier was replay-valid when present; **0 strict row updates** were found.
+- Downloaded 11 newly listed Kaggle kernel outputs (10 complete candidate files, 10,000 rows) from the current competition refresh. All candidates were exact-valid; **0 strict row updates** were found.
+- Rebuilt portfolios stayed at **125,264** with output SHA-256 `1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`. No duplicate submission was made.
+- Evidence: `evals/hansen-partial-audit-20261202.json` and `evals/kaggle-refresh-audit-20261202.json`.

@@ -1,5 +1,7 @@
 # Evaluations
 
+The current exact-valid frontier is **125,260 instructions** across all 1,000 scored puzzles. Kaggle submission `59220344` returned 125,260; provenance is in `frontier-refresh-20261202T1931Z.json`, and the current portfolio hash is `3FE6D95205850BA9893F90DA9A70328EFD60B02C7F414F20E1BDA2B368D8329`.
+
 Use `python -m elfcalc evaluate` to validate and score candidate CSV files. Use `python -m elfcalc build` to select the shortest valid program for each puzzle. Use `python tools/harvest_audit.py` to deduplicate local candidate files and audit only rows that could strictly improve the current frontier.
 
 Raw Kaggle inputs and generated portfolios belong under data/raw and data/processed; both are ignored by Git. The current exact-replay result and leaderboard snapshot are in current-baseline.json; the latest timestamped refresh is in frontier-refresh-2026-11-30T1544Z.json. The input audit is in public-audit-inputs.json. It records 523 candidate paths, 380 unique input files, and 143 duplicate paths with matching SHA-256 values. The official sample submission and seed portfolios are recorded separately as excluded inputs.

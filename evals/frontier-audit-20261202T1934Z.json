@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-01T19:34:47Z",
+  "scope": "40 CSV artifacts from seven newly downloaded Kaggle datasets",
+  "frontier_path": "work/new-frontier/merge-125260.csv",
+  "frontier_score": 125260,
+  "candidate_files_unique": 40,
+  "parse_errors": 1,
+  "invalid_shorter_rows": 0,
+  "strict_candidates": 0,
+  "strict_saved_instructions": 0,
+  "conclusion": "No exact-valid row shorter than the 125260 frontier was found in the audited new artifacts."
+}

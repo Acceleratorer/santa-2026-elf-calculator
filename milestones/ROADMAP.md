@@ -396,3 +396,16 @@ A full workspace scan found no `scored_0294` candidate below 141 across 1,282 un
 - Kaggle CLI now shows 123,123 for `ghostmaxxx`; the verified gap is 2,139. Top 1 remains unreached.
 - Next useful move: a genuinely new synthesis family, new public lineage bytes, or an accessible leader artifact; do not repeat this identical HYPERWALK configuration without new inputs.
 
+### 2026-12-02 live checkpoint — frontier 125,260
+
+- Sefa HYPERWALK and Goodpjw DAG-LNS public artifacts produced a strict 2-instruction saving on `scored_0205`; exact frontier is now **125,260** and Kaggle submission `59220344` matches.
+- A 40-file new-artifact harvest and a 25-puzzle HYPERWALK hotspot probe found zero further strict rows.
+- Kaggle leader remains `ghostmaxxx` at **123,123**; verified gap is **2,137**. Top 1 remains unreached.
+- Next search target: a genuinely new crossover or modular shared-trunk synthesis; the current HYPERWALK hotspot configuration is a recorded negative control.
+
+
+### 2026-12-02 live checkpoint — frontier 125,260
+
+- Sefa HYPERWALK and Goodpjw DAG-LNS public artifacts produced a strict 2-instruction saving on `scored_0205`; exact frontier is now **125,260** and Kaggle submission `59220344` matches.
+- A 40-file new-artifact harvest and a 25-puzzle HYPERWALK hotspot probe found zero further strict rows.
+- Next search target: a genuinely new crossover or modular shared-trunk synthesis; the current HYPERWALK hotspot configuration is a recorded negative control.

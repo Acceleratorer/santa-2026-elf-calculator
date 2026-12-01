@@ -1,5 +1,21 @@
 # Experiment log
 
+## 2026-12-02 — frontier refresh to 125,260
+
+- Fresh Sefa HYPERWALK and Goodpjw DAG-LNS datasets supplied one strict exact-valid row improvement: `scored_0205` 120→118.
+- The rebuilt portfolio passed exact replay for all 1,000 puzzles at **125,260**; SHA-256 is `3FE6D95205850BA9893F90DA9A70328EFD60B02C7F414F20E1BDA2B368D8329`.
+- Kaggle submission **59220344** returned **125,260**, matching local replay. Evidence: `evals/frontier-refresh-20261202T1931Z.json`.
+
+## 2026-12-02 — new-artifact audit at 125,260
+
+- Audited 40 unique CSV artifacts from seven newly downloaded Kaggle datasets; one parse error, zero invalid shorter rows, and zero strict candidates.
+- Evidence: `evals/frontier-audit-20261202T1934Z.json`.
+
+## 2026-12-02 — HYPERWALK hotspot negative control
+
+- Ran Sefa HYPERWALK on 25 manifest hotspot puzzles for 20 seconds per row with 8 workers.
+- Output remained exact-valid and byte-identical at 125,260; zero strict improvements. Evidence: `evals/hyperwalk-hotspots-negative-20261202.json`.
+
 ## 2026-12-02 — HYPERWALK MEGA-LNS 10-row negative control
 
 - Ran the native HYPERWALK scheduler on the 10 longest frontier rows for 20 seconds per row with 8 workers and 59 MEGA-LNS value-set candidates.
@@ -707,3 +723,19 @@
 - The exact-valid local frontier remains **125,262**, leaving a verified gap of **1,997** instructions.
 - Top 1 is not reached; no submission was made because the Hansen compressed-JSON scan found zero strict row updates.
 - Evidence: `evals/leaderboard-refresh-20261202T1821Z.json`.
+
+## 2026-12-02 — frontier refresh to 125,260
+
+- Fresh Sefa HYPERWALK and Goodpjw DAG-LNS datasets supplied one strict exact-valid row improvement: `scored_0205` 120→118.
+- The rebuilt portfolio passed exact replay for all 1,000 puzzles at **125,260**; SHA-256 is `3FE6D95205850BA9893F90DA9A70328EFD60B02C7F414F20E1BDA2B368D8329`.
+- Kaggle submission **59220344** returned **125,260**, matching local replay. Evidence: `evals/frontier-refresh-20261202T1931Z.json`.
+
+## 2026-12-02 — new-artifact audit at 125,260
+
+- Audited 40 unique CSV artifacts from seven newly downloaded Kaggle datasets; one parse error, zero invalid shorter rows, and zero strict candidates.
+- Evidence: `evals/frontier-audit-20261202T1934Z.json`.
+
+## 2026-12-02 — HYPERWALK hotspot negative control
+
+- Ran Sefa HYPERWALK on 25 manifest hotspot puzzles for 20 seconds per row with 8 workers.
+- Output remained exact-valid and byte-identical at 125,260; zero strict improvements. Evidence: `evals/hyperwalk-hotspots-negative-20261202.json`.

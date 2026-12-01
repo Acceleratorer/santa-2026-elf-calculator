@@ -301,3 +301,10 @@
 - Exact replay passed all 1,000 rows at **125,264**; Kaggle submission `59207665` returned the same score.
 - Output SHA-256: `1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`.
 - Kaggle CLI leader is `ghostmaxxx` at 123,300; verified gap is 1,964. Top 1 remains unreached.
+
+
+### 2026-12-01 13:28 UTC negative control
+
+- Audited 12 fresh Kaggle artifacts, the 511-row Apex lineage bank with three alternative portfolios, and Prvsiyan's compressed 1,000-row program bank.
+- All complete candidates were exact-valid; zero strict row updates beat the 125,264 frontier. No duplicate submission was made.
+- Details: `evals/public-refresh-negative-2026-12-01T1328Z.json`.

@@ -81,3 +81,8 @@ The post-frontier negative-control wave is recorded in `post-frontier-negative-2
 ## 2026-12-01 13:11 UTC refresh
 
 Fresh public artifacts supplied four strict row savings: `scored_0238` (133→131), `scored_0076` (136→135), `scored_0273` (167→166), and `scored_0316` (101→100). Exact replay and Kaggle submission `59207665` both report **125,264** across all 1,000 scored puzzles. Output SHA-256: `1EE3393AF94D77EFE6DF2999F80AAFDCE27E61D32C808241EB51A490480A789C`. The public leader is `ghostmaxxx` at 123,300; the verified gap is 1,964. Top 1 remains unreached.
+
+
+## 2026-12-01 13:28 UTC negative control
+
+The fresh post-submission artifact wave replayed 12 candidate files plus the Apex lineage bank alternatives and Prvsiyan's compressed program bank. Every complete portfolio was exact-valid; none supplied a row shorter than 125,264. The merged frontier stayed 125,264 and no duplicate submission was made. Details are in `public-refresh-negative-2026-12-01T1328Z.json`.

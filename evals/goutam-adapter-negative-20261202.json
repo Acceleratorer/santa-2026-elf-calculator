@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-02T00:00:00Z",
+  "experiment": "goutam-decoupled-slp-adapter",
+  "frontier_path": "work/refresh-125260/merge-125259.csv",
+  "frontier_score": 125259,
+  "source": "work/kernel-source-20261202/goutam/decoupled-slp-synthesisandregisterconstrained-dag.py",
+  "adapter": "AST extraction of stdlib imports, constants, classes, and functions; excluded kagglehub/numpy/pandas/bootstrap/top-level execution",
+  "probe": {
+    "rows": 20,
+    "selection": "longest current frontier programs",
+    "candidate_rows": 20,
+    "valid_candidate_rows": 20,
+    "strict_row_updates": 0,
+    "total_candidate_instructions": 13309,
+    "total_frontier_instructions": 5143,
+    "runtime_seconds": 3.1
+  },
+  "result": "negative_control",
+  "notes": "The safe adapter solved the toy example and emitted exact-valid programs, but candidates were 630-685 instructions versus 232-266 frontier rows. No candidate was merged or submitted."
+}

@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-02T00:00:00Z",
+  "experiment": "goutam-frontier-dag-canonicalization",
+  "frontier_path": "work/refresh-125260/merge-125259.csv",
+  "frontier_score": 125259,
+  "source": "work/kernel-source-20261202/goutam/decoupled-slp-synthesisandregisterconstrained-dag.py",
+  "probe": {
+    "rows": 50,
+    "selection": "longest current frontier programs",
+    "compressed_graph_rows": 50,
+    "register_schedule_candidates": 0,
+    "valid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "raw_dag_instruction_total": 12339,
+    "compressed_dag_instruction_total": 12338,
+    "runtime_seconds": 0.93
+  },
+  "result": "negative_control",
+  "notes": "Canonicalization found one graph-level reduction, but the generic 48-register scheduler could not produce a legal candidate for these high-pressure frontier rows. Existing frontier register schedules were retained."
+}

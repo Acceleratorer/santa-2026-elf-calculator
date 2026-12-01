@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-01T19:38:33Z",
+  "method": "Sefa HYPERWALK native search on 25 manifest hotspot puzzles",
+  "frontier_path": "work/new-frontier/merge-125260.csv",
+  "frontier_score": 125260,
+  "optimized_puzzles": 25,
+  "seconds_per_row": 20,
+  "jobs": 8,
+  "strict_improvements": 0,
+  "output_path": "work/new-frontier/hyperwalk-hotspots25-20s.csv",
+  "output_sha256": "3FE6D95205850BAA9893F90DA9A70328EFD60B02C7F414F20E1BDA2B368D8329",
+  "valid": true,
+  "submission_made": false,
+  "conclusion": "The hotspot search produced a byte-identical exact-valid portfolio; no strict row update was found."
+}

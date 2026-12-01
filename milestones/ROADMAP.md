@@ -441,3 +441,9 @@ The refreshed Ozertuu and Ishan artifacts were exact-replayed against the 125,25
 ## 2026-12-02 — Ishan 21:23 UTC refresh checkpoint
 
 The post-audit Ishan dataset refresh was exact-replayed against the 125,259 frontier. All 1,000 rows were valid and supplied zero strict updates; the output remained byte-identical. Evidence: `evals/fresh-ishan-2123-audit-20261202.json`. Continue only with a genuinely new synthesis family or newly exposed lineage bytes.
+
+## 2026-12-02 — Hansen guided beam and offset closure checkpoint
+
+- The guided forward beam completed 30 trials across ten high-headroom rows with zero strict savings after exact replay. Evidence: `evals/guided-helpers-negative-20261202.json`.
+- The offset closure adapter explored 190 bounded resynthesis cases across ten rows, replayed all rows validly, and found zero strict graph improvements. Evidence: `evals/offset-closure-negative-20261202.json`.
+- Keep the exact-valid frontier at 125,259. Do not repeat these configurations without new inputs; the next useful move requires a genuinely different synthesis state, new public lineage bytes, or accessible leader artifacts.

@@ -1,0 +1,58 @@
+{
+  "checked_at_utc": "2026-12-02T12:53:45Z",
+  "competition": "santa-2026",
+  "frontier_path": "work/refresh-125252/merge-125252.csv",
+  "score": 125252,
+  "valid": true,
+  "rows": 1000,
+  "output_sha256": "81CCB4FC85F1FF7FF2E9333012337A0103F1BAE5A292CD9CB11473C7C1E5BA5C",
+  "strict_improvements": [
+    {
+      "id": "scored_0444",
+      "before": 230,
+      "after": 229
+    },
+    {
+      "id": "scored_0528",
+      "before": 123,
+      "after": 122
+    },
+    {
+      "id": "scored_0924",
+      "before": 102,
+      "after": 101
+    },
+    {
+      "id": "scored_0960",
+      "before": 108,
+      "after": 107
+    }
+  ],
+  "sources": [
+    "work/kernels-post0812-20261202/alex/submission.csv",
+    "work/kernels-post0812-20261202/eldlabl0/submission.csv",
+    "work/kernels-post0812-20261202/mahdi/submission.csv",
+    "work/kernels-post0812-20261202/sefa/submission.csv"
+  ],
+  "submission": {
+    "ref": "59254715",
+    "status": "COMPLETE",
+    "public_score": 125252,
+    "exact_replay_matches": true
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-02T12:53:45Z",
+    "competition": "santa-2026",
+    "source": "Kaggle CLI",
+    "best_score": 123054,
+    "second_score": 123064,
+    "third_score": 123269,
+    "best_team_name": "ghostmaxxx",
+    "second_team_name": "Smart Santa \ud83c\udf85",
+    "third_team_name": "wata",
+    "verified_local_frontier": 125252,
+    "gap_to_verified_local": 2198,
+    "top1_reached": false
+  },
+  "conclusion": "Exact-valid frontier improved from 125256 to 125252; Kaggle score matches local replay."
+}

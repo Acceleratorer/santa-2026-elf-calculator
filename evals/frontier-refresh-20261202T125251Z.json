@@ -1,0 +1,70 @@
+{
+  "checked_at_utc": "2026-12-02T13:05:35Z",
+  "competition": "santa-2026",
+  "base_score": 125252,
+  "candidate_score": 125251,
+  "valid": true,
+  "rows": 1000,
+  "strict_improvements": [
+    {
+      "id": "scored_0281",
+      "before": 166,
+      "after": 165
+    }
+  ],
+  "sources": [
+    {
+      "source": "work/post125252-goodpjw/submission.csv",
+      "sha256": "eaa632e3bea5c370467d2ad354893ed9d4ea892f9998ed141cdd35e4bf20bcf9",
+      "score": 125251,
+      "strict_rows": [
+        {
+          "id": "scored_0281",
+          "before": 166,
+          "after": 165
+        }
+      ]
+    },
+    {
+      "source": "work/post125252-goodpjw/submission_live_merge.csv",
+      "sha256": "d81b5de02d18a598bbb1f74bef4b631cbbc4a724edfe9c9c860ca08ee7f60896",
+      "score": 125251,
+      "strict_rows": [
+        {
+          "id": "scored_0281",
+          "before": 166,
+          "after": 165
+        }
+      ]
+    },
+    {
+      "source": "work/post125252-ozertuu/submission.csv",
+      "sha256": "f0768ee0c844e0416db00d0fb3d3d1eedc2c74ee2282278ad19189ec8d4a6a93",
+      "score": 125251,
+      "strict_rows": [
+        {
+          "id": "scored_0281",
+          "before": 166,
+          "after": 165
+        }
+      ]
+    }
+  ],
+  "output_path": "work/refresh-125251/merge-125251.csv",
+  "output_sha256": "835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6",
+  "submission": {
+    "ref": "59256039",
+    "status": "COMPLETE",
+    "public_score": 125251,
+    "exact_replay_matches": true
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-02T12:53:45Z",
+    "best_score": 123054,
+    "best_team_name": "ghostmaxxx",
+    "verified_local_frontier": 125251,
+    "gap_to_verified_local": 2197,
+    "top1_reached": false
+  },
+  "conclusion": "Goodpjw and Ozertuu independently supplied scored_0281 at 165 instructions; exact replay lowers the frontier from 125252 to 125251."
+}

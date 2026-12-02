@@ -890,3 +890,11 @@
 - Ran its `w100 a0.18 64/96` and `w30 a0.18 64/112` configurations on the 100 longest/headroom-heavy frontier puzzles. Every generated row tied or exceeded the 125,258 frontier; **0 strict row updates**.
 - The public kernel output is 125,271, also weaker than the frontier. No submission was made.
 - Evidence: `evals/post-125258-live-kernels-20261202.json`.
+
+
+## 2026-12-02 — 05:39–05:50 UTC fresh-lineage audit
+
+- Downloaded the updated Ishan frontier dataset (05:50:53 UTC) and fresh Sharad v65, Kaliden register-rewrite, and Masakane hidden-family kernels.
+- Audited 2 SHA-256-unique complete portfolios; all candidate rows were valid and there were **0 strict updates** over 125,258. Sharad v65's own log also reports 125,258 after merge and polish.
+- The rebuilt portfolio remained byte-identical at **125,258**; no Kaggle submission was made.
+- Evidence: `evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json`.

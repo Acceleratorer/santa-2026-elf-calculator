@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T17:56:44Z",
+  "checked_at_utc": "2026-12-02T18:55:02Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2634,14 +2634,14 @@
   ],
   "local_gap_to_public_leader": 2227,
   "latest_harvest_audit": {
-    "record": "evals/harvest-workspace-20261201.json",
-    "candidate_files_unique": 571,
-    "skipped_file_count": 12,
+    "record": "evals/harvest-20261203-final-wave.json",
+    "candidate_files_unique": 164,
+    "skipped_file_count": 0,
     "invalid_candidate_rows": 0,
     "strict_row_updates": 0,
-    "score": 125264,
+    "score": 125248,
     "valid": true,
-    "output_sha256": "1ee3393af94d77efe6df2999f80aafdce27e61d32c808241eb51a490480a789c"
+    "output_sha256": "8577ac6f76c14dcc889f4e6d7c90a4b7bda902303719625194801f6c33cb4941"
   },
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -2675,7 +2675,7 @@
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20"
   },
-  "latest_new_artifacts_audit": "evals/harvest-20261203-latest.json",
+  "latest_new_artifacts_audit": "evals/harvest-20261203-final-wave.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T1253Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
@@ -2698,5 +2698,6 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/frontier-refresh-20261202T1814Z.json"
+  "latest_frontier_refresh": "evals/frontier-refresh-20261202T1814Z.json",
+  "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json"
 }

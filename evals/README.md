@@ -1,3 +1,7 @@
+## 2026-12-03 final-wave artifact audit
+
+The final local Kaggle refresh audited **164 SHA-256-unique complete portfolios** against the exact-valid 125,248 frontier. Every selected row was valid; the audit found **0 strict row updates** and **0 invalid candidate rows**. The rebuilt output stayed byte-identical at 125,248 instructions with SHA-256 `8577ac6f76c14dcc889f4e6d7c90a4b7bda902303719625194801f6c33cb4941`. No duplicate Kaggle submission was made. Evidence: [`harvest-20261203-final-wave.json`](harvest-20261203-final-wave.json).
+
 # Evaluations
 
 ## Current checkpoint — 2026-12-02

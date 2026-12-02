@@ -1,3 +1,10 @@
+## 2026-12-03 — final-wave artifact negative control
+
+- Audited **164 SHA-256-unique complete portfolios** from the refreshed Kaggle workspace against the exact-valid 125,248 frontier.
+- Every selected row was valid; there were **0 strict row updates** and **0 invalid candidate rows**.
+- The rebuilt output remained byte-identical at 125,248 instructions with SHA-256 `8577ac6f76c14dcc889f4e6d7c90a4b7bda902303719625194801f6c33cb4941`.
+- No duplicate Kaggle submission was made. Evidence: `evals/harvest-20261203-final-wave.json`.
+
 ## 2026-12-02 - Raunak native LNS negative control
 
 - Extracted Raunak Dey's self-contained C++17 value-DAG LNS from the public notebook and compiled it locally with `g++ -O2 -std=c++17`.

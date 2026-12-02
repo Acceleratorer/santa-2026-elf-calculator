@@ -518,3 +518,11 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - It yielded **0 strict updates** against 125,258; the public 125,271 portfolio is also weaker.
 - Keep this solver as a documented negative control; a future run needs a changed dictionary/beam state or new seed lineage.
 - Evidence: `evals/post-125258-live-kernels-20261202.json`.
+
+
+### 2026-12-02 — 05:39–05:50 UTC fresh-lineage checkpoint
+
+- Ishan, Sharad v65, Kaliden register-rewrite, and Masakane artifacts were checked after the latest live refresh.
+- The complete portfolios were valid but yielded **0 strict updates**; Sharad's new run converged to the existing 125,258 frontier.
+- Next useful gate remains a leader-adjacent artifact with new bytes or a changed synthesis state.
+- Evidence: `evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json`.

@@ -965,3 +965,11 @@
 - Exact replay passed all 1,000 rows at **125,249 instructions**; output SHA-256 is `ea77d5f34a8730fcd2738ad1b8bb751125df9b120297f114fc1d3aa016377e04`.
 - Kaggle submission **59265171** completed at **125,249**, matching local replay. CLI leader `ghostmaxxx` was 123,021; verified gap 2,228. Top 1 remains unreached.
 - Evidence: `evals/frontier-refresh-20261202T1754Z.json` and `evals/harvest-20261203-new.json`.
+
+
+## 2026-12-02 18:14 UTC — frontier 125,248
+
+- Alex Rudolph supplied one strict exact-valid reduction for `scored_0698` (204→203).
+- Exact replay passed all 1,000 rows at **125,248 instructions**; output SHA-256 is `8577ac6f76c14dcc889f4e6d7c90a4b7bda902303719625194801f6c33cb4941`.
+- Kaggle submission **59266004** completed at **125,248**, matching local replay. CLI leader `ghostmaxxx` was 123,021; verified gap 2,227. Top 1 remains unreached.
+- Evidence: `evals/frontier-refresh-20261202T1814Z.json` and `evals/harvest-20261203-followup.json`.

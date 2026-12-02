@@ -906,3 +906,9 @@
 - `ghostmaxxx` remains first at **123,123**; `Smart Manoj` is second at **123,176** and `wata` third at **123,269**.
 - Against the exact-valid local frontier of **125,258**, the verified gap is **2,135**. Top 1 remains unreached.
 - Evidence: `evals/leaderboard-refresh-20261202T0600Z.json`.
+## 2026-12-02 — 07:35 UTC fresh Kaggle artifact audit
+
+- Replayed 11 newly downloaded public portfolios from the latest Kaggle kernel runs. Every portfolio was exact-valid across all 1,000 scored puzzles.
+- Candidate scores ranged from 125,258 to 125,290. The shortest-valid merge selected the existing 125,258 frontier for all 1,000 rows; **0 strict row improvements** were found.
+- Fresh source output: `evals/fresh-kaggle-artifact-audit-20261202T0735Z.json`.
+- Kaggle CLI leaderboard at 07:31 UTC: `ghostmaxxx` 123,112, `Smart Santa 🎅` 123,122, `wata` 123,269. The verified local gap is 2,146 instructions; top 1 has not been reached.

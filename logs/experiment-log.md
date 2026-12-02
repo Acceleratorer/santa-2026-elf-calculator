@@ -1,3 +1,11 @@
+## 2026-12-03 — Atakan v16 practice win, scored negative control
+
+- Compiled the newer Atakan v16 multiplier frontier source and replayed it exactly.
+- The full 200-puzzle practice portfolio improved from **32,649 to 32,532**: 72 strict exact-valid row reductions and 117 saved instructions.
+- The scored 1,000-puzzle replay stayed exact-valid at **125,233** and was byte-identical to the current parent, so no duplicate Kaggle submission was made.
+- Style 11, style 13, coalition style 12, and four alternate salts produced no additional probe savings.
+- Evidence: `evals/atakan-v16-practice-scored-20261204.json` and `milestones/2026-12-03-atakan-v16-negative.md`.
+
 ## 2026-12-02 — post-125233 rerun negative control
 
 - Audited the 21:01 Rudolph kernel rerun plus refreshed Ishan and Hillside artifacts: **4 SHA-256-unique complete portfolios**, 0 invalid rows, and **0 strict row updates** against 125,233.

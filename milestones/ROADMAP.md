@@ -533,3 +533,8 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - The 06:00:48 UTC public snapshot confirms `ghostmaxxx` 123,123, `Smart Manoj` 123,176, and `wata` 123,269.
 - Local 125,258 remains 2,135 instructions behind the leader; top 1 is not reached.
 - Evidence: `evals/leaderboard-refresh-20261202T0600Z.json`.
+## 2026-12-02 07:31 UTC leaderboard refresh
+
+The latest Kaggle CLI snapshot reports `ghostmaxxx` at 123,112, `Smart Santa 🎅` at 123,122, and `wata` at 123,269. Our exact-valid local frontier remains 125,258, so the verified gap is 2,146 instructions.
+
+The 07:35 UTC fresh-artifact audit replayed 11 newly downloaded portfolios and found zero strict rows; the shortest-valid merge is unchanged.

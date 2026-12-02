@@ -554,3 +554,7 @@ Goodpjw/Ozertuu 125,256 artifacts supplied strict rows `scored_0015` (206→205)
 - Exact replay passed all 1,000 rows at **125,251**; output SHA-256 is `835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6`.
 - Kaggle submission **59256039** returned **125,251**, matching exact replay.
 - Evidence: `evals/frontier-refresh-20261202T125251Z.json`.
+
+### 2026-12-02 14:08 UTC — Atlas bounded probe
+
+The independent Atlas arithmetic optimizer was exact-valid on all 1,000 rows after a bounded 8-puzzle/5-engine probe, but produced zero strict savings over 125,251. Keep the frontier unchanged; prioritize new lineage bytes or a structurally different synthesis family.

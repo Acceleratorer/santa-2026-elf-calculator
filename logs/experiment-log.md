@@ -939,3 +939,8 @@
 - The latest CLI leader is `ghostmaxxx` at 123,054; the verified local gap is 2,197. Top 1 remains unreached.
 - Evidence: `evals/frontier-refresh-20261202T125251Z.json`.
 - Kaggle submission **59256039** completed at **125,251**, matching exact replay.
+## 2026-12-02 14:08 UTC — Atlas bounded probe negative control
+
+- Ran the independent Atlas SOL Arithmetic Optimizer on 8 focus puzzles with five engines at 0.5 seconds per engine (40 search runs).
+- All 1,000 exported rows replayed validly; the candidate stayed at **125,251** with **0 strict improvements** and no submission.
+- Evidence: `evals/atlas-probe-negative-20261202T1408Z.json`.

@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-02T14:08:14Z",
+  "method": "Atlas SOL Arithmetic Optimizer bounded probe",
+  "source_path": "work/fresh-dataset-atlas/sol_arithmetic_optimizer (8)",
+  "frontier_path": "work/refresh-125251/merge-125251.csv",
+  "frontier_score": 125251,
+  "scope": [
+    "scored_0206", "scored_0895", "scored_0081", "scored_0853",
+    "scored_0948", "scored_0142", "scored_0428", "scored_0470"
+  ],
+  "engines": ["sol_tape", "window_exact", "graph_cut", "reorder_cut", "shared_helper"],
+  "seconds_per_engine": 0.5,
+  "runs": 40,
+  "candidate_rows": 1000,
+  "valid_rows": 1000,
+  "invalid_rows": 0,
+  "strict_improvements": 0,
+  "saved_instructions": 0,
+  "candidate_score": 125251,
+  "candidate_sha256": "ea5da8a99f887ccb6ca1a0a83d036689c8b3fa5c68ae26819adaa68e8f244728",
+  "submission_made": false,
+  "conclusion": "All bounded outputs replayed exactly; no strict reduction over the 125251 frontier. Do not promote or submit this candidate."
+}

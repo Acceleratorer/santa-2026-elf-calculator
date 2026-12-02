@@ -510,3 +510,11 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - Both refreshes were valid but yielded **0 strict updates**; the 125,258 frontier hash did not change.
 - The current useful gate remains a leader-adjacent artifact with new lineage bytes or an exposed synthesis/search state.
 - Evidence: `evals/post-125258-mahdi-ishan-refresh-20261202.json`.
+
+
+### 2026-12-02 — Navneet beam/dictionary checkpoint
+
+- The distinct backward beam/dictionary solver from Navneet was locally probed on 100 high-headroom puzzles with two published configurations.
+- It yielded **0 strict updates** against 125,258; the public 125,271 portfolio is also weaker.
+- Keep this solver as a documented negative control; a future run needs a changed dictionary/beam state or new seed lineage.
+- Evidence: `evals/post-125258-live-kernels-20261202.json`.

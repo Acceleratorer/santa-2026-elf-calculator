@@ -478,3 +478,9 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - Exact-replayed three newly downloaded live kernel submissions: 125,259 (Mahdiseddigh merger), 125,264 (Georgy fork), and 125,259 (ByteTraveller frontier); all were valid and supplied **0 strict rows**.
 - Evidence: `evals/excess0-live-kernel-audit-20261202.json` and `work/datasets-refresh-20261202/excess0/audit.json`.
 - The public leader remains 123,123; verified local gap is 2,136. Do not repeat these public banks without a new synthesis state or accessible leader artifact.
+### 2026-12-02 — Georgy cold low-Jaccard recombination checkpoint
+
+- Tested 16 cold, high-headroom puzzles with the most structurally different Georgy bank alternatives (`min value_jaccard_to_best <= 0.2`).
+- Native LNS plus CP-SAT recombination was exact-valid but produced 0 strict updates; candidate score stayed 125,259 and was semantically identical to the baseline.
+- Evidence: `evals/georgy-cold-low-jaccard-negative-20261202.json`.
+- Next gate: new public lineage bytes, accessible leader artifact, or a register-aware synthesis state that changes the value/search space.

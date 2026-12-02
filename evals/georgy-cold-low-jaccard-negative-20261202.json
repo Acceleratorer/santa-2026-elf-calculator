@@ -1,0 +1,47 @@
+{
+  "experiment": "georgy-cold-low-jaccard-recombination-20261202",
+  "checked_at_utc": "2026-12-02T02:06:04Z",
+  "competition": "santa-2026",
+  "frontier": {
+    "score": 125259,
+    "path": "work/refresh-125260/merge-125259.csv",
+    "sha256": "5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D"
+  },
+  "scope": {
+    "selected_ids": "work/targeted-synthesis-20261202/ids-lowjac.txt",
+    "puzzles": 16,
+    "selection": "cold=1 and minimum bank value_jaccard_to_best <= 0.2; sorted by gap_to_lower_bound"
+  },
+  "inputs": {
+    "bank": "work/datasets-refresh-20261202/georgy-tracker-latest/bank.csv",
+    "rank_files": [
+      "work/targeted-synthesis-20261202/bank-rank2.csv",
+      "work/targeted-synthesis-20261202/bank-rank3.csv"
+    ],
+    "baseline_copy": "work/targeted-synthesis-20261202/baseline.csv",
+    "baseline_sha256": "5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D"
+  },
+  "configuration": {
+    "engine": "work/targeted-synthesis-20261202/elfopt6.exe",
+    "compiler": "g++ -std=c++17 -O3 -march=native",
+    "lns_seconds": 12,
+    "cp_seconds": 18,
+    "jobs": 1,
+    "hall": 1,
+    "variants": 3,
+    "bank_slack": 3
+  },
+  "results": {
+    "lns_start_blocks": 41,
+    "puzzles_with_bank_recipes": 15,
+    "candidate_path": "work/targeted-synthesis-20261202/work/best.csv",
+    "candidate_sha256": "506BCEE3206FB87FCC0B6828F2A9A4B2FF568CA41AD6B8E48391A0B3DA048B89",
+    "candidate_score": 125259,
+    "valid": true,
+    "strict_improvements": 0,
+    "semantic_differences": 0,
+    "instructions_saved": 0
+  },
+  "replay_command": "PYTHONPATH=src python -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/targeted-synthesis-20261202/work/best.csv",
+  "conclusion": "Exact-valid negative control; no portfolio rebuild and no Kaggle submission."
+}

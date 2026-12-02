@@ -973,3 +973,10 @@
 - Exact replay passed all 1,000 rows at **125,248 instructions**; output SHA-256 is `8577ac6f76c14dcc889f4e6d7c90a4b7bda902303719625194801f6c33cb4941`.
 - Kaggle submission **59266004** completed at **125,248**, matching local replay. CLI leader `ghostmaxxx` was 123,021; verified gap 2,227. Top 1 remains unreached.
 - Evidence: `evals/frontier-refresh-20261202T1814Z.json` and `evals/harvest-20261203-followup.json`.
+
+## 2026-12-02 18:32 UTC — latest artifact negative control
+
+- Audited refreshed Ishan, Apex, Goodpjw, and Ozertuu artifacts against the exact-valid 125,248 frontier.
+- Five complete portfolios were replayed; all selected rows were valid, with **0 strict row updates** and **0 invalid shorter rows**.
+- The rebuilt output stayed byte-identical to the frontier (`8577ac6f76c14dcc889f4e6d7c90a4b7bda902303719625194801f6c33cb4941`). No duplicate Kaggle submission was made.
+- Evidence: `evals/harvest-20261203-latest.json`.

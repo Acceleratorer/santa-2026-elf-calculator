@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-02T07:58:00Z",
+  "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+  "source_run_status": "COMPLETE",
+  "source_output": "work/kaggle-latest-20261202/alex-final/submission.csv",
+  "source_sha256": "04A2D60EE28CB7CE1D8C9AE2EB4E9D1A69CD4960E4E6DBB4AE30BFC433A8C4F1",
+  "solver_sha256": "674D1DB18DF2BAECF40068F05D64CDEE9D34BFE99CD0AD980E1F218DFD75264E",
+  "similarity_to_sharad_v65": "1.0",
+  "score": 125258,
+  "valid": true,
+  "rows": 1000,
+  "strict_row_updates": 0,
+  "conclusion": "Alex latest kernel is source-identical to Sharad v65 and reproduces the existing frontier; no new search state or strict improvement."
+}

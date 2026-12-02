@@ -495,3 +495,10 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - Prvsiyan’s fresh kernel artifact supplied `scored_0895` 107→106; exact replay and Kaggle submission `59233853` both report **125,258**.
 - The current CLI leader remains `ghostmaxxx` at **123123**; verified gap is **2135**. Top 1 remains unreached.
 - Next useful work needs a new lineage or register-aware synthesis state; repeated public banks remain negative controls.
+
+### 2026-12-02 — ZhuRunda/Ishan post-frontier checkpoint
+
+- The newest Ishan dataset and ZhuRunda continued-fraction/register audit output were exact-replayed as two complete portfolios.
+- Both were valid, supplied **0 strict updates**, and reproduced the 125,258 frontier byte-for-byte.
+- The ZhuRunda notebook is an audit/verification artifact rather than a new optimizer; future work should seek new lineage bytes or an exposed synthesis/search state.
+- Evidence: `evals/post-125258-zhu-ishan-audit-20261202.json`.

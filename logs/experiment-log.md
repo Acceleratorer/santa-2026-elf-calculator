@@ -866,3 +866,11 @@
 - Kaggle submission **59233853** returned **125,258**, matching local replay.
 - The current CLI leader remains `ghostmaxxx` at **123123**; the verified gap is **2135**. Top 1 remains unreached.
 - Evidence: `evals/prvsiyan-latest-audit-20261202.json` and `evals/frontier-refresh-20261202T0256Z.json`.
+
+## 2026-12-02 — ZhuRunda/Ishan post-frontier negative control
+
+- Audited the newly updated Ishan frontier dataset and ZhuRunda's `santa-2026-verified-frontier-cf-audit` kernel output after the 125,258 refresh.
+- The two complete candidate portfolios were exact-valid across all 1,000 scored puzzles and supplied **0 strict row updates**.
+- The rebuilt portfolio stayed byte-identical at **125,258** instructions with SHA-256 `8A0D649B19AB67289E390E3F1472B0CE712E39FBF1CB804FA4DF543B9171C04A`.
+- ZhuRunda's notebook is an analysis/audit path that embeds the same frontier; it did not expose a new synthesis/search state.
+- Evidence: `evals/post-125258-zhu-ishan-audit-20261202.json`. No Kaggle submission was made.

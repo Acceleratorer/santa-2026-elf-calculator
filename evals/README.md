@@ -1,3 +1,7 @@
+## 2026-12-02 post-frontier dataset negative control
+
+The refreshed Ishan, Asterios, Goodpjw, Ozertuu, and Mahdi datasets were audited against the exact-valid **125,233** frontier. The audit covered **143 SHA-256-unique complete portfolios** with 0 invalid candidate rows and **0 strict row updates**; the rebuilt output remained byte-identical with SHA-256 `588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d`. No duplicate submission was made. Evidence: [`harvest-20261203-post-frontier-datasets.json`](harvest-20261203-post-frontier-datasets.json).
+
 ## 2026-12-02 frontier refresh — 125,233
 
 The latest Rudolph dataset supplied **12 strict exact-valid row reductions** across `scored_0139`, `scored_0172`, `scored_0269`, `scored_0527`, `scored_0582`, `scored_0688`, `scored_0724`, `scored_0764`, `scored_0817`, `scored_0839`, `scored_0861`, and `scored_0903`. Exact replay passed all 1,000 rows at **125,233 instructions**; output SHA-256 is `588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d`. Kaggle submission **59269105** returned **125,233**, matching exact replay. The Kaggle CLI leader is `ghostmaxxx` at **123,010**, leaving a verified gap of **2,223**; top 1 remains unreached. Evidence: [`frontier-refresh-20261203T1952Z.json`](frontier-refresh-20261203T1952Z.json).

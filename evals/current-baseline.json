@@ -2675,7 +2675,7 @@
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20"
   },
-  "latest_new_artifacts_audit": "evals/new-kaggle-public-audit-20261202.json",
+  "latest_new_artifacts_audit": "evals/harvest-20261202-new.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T1253Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",

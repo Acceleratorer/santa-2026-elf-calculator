@@ -489,3 +489,9 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 
 - Latest Ishan, Mahdi, and Georgy artifacts were exact-replayed across 113 unique complete portfolios; 0 invalid rows and 0 strict updates.
 - Frontier remains 125,259; do not submit a duplicate. Next gate remains a new lineage, leader artifact, or structurally new synthesis state.
+
+### 2026-12-02 live checkpoint — frontier 125,258
+
+- Prvsiyan’s fresh kernel artifact supplied `scored_0895` 107→106; exact replay and Kaggle submission `59233853` both report **125,258**.
+- The current CLI leader remains `ghostmaxxx` at **123123**; verified gap is **2135**. Top 1 remains unreached.
+- Next useful work needs a new lineage or register-aware synthesis state; repeated public banks remain negative controls.

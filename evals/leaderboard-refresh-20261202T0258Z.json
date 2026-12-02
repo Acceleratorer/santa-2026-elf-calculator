@@ -1,0 +1,26 @@
+{
+  "checked_at_utc": "2026-12-02T02:59:00Z",
+  "competition": "santa-2026",
+  "best_score": 123123,
+  "second_score": 123263,
+  "best_team_name": "ghostmaxxx",
+  "second_team_name": "Smart Manoj",
+  "visibility": "public leaderboard",
+  "gap_to_verified_local": 2135,
+  "top1_reached": false,
+  "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20 --format json",
+  "top20": [
+    {
+      "teamName": "ghostmaxxx",
+      "score": "123123"
+    },
+    {
+      "teamName": "Smart Manoj",
+      "score": "123263"
+    },
+    {
+      "teamName": "wata",
+      "score": "123298"
+    }
+  ]
+}

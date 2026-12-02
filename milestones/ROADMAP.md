@@ -502,3 +502,11 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - Both were valid, supplied **0 strict updates**, and reproduced the 125,258 frontier byte-for-byte.
 - The ZhuRunda notebook is an audit/verification artifact rather than a new optimizer; future work should seek new lineage bytes or an exposed synthesis/search state.
 - Evidence: `evals/post-125258-zhu-ishan-audit-20261202.json`.
+
+
+### 2026-12-02 — Mahdi/Ishan 03:23–03:32 UTC checkpoint
+
+- The newest Mahdi submission harvest and Ishan frontier dataset were exact-audited across 112 unique complete portfolios.
+- Both refreshes were valid but yielded **0 strict updates**; the 125,258 frontier hash did not change.
+- The current useful gate remains a leader-adjacent artifact with new lineage bytes or an exposed synthesis/search state.
+- Evidence: `evals/post-125258-mahdi-ishan-refresh-20261202.json`.

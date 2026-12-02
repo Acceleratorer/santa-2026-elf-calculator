@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T19:52:50Z",
+  "checked_at_utc": "2026-12-02T21:38:52Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2387,15 +2387,17 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-01T13:11:41Z",
-    "best_score": 123300,
-    "second_score": 123331,
+    "checked_at_utc": "2026-12-02T21:38:52Z",
+    "best_score": 122999,
+    "second_score": 123009,
     "best_team_name": "ghostmaxxx",
-    "second_team_name": "wata",
+    "second_team_name": "Smart Santa 🎅",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 1964,
+    "gap_to_snapshot": 2234,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 30"
+    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20",
+    "third_score": 123237,
+    "third_team_name": "wata"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -2639,7 +2641,7 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 2223,
+  "local_gap_to_public_leader": 2234,
   "latest_harvest_audit": {
     "record": "evals/harvest-20261203-latest-sources.json",
     "candidate_files_unique": 16,
@@ -2672,16 +2674,18 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-02T19:52:50Z",
-    "best_score": 123010,
+    "checked_at_utc": "2026-12-02T21:38:52Z",
+    "best_score": 122999,
     "best_team_name": "ghostmaxxx",
     "verified_local_frontier": 125233,
-    "gap_to_verified_local": 2223,
+    "gap_to_verified_local": 2234,
     "top1_reached": false,
     "source": "Kaggle CLI",
-    "second_team_name": "Smart Santa \ud83c\udf85",
+    "second_team_name": "Smart Santa 🎅",
     "third_team_name": "wata",
-    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20"
+    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20",
+    "second_score": 123009,
+    "third_score": 123237
   },
   "latest_new_artifacts_audit": "evals/harvest-20261203-latest-sources.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",

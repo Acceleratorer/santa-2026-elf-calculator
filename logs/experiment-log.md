@@ -518,7 +518,7 @@
 
 - Compiled the public Goodpjw triwalk.cpp source locally and ran 250 headroom-ranked scored puzzles for 8 seconds each with 8 workers.
 - The exact replay remained valid at **125,284** with **0 strict improvements**; the output was byte-identical to the frontier.
-- Details are in vals/optimizer-negative-2026-12-01T2120Z.json.
+- Details are in evals/optimizer-negative-2026-12-01T2120Z.json.
 
 
 ## 2026-11-30 21:45 UTC — leader artifact access audit
@@ -1006,3 +1006,9 @@
 - Five complete portfolios were replayed; all selected rows were valid, with **0 strict row updates** and **0 invalid shorter rows**.
 - The rebuilt output stayed byte-identical to the frontier (`8577ac6f76c14dcc889f4e6d7c90a4b7bda902303719625194801f6c33cb4941`). No duplicate Kaggle submission was made.
 - Evidence: `evals/harvest-20261203-latest.json`.
+## 2026-12-03 — Atakan v15 frontier practice-first probe
+
+- Practice full replay: 200/200 valid, 70 strict row improvements, 111 instructions saved (32,649 → 32,538).
+- Scored holdout replay: 1,000/1,000 valid, 0 strict row improvements; candidate tied the 125,233 parent byte-for-byte.
+- No Kaggle submission was made. The experiment is a negative control on the scored frontier.
+- Evidence: `evals/atakan-v15-practice-scored-20261203.json`.

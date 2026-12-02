@@ -1,0 +1,45 @@
+{
+  "checked_at_utc": "2026-12-02T21:29:11Z",
+  "kind": "optimizer-practice-first-and-scored-holdout",
+  "optimizer": "Atakan Aldemir v15 elf_multiplier_frontier",
+  "configuration": [
+    "2",
+    "6",
+    "4",
+    "6",
+    "4",
+    "257"
+  ],
+  "binary": "work/elf_multiplier_frontier.exe",
+  "binary_sha256": "b657ec9b137300cfef168e26bf6b608e9933522f71d5df364f9b2742ec976955",
+  "practice": {
+    "changed_rows": 70,
+    "rows": 200,
+    "input": "data/raw/practice_puzzles.csv",
+    "parent_sha256": "bcc01930e4efbc3bbc58f14c5b12c3c4557b4feb27088136a59f227540798fd8",
+    "candidate": "work/external-research/hansen/work/gen/practice-atakan-frontier-full-20261203.csv",
+    "candidate_score": 32538,
+    "invalid_rows": 0,
+    "input_sha256": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "parent": "data/processed/practice-target-branch-2026-11-27.csv",
+    "candidate_sha256": "4fa0fb4269608e9eefe270ef3ef5bf6c975beb956e050671580754d7905b4802",
+    "parent_score": 32649,
+    "strict_savings": 111
+  },
+  "scored": {
+    "changed_rows": 0,
+    "rows": 1000,
+    "input": "data/raw/puzzles.csv",
+    "parent_sha256": "588ad434036f951d687fe01cbecd6fa6b293ce026d104dd902e07c719720d",
+    "candidate": "work/external-research/hansen/work/gen/scored-atakan-frontier-20261203.csv",
+    "candidate_score": 125233,
+    "invalid_rows": 0,
+    "input_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+    "parent": "work/harvest-20261203-latest-sources.csv",
+    "candidate_sha256": "588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d",
+    "parent_score": 125233,
+    "strict_savings": 0
+  },
+  "decision": "No submission: scored candidate is byte-identical to exact-valid parent",
+  "top1_reached": false
+}

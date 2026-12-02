@@ -1,3 +1,10 @@
+## 2026-12-02 — frontier refresh to 125,233
+
+- The latest Rudolph dataset supplied 12 strict exact-valid reductions: `scored_0139` 169→168, `scored_0172` 149→148, `scored_0269` 259→258, `scored_0527` 198→196, `scored_0582` 158→155, `scored_0688` 150→149, `scored_0724` 155→154, `scored_0764` 184→183, `scored_0817` 153→152, `scored_0839` 161→160, `scored_0861` 148→147, and `scored_0903` 143→142.
+- Exact replay passed all 1,000 rows at **125,233 instructions**; output SHA-256 is `588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d`.
+- Kaggle submission **59269105** completed with public score **125,233**, matching exact replay. The CLI leader is `ghostmaxxx` at **123,010**, leaving a verified gap of **2,223**. Top 1 remains unreached.
+- Evidence: `evals/frontier-refresh-20261203T1952Z.json` and `evals/harvest-20261203-latest-sources.json`.
+
 ## 2026-12-03 — final-wave artifact negative control
 
 - Audited **164 SHA-256-unique complete portfolios** from the refreshed Kaggle workspace against the exact-valid 125,248 frontier.

@@ -874,3 +874,11 @@
 - The rebuilt portfolio stayed byte-identical at **125,258** instructions with SHA-256 `8A0D649B19AB67289E390E3F1472B0CE712E39FBF1CB804FA4DF543B9171C04A`.
 - ZhuRunda's notebook is an analysis/audit path that embeds the same frontier; it did not expose a new synthesis/search state.
 - Evidence: `evals/post-125258-zhu-ishan-audit-20261202.json`. No Kaggle submission was made.
+
+
+## 2026-12-02 — Mahdi/Ishan 03:23–03:32 UTC refresh negative control
+
+- Downloaded the newly updated `mahdiseddigh/santa-2026-submission-harvest` dataset (updated 03:32:27 UTC) and `ishankarnick/santa-2026-frontier-programs` dataset (updated 03:23:45 UTC).
+- Audited 112 SHA-256-unique complete portfolios against the 125,258 frontier; all improving candidates were valid and there were **0 strict row updates**.
+- The rebuilt portfolio remained valid at **125,258** with the baseline SHA-256. No Kaggle submission was made.
+- Evidence: `evals/post-125258-mahdi-ishan-refresh-20261202.json`.

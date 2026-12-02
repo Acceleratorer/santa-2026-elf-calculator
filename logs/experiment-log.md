@@ -846,3 +846,9 @@
 
 - Corrected the UTC timestamp on `evals/leaderboard-refresh-20261202T0000Z.json` to the captured Kaggle CLI check at 2026-12-01 23:01:31 UTC.
 - Updated `evals/current-baseline.json` to point at that snapshot: `ghostmaxxx` 123,123, local frontier 125,259, verified gap 2,136, top 1 false.
+## 2026-12-02 — Georgy cold low-Jaccard recombination negative control
+
+- Selected 16 cold puzzles (`cold=1`) with a Georgy bank alternative at minimum `value_jaccard_to_best <= 0.2`, prioritised by `gap_to_lower_bound`.
+- Fed rank-2/rank-3 bank variants into the isolated native LNS plus CP-SAT recombination runner: 41 LNS start blocks, 15 puzzles with bank recipes, 12 seconds LNS and 18 seconds CP-SAT per row.
+- The candidate was exact-valid at 125,259, semantically identical to the baseline, and supplied 0 strict row updates.
+- Evidence: `evals/georgy-cold-low-jaccard-negative-20261202.json`. No Kaggle submission was made.

@@ -852,3 +852,9 @@
 - Fed rank-2/rank-3 bank variants into the isolated native LNS plus CP-SAT recombination runner: 41 LNS start blocks, 15 puzzles with bank recipes, 12 seconds LNS and 18 seconds CP-SAT per row.
 - The candidate was exact-valid at 125,259, semantically identical to the baseline, and supplied 0 strict row updates.
 - Evidence: `evals/georgy-cold-low-jaccard-negative-20261202.json`. No Kaggle submission was made.
+
+## 2026-12-02 — newest public artifact harvest negative control
+
+- Re-audited the latest Ishan frontier dataset, Mahdi submission harvest, and Georgy tracker artifacts: 113 SHA-256-unique complete portfolios.
+- All improving candidates were valid; zero strict row updates were found. The rebuilt output remained 125,259 with the baseline SHA-256.
+- Evidence: `evals/newest-public-audit-20261202.json`. No Kaggle submission was made.

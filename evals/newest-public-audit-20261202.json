@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-02T02:24:35Z",
+  "frontier_path": "work/refresh-125260/merge-125259.csv",
+  "frontier_score": 125259,
+  "candidate_files_unique": 113,
+  "skipped_files": [
+    {
+      "path": "work/datasets-refresh-20261202/georgy-tracker-latest/bank.csv",
+      "reason": "work\\datasets-refresh-20261202\\georgy-tracker-latest\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    }
+  ],
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125259,
+  "valid": true,
+  "output_path": "work/refresh-20261202-newest-public-merge.csv",
+  "output_sha256": "5b8bac737f4ed12b55f0ceb37f3e25cc138b6989385947ad1405c50743a0577d",
+  "changes": []
+}

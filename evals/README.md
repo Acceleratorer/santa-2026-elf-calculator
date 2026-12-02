@@ -1,3 +1,7 @@
+## 2026-12-02 post-125233 rerun negative control
+
+The latest Rudolph kernel rerun plus refreshed Ishan and Hillside artifacts were audited against the exact-valid **125,233** frontier. Four SHA-256-unique complete portfolios were checked; all selected rows were valid and **0 strict row updates** were found. The rebuilt output remained byte-identical with SHA-256 `588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d`. No duplicate submission was made. Evidence: [`harvest-20261203-rerun-wave.json`](harvest-20261203-rerun-wave.json).
+
 ## 2026-12-02 post-frontier dataset negative control
 
 The refreshed Ishan, Asterios, Goodpjw, Ozertuu, and Mahdi datasets were audited against the exact-valid **125,233** frontier. The audit covered **143 SHA-256-unique complete portfolios** with 0 invalid candidate rows and **0 strict row updates**; the rebuilt output remained byte-identical with SHA-256 `588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d`. No duplicate submission was made. Evidence: [`harvest-20261203-post-frontier-datasets.json`](harvest-20261203-post-frontier-datasets.json).

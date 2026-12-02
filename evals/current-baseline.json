@@ -2708,5 +2708,6 @@
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
   "latest_frontier_refresh": "evals/frontier-refresh-20261203T1952Z.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
-  "latest_dataset_negative_control": "evals/harvest-20261203-post-frontier-datasets.json"
+  "latest_dataset_negative_control": "evals/harvest-20261203-post-frontier-datasets.json",
+  "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json"
 }

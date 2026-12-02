@@ -16,14 +16,14 @@ The final local Kaggle refresh audited **164 SHA-256-unique complete portfolios*
 
 # Evaluations
 
-## Current checkpoint — 2026-12-02
+## Current checkpoint — 2026-12-03
 
-The exact-valid local frontier is **125,248 instructions**. The latest Kaggle
-CLI leaderboard check has `ghostmaxxx` at **123,021**, so the verified gap is
-2,227 instructions and top 1 has not been reached. Alex Rudolph shortened
-`scored_0698` from 204 to 203 instructions; submission `59266004` returned
-125,248. Evidence:
-[`frontier-refresh-20261202T1814Z.json`](frontier-refresh-20261202T1814Z.json).
+The exact-valid local frontier is **125,233 instructions**. The latest Kaggle
+CLI leaderboard check has `ghostmaxxx` at **122,999**, so the verified gap is
+2,234 instructions and top 1 has not been reached. The latest submission
+`59269105` returned 125,233 and matched exact replay. Evidence:
+[`frontier-refresh-20261203T1952Z.json`](frontier-refresh-20261203T1952Z.json) and
+[`atakan-v15-practice-scored-20261203.json`](atakan-v15-practice-scored-20261203.json).
 
 Use `python -m elfcalc evaluate` to validate and score candidate CSV files. Use `python -m elfcalc build` to select the shortest valid program for each puzzle. Use `python tools/harvest_audit.py` to deduplicate local candidate files and audit only rows that could strictly improve the current frontier.
 

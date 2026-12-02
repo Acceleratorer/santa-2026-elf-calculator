@@ -951,3 +951,10 @@
 - Ran the parameterized `tools/harvest_audit.py` against 133 SHA-256-unique complete portfolios, using `work/refresh-125251/merge-125251.csv` as the exact-valid frontier.
 - All selected output rows remained exact-valid at **125,251**; there were **0 strict row updates**, **0 invalid shorter rows**, and the rebuilt output hash matched the frontier: `835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6`.
 - Evidence: `evals/harvest-20261202T2257Z.json`. No duplicate Kaggle submission was made.
+
+## 2026-12-02 16:34 UTC — X-Ray and fresh-kernel harvest negative control
+
+- Audited the X-Ray dataset plus Mahdi, W14, and Rahul kernel outputs against the exact-valid 125,251 frontier.
+- The parameterized audit found 14 SHA-256-unique complete portfolios; all selected rows were exact-valid, with **0 strict row updates** and **0 invalid shorter rows**.
+- The rebuilt output stayed byte-identical to the frontier (`835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6`). No duplicate Kaggle submission was made.
+- Evidence: `evals/harvest-20261202-new.json`.

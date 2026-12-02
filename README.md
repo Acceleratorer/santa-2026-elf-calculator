@@ -2,7 +2,13 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,251 instructions** across all 1,000 scored puzzles. The 125,251 frontier is an exact-valid local merge of the 125,252 frontier plus `scored_0281` (166→165), supplied independently by Goodpjw and Ozertuu. The latest Kaggle CLI leaderboard check shows `ghostmaxxx` at **123,032**, leaving a **2,219-instruction gap**. Provenance is recorded in `evals/frontier-refresh-20261202T125251Z.json`; the latest harvest negative control is `evals/harvest-20261202T2257Z.json`.
+The latest verified local portfolio is **125,251 instructions** across all 1,000 scored puzzles. The 125,251 frontier is an exact-valid local merge of the 125,252 frontier plus `scored_0281` (166→165), supplied independently by Goodpjw and Ozertuu. The latest Kaggle CLI leaderboard check shows `ghostmaxxx` at **123,032**, leaving a **2,219-instruction gap**. Provenance is recorded in `evals/frontier-refresh-20261202T125251Z.json`; the newest harvest negative control is `evals/harvest-20261202-new.json`.
+
+The newest X-Ray dataset files and three public kernel outputs were audited as 14
+SHA-256-unique complete portfolios. Every candidate was exact-valid, but none
+shortened a frontier row; the rebuilt output stayed byte-identical at 125,251.
+See `evals/harvest-20261202-new.json` and
+`milestones/2026-12-02-new-artifact-harvest.md`.
 
 The latest public refresh and harvest audit checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. Details are in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
 

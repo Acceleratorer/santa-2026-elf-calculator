@@ -1,0 +1,62 @@
+{
+  "checked_at_utc": "2026-12-02T23:10:02Z",
+  "kind": "optimizer-practice-first-and-scored-holdout",
+  "optimizer": "Atakan Aldemir v16 elf_multiplier_frontier",
+  "source": "work/kaggle-refresh/20261203-apex/atakan_optimizers/elf_multiplier_frontier.cpp",
+  "source_sha256": "D906AD96F799EC9367FECDDCCB516BCCD72AEE66E0FDB7BCDB15D4C5AA72C1E6",
+  "binary": "work/elf_multiplier_frontier_v16.exe",
+  "binary_sha256": "C79B68F9063A38D8377E0C9D7A2BC942A45D69D282E8F90FDB3B00D2E1060B18",
+  "configuration": ["4", "10", "8", "10", "10", "911", "5000"],
+  "practice": {
+    "rows": 200,
+    "input": "data/raw/kaggle-live-2026-11-26T1957Z/official/practice_puzzles.csv",
+    "parent": "data/processed/practice-target-branch-2026-11-27.csv",
+    "parent_sha256": "bcc01930e4efbc3bbc58f14c5b12c3c4557b4feb27088136a59f227540798fd8",
+    "parent_score": 32649,
+    "candidate": "work/external-research/hansen/work/gen/practice-atakan-frontier-v16-full-20261204.csv",
+    "candidate_sha256": "30C55B01B8A4A1305AAFBD8FF5E46C16ECB40F39C1368D739C37ADB63EF2B632",
+    "candidate_score": 32532,
+    "strict_savings": 117,
+    "changed_rows": 72,
+    "invalid_rows": 0
+  },
+  "probe_profiles": [
+    {"style": 10, "salt": 911, "score": 5840},
+    {"style": 11, "salt": 911, "score": 5840},
+    {"style": 13, "salt": 911, "score": 5840},
+    {"style": 12, "salt": 911, "score": 5840, "binary": "work/elf_multiplier_frontier_v16_coalition.exe", "binary_sha256": "1895C47DF22BCD718D473E7003ACF2BC54CE9E462D8D652701B046534879B82A"},
+    {"style": 10, "salt": 257, "score": 5841},
+    {"style": 10, "salt": 1337, "score": 5841},
+    {"style": 10, "salt": 2026, "score": 5841},
+    {"style": 10, "salt": 65537, "score": 5841}
+  ],
+  "probe_parent_score": 5841,
+  "probe_rows": 20,
+  "scored": {
+    "rows": 1000,
+    "input": "data/raw/kaggle-live-2026-11-26T1957Z/official/puzzles.csv",
+    "parent": "work/harvest-20261203-latest-sources.csv",
+    "parent_sha256": "588ad434036f951d687fe01cbecd6fa6b293ce026d104dd902e07c719720d",
+    "parent_score": 125233,
+    "candidate": "work/external-research/hansen/work/gen/scored-atakan-frontier-v16-20261204.csv",
+    "candidate_sha256": "588AD434036F951D687FE01CBECD6FA6B293CE026D104DD902E07C719720D",
+    "candidate_score": 125233,
+    "strict_savings": 0,
+    "changed_rows": 0,
+    "invalid_rows": 0,
+    "byte_identical_to_parent": true
+  },
+  "leaderboard_snapshot": {
+    "best_score": 122988,
+    "best_team_name": "ghostmaxxx",
+    "second_score": 122998,
+    "second_team_name": "Smart Santa 🎅",
+    "source": "Kaggle CLI",
+    "checked_at_utc": "2026-12-02T23:10:02Z",
+    "verified_local_score": 125233,
+    "gap_to_public_leader": 2245,
+    "top1_reached": false
+  },
+  "decision": "No submission: scored candidate is byte-identical to the exact-valid 125233 parent",
+  "top1_reached": false
+}

@@ -34,7 +34,11 @@ def candidate_files(roots: tuple[Path, ...], puzzle_count: int) -> list[Path]:
                 if not header or not {"id", "program"}.issubset(header):
                     continue
                 with path.open(newline="", encoding="utf-8-sig") as handle:
-                    if sum(1 for _ in handle) - 1 < puzzle_count:
+                    # The header was consumed above, so the remaining line
+                    # count is already the number of candidate rows. Do not
+                    # subtract another row: many valid CSVs have no trailing
+                    # blank line.
+                    if sum(1 for _ in handle) < puzzle_count:
                         continue
                 digest = hashlib.sha256(path.read_bytes()).hexdigest()
             except (OSError, UnicodeError, ValueError):

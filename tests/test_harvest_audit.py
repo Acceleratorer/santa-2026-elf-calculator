@@ -8,6 +8,36 @@ from tools.harvest_audit import audit
 
 
 class HarvestAuditTests(unittest.TestCase):
+    def test_accepts_complete_csv_without_trailing_blank_line(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            puzzles = root / "puzzles.csv"
+            frontier = root / "frontier.csv"
+            candidates = root / "candidates"
+            candidates.mkdir()
+            with puzzles.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.writer(handle, lineterminator="\n")
+                writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
+                writer.writerow(("p", "[2,3]", "[5]", 20, 4))
+            program = '[["+",0,1,2]]'
+            for path in (frontier, candidates / "valid.csv"):
+                with path.open("w", newline="", encoding="utf-8") as handle:
+                    writer = csv.writer(handle, lineterminator="\n")
+                    writer.writerow(("id", "program"))
+                    writer.writerow(("p", program))
+
+            report = audit(
+                puzzles,
+                frontier,
+                (candidates,),
+                root / "out.csv",
+                root / "report.json",
+            )
+
+            self.assertEqual(report["candidate_files_unique"], 1)
+            self.assertEqual(report["skipped_file_count"], 0)
+            self.assertTrue(report["valid"])
+
     def test_skips_duplicate_id_bank_files_and_keeps_frontier_valid(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

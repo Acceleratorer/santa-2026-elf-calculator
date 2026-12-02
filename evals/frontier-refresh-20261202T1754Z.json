@@ -1,0 +1,52 @@
+{
+  "checked_at_utc": "2026-12-02T17:54:44Z",
+  "competition": "santa-2026",
+  "base_score": 125251,
+  "candidate_score": 125249,
+  "valid": true,
+  "rows": 1000,
+  "strict_improvements": [
+    {"id": "scored_0159", "before": 203, "after": 201}
+  ],
+  "candidate_audit": "evals/harvest-20261203-new.json",
+  "sources": [
+    {
+      "path": "work/kaggle-refresh/20261203-raunak-ds/santa-2026-solver-v2/frontier_programs.csv",
+      "sha256": "f3b06e4ecc43ecb9f3415d6fcb16fd070ac9072e2e758e1a6c3cdf3d6f186ac4",
+      "score": 125250
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-asterios-ds/best_programs.csv",
+      "sha256": "daef4b0f719bf95eaebe51efa6bf884782d36e3393197beb0d5e375738187d7b",
+      "score": 125249
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-ozertuu/submission.csv",
+      "sha256": "8f76a0f41766f8dab0397fb21ac4ee41a6bfb693baeb720ee85f00be675b2310",
+      "score": 125249
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-goodpjw/submission.csv",
+      "sha256": "d04ded74a2d8cc47082bcf375a0b53c37c63d54e74d44f11206aa2e52aca2e93",
+      "score": 125249
+    }
+  ],
+  "output_path": "work/harvest-20261203-new.csv",
+  "output_sha256": "ea77d5f34a8730fcd2738ad1b8bb751125df9b120297f114fc1d3aa016377e04",
+  "submission": {
+    "ref": "59265171",
+    "status": "COMPLETE",
+    "public_score": 125249,
+    "exact_replay_matches": true
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-02T17:56:44Z",
+    "best_score": 123021,
+    "best_team_name": "ghostmaxxx",
+    "verified_local_frontier": 125249,
+    "gap_to_verified_local": 2228,
+    "top1_reached": false,
+    "source": "Kaggle CLI"
+  },
+  "conclusion": "Raunak supplied scored_0159 at 202 instructions and Asterios supplied it at 201; exact replay lowered the frontier from 125251 to 125249."
+}

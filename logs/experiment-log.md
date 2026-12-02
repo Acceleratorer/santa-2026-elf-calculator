@@ -958,3 +958,10 @@
 - The parameterized audit found 14 SHA-256-unique complete portfolios; all selected rows were exact-valid, with **0 strict row updates** and **0 invalid shorter rows**.
 - The rebuilt output stayed byte-identical to the frontier (`835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6`). No duplicate Kaggle submission was made.
 - Evidence: `evals/harvest-20261202-new.json`.
+
+## 2026-12-02 17:54 UTC — frontier 125,249
+
+- Fresh Raunak, Asterios, Ozertuu, and Goodpjw artifacts supplied two strict exact-valid reductions for `scored_0159` (203→202→201).
+- Exact replay passed all 1,000 rows at **125,249 instructions**; output SHA-256 is `ea77d5f34a8730fcd2738ad1b8bb751125df9b120297f114fc1d3aa016377e04`.
+- Kaggle submission **59265171** completed at **125,249**, matching local replay. CLI leader `ghostmaxxx` was 123,021; verified gap 2,228. Top 1 remains unreached.
+- Evidence: `evals/frontier-refresh-20261202T1754Z.json` and `evals/harvest-20261203-new.json`.

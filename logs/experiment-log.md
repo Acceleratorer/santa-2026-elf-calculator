@@ -917,3 +917,9 @@
 - Alex Chilton's completed kernel output replayed exact-valid at **125,258**. Its `rudolph.cpp` is source-identical to the downloaded Sharad v65 implementation; the comparison found **0 strict rows** and no new search state.
 - Kaggle CLI at 07:50 UTC reports `ghostmaxxx` **123,100**, `Smart Santa 🎅` **123,110**, and `wata` **123,269**. The verified local gap is **2,142** instructions; top 1 remains unreached.
 - Evidence: `evals/alex-rudolph-refresh-20261202T0758Z.json` and `evals/leaderboard-refresh-20261202T0750Z.json`.
+## 2026-12-02 — frontier refresh to 125,256
+
+- Goodpjw and Ozertuu public artifacts supplied two strict exact-valid row improvements: `scored_0015` 206→205 and `scored_0802` 160→159.
+- The rebuilt portfolio passed exact replay for all 1,000 scored puzzles at **125,256 instructions**. SHA-256: `847E8AEA89668541D5A676E22B315D673C9BDA826A51C1B022363FB081C56249`.
+- Kaggle submission **59244197** returned **125,256**, matching local replay.
+- The latest public leader is `ghostmaxxx` at 123,100; the verified gap is 2,156 instructions. Evidence: `evals/frontier-refresh-20261202T0812Z.json`.

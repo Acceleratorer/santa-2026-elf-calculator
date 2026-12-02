@@ -543,3 +543,6 @@ The 07:35 UTC fresh-artifact audit replayed 11 newly downloaded portfolios and f
 The latest Kaggle CLI snapshot reports `ghostmaxxx` at 123,100, `Smart Santa 🎅` at 123,110, and `wata` at 123,269. The exact-valid local frontier remains 125,258, leaving a 2,142-instruction gap.
 
 Alex Chilton's completed 07:31 kernel output reproduces 125,258 and is source-identical to Sharad v65; no strict update was found.
+## 2026-12-02 08:12 UTC frontier 125,256
+
+Goodpjw/Ozertuu 125,256 artifacts supplied strict rows `scored_0015` (206→205) and `scored_0802` (160→159). Exact replay and Kaggle submission 59244197 agree at 125,256; local gap to the 07:50 leaderboard leader is 2,156 instructions.

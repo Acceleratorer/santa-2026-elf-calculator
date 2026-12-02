@@ -1,5 +1,14 @@
 # Evaluations
 
+## Current checkpoint — 2026-12-02
+
+The exact-valid local frontier is **125,251 instructions**. The latest Kaggle
+CLI leaderboard check has `ghostmaxxx` at **123,032**, so the verified gap is
+2,219 instructions and top 1 has not been reached. The parameterized harvest
+audit checked 133 unique complete portfolios from the latest public refresh;
+it found zero strict row updates and reproduced the frontier hash. Evidence:
+[`harvest-20261202T2257Z.json`](harvest-20261202T2257Z.json).
+
 The current exact-valid frontier is **125,258 instructions** across all 1,000 scored puzzles. Kaggle submission `59233853` returned 125,258; provenance is in `frontier-refresh-20261202T0256Z.json`, and the current portfolio hash is `8A0D649B19AB67289E390E3F1472B0CE712E39FBF1CB804FA4DF543B9171C04A`.
 
 Use `python -m elfcalc evaluate` to validate and score candidate CSV files. Use `python -m elfcalc build` to select the shortest valid program for each puzzle. Use `python tools/harvest_audit.py` to deduplicate local candidate files and audit only rows that could strictly improve the current frontier.

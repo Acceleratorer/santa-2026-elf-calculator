@@ -1,3 +1,9 @@
+## 2026-12-02 — post-125233 rerun negative control
+
+- Audited the 21:01 Rudolph kernel rerun plus refreshed Ishan and Hillside artifacts: **4 SHA-256-unique complete portfolios**, 0 invalid rows, and **0 strict row updates** against 125,233.
+- The rebuilt output stayed byte-identical at 125,233 instructions with SHA-256 `588ad434036f951d687fe01cbecd6fa6b293ce026d104dd902e07c719720d`.
+- No duplicate Kaggle submission was made. Evidence: `evals/harvest-20261203-rerun-wave.json`.
+
 ## 2026-12-02 — post-125233 dataset negative control
 
 - Audited the refreshed Ishan, Asterios, Goodpjw, Ozertuu, and Mahdi datasets: **143 SHA-256-unique complete portfolios**, 0 invalid candidate rows, and **0 strict row updates** against 125,233.

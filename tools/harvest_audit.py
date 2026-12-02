@@ -8,6 +8,7 @@ record plus a rebuilt submission. Raw Kaggle files remain outside Git.
 from __future__ import annotations
 
 import csv
+import argparse
 import hashlib
 import json
 import sys
@@ -93,6 +94,8 @@ def audit(
     result = evaluate(puzzles, selected)
     report = {
         "checked_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "puzzles_sha256": hashlib.sha256(puzzles_path.read_bytes()).hexdigest(),
+        "frontier_sha256": hashlib.sha256(frontier_path.read_bytes()).hexdigest(),
         "frontier_path": display_path(frontier_path),
         "frontier_score": base.total_instructions,
         "candidate_files_unique": len(files),
@@ -110,12 +113,44 @@ def audit(
     return report
 
 
-if __name__ == "__main__":
-    record = audit(
-        ROOT / "data/raw/puzzles.csv",
-        ROOT / "work/merge-current-1201.csv",
-        (ROOT / "data/raw", ROOT / "work/kaggle-refresh"),
-        ROOT / "work/harvest-all-20261201.csv",
-        ROOT / "evals/harvest-all-20261201.json",
+def _parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--puzzles",
+        type=Path,
+        default=ROOT / "data/raw/puzzles.csv",
+        help="official puzzle CSV",
     )
+    parser.add_argument(
+        "--frontier",
+        type=Path,
+        default=ROOT / "work/merge-current-1201.csv",
+        help="exact-valid frontier CSV to improve",
+    )
+    parser.add_argument(
+        "--root",
+        dest="roots",
+        action="append",
+        type=Path,
+        help="candidate directory; repeat for multiple directories",
+    )
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=ROOT / "work/harvest-audit.csv",
+        help="rebuilt submission CSV",
+    )
+    parser.add_argument(
+        "--report",
+        type=Path,
+        default=ROOT / "evals/harvest-audit.json",
+        help="compact JSON provenance report",
+    )
+    return parser
+
+
+if __name__ == "__main__":
+    args = _parser().parse_args()
+    roots = tuple(args.roots or (ROOT / "data/raw", ROOT / "work/kaggle-refresh"))
+    record = audit(args.puzzles, args.frontier, roots, args.output, args.report)
     print(json.dumps({key: record[key] for key in ("candidate_files_unique", "strict_row_updates", "frontier_score", "score", "valid")}, indent=2))

@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-02T16:17:01Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6",
+  "frontier_path": "work/refresh-125251/merge-125251.csv",
+  "frontier_score": 125251,
+  "candidate_files_unique": 133,
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125251,
+  "valid": true,
+  "output_path": "work/harvest-20261202.csv",
+  "output_sha256": "835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6",
+  "changes": []
+}

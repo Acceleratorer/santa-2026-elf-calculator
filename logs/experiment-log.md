@@ -912,3 +912,8 @@
 - Candidate scores ranged from 125,258 to 125,290. The shortest-valid merge selected the existing 125,258 frontier for all 1,000 rows; **0 strict row improvements** were found.
 - Fresh source output: `evals/fresh-kaggle-artifact-audit-20261202T0735Z.json`.
 - Kaggle CLI leaderboard at 07:31 UTC: `ghostmaxxx` 123,112, `Smart Santa 🎅` 123,122, `wata` 123,269. The verified local gap is 2,146 instructions; top 1 has not been reached.
+## 2026-12-02 — 07:58 UTC Alex refresh and leaderboard update
+
+- Alex Chilton's completed kernel output replayed exact-valid at **125,258**. Its `rudolph.cpp` is source-identical to the downloaded Sharad v65 implementation; the comparison found **0 strict rows** and no new search state.
+- Kaggle CLI at 07:50 UTC reports `ghostmaxxx` **123,100**, `Smart Santa 🎅` **123,110**, and `wata` **123,269**. The verified local gap is **2,142** instructions; top 1 remains unreached.
+- Evidence: `evals/alex-rudolph-refresh-20261202T0758Z.json` and `evals/leaderboard-refresh-20261202T0750Z.json`.

@@ -484,3 +484,8 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - Native LNS plus CP-SAT recombination was exact-valid but produced 0 strict updates; candidate score stayed 125,259 and was semantically identical to the baseline.
 - Evidence: `evals/georgy-cold-low-jaccard-negative-20261202.json`.
 - Next gate: new public lineage bytes, accessible leader artifact, or a register-aware synthesis state that changes the value/search space.
+
+### 2026-12-02 — newest public artifact checkpoint
+
+- Latest Ishan, Mahdi, and Georgy artifacts were exact-replayed across 113 unique complete portfolios; 0 invalid rows and 0 strict updates.
+- Frontier remains 125,259; do not submit a duplicate. Next gate remains a new lineage, leader artifact, or structurally new synthesis state.

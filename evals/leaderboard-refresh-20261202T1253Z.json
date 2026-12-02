@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-02T12:53:45Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI",
+  "best_score": 123054,
+  "second_score": 123064,
+  "third_score": 123269,
+  "best_team_name": "ghostmaxxx",
+  "second_team_name": "Smart Santa \ud83c\udf85",
+  "third_team_name": "wata",
+  "verified_local_frontier": 125252,
+  "gap_to_verified_local": 2198,
+  "top1_reached": false
+}

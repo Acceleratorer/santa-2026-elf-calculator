@@ -876,7 +876,7 @@
 - Evidence: `evals/post-125258-zhu-ishan-audit-20261202.json`. No Kaggle submission was made.
 
 
-## 2026-12-02 — Mahdi/Ishan 03:23–03:32 UTC refresh negative control
+## 2026-12-02 ï¿½ Mahdi/Ishan 03:23ï¿½03:32 UTC refresh negative control
 
 - Downloaded the newly updated `mahdiseddigh/santa-2026-submission-harvest` dataset (updated 03:32:27 UTC) and `ishankarnick/santa-2026-frontier-programs` dataset (updated 03:23:45 UTC).
 - Audited 112 SHA-256-unique complete portfolios against the 125,258 frontier; all improving candidates were valid and there were **0 strict row updates**.
@@ -884,7 +884,7 @@
 - Evidence: `evals/post-125258-mahdi-ishan-refresh-20261202.json`.
 
 
-## 2026-12-02 — Navneet beam/dictionary solver probe
+## 2026-12-02 ï¿½ Navneet beam/dictionary solver probe
 
 - Pulled `navneetprabhat/santa-2026-beam-dictionary-explained`, whose notebook contains a distinct backward beam/dictionary C++ solver rather than an audit-only merge.
 - Ran its `w100 a0.18 64/96` and `w30 a0.18 64/112` configurations on the 100 longest/headroom-heavy frontier puzzles. Every generated row tied or exceeded the 125,258 frontier; **0 strict row updates**.
@@ -892,7 +892,7 @@
 - Evidence: `evals/post-125258-live-kernels-20261202.json`.
 
 
-## 2026-12-02 — 05:39–05:50 UTC fresh-lineage audit
+## 2026-12-02 ï¿½ 05:39ï¿½05:50 UTC fresh-lineage audit
 
 - Downloaded the updated Ishan frontier dataset (05:50:53 UTC) and fresh Sharad v65, Kaliden register-rewrite, and Masakane hidden-family kernels.
 - Audited 2 SHA-256-unique complete portfolios; all candidate rows were valid and there were **0 strict updates** over 125,258. Sharad v65's own log also reports 125,258 after merge and polish.
@@ -900,7 +900,7 @@
 - Evidence: `evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json`.
 
 
-## 2026-12-02 — 06:00 UTC leaderboard snapshot
+## 2026-12-02 ï¿½ 06:00 UTC leaderboard snapshot
 
 - Pinned Mahdi's 06:00:48 UTC leaderboard snapshot, updated at 06:01:05 UTC.
 - `ghostmaxxx` remains first at **123,123**; `Smart Manoj` is second at **123,176** and `wata` third at **123,269**.
@@ -923,3 +923,19 @@
 - The rebuilt portfolio passed exact replay for all 1,000 scored puzzles at **125,256 instructions**. SHA-256: `847E8AEA89668541D5A676E22B315D673C9BDA826A51C1B022363FB081C56249`.
 - Kaggle submission **59244197** returned **125,256**, matching local replay.
 - The latest public leader is `ghostmaxxx` at 123,100; the verified gap is 2,156 instructions. Evidence: `evals/frontier-refresh-20261202T0812Z.json`.
+
+## 2026-12-02 12:53 UTC â€” frontier 125,252
+
+- Fresh post-08:12 Kaggle kernels supplied four strict exact-valid rows: `scored_0444` (230â†’229), `scored_0528` (123â†’122), `scored_0924` (102â†’101), and `scored_0960` (108â†’107).
+- Exact replay passed all 1,000 rows at **125,252 instructions**; output SHA-256 is `81CCB4FC85F1FF7FF2E9333012337A0103F1BAE5A292CD9CB11473C7C1E5BA5C`.
+- Kaggle submission **59254715** is COMPLETE at **125,252**, matching local replay.
+- CLI leaderboard at 12:53:45 UTC reports `ghostmaxxx` **123,054**, `Smart Santa ðŸŽ…` **123,064**, and `wata` **123,269**; the verified gap is **2,198**. Top 1 remains unreached.
+- Evidence: `evals/frontier-refresh-20261202T1253Z.json` and `evals/leaderboard-refresh-20261202T1253Z.json`.
+
+## 2026-12-02 13:05 UTC â€” frontier 125,251
+
+- Goodpjw and Ozertuu independently supplied the same strict exact-valid row: `scored_0281` (166â†’165).
+- Exact replay passed all 1,000 rows at **125,251 instructions**; output SHA-256 is `835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6`.
+- The latest CLI leader is `ghostmaxxx` at 123,054; the verified local gap is 2,197. Top 1 remains unreached.
+- Evidence: `evals/frontier-refresh-20261202T125251Z.json`.
+- Kaggle submission **59256039** completed at **125,251**, matching exact replay.

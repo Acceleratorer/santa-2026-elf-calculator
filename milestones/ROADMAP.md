@@ -33,7 +33,7 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: **125,264 instructions**.
+- Verified local frontier: **125,251 instructions**.
 - Kaggle public leaderboard snapshot at 2026-11-30 18:08 UTC: **123,393**.
 - Current gap at the latest live check: **1,964 instructions**. Lower scores rank higher.
 - Latest source manifest: `evals/frontier-refresh-2026-12-01T1311Z.json`.
@@ -546,3 +546,11 @@ Alex Chilton's completed 07:31 kernel output reproduces 125,258 and is source-id
 ## 2026-12-02 08:12 UTC frontier 125,256
 
 Goodpjw/Ozertuu 125,256 artifacts supplied strict rows `scored_0015` (206→205) and `scored_0802` (160→159). Exact replay and Kaggle submission 59244197 agree at 125,256; local gap to the 07:50 leaderboard leader is 2,156 instructions.
+
+
+### 2026-12-02 frontier refresh to 125,251
+
+- Goodpjw and Ozertuu independently supplied `scored_0281` at 165 instructions, improving 166->165.
+- Exact replay passed all 1,000 rows at **125,251**; output SHA-256 is `835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6`.
+- Kaggle submission **59256039** returned **125,251**, matching exact replay.
+- Evidence: `evals/frontier-refresh-20261202T125251Z.json`.

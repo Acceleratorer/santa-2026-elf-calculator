@@ -6,18 +6,17 @@
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125256,
+  "verified_local_score": 125251,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/frontier-refresh-20261202T0256Z.json",
+  "latest_refresh": "evals/frontier-refresh-20261202T125251Z.json",
   "current_frontier": {
-    "score": 125256,
-    "output_path": "work/refresh-125256/merge-125256.csv",
-    "output_sha256": "847E8AEA89668541D5A676E22B315D673C9BDA826A51C1B022363FB081C56249",
-    "strict_improvements": 2,
+    "score": 125251,
+    "output_path": "work/refresh-125251/merge-125251.csv",
+    "output_sha256": "835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6",
+    "strict_improvements": 1,
     "changed_puzzles": [
-      "scored_0015",
-      "scored_0802"
+      "scored_0281"
     ]
   },
   "public_candidate_replays": [
@@ -2391,13 +2390,13 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59244197",
-    "file": "merge-125256.csv",
+    "ref": "59256039",
+    "file": "merge-125251.csv",
     "status": "COMPLETE",
-    "public_score": 125256,
-    "local_score": 125256,
+    "public_score": 125251,
+    "local_score": 125251,
     "exact_replay_matches": true,
-    "message": "Goodpjw/Ozertuu 125256 artifacts supplied scored_0015 206->205 and scored_0802 160->159."
+    "message": "Goodpjw and Ozertuu independently supplied scored_0281 166->165; Kaggle submission 59256039 matches exact replay."
   },
   "submissions": [
     {
@@ -2631,7 +2630,7 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 2156,
+  "local_gap_to_public_leader": 2197,
   "latest_harvest_audit": {
     "record": "evals/harvest-workspace-20261201.json",
     "candidate_files_unique": 571,
@@ -2664,21 +2663,21 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-02T07:50:12Z",
-    "best_score": 123100,
-    "second_score": 123110,
+    "checked_at_utc": "2026-12-02T12:53:45Z",
+    "best_score": 123054,
+    "second_score": 123064,
     "third_score": 123269,
     "best_team_name": "ghostmaxxx",
     "second_team_name": "Smart Santa 🎅",
     "third_team_name": "wata",
     "source": "Kaggle CLI",
-    "gap_to_verified_local": 2156,
+    "gap_to_verified_local": 2197,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 5 --format json"
+    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20"
   },
   "latest_new_artifacts_audit": "evals/new-kaggle-public-audit-20261202.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T0750Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T1253Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json",
   "latest_leaderboard_history_snapshot": {
@@ -2686,7 +2685,7 @@
     "competition": "santa-2026",
     "source": "mahdiseddigh/santa-2026-leaderboard-history",
     "source_snapshot": "santa-2026-publicleaderboard-2026-12-02T06-00-48.csv",
-    "source_dataset_updated_utc": "2026-12-02T06:01:05.650000",
+    "source_dataset_updated_utc": "2026-12-02T06:01:05.65",
     "best_score": 123123,
     "second_score": 123176,
     "third_score": 123269,
@@ -2699,5 +2698,5 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/frontier-refresh-20261202T0812Z.json"
+  "latest_frontier_refresh": "evals/frontier-refresh-20261202T125251Z.json"
 }

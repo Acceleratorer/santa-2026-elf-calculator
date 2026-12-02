@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2026-12-02T08:12:00Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count; lower is better",
+  "frontier_path": "work/refresh-125256/merge-125256.csv",
+  "score": 125256,
+  "valid": true,
+  "rows": 1000,
+  "output_sha256": "847E8AEA89668541D5A676E22B315D673C9BDA826A51C1B022363FB081C56249",
+  "strict_improvements": [
+    {
+      "id": "scored_0015",
+      "before": 206,
+      "after": 205
+    },
+    {
+      "id": "scored_0802",
+      "before": 160,
+      "after": 159
+    }
+  ],
+  "source_artifacts": [
+    "work/kaggle-latest-20261202/goodpjw-125256/submission.csv",
+    "work/kaggle-latest-20261202/goodpjw-125256/submission_live_merge.csv",
+    "work/kaggle-latest-20261202/ozertuu-125256/submission.csv"
+  ],
+  "submission": {
+    "ref": "59244197",
+    "public_score": 125256,
+    "status": "COMPLETE",
+    "exact_replay_matches": true
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-02T07:50:12Z",
+    "best_score": 123100,
+    "best_team_name": "ghostmaxxx",
+    "gap_to_frontier": 2156
+  },
+  "conclusion": "Exact-valid frontier improved from 125258 to 125256; Kaggle score matches local replay."
+}

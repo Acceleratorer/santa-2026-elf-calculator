@@ -1,3 +1,9 @@
+## 2026-12-02 — post-125233 dataset negative control
+
+- Audited the refreshed Ishan, Asterios, Goodpjw, Ozertuu, and Mahdi datasets: **143 SHA-256-unique complete portfolios**, 0 invalid candidate rows, and **0 strict row updates** against 125,233.
+- The rebuilt output remained byte-identical at 125,233 instructions with SHA-256 `588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d`.
+- No duplicate Kaggle submission was made. Evidence: `evals/harvest-20261203-post-frontier-datasets.json`.
+
 ## 2026-12-02 — frontier refresh to 125,233
 
 - The latest Rudolph dataset supplied 12 strict exact-valid reductions: `scored_0139` 169→168, `scored_0172` 149→148, `scored_0269` 259→258, `scored_0527` 198→196, `scored_0582` 158→155, `scored_0688` 150→149, `scored_0724` 155→154, `scored_0764` 184→183, `scored_0817` 153→152, `scored_0839` 161→160, `scored_0861` 148→147, and `scored_0903` 143→142.

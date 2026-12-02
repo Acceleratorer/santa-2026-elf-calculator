@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-12-02T17:53:53Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6",
+  "frontier_path": "work/refresh-125251/merge-125251.csv",
+  "frontier_score": 125251,
+  "candidate_files_unique": 7,
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 2,
+  "score": 125249,
+  "valid": true,
+  "output_path": "work/harvest-20261203-new.csv",
+  "output_sha256": "ea77d5f34a8730fcd2738ad1b8bb751125df9b120297f114fc1d3aa016377e04",
+  "changes": [
+    {
+      "puzzle_id": "scored_0159",
+      "previous_instructions": 203,
+      "instructions": 202,
+      "source": "work/kaggle-refresh/20261203-raunak-ds/santa-2026-solver-v2/frontier_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0159",
+      "previous_instructions": 202,
+      "instructions": 201,
+      "source": "work/kaggle-refresh/20261203-asterios-ds/best_programs.csv"
+    }
+  ]
+}

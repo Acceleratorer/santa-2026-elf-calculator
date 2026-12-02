@@ -2,16 +2,16 @@
 
 ## Current checkpoint — 2026-12-02
 
-The exact-valid local frontier is **125,251 instructions**. The latest Kaggle
-CLI leaderboard check has `ghostmaxxx` at **123,032**, so the verified gap is
-2,219 instructions and top 1 has not been reached. The newest harvest audit
-checked 14 SHA-256-unique complete portfolios from the X-Ray dataset and three
-public kernels; it found zero strict row updates and reproduced the frontier
-hash. Evidence: [`harvest-20261202-new.json`](harvest-20261202-new.json).
+The exact-valid local frontier is **125,249 instructions**. The latest Kaggle
+CLI leaderboard check has `ghostmaxxx` at **123,021**, so the verified gap is
+2,228 instructions and top 1 has not been reached. Fresh Raunak and Asterios
+artifacts shortened `scored_0159` from 203 to 201 instructions; submission
+`59265171` returned 125,249. Evidence:
+[`frontier-refresh-20261202T1754Z.json`](frontier-refresh-20261202T1754Z.json).
 
 Use `python -m elfcalc evaluate` to validate and score candidate CSV files. Use `python -m elfcalc build` to select the shortest valid program for each puzzle. Use `python tools/harvest_audit.py` to deduplicate local candidate files and audit only rows that could strictly improve the current frontier.
 
-Raw Kaggle inputs and generated portfolios belong under data/raw and data/processed; both are ignored by Git. The current exact-replay result and leaderboard snapshot are in current-baseline.json; the latest timestamped refresh is in frontier-refresh-2026-11-30T1544Z.json. The input audit is in public-audit-inputs.json. It records 523 candidate paths, 380 unique input files, and 143 duplicate paths with matching SHA-256 values. The official sample submission and seed portfolios are recorded separately as excluded inputs.
+Raw Kaggle inputs and generated portfolios belong under data/raw and data/processed; both are ignored by Git. The current exact-replay result and leaderboard snapshot are in current-baseline.json; the latest timestamped refresh is in frontier-refresh-20261202T1754Z.json. The input audit is in public-audit-inputs.json. It records 523 candidate paths, 380 unique input files, and 143 duplicate paths with matching SHA-256 values. The official sample submission and seed portfolios are recorded separately as excluded inputs.
 
 The 2026-11-30 00:10 UTC live probe first checked 13 direct candidate CSVs from the newest public pool plus the Yusuke 15,102-row pool; that negative control stayed at 126,572. The 14:28 UTC public refresh produced the 125,289 frontier; the 14:50 UTC refresh improved it to 125,288 and is recorded in frontier-refresh-2026-11-30T1450Z.json.
 

@@ -1,22 +1,23 @@
 {
-  "checked_at_utc": "2026-12-02T02:58:22Z",
+  "checked_at_utc": "2026-12-02T17:56:44Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125251,
+  "verified_local_score": 125249,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/frontier-refresh-20261202T125251Z.json",
+  "latest_refresh": "evals/frontier-refresh-20261202T1754Z.json",
   "current_frontier": {
-    "score": 125251,
-    "output_path": "work/refresh-125251/merge-125251.csv",
-    "output_sha256": "835f19f2ba1317c8ddf75d29062e2f40c29429778d5a7249be3cb5f3f19ef0e6",
-    "strict_improvements": 1,
+    "score": 125249,
+    "output_path": "work/harvest-20261203-new.csv",
+    "output_sha256": "ea77d5f34a8730fcd2738ad1b8bb751125df9b120297f114fc1d3aa016377e04",
+    "strict_improvements": 2,
     "changed_puzzles": [
-      "scored_0281"
+      "scored_0281",
+      "scored_0159"
     ]
   },
   "public_candidate_replays": [
@@ -2630,7 +2631,7 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 2197,
+  "local_gap_to_public_leader": 2228,
   "latest_harvest_audit": {
     "record": "evals/harvest-workspace-20261201.json",
     "candidate_files_unique": 571,
@@ -2663,19 +2664,17 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-02T12:53:45Z",
-    "best_score": 123054,
-    "second_score": 123064,
-    "third_score": 123269,
+    "checked_at_utc": "2026-12-02T17:56:44Z",
+    "best_score": 123021,
     "best_team_name": "ghostmaxxx",
     "second_team_name": "Smart Santa 🎅",
     "third_team_name": "wata",
     "source": "Kaggle CLI",
-    "gap_to_verified_local": 2197,
+    "gap_to_verified_local": 2228,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20"
   },
-  "latest_new_artifacts_audit": "evals/harvest-20261202-new.json",
+  "latest_new_artifacts_audit": "evals/harvest-20261203-new.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T1253Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
@@ -2698,5 +2697,5 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/frontier-refresh-20261202T125251Z.json"
+  "latest_frontier_refresh": "evals/frontier-refresh-20261202T1754Z.json"
 }

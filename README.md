@@ -2,19 +2,20 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,251 instructions** across all 1,000 scored puzzles. The 125,251 frontier is an exact-valid local merge of the 125,252 frontier plus `scored_0281` (166→165), supplied independently by Goodpjw and Ozertuu. The latest Kaggle CLI leaderboard check shows `ghostmaxxx` at **123,032**, leaving a **2,219-instruction gap**. Provenance is recorded in `evals/frontier-refresh-20261202T125251Z.json`; the newest harvest negative control is `evals/harvest-20261202-new.json`.
+The latest verified local portfolio is **125,249 instructions** across all 1,000 scored puzzles. Fresh Raunak and Asterios artifacts shortened `scored_0159` from 203 to 201 instructions. Kaggle submission **59265171** returned **125,249**, matching exact replay. The latest Kaggle CLI leader is `ghostmaxxx` at **123,021**, leaving a **2,228-instruction gap**. Provenance is recorded in `evals/frontier-refresh-20261202T1754Z.json`.
 
-The newest X-Ray dataset files and three public kernel outputs were audited as 14
-SHA-256-unique complete portfolios. Every candidate was exact-valid, but none
-shortened a frontier row; the rebuilt output stayed byte-identical at 125,251.
-See `evals/harvest-20261202-new.json` and
+The preceding X-Ray dataset and three public-kernel audit covered 14
+SHA-256-unique complete portfolios and found no strict update. See
+`evals/harvest-20261202-new.json` and
 `milestones/2026-12-02-new-artifact-harvest.md`.
 
 The latest public refresh and harvest audit checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. Details are in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
 
 A read-only scan of all 261 Hansen `*.json.gz` artifacts decompressed successfully, walked 4,413,679 JSON nodes, and found 1,026 program-shaped values. None was a strict, validator-valid improvement over 125,262; details are in `evals/hansen-json-gz-audit-20261202.json`. A fresh public HYPERWALK/DAG-LNS merge then reached 125,260; a 25-row HYPERWALK hotspot probe found no further strict improvement.
 
-The latest Prvsiyan kernel refresh improved `scored_0895` from 107 to 106, reaching the current 125,258 frontier. The subsequent 100-row RB-WRS pass found no further strict row improvement.
+The Prvsiyan and later public refreshes are retained as historical provenance;
+the current frontier is recorded in the checkpoint above and in
+`evals/current-baseline.json`.
 
 ## Latest verified refresh — 2026-12-01 16:57 UTC
 

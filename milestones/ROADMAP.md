@@ -526,3 +526,10 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - The complete portfolios were valid but yielded **0 strict updates**; Sharad's new run converged to the existing 125,258 frontier.
 - Next useful gate remains a leader-adjacent artifact with new bytes or a changed synthesis state.
 - Evidence: `evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json`.
+
+
+### 2026-12-02 — 06:00 UTC leaderboard checkpoint
+
+- The 06:00:48 UTC public snapshot confirms `ghostmaxxx` 123,123, `Smart Manoj` 123,176, and `wata` 123,269.
+- Local 125,258 remains 2,135 instructions behind the leader; top 1 is not reached.
+- Evidence: `evals/leaderboard-refresh-20261202T0600Z.json`.

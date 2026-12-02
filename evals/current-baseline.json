@@ -2666,7 +2666,24 @@
   },
   "latest_new_artifacts_audit": "evals/new-kaggle-public-audit-20261202.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T0258Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T0600Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
-  "latest_post_frontier_audit": "evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json"
+  "latest_post_frontier_audit": "evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json",
+  "latest_leaderboard_history_snapshot": {
+    "checked_at_utc": "2026-12-02T06:00:48Z",
+    "competition": "santa-2026",
+    "source": "mahdiseddigh/santa-2026-leaderboard-history",
+    "source_snapshot": "santa-2026-publicleaderboard-2026-12-02T06-00-48.csv",
+    "source_dataset_updated_utc": "2026-12-02T06:01:05.650000",
+    "best_score": 123123,
+    "second_score": 123176,
+    "third_score": 123269,
+    "best_team_name": "ghostmaxxx",
+    "second_team_name": "Smart Manoj",
+    "third_team_name": "wata",
+    "verified_local_frontier": 125258,
+    "gap_to_verified_local": 2135,
+    "top1_reached": false,
+    "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
+  }
 }

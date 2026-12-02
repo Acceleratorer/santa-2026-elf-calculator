@@ -898,3 +898,11 @@
 - Audited 2 SHA-256-unique complete portfolios; all candidate rows were valid and there were **0 strict updates** over 125,258. Sharad v65's own log also reports 125,258 after merge and polish.
 - The rebuilt portfolio remained byte-identical at **125,258**; no Kaggle submission was made.
 - Evidence: `evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json`.
+
+
+## 2026-12-02 — 06:00 UTC leaderboard snapshot
+
+- Pinned Mahdi's 06:00:48 UTC leaderboard snapshot, updated at 06:01:05 UTC.
+- `ghostmaxxx` remains first at **123,123**; `Smart Manoj` is second at **123,176** and `wata` third at **123,269**.
+- Against the exact-valid local frontier of **125,258**, the verified gap is **2,135**. Top 1 remains unreached.
+- Evidence: `evals/leaderboard-refresh-20261202T0600Z.json`.

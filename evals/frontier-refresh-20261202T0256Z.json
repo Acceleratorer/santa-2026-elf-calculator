@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-02T02:58:22Z",
+  "competition": "santa-2026",
+  "sources": [
+    "prvsiyan/santa-is-not-happy"
+  ],
+  "baseline_path": "work/refresh-125260/merge-125259.csv",
+  "baseline_score": 125259,
+  "candidate_path": "work/refresh-125259/merge-125258.csv",
+  "candidate_sha256": "8A0D649B19AB67289E390E3F1472B0CE712E39FBF1CB804FA4DF543B9171C04A",
+  "candidate_score": 125258,
+  "strict_improvements": 1,
+  "strict_saved_instructions": 1,
+  "changed_puzzles": [
+    {
+      "puzzle_id": "scored_0895",
+      "previous_instructions": 107,
+      "instructions": 106,
+      "source": "work/kernels-refresh-20261202/prvsiyan__santa-is-not-happy/submission.csv"
+    }
+  ],
+  "valid": true,
+  "submission_ref": "59233853",
+  "public_score": 125258,
+  "exact_replay_matches": true,
+  "decision": "new_frontier"
+}

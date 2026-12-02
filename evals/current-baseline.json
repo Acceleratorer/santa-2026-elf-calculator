@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-12-01T23:01:31Z",
+  "checked_at_utc": "2026-12-02T02:58:22Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125259,
+  "verified_local_score": 125258,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/frontier-refresh-20261202T1955Z.json",
+  "latest_refresh": "evals/frontier-refresh-20261202T0256Z.json",
   "current_frontier": {
-    "score": 125259,
-    "output_path": "work/refresh-125260/merge-125259.csv",
-    "output_sha256": "5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D",
+    "score": 125258,
+    "output_path": "work/refresh-125259/merge-125258.csv",
+    "output_sha256": "8A0D649B19AB67289E390E3F1472B0CE712E39FBF1CB804FA4DF543B9171C04A",
     "strict_improvements": 1,
     "changed_puzzles": [
-      "scored_0205"
+      "scored_0895"
     ]
   },
   "public_candidate_replays": [
@@ -2390,13 +2390,24 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59215775",
-    "file": "merge-refresh-1705.csv",
+    "ref": "59233853",
+    "file": "merge-125258.csv",
     "status": "COMPLETE",
-    "public_score": 125262,
-    "message": "Goodpjw refresh supplied scored_0294 142->141; exact replay matches Kaggle."
+    "public_score": 125258,
+    "local_score": 125258,
+    "exact_replay_matches": true,
+    "message": "Prvsiyan kernel artifact supplied scored_0895 107->106; exact replay matches Kaggle."
   },
   "submissions": [
+    {
+      "ref": "59233853",
+      "file": "merge-125258.csv",
+      "status": "COMPLETE",
+      "public_score": 125258,
+      "local_score": 125258,
+      "exact_replay_matches": true,
+      "message": "Prvsiyan kernel artifact supplied scored_0895 107->106; exact replay matches Kaggle."
+    },
     {
       "ref": "59215775",
       "file": "merge-refresh-1705.csv",
@@ -2610,7 +2621,7 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 2136,
+  "local_gap_to_public_leader": 2135,
   "latest_harvest_audit": {
     "record": "evals/harvest-workspace-20261201.json",
     "candidate_files_unique": 571,
@@ -2643,17 +2654,18 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-01T23:01:31Z",
+    "checked_at_utc": "2026-12-02T02:59:00Z",
     "best_score": 123123,
     "second_score": 123263,
     "best_team_name": "ghostmaxxx",
     "second_team_name": "Smart Manoj",
     "source": "Kaggle CLI",
-    "gap_to_verified_local": 2136,
+    "gap_to_verified_local": 2135,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20"
+    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20 --format json"
   },
-  "latest_new_artifacts_audit": "evals/new-artifacts-audit-20261202.json",
+  "latest_new_artifacts_audit": "evals/new-kaggle-public-audit-20261202.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T0000Z.json"
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T0258Z.json",
+  "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json"
 }

@@ -858,3 +858,11 @@
 - Re-audited the latest Ishan frontier dataset, Mahdi submission harvest, and Georgy tracker artifacts: 113 SHA-256-unique complete portfolios.
 - All improving candidates were valid; zero strict row updates were found. The rebuilt output remained 125,259 with the baseline SHA-256.
 - Evidence: `evals/newest-public-audit-20261202.json`. No Kaggle submission was made.
+
+## 2026-12-02 — frontier refresh to 125,258
+
+- Fresh Prvsiyan kernel output supplied one strict exact-valid row improvement: `scored_0895` 107→106.
+- The rebuilt portfolio passed exact replay for all 1,000 puzzles at **125,258** instructions; SHA-256 is `8A0D649B19AB67289E390E3F1472B0CE712E39FBF1CB804FA4DF543B9171C04A`.
+- Kaggle submission **59233853** returned **125,258**, matching local replay.
+- The current CLI leader remains `ghostmaxxx` at **123123**; the verified gap is **2135**. Top 1 remains unreached.
+- Evidence: `evals/prvsiyan-latest-audit-20261202.json` and `evals/frontier-refresh-20261202T0256Z.json`.

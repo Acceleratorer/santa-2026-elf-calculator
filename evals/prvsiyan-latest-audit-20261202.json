@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-02T02:46:21Z",
+  "frontier_path": "work/refresh-125260/merge-125259.csv",
+  "frontier_score": 125259,
+  "candidate_files_unique": 2,
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 125258,
+  "valid": true,
+  "output_path": "work/refresh-20261202-prvsiyan-latest/candidate.csv",
+  "output_sha256": "8a0d649b19ab67289e390e3f1472b0ce712e39fbf1cb804fa4df543b9171c04a",
+  "changes": [
+    {
+      "puzzle_id": "scored_0895",
+      "previous_instructions": 107,
+      "instructions": 106,
+      "source": "work/kernels-refresh-20261202/prvsiyan__santa-is-not-happy/submission.csv"
+    }
+  ]
+}

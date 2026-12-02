@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-02T18:14:33Z",
+  "competition": "santa-2026",
+  "base_score": 125249,
+  "candidate_score": 125248,
+  "valid": true,
+  "rows": 1000,
+  "strict_improvements": [{"id": "scored_0698", "before": 204, "after": 203}],
+  "candidate_audit": "evals/harvest-20261203-followup.json",
+  "sources": [
+    {"path": "work/kaggle-refresh/20261203-alex-ds/rudolph_programs.csv", "sha256": "bbb9fc1979717d75d52b41b95772e40b24008908de212c358bcad6c7f0053607", "score": 125248},
+    {"path": "work/kaggle-refresh/20261203-evgen-kernel/submission.csv", "sha256": "860295ec36404dc67b25964a775859e3792699abae1ba1303d2b4f39b1603902", "score": 125250}
+  ],
+  "output_path": "work/harvest-20261203-followup.csv",
+  "output_sha256": "8577ac6f76c14dcc889f4e6d7c90a4b7bda902303719625194801f6c33cb4941",
+  "submission": {"ref": "59266004", "status": "COMPLETE", "public_score": 125248, "exact_replay_matches": true},
+  "leaderboard_snapshot": {"checked_at_utc": "2026-12-02T18:14:49Z", "best_score": 123021, "best_team_name": "ghostmaxxx", "verified_local_frontier": 125248, "gap_to_verified_local": 2227, "top1_reached": false, "source": "Kaggle CLI"},
+  "conclusion": "Alex Rudolph supplied scored_0698 at 203 instructions; exact replay lowered the frontier from 125249 to 125248."
+}

@@ -6,18 +6,19 @@
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125249,
+  "verified_local_score": 125248,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/frontier-refresh-20261202T1754Z.json",
+  "latest_refresh": "evals/frontier-refresh-20261202T1814Z.json",
   "current_frontier": {
-    "score": 125249,
-    "output_path": "work/harvest-20261203-new.csv",
-    "output_sha256": "ea77d5f34a8730fcd2738ad1b8bb751125df9b120297f114fc1d3aa016377e04",
-    "strict_improvements": 2,
+    "score": 125248,
+    "output_path": "work/harvest-20261203-followup.csv",
+    "output_sha256": "8577ac6f76c14dcc889f4e6d7c90a4b7bda902303719625194801f6c33cb4941",
+    "strict_improvements": 3,
     "changed_puzzles": [
       "scored_0281",
-      "scored_0159"
+      "scored_0159",
+      "scored_0698"
     ]
   },
   "public_candidate_replays": [
@@ -2631,7 +2632,7 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 2228,
+  "local_gap_to_public_leader": 2227,
   "latest_harvest_audit": {
     "record": "evals/harvest-workspace-20261201.json",
     "candidate_files_unique": 571,
@@ -2667,14 +2668,14 @@
     "checked_at_utc": "2026-12-02T17:56:44Z",
     "best_score": 123021,
     "best_team_name": "ghostmaxxx",
-    "second_team_name": "Smart Santa 🎅",
+    "second_team_name": "Smart Santa \u00f0\u0178\u017d\u2026",
     "third_team_name": "wata",
     "source": "Kaggle CLI",
     "gap_to_verified_local": 2228,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20"
   },
-  "latest_new_artifacts_audit": "evals/harvest-20261203-new.json",
+  "latest_new_artifacts_audit": "evals/harvest-20261203-followup.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T1253Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
@@ -2697,5 +2698,5 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/frontier-refresh-20261202T1754Z.json"
+  "latest_frontier_refresh": "evals/frontier-refresh-20261202T1814Z.json"
 }

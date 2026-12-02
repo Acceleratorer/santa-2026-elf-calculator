@@ -471,3 +471,10 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - Top-40 repeat and top-100 probes were exact-valid and found **0 strict savings** over 125,259.
 - Evidence: `evals/raunak-lns-negative-20261202.json`.
 - Do not repeat this same LNS configuration without new seed programs or a changed synthesis state; next useful work needs new lineage bytes or a structurally different search.
+
+### 2026-12-02 — excess-0 lineage and live-kernel audit checkpoint
+
+- Exact-replayed all **551** verified excess-0/1 lineages from Sefa's pool: 551/551 valid, 551 distinct contents, 363 puzzles covered, and **0 strict row improvements** over 125,259. 163 puzzles tied the frontier length.
+- Exact-replayed three newly downloaded live kernel submissions: 125,259 (Mahdiseddigh merger), 125,264 (Georgy fork), and 125,259 (ByteTraveller frontier); all were valid and supplied **0 strict rows**.
+- Evidence: `evals/excess0-live-kernel-audit-20261202.json` and `work/datasets-refresh-20261202/excess0/audit.json`.
+- The public leader remains 123,123; verified local gap is 2,136. Do not repeat these public banks without a new synthesis state or accessible leader artifact.

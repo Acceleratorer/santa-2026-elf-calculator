@@ -1,0 +1,64 @@
+{
+  "experiment": "excess0-lineages-and-live-kernel-audit-20261202",
+  "checked_at_utc": "2026-12-02T00:46:02Z",
+  "competition": "santa-2026",
+  "frontier": {
+    "score": 125259,
+    "path": "work/refresh-125260/merge-125259.csv",
+    "sha256": "5B8BAC737F4ED12B55F0CEB37F3E25CC138B6989385947AD1405C50743A0577D"
+  },
+  "sources": [
+    {
+      "path": "work/datasets-refresh-20261202/excess0/verified_lineages.csv",
+      "sha256": "FE45AAA6BED76DE808D6C495FAFDEADE769D14AFFA925AB583AA3CA4739801E2"
+    },
+    {
+      "path": "work/kernels-refresh-20261202/mahdiseddigh__santa-2026-public-submission-merger/submission.csv",
+      "sha256": "D50ACA472A0923D65B8A3AF9B3A1DD50F12FD1C73B820BDE90B15D7F017D5124"
+    },
+    {
+      "path": "work/kernels-refresh-20261202/georgymamarin__santa-2026-fork-the-frontier-find-the-room-left/submission.csv",
+      "sha256": "01E0A46EF0663B36CC4E7D7E972834A7903EC4FE922C9285BCBF171A2C134EC0"
+    },
+    {
+      "path": "work/kernels-refresh-20261202/bytetraveller__santa-2026-125259-verified-frontier/submission.csv",
+      "sha256": "69FE16EA9664AE91AF5E02DAF7821976F48BA321254840E51645429965242FC9"
+    }
+  ],
+  "results": {
+    "excess0_lineages": {
+      "rows": 551,
+      "valid_rows": 551,
+      "invalid_rows": 0,
+      "distinct_content": 551,
+      "puzzles_with_lineages": 363,
+      "strict_improvements": 0,
+      "ties": 163,
+      "audit_path": "work/datasets-refresh-20261202/excess0/audit.json"
+    },
+    "live_kernels": [
+      {
+        "path": "work/kernels-refresh-20261202/mahdiseddigh__santa-2026-public-submission-merger/submission.csv",
+        "score": 125259,
+        "valid": true,
+        "strict_improvements": 0,
+        "sha256": "D50ACA472A0923D65B8A3AF9B3A1DD50F12FD1C73B820BDE90B15D7F017D5124"
+      },
+      {
+        "path": "work/kernels-refresh-20261202/georgymamarin__santa-2026-fork-the-frontier-find-the-room-left/submission.csv",
+        "score": 125264,
+        "valid": true,
+        "strict_improvements": 0,
+        "sha256": "01E0A46EF0663B36CC4E7D7E972834A7903EC4FE922C9285BCBF171A2C134EC0"
+      },
+      {
+        "path": "work/kernels-refresh-20261202/bytetraveller__santa-2026-125259-verified-frontier/submission.csv",
+        "score": 125259,
+        "valid": true,
+        "strict_improvements": 0,
+        "sha256": "69FE16EA9664AE91AF5E02DAF7821976F48BA321254840E51645429965242FC9"
+      }
+    ]
+  },
+  "conclusion": "Exact-valid negative control; no strict row improvement, no portfolio rebuild, no Kaggle submission."
+}

@@ -7,6 +7,12 @@
 
 # Experiment log
 
+## 2026-12-02 — excess-0 lineage and live-kernel audit
+
+- Exact-replayed Sefa's `verified-excess0-lineages-pool`: **551/551** lineage rows valid, 551 distinct program contents across 363 puzzles, and **0 strict improvements** over the 125,259 frontier; 163 puzzle rows tied the frontier length.
+- Exact-replayed three newly downloaded live kernel submissions: Mahdiseddigh merger 125,259, Georgy fork 125,264, and ByteTraveller verified frontier 125,259. All complete portfolios were valid; none supplied a strict row improvement.
+- Evidence: `evals/excess0-live-kernel-audit-20261202.json` and `work/datasets-refresh-20261202/excess0/audit.json`. No portfolio rebuild or Kaggle submission was made.
+
 ## 2026-12-02 — frontier refresh to 125,260
 
 - Fresh Sefa HYPERWALK and Goodpjw DAG-LNS datasets supplied one strict exact-valid row improvement: `scored_0205` 120→118.

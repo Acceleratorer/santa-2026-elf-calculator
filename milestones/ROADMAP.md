@@ -464,3 +464,10 @@ The post-audit Ishan dataset refresh was exact-replayed against the 125,259 fron
 ### 2026-12-02 — Goutam decoupled SLP adapter negative controls
 
 The reusable Goutam generator was isolated with AST extraction and validated against the local referee. Direct synthesis and generic frontier DAG canonicalization produced no valid strict row improvement. Existing public programs remain the source of truth; future DAG work needs a register-aware schedule-preserving rewrite or a genuinely new intermediate-value search state.
+
+### 2026-12-02 Raunak native LNS checkpoint
+
+- Extracted and compiled the public Raunak Dey C++17 value-DAG LNS optimizer.
+- Top-40 repeat and top-100 probes were exact-valid and found **0 strict savings** over 125,259.
+- Evidence: `evals/raunak-lns-negative-20261202.json`.
+- Do not repeat this same LNS configuration without new seed programs or a changed synthesis state; next useful work needs new lineage bytes or a structurally different search.

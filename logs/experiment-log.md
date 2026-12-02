@@ -1,3 +1,10 @@
+## 2026-12-02 - Raunak native LNS negative control
+
+- Extracted Raunak Dey's self-contained C++17 value-DAG LNS from the public notebook and compiled it locally with `g++ -O2 -std=c++17`.
+- Probed the 40 longest frontier rows twice (2-3 seconds per row) and the 100 longest rows (8 seconds per row, 8 workers; pair destroy 25%, KMAX=3, DEEPK=1, beam 40).
+- All 135 emitted candidate rows were exact-valid; **0 strict improvements**. The probe totals stayed 10,017/10,017 and 27,305/27,305 against the frontier rows.
+- Evidence: `evals/raunak-lns-negative-20261202.json` and `work/raunak-validation-20261202.json`. The exact-valid frontier remains **125,259**; no duplicate Kaggle submission was made.
+
 # Experiment log
 
 ## 2026-12-02 — frontier refresh to 125,260

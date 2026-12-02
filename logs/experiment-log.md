@@ -882,3 +882,11 @@
 - Audited 112 SHA-256-unique complete portfolios against the 125,258 frontier; all improving candidates were valid and there were **0 strict row updates**.
 - The rebuilt portfolio remained valid at **125,258** with the baseline SHA-256. No Kaggle submission was made.
 - Evidence: `evals/post-125258-mahdi-ishan-refresh-20261202.json`.
+
+
+## 2026-12-02 — Navneet beam/dictionary solver probe
+
+- Pulled `navneetprabhat/santa-2026-beam-dictionary-explained`, whose notebook contains a distinct backward beam/dictionary C++ solver rather than an audit-only merge.
+- Ran its `w100 a0.18 64/96` and `w30 a0.18 64/112` configurations on the 100 longest/headroom-heavy frontier puzzles. Every generated row tied or exceeded the 125,258 frontier; **0 strict row updates**.
+- The public kernel output is 125,271, also weaker than the frontier. No submission was made.
+- Evidence: `evals/post-125258-live-kernels-20261202.json`.

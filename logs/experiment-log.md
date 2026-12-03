@@ -1080,3 +1080,11 @@
 - Ran 36 jobs total; all outputs were exact-valid and tied the parent. **0 strict row updates** and 0 invalid rows.
 - The shared profile was excluded because it emits a different output format; it was not counted as evidence.
 - Evidence: vals/atakan-current-changed-negative-20261203.json.
+
+
+## 2026-12-03 — Ishan 03:11 UTC dataset refresh
+
+- Downloaded the newly updated ishankarnick/santa-2026-frontier-programs dataset and audited its complete submission against the exact-valid 125,233 frontier.
+- The single candidate portfolio was valid with **0 strict row updates**; rebuilt output remained byte-identical.
+- No duplicate Kaggle submission was made.
+- Evidence: vals/harvest-20261203-ishan-0311.json.

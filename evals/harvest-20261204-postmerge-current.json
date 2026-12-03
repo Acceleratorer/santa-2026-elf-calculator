@@ -1,0 +1,612 @@
+{
+  "checked_at_utc": "2026-12-03T11:54:48Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919",
+  "frontier_path": "work/harvest-20261203-kernels-new.csv",
+  "frontier_score": 125231,
+  "candidate_files_unique": 145,
+  "candidate_artifacts": [
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/dennis/submission.csv",
+      "sha256": "1f7532b5914bb4cf6396c45f17d50547f28f3bb1e6a2570bdbafd0990bbc597b"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/elias/submission.csv",
+      "sha256": "669e6762cc61b0b99a9e12712d2b615a0b11ffa4c731991395c1dcf7585df7ca"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-01e0a46ef0663b36cc4e7d7e972834a7903ec4fe922c9285bcbf171a2c134ec0.csv",
+      "sha256": "01e0a46ef0663b36cc4e7d7e972834a7903ec4fe922c9285bcbf171a2c134ec0"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-03a5512aabc7060239b291ac25d7095ae70439109e2c1aabae12f518e54196c3.csv",
+      "sha256": "03a5512aabc7060239b291ac25d7095ae70439109e2c1aabae12f518e54196c3"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-03e082d2f3c0331aec51e09c6f0b0798ff07954db1353c68dafd30f9d2ef6b8e.csv",
+      "sha256": "03e082d2f3c0331aec51e09c6f0b0798ff07954db1353c68dafd30f9d2ef6b8e"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-04a2d60ee28cb7ce1d8c9ae2eb4e9d1a69cd4960e4e6dbb4ae30bfc433a8c4f1.csv",
+      "sha256": "04a2d60ee28cb7ce1d8c9ae2eb4e9d1a69cd4960e4e6dbb4ae30bfc433a8c4f1"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-04cc6f401dcdfa738516377e84a168302ccad81e3bd3f46982263e5807b1002b.csv",
+      "sha256": "04cc6f401dcdfa738516377e84a168302ccad81e3bd3f46982263e5807b1002b"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-05ae4f767fc76f2e97271584112ea3b1f59fb81e2a940e6f0719be8c32c9cff5.csv",
+      "sha256": "05ae4f767fc76f2e97271584112ea3b1f59fb81e2a940e6f0719be8c32c9cff5"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-06dd7e475ae5d2e6d1f9769d7522401a02caeef184fda8ee813aa1989c508db5.csv",
+      "sha256": "06dd7e475ae5d2e6d1f9769d7522401a02caeef184fda8ee813aa1989c508db5"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-07101f31ed508551d61c846d43e7b48a86ca1a309c14c2ee17ec43783c79fb0d.csv",
+      "sha256": "07101f31ed508551d61c846d43e7b48a86ca1a309c14c2ee17ec43783c79fb0d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-09a6dc6006857817baa83660854b1033313fc638b3132a62e111b0b3ce68fafd.csv",
+      "sha256": "09a6dc6006857817baa83660854b1033313fc638b3132a62e111b0b3ce68fafd"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-0c72493d16f02c222e60b1fb505490e36895364221908dbeac669d6b448eccbe.csv",
+      "sha256": "0c72493d16f02c222e60b1fb505490e36895364221908dbeac669d6b448eccbe"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-0c9c85ac6eebe7dddae35e6442896105ffd7f4dabfb8836455a89b17c7f6fa2d.csv",
+      "sha256": "0c9c85ac6eebe7dddae35e6442896105ffd7f4dabfb8836455a89b17c7f6fa2d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-0f20524f82cef4ab9456583ae399a5574254b3a4e758a9629ba83854b8fe7f65.csv",
+      "sha256": "0f20524f82cef4ab9456583ae399a5574254b3a4e758a9629ba83854b8fe7f65"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-15308fed45ead1b6906f441339812db010900f9d375c1514370065a3e235987e.csv",
+      "sha256": "15308fed45ead1b6906f441339812db010900f9d375c1514370065a3e235987e"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-1803a9ebf406084d11988cd6d949279f2355951e3a319680d4714a6feb554479.csv",
+      "sha256": "1803a9ebf406084d11988cd6d949279f2355951e3a319680d4714a6feb554479"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-1870069c8bd41b6cd7713e943826db657a6bb5314720ba3b7e918b21cb839d76.csv",
+      "sha256": "1870069c8bd41b6cd7713e943826db657a6bb5314720ba3b7e918b21cb839d76"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-18bb10dac3377e3bc58a9c440252388c533bab966909f99ffb263baba78eb078.csv",
+      "sha256": "18bb10dac3377e3bc58a9c440252388c533bab966909f99ffb263baba78eb078"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-1e998de86fd897730404ebbd1e227751e15b435a69b06f26e3145f27d3db48e6.csv",
+      "sha256": "1e998de86fd897730404ebbd1e227751e15b435a69b06f26e3145f27d3db48e6"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-1f7abf1d272c9b93ee79a0f695e5412c3c0442b51995c243c3bd36ea883e39cd.csv",
+      "sha256": "1f7abf1d272c9b93ee79a0f695e5412c3c0442b51995c243c3bd36ea883e39cd"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-23516ea4bb5b6eb44aad033198ed108ecfe1a3362b96e4417c42be32e21d4f3d.csv",
+      "sha256": "23516ea4bb5b6eb44aad033198ed108ecfe1a3362b96e4417c42be32e21d4f3d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-23b872fffe3afec52cfb9244dcfae2c6c2146e39cdbda1e01eaee56e72e9a50d.csv",
+      "sha256": "23b872fffe3afec52cfb9244dcfae2c6c2146e39cdbda1e01eaee56e72e9a50d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-2424071a374a834c32f44e296540aaaf42a496709474e934751df46af02eaa8c.csv",
+      "sha256": "2424071a374a834c32f44e296540aaaf42a496709474e934751df46af02eaa8c"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-262c6aade02f83cc3690c8978234808b671b9f1476e8a43b374e1eadc35a76e0.csv",
+      "sha256": "262c6aade02f83cc3690c8978234808b671b9f1476e8a43b374e1eadc35a76e0"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-28b5210fe6e93855a22d3710a00e3e97f89f687213a030071728e5c10d0fc5bc.csv",
+      "sha256": "28b5210fe6e93855a22d3710a00e3e97f89f687213a030071728e5c10d0fc5bc"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-28db48d5ca2d99697b21999d108215ae57be0ca1782b201f2045d0d1c879ce26.csv",
+      "sha256": "28db48d5ca2d99697b21999d108215ae57be0ca1782b201f2045d0d1c879ce26"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-2ae53022053a192f778886ba6a0df80b0a8fb0da9eb614b1fb83e3e4e9efc1c3.csv",
+      "sha256": "2ae53022053a192f778886ba6a0df80b0a8fb0da9eb614b1fb83e3e4e9efc1c3"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-2ece678a74c5fc5a8321f59a3a9bdc4e7605daa25b2154984e17126391399dcd.csv",
+      "sha256": "2ece678a74c5fc5a8321f59a3a9bdc4e7605daa25b2154984e17126391399dcd"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-32820346a72c6b43913b3af74e9109bc6b9f26c8db4861d4688b433e01ae0852.csv",
+      "sha256": "32820346a72c6b43913b3af74e9109bc6b9f26c8db4861d4688b433e01ae0852"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-35bb0bb876466ea52fd0a71859b5ef74edaa36e5e51b21f6bfcd802881364641.csv",
+      "sha256": "35bb0bb876466ea52fd0a71859b5ef74edaa36e5e51b21f6bfcd802881364641"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-373404bca0693b151c6d66a0694ac7363567d88a03a309f6b7902ad4f9bcae13.csv",
+      "sha256": "373404bca0693b151c6d66a0694ac7363567d88a03a309f6b7902ad4f9bcae13"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-3d060cb96f67bffc24b00acb50b12bb2458a85d62ffd87b2bdfabdf54909db08.csv",
+      "sha256": "3d060cb96f67bffc24b00acb50b12bb2458a85d62ffd87b2bdfabdf54909db08"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-3da340eb75789854af93a17506b5422604e7d74eb51f60e2f3646d29c21425d3.csv",
+      "sha256": "3da340eb75789854af93a17506b5422604e7d74eb51f60e2f3646d29c21425d3"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-3e8e3c67683d255b58a1f924c08e25282b2cf858b85c5ba769c0ea84634a5274.csv",
+      "sha256": "3e8e3c67683d255b58a1f924c08e25282b2cf858b85c5ba769c0ea84634a5274"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-47ee669d22b1994ba7706c0c97a86b8ddb63166e52cd8e5202b82be024cf91f8.csv",
+      "sha256": "47ee669d22b1994ba7706c0c97a86b8ddb63166e52cd8e5202b82be024cf91f8"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-4974a6a3d70989c5575a152053cbbed7f0e4dc6a162c49695b1837ede8492edf.csv",
+      "sha256": "4974a6a3d70989c5575a152053cbbed7f0e4dc6a162c49695b1837ede8492edf"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-4c4823643ad71d1338a18116fe853bc7e8f5f8991af88a765065311b1f789007.csv",
+      "sha256": "4c4823643ad71d1338a18116fe853bc7e8f5f8991af88a765065311b1f789007"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-4d2c744febb2cf0b0d0a6a334b239d155d948350042efa06994cd1bb9842f972.csv",
+      "sha256": "4d2c744febb2cf0b0d0a6a334b239d155d948350042efa06994cd1bb9842f972"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-4d3837ae82c8b0d68fc6233957b0a2312c202440a1d23b209d4e80ccf8df419e.csv",
+      "sha256": "4d3837ae82c8b0d68fc6233957b0a2312c202440a1d23b209d4e80ccf8df419e"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-4e030fd7e15719c0e8e539831aa35d532658196ca1c5946cd45e336f1574f370.csv",
+      "sha256": "4e030fd7e15719c0e8e539831aa35d532658196ca1c5946cd45e336f1574f370"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-506bcee3206fb87fcc0b6828f2a9a4b2ff568ca41ad6b8e48391a0b3da048b89.csv",
+      "sha256": "506bcee3206fb87fcc0b6828f2a9a4b2ff568ca41ad6b8e48391a0b3da048b89"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-50c69a3d46fce45c2a9e43e78fc08aab94b230c8e86dbf27d0f705c10e423137.csv",
+      "sha256": "50c69a3d46fce45c2a9e43e78fc08aab94b230c8e86dbf27d0f705c10e423137"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-51eaf2fa8451551db02275efd23defbcc153490a953ecd18a9197188d781b5d6.csv",
+      "sha256": "51eaf2fa8451551db02275efd23defbcc153490a953ecd18a9197188d781b5d6"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-555200275f499ba407a00ca796abc4fbf4fe1b71743ecccdc779eda9776e1484.csv",
+      "sha256": "555200275f499ba407a00ca796abc4fbf4fe1b71743ecccdc779eda9776e1484"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-5783cedbaf17ae4b73252f290465b7217db6d90381873b59da51bf2375e06b85.csv",
+      "sha256": "5783cedbaf17ae4b73252f290465b7217db6d90381873b59da51bf2375e06b85"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-592c4c07a865f794c03487a8fc79aafa8e23cb6b0257f235ba4c2a0956af45dc.csv",
+      "sha256": "592c4c07a865f794c03487a8fc79aafa8e23cb6b0257f235ba4c2a0956af45dc"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-5a9108e62dbccb1a15901960df437d44275e88b9332127089b04d3d58e36b5fd.csv",
+      "sha256": "5a9108e62dbccb1a15901960df437d44275e88b9332127089b04d3d58e36b5fd"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-5d48494297dd842dff8127906e2a15eefa49fe333dd10c12d8f124034247eaf7.csv",
+      "sha256": "5d48494297dd842dff8127906e2a15eefa49fe333dd10c12d8f124034247eaf7"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-5f219f8587eefe77ff0f1a0ec4d41e6c451e2b806f976b271994b3903681baa5.csv",
+      "sha256": "5f219f8587eefe77ff0f1a0ec4d41e6c451e2b806f976b271994b3903681baa5"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-602a301c2d447f010e878e5a831ef67015b5f1f7f69ea535869dec8244e0843a.csv",
+      "sha256": "602a301c2d447f010e878e5a831ef67015b5f1f7f69ea535869dec8244e0843a"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-606ca7251f519f6a3ef8d2dfcb6155cd08ae16f87e6988e81b6aa10ba4ce62f3.csv",
+      "sha256": "606ca7251f519f6a3ef8d2dfcb6155cd08ae16f87e6988e81b6aa10ba4ce62f3"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-632b7b35f8f02ecc9020c6368cd740cf7a0c724139b47e0da4b61202835f8b0d.csv",
+      "sha256": "632b7b35f8f02ecc9020c6368cd740cf7a0c724139b47e0da4b61202835f8b0d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-63b61118cf346f52a125d7c428f7c22449acbed52d4b7a446b4715ba9f72d7f6.csv",
+      "sha256": "63b61118cf346f52a125d7c428f7c22449acbed52d4b7a446b4715ba9f72d7f6"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-66fe0d8c15efd693a3a896a7ddc04e92825db17a6af8fe0ed22816d604e6eb39.csv",
+      "sha256": "66fe0d8c15efd693a3a896a7ddc04e92825db17a6af8fe0ed22816d604e6eb39"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-676c86be7899f71569e63410cd6ea668a2c473ce3b30b3879b6dc3f1e0391db3.csv",
+      "sha256": "676c86be7899f71569e63410cd6ea668a2c473ce3b30b3879b6dc3f1e0391db3"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-67e6b562cfdc27ea952ceacbc03c6d5b3bfb74e83a09c41b973353c6717a8074.csv",
+      "sha256": "67e6b562cfdc27ea952ceacbc03c6d5b3bfb74e83a09c41b973353c6717a8074"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-69fe16ea9664ae91af5e02daf7821976f48ba321254840e51645429965242fc9.csv",
+      "sha256": "69fe16ea9664ae91af5e02daf7821976f48ba321254840e51645429965242fc9"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-6a2a992ea49071706aaa92c82765bf9dc83b12dc3cf88aecf70179cb01c5e7f4.csv",
+      "sha256": "6a2a992ea49071706aaa92c82765bf9dc83b12dc3cf88aecf70179cb01c5e7f4"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-6a69f80eff9acdbf2312084f6cdbe7c08a32c8a983455bdcd80a1331a9ef2451.csv",
+      "sha256": "6a69f80eff9acdbf2312084f6cdbe7c08a32c8a983455bdcd80a1331a9ef2451"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-6aa6f19dfedbe95a14d698c106ee526d7650a27facee3e1b43667759b3d4cd1b.csv",
+      "sha256": "6aa6f19dfedbe95a14d698c106ee526d7650a27facee3e1b43667759b3d4cd1b"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-6ce11c66efcff3f3735ac92756851fcb0d3ec1d1b6d410b654fe428b5c717936.csv",
+      "sha256": "6ce11c66efcff3f3735ac92756851fcb0d3ec1d1b6d410b654fe428b5c717936"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-6f5ab062456711404df127514c7ff6d9d609184878471283c1f2e2402cb3bc6d.csv",
+      "sha256": "6f5ab062456711404df127514c7ff6d9d609184878471283c1f2e2402cb3bc6d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-70021811f8426583a7375bf4fc49abb29572f87a2b9adf76a7fc347a0d858527.csv",
+      "sha256": "70021811f8426583a7375bf4fc49abb29572f87a2b9adf76a7fc347a0d858527"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-70d07226db378d970ab409750eb45da5a0297591eab450786f2b716b7d75f537.csv",
+      "sha256": "70d07226db378d970ab409750eb45da5a0297591eab450786f2b716b7d75f537"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-719f46a61295306cf339164032fa846ed52d80403564d9d9ac2eaf7564a7a5f4.csv",
+      "sha256": "719f46a61295306cf339164032fa846ed52d80403564d9d9ac2eaf7564a7a5f4"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7340134840215fd7ac36ece9f19dac9675725d577e8ec334b4372fc8c5024e41.csv",
+      "sha256": "7340134840215fd7ac36ece9f19dac9675725d577e8ec334b4372fc8c5024e41"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-744ecb029d4715f7d6151b33d0fd00c78b950e14f43ae18f51767cc28aa2bc8f.csv",
+      "sha256": "744ecb029d4715f7d6151b33d0fd00c78b950e14f43ae18f51767cc28aa2bc8f"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7556470059bbf6620c1e8cb5e8a31dc4cff7d2af8a3eac5f7a80972fd6d5c3c3.csv",
+      "sha256": "7556470059bbf6620c1e8cb5e8a31dc4cff7d2af8a3eac5f7a80972fd6d5c3c3"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-757cd5b67acc903b88a4750a906c1a2c47d427f46b13ceda3b658b1b0c5f801e.csv",
+      "sha256": "757cd5b67acc903b88a4750a906c1a2c47d427f46b13ceda3b658b1b0c5f801e"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-76550bfe64474b14560be8e3dba0ec6b33706923e7df7b39cac84e348371784d.csv",
+      "sha256": "76550bfe64474b14560be8e3dba0ec6b33706923e7df7b39cac84e348371784d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7674a77b925f0a565f357f42d266754c1c28d9964d1b68fef4ecc2797e9fbc63.csv",
+      "sha256": "7674a77b925f0a565f357f42d266754c1c28d9964d1b68fef4ecc2797e9fbc63"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-76f4d8804a178084431d3611ecc1a45db2ec5523ceb33063d0d22f6b23c1f88e.csv",
+      "sha256": "76f4d8804a178084431d3611ecc1a45db2ec5523ceb33063d0d22f6b23c1f88e"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7790c91b9102d1dc47c6cccf59436313c5523c2b6a3d678b0439415c2b69cfec.csv",
+      "sha256": "7790c91b9102d1dc47c6cccf59436313c5523c2b6a3d678b0439415c2b69cfec"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7912e669158ae431a15d8a44c01b9fbca136e621a3bb36059d78d0f03fdc6218.csv",
+      "sha256": "7912e669158ae431a15d8a44c01b9fbca136e621a3bb36059d78d0f03fdc6218"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7a92f5c9e666d68d867c3abbf23e82b67c168c5307673083bff4fbc4c97fe8b7.csv",
+      "sha256": "7a92f5c9e666d68d867c3abbf23e82b67c168c5307673083bff4fbc4c97fe8b7"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7c7e0e53fe5312a84464eef6baf54e145ce7e8ee668572df0002e97875df3fc9.csv",
+      "sha256": "7c7e0e53fe5312a84464eef6baf54e145ce7e8ee668572df0002e97875df3fc9"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7cb8884a559ee3f46b501c5b1465b8126837fbdaa3871597fc5ed8eae8d0b3e5.csv",
+      "sha256": "7cb8884a559ee3f46b501c5b1465b8126837fbdaa3871597fc5ed8eae8d0b3e5"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7cb933926f52cf248d0b54fe1e4b61bf93123332f199a66deec42d14b7ba7787.csv",
+      "sha256": "7cb933926f52cf248d0b54fe1e4b61bf93123332f199a66deec42d14b7ba7787"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7daad49e0c5b6d69b859e054bde7d18e874d71beb6cfadc6b29818d38de1e178.csv",
+      "sha256": "7daad49e0c5b6d69b859e054bde7d18e874d71beb6cfadc6b29818d38de1e178"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-7db87e87815e30deb4e446de4dada31e94b04fb8790d45a6bad08b17b3a10668.csv",
+      "sha256": "7db87e87815e30deb4e446de4dada31e94b04fb8790d45a6bad08b17b3a10668"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-80950b1f1e4725fb339413ec3dedab6ac9e23924cd60a6c70269f7579d3dc5cc.csv",
+      "sha256": "80950b1f1e4725fb339413ec3dedab6ac9e23924cd60a6c70269f7579d3dc5cc"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-8103c25a6fc3b79fcc1a2737631529606d24e18024474c47cc466eea3af6ea6d.csv",
+      "sha256": "8103c25a6fc3b79fcc1a2737631529606d24e18024474c47cc466eea3af6ea6d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-88b1007d0d83bbf56f3bea2a6ba7317cb2fa181d4f499fc22d7d6691d3fc7337.csv",
+      "sha256": "88b1007d0d83bbf56f3bea2a6ba7317cb2fa181d4f499fc22d7d6691d3fc7337"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-89f0a7d1ec94b79488400ef992a750ebcf0e10cd9eefcee86c05d49a995c5670.csv",
+      "sha256": "89f0a7d1ec94b79488400ef992a750ebcf0e10cd9eefcee86c05d49a995c5670"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-8b37e3997a5afbae50ccae6ab2a44a5c31d36f3fe29d076dbfa870c8d4d60003.csv",
+      "sha256": "8b37e3997a5afbae50ccae6ab2a44a5c31d36f3fe29d076dbfa870c8d4d60003"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-8c08acd9280a45ddaf3f5bae6d68f498d52b825156dd1a2e8f294a661ed8995f.csv",
+      "sha256": "8c08acd9280a45ddaf3f5bae6d68f498d52b825156dd1a2e8f294a661ed8995f"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-8d9e65baff997d5faa15cb654546a296457650436603928de0b07413cfa7e559.csv",
+      "sha256": "8d9e65baff997d5faa15cb654546a296457650436603928de0b07413cfa7e559"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-8f4757fa3fc245f0ef34f0f5520bc1165adecbb0e6e0dde557fda77218378b83.csv",
+      "sha256": "8f4757fa3fc245f0ef34f0f5520bc1165adecbb0e6e0dde557fda77218378b83"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-8f76a0f41766f8dab0397fb21ac4ee41a6bfb693baeb720ee85f00be675b2310.csv",
+      "sha256": "8f76a0f41766f8dab0397fb21ac4ee41a6bfb693baeb720ee85f00be675b2310"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-90634bee1ce20f5c445353cf723672e01546c4cea27b961b30d812f7c5f2603d.csv",
+      "sha256": "90634bee1ce20f5c445353cf723672e01546c4cea27b961b30d812f7c5f2603d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-9311c4c260cf4e83da19dc988f27d982c5aa7975140939f6a5927cddbd549c86.csv",
+      "sha256": "9311c4c260cf4e83da19dc988f27d982c5aa7975140939f6a5927cddbd549c86"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-932507ab2d797b69251a97b961bf21d3dc71db1f275b44316a38c304fd67a589.csv",
+      "sha256": "932507ab2d797b69251a97b961bf21d3dc71db1f275b44316a38c304fd67a589"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-9e872c1fb203095a76974a045f78d7bc28b6b5768cad4676d5ce56268d5238c8.csv",
+      "sha256": "9e872c1fb203095a76974a045f78d7bc28b6b5768cad4676d5ce56268d5238c8"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-9ee6737c64a0ef7c40ed38ce8c74c2d94088bbcae865d1cb30f42749367f9d64.csv",
+      "sha256": "9ee6737c64a0ef7c40ed38ce8c74c2d94088bbcae865d1cb30f42749367f9d64"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-a21df633de7578314776c716a25de0a1001a376ab989d6708da7f85dcac81360.csv",
+      "sha256": "a21df633de7578314776c716a25de0a1001a376ab989d6708da7f85dcac81360"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-a59cc1e224967ac20177497df58977fa5ff81b229f7a6e381196dbc0bcc6c358.csv",
+      "sha256": "a59cc1e224967ac20177497df58977fa5ff81b229f7a6e381196dbc0bcc6c358"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-a780ec69f7bb31f15a907b80ceccc8218d6ef6dd0a02dcb4bcf1daa461b5a5cc.csv",
+      "sha256": "a780ec69f7bb31f15a907b80ceccc8218d6ef6dd0a02dcb4bcf1daa461b5a5cc"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-a962a8581e65ed6096adc668bc20d29d895c51925f361441b4c161d31415cdbc.csv",
+      "sha256": "a962a8581e65ed6096adc668bc20d29d895c51925f361441b4c161d31415cdbc"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-abd4a42acbd359989fcf9985a989f250aa59b7c896d167694ba5bece22d5647e.csv",
+      "sha256": "abd4a42acbd359989fcf9985a989f250aa59b7c896d167694ba5bece22d5647e"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-ac61437626544e6170c6dc054aada16f3f082a96c3a206447dc2c65d4745c598.csv",
+      "sha256": "ac61437626544e6170c6dc054aada16f3f082a96c3a206447dc2c65d4745c598"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-b280d30f98503d4315a6f84e16d901fc36293cdb00330cec3a422e24f923f21c.csv",
+      "sha256": "b280d30f98503d4315a6f84e16d901fc36293cdb00330cec3a422e24f923f21c"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-b56dbd8c2a4a37ce2d7321db12c97a73f533b681add1f0c6f7cbd60c72cc0b4e.csv",
+      "sha256": "b56dbd8c2a4a37ce2d7321db12c97a73f533b681add1f0c6f7cbd60c72cc0b4e"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-b5d42451c435e21e998ef435bf45360ae7aba85f9bc94c5dbe2eddbbfc01d264.csv",
+      "sha256": "b5d42451c435e21e998ef435bf45360ae7aba85f9bc94c5dbe2eddbbfc01d264"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-b5efaa07327907af51888fe19ff7dd972169fcb235cd71fb75b3abf53e04c605.csv",
+      "sha256": "b5efaa07327907af51888fe19ff7dd972169fcb235cd71fb75b3abf53e04c605"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-b6269e9838793e6cc86e66b2ef1e47d3c3da2c6432526d026518114a8dd85e47.csv",
+      "sha256": "b6269e9838793e6cc86e66b2ef1e47d3c3da2c6432526d026518114a8dd85e47"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-b8e456de21d0eb40ef984d81bb1cae306490c0681c76560774fa97f05b627ef7.csv",
+      "sha256": "b8e456de21d0eb40ef984d81bb1cae306490c0681c76560774fa97f05b627ef7"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-ba2d6245eae063816ab47ba572dac22a2fd8f467381054593807d3343152290b.csv",
+      "sha256": "ba2d6245eae063816ab47ba572dac22a2fd8f467381054593807d3343152290b"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-c24ac70b0127c3afb6da9adbdcfa75ba91866c13d3c358b3ccaf24c921d1c400.csv",
+      "sha256": "c24ac70b0127c3afb6da9adbdcfa75ba91866c13d3c358b3ccaf24c921d1c400"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-c2d63972d7ef779c1624781c3a66cadd81bb54e0b1483ee1cd875bfc0542f179.csv",
+      "sha256": "c2d63972d7ef779c1624781c3a66cadd81bb54e0b1483ee1cd875bfc0542f179"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-c731df4122d1a4e97aa66305a7903ecf33d32ae290b35e6bf011fffda6332e0e.csv",
+      "sha256": "c731df4122d1a4e97aa66305a7903ecf33d32ae290b35e6bf011fffda6332e0e"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-c78ca44218b0b8ee381072842dd0dea59297458315b3919cc1f85a35fe4ef396.csv",
+      "sha256": "c78ca44218b0b8ee381072842dd0dea59297458315b3919cc1f85a35fe4ef396"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-ca1ecf778a748df046c9add904161548ed67cdba667d474d6dc6f422652f2d18.csv",
+      "sha256": "ca1ecf778a748df046c9add904161548ed67cdba667d474d6dc6f422652f2d18"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-cbc683d00573232f199b4393cdaabe13a839a19957806f27a3719cbde77ea271.csv",
+      "sha256": "cbc683d00573232f199b4393cdaabe13a839a19957806f27a3719cbde77ea271"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-cca64f3468b02e8a763b9ddf0a9ac67ccdeb9569168f9324af0ebc79866e1e6a.csv",
+      "sha256": "cca64f3468b02e8a763b9ddf0a9ac67ccdeb9569168f9324af0ebc79866e1e6a"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-cca9b5a1c30cb1f514ca74e01ea37db40cde65388ec176cd8dc1ee548b865649.csv",
+      "sha256": "cca9b5a1c30cb1f514ca74e01ea37db40cde65388ec176cd8dc1ee548b865649"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-cdccec1fb5fb12810d313c272627debda5a9fe7d7e5c9386a461e714c148cfa0.csv",
+      "sha256": "cdccec1fb5fb12810d313c272627debda5a9fe7d7e5c9386a461e714c148cfa0"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-cf402dbcf442ea33eedf68f301706e66e397d44dfafca52b29e1442d73d81d03.csv",
+      "sha256": "cf402dbcf442ea33eedf68f301706e66e397d44dfafca52b29e1442d73d81d03"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-cf529e71be304693268f5b9c661867763099ffdbc3e9b0b568c4ef1d2d06b97d.csv",
+      "sha256": "cf529e71be304693268f5b9c661867763099ffdbc3e9b0b568c4ef1d2d06b97d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-d19e4702beef3a95dab237b8eb18c685e654ae8bb4ba1992815a25cf36b7b34e.csv",
+      "sha256": "d19e4702beef3a95dab237b8eb18c685e654ae8bb4ba1992815a25cf36b7b34e"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-d35879a3da6cbb8d9ece36043da8fb82a92f5c9d83f94f9c9e6c566f1af56402.csv",
+      "sha256": "d35879a3da6cbb8d9ece36043da8fb82a92f5c9d83f94f9c9e6c566f1af56402"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-d3a785d3c3c1d7c91f4b46532b9826490f3606ab415cf01a56b1ee3ced8467cd.csv",
+      "sha256": "d3a785d3c3c1d7c91f4b46532b9826490f3606ab415cf01a56b1ee3ced8467cd"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-d3ca5e896c5e33dadf78be2bb3069048e40e42eb662355381cb0df56477d1378.csv",
+      "sha256": "d3ca5e896c5e33dadf78be2bb3069048e40e42eb662355381cb0df56477d1378"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-d4947caeb1d7b7ec1d1df749d660f5f1dbcba67ed081609aafe4444dcd44aeb0.csv",
+      "sha256": "d4947caeb1d7b7ec1d1df749d660f5f1dbcba67ed081609aafe4444dcd44aeb0"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-d81b5de02d18a598bbb1f74bef4b631cbbc4a724edfe9c9c860ca08ee7f60896.csv",
+      "sha256": "d81b5de02d18a598bbb1f74bef4b631cbbc4a724edfe9c9c860ca08ee7f60896"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-d9e59778092d2191f4bc4ad581f8173c4695326f945f79c01027a8d41aa1907d.csv",
+      "sha256": "d9e59778092d2191f4bc4ad581f8173c4695326f945f79c01027a8d41aa1907d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-df78eb077dae368ba6226271d44188fa9f5027579ba7d156fa12f7f15d4c4f69.csv",
+      "sha256": "df78eb077dae368ba6226271d44188fa9f5027579ba7d156fa12f7f15d4c4f69"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-e89c2e747a93482078db34423dd494ae5a953ba77d63d6d0921a858b9eb3d754.csv",
+      "sha256": "e89c2e747a93482078db34423dd494ae5a953ba77d63d6d0921a858b9eb3d754"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-eaa632e3bea5c370467d2ad354893ed9d4ea892f9998ed141cdd35e4bf20bcf9.csv",
+      "sha256": "eaa632e3bea5c370467d2ad354893ed9d4ea892f9998ed141cdd35e4bf20bcf9"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-ec442c3f00ebb6e0824ce1e63949d186503bca38ca8bfe1019933acfdb7798ff.csv",
+      "sha256": "ec442c3f00ebb6e0824ce1e63949d186503bca38ca8bfe1019933acfdb7798ff"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-ece39ce9fc7072c06c0a095f93ea4e467dab2f973b0703f2e46c2d2c70a9c05b.csv",
+      "sha256": "ece39ce9fc7072c06c0a095f93ea4e467dab2f973b0703f2e46c2d2c70a9c05b"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-f0768ee0c844e0416db00d0fb3d3d1eedc2c74ee2282278ad19189ec8d4a6a93.csv",
+      "sha256": "f0768ee0c844e0416db00d0fb3d3d1eedc2c74ee2282278ad19189ec8d4a6a93"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-f124eae494c7667267792b0f09119fa0823f14622d0eb6094136a36d62698ee5.csv",
+      "sha256": "f124eae494c7667267792b0f09119fa0823f14622d0eb6094136a36d62698ee5"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-f24ba4f36fbb54078e5f778d33d237cf034321fed94b5efb3e92d8c51867cf1e.csv",
+      "sha256": "f24ba4f36fbb54078e5f778d33d237cf034321fed94b5efb3e92d8c51867cf1e"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-f29c4fe5794bedad3300bc8d8add78b97731aa418307b627252b74967bcf5cc3.csv",
+      "sha256": "f29c4fe5794bedad3300bc8d8add78b97731aa418307b627252b74967bcf5cc3"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-f43f088dd6a555b7122c711151583d585fdbe461b1f0e53f095c4149891e5458.csv",
+      "sha256": "f43f088dd6a555b7122c711151583d585fdbe461b1f0e53f095c4149891e5458"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-f4e5682deb7c914c88d760d77fc4acda38ad3c226f6871a3df69e1e88203c346.csv",
+      "sha256": "f4e5682deb7c914c88d760d77fc4acda38ad3c226f6871a3df69e1e88203c346"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-f5131b49097e2068a9a6e7cd2fd57ecde7c14daf147353fabd0d268f565e5406.csv",
+      "sha256": "f5131b49097e2068a9a6e7cd2fd57ecde7c14daf147353fabd0d268f565e5406"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-f732dcc8c375c5c3129b68f431da2b6513b306d061bb69adcd9de33450f58f8d.csv",
+      "sha256": "f732dcc8c375c5c3129b68f431da2b6513b306d061bb69adcd9de33450f58f8d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-fc09717e47aa28d7baa9e18446bb8aa9c4439c1a1100c08172a4bf71555c0e33.csv",
+      "sha256": "fc09717e47aa28d7baa9e18446bb8aa9c4439c1a1100c08172a4bf71555c0e33"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-fe413e35f3ebaec0738a832efd70ab7fe0508774b48981da196f747bef3afe1d.csv",
+      "sha256": "fe413e35f3ebaec0738a832efd70ab7fe0508774b48981da196f747bef3afe1d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-fe74275095876f1d4df04ff8bccd713540fecda6b662c5fbd9f7b859c5b0aa94.csv",
+      "sha256": "fe74275095876f1d4df04ff8bccd713540fecda6b662c5fbd9f7b859c5b0aa94"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-fe84f79cf9c3802935ad3a084ffd6c36df551e7b3dbfc03bf3ea2bf15e96af1d.csv",
+      "sha256": "fe84f79cf9c3802935ad3a084ffd6c36df551e7b3dbfc03bf3ea2bf15e96af1d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/prvsiyan/submission.csv",
+      "sha256": "2835e2e4589485b2f69df40b8a431d1858b1301453869cfc36a6bf3e4c61b134"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/zhurunda/submission.csv",
+      "sha256": "6aa222de0875ca428c8a6f333eef616d392d4517a5b921574e5ce00ae4e28863"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-13d6ade4d1e9bae0d3bf9512782f0cd931157582c185b2cfe49724b76127d316.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-c6aacc032be47d3ded15e9a2e98d52683df42432e644e368e909f0c6f2af0c5b.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/kaggle-refresh/20261204-postmerge/mahdi/submission-e64d0f03a24e6b7b191107d269b9d4fc47352251ede8bfd1f8121d1e9c74f5d7.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    }
+  ],
+  "skipped_file_count": 3,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125231,
+  "valid": true,
+  "output_path": "work/harvest-20261204-postmerge-current.csv",
+  "output_sha256": "0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919",
+  "changes": []
+}

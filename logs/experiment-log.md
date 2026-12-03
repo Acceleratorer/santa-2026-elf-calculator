@@ -41,6 +41,18 @@
 
 # Experiment log
 
+## 2026-12-03 — post-merge portfolio replay negative control
+
+- Replayed the post-merge Mahdi/Raunak/Prvsiyan pool against the exact-valid 125,231 frontier.
+- The parameterized harvest accepted 145 complete SHA-256-unique portfolios; three partial files were skipped by exact-ID filtering, no candidate rows were invalid, and **0 strict row updates** were found.
+- The rebuilt output stayed valid and byte-identical at 125,231 (SHA-256 `0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919`).
+- Kaggle CLI at 12:01 UTC remained 122,651 for `Smart Santa 🎅`; top 1 remains unreached. No duplicate submission was made.
+- Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
+
+The 11:43 UTC Ishan/Raunak refresh independently checked five complete
+artifacts and also found zero strict updates; its compact provenance is kept in
+`evals/harvest-20261203T1141Z.json`.
+
 ## 2026-12-03 — post-125231 harvest and native optimizer negative controls
 
 - Audited 13 SHA-256-unique complete portfolios from the newest Kaggle kernels, including the 11:00 UTC Rudolph run; every row was exact-valid and supplied 0 strict updates over 125,231.
@@ -1136,4 +1148,4 @@
 
 - Downloaded the newly completed `b05204047elias/santa-2026-1-in-3-puzzles-overshoot-its-target` output.
 - Exact-ID audit accepted one complete portfolio; all rows were valid and supplied **0 strict updates** over 125,232.
-- No duplicate Kaggle submission was made. Evidence: `evals/harvest-20261204-elias.json`.
+- No duplicate Kaggle submission was made. Evidence: `evals/harvest-20261204-elias.json`.\n

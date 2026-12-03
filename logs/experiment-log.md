@@ -1058,3 +1058,11 @@
 - Scored holdout replay: 1,000/1,000 valid, 0 strict row improvements; candidate tied the 125,233 parent byte-for-byte.
 - No Kaggle submission was made. The experiment is a negative control on the scored frontier.
 - Evidence: `evals/atakan-v15-practice-scored-20261203.json`.
+
+
+## 2026-12-03 — fresh-first triwalk negative control
+
+- Ran 36 exact-search jobs across the 12 puzzles changed by the 125,233 frontier.
+- Used three fresh-first configurations (balanced, deep, and wide) at 20 seconds per job; all emitted programs were replay-safe or tied the input.
+- Found **0 strict row improvements** and kept the frontier unchanged. No duplicate Kaggle submission was made.
+- Evidence: evals/fresh-first-triwalk-negative-20261203.json.

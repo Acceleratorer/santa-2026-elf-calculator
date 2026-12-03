@@ -1,0 +1,42 @@
+{
+  "checked_at_utc": "2026-12-03T12:21:55Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919",
+  "frontier_path": "work/harvest-20261203-kernels-new.csv",
+  "frontier_score": 125231,
+  "candidate_files_unique": 4,
+  "candidate_artifacts": [
+    {
+      "path": "work/kaggle-refresh/20261203-triwalk-125230/submission.csv",
+      "sha256": "28d1855b3f67f8b6c3d695bb64e723d945a5618bc7d38569f8e5e0a7fcb519d4"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-triwalk-125230/submission_live_merge.csv",
+      "sha256": "a9bd623dbb5aa4190c86f59470915fd3682f8c102b1f838ae9df62cfec8b33a3"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-opprime-latest/submission.csv",
+      "sha256": "fe21801848a2ed88409c9f34b62aa1d1f15bbd884b87b8c24e47f875e1e0fba1"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-ishan-1211/submission.csv",
+      "sha256": "bac9625c47e1064b62814798cdb6621f09371629095242e6440ea1515f28e9e5"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 125230,
+  "valid": true,
+  "output_path": "work/harvest-20261203T1211Z-merge.csv",
+  "output_sha256": "1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7",
+  "changes": [
+    {
+      "puzzle_id": "scored_0558",
+      "previous_instructions": 105,
+      "instructions": 104,
+      "source": "work/kaggle-refresh/20261203-triwalk-125230/submission.csv"
+    }
+  ]
+}

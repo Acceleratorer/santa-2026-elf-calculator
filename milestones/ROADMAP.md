@@ -1,3 +1,11 @@
+## 2026-12-03 12:30 UTC — frontier 125,230
+
+- Goodpjw's Triwalk artifact supplied one strict valid row: `scored_0558` 105→104.
+- Independent exact replay passed all 1,000 rows at **125,230**; output SHA-256 is `1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7`.
+- Kaggle submission **59301760** returned **125,230**, matching local replay.
+- The live leader remains `Smart Santa 🎅` at 122,651; the verified gap is **2,579** and top 1 remains unreached.
+- Evidence: `evals/harvest-20261203T1211Z.json` and `evals/leaderboard-refresh-20261203T1230Z.json`.
+
 # Milestones
 
 ## 2026-12-03 12:01 UTC — post-merge pool negative control

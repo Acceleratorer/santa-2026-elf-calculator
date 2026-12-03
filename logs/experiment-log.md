@@ -1,3 +1,12 @@
+## 2026-12-03 — Triwalk refresh to 125,230
+
+- Audited four SHA-256-unique complete candidate portfolios against the exact-valid 125,231 frontier.
+- Goodpjw's Triwalk output supplied one strict exact-valid reduction: `scored_0558` 105→104.
+- Independent replay passed all 1,000 rows at **125,230 instructions**; output SHA-256 is `1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7`.
+- Kaggle submission **59301760** completed at public score **125,230**, matching exact replay.
+- The 12:30 UTC Kaggle CLI snapshot remains `Smart Santa 🎅` 122,651, `ghostmaxxx` 122,652, and `wata` 123,206; the verified gap is 2,579 and top 1 remains unreached.
+- Evidence: `evals/harvest-20261203T1211Z.json` and `evals/leaderboard-refresh-20261203T1230Z.json`.
+
 ## 2026-12-03 — Atakan v16 practice win, scored negative control
 
 - Compiled the newer Atakan v16 multiplier frontier source and replayed it exactly.

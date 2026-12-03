@@ -1,3 +1,9 @@
+## 2026-12-03 12:46 UTC — post-125230 negative control
+
+- Four fresh complete portfolios were valid but supplied **0 strict updates** against 125,230.
+- The benchmark v5.1 research package identifies register-aware scheduling as the highest-value open direction; `scored_0129` has a 255-value set whose best known schedule peaks at 49 registers.
+- No submission was made. Evidence: `evals/harvest-20261203T1245Z.json`.
+
 ## 2026-12-03 12:30 UTC — frontier 125,230
 
 - Goodpjw's Triwalk artifact supplied one strict valid row: `scored_0558` 105→104.

@@ -1,3 +1,7 @@
+## 2026-12-03 12:46 UTC — post-125230 artifact negative control
+
+Four newly run complete portfolios from Elias, Mahdi, Ozertuu, and Ishan were exact-audited against the 125,230 frontier. All selected rows were valid; the audit found **0 invalid candidate rows** and **0 strict row updates**, with the rebuilt output byte-identical at SHA-256 `1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7`. Benchmark v5.1 was downloaded for research only and contains no competition submission rows. Evidence: [`harvest-20261203T1245Z.json`](harvest-20261203T1245Z.json).
+
 ## Current checkpoint — 2026-12-03 12:30 UTC
 
 The exact-valid local frontier is **125,230 instructions** across all 1,000 scored puzzles. Goodpjw's Triwalk artifact supplied one strict row reduction (`scored_0558`, 105 → 104). Independent replay passed all 1,000 rows, and Kaggle submission **59301760** returned 125,230. The live Kaggle CLI snapshot reports `Smart Santa 🎅` at **122,651**, `ghostmaxxx` at **122,652**, and `wata` at **123,206**; the verified gap is **2,579 instructions** and top 1 remains unreached. Evidence: [`harvest-20261203T1211Z.json`](harvest-20261203T1211Z.json), [`leaderboard-refresh-20261203T1230Z.json`](leaderboard-refresh-20261203T1230Z.json), and [`current-baseline.json`](current-baseline.json).

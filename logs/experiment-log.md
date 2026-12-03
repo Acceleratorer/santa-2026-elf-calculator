@@ -1,3 +1,10 @@
+## 2026-12-03 — post-125230 artifact and benchmark audit
+
+- Audited four newly run complete Kaggle portfolios from Elias, Mahdi, Ozertuu, and Ishan against 125,230.
+- All selected rows were valid; **0 invalid candidate rows** and **0 strict row updates**. The rebuilt output stayed byte-identical at 125,230 (SHA-256 `1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7`).
+- Downloaded Alexahern benchmark v5.1 for research only. Its useful conclusion is that the named tail `(0,4)/(0,3)` class is measured-closed at 6–8; the remaining actionable opening is register-aware search, including the 255-value/49-register `scored_0129` case.
+- No duplicate submission was made. Evidence: `evals/harvest-20261203T1245Z.json`.
+
 ## 2026-12-03 — Triwalk refresh to 125,230
 
 - Audited four SHA-256-unique complete candidate portfolios against the exact-valid 125,231 frontier.

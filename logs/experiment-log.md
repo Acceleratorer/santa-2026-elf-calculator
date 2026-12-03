@@ -49,6 +49,14 @@
   found against the 125,233 frontier. No duplicate submission was made.
 - Evidence: `evals/harvest-20261204-wave2-audit.json`.
 
+## 2026-12-03 — third public-kernel wave
+
+- Audited Mahdi's refreshed public merger and ByteTraveller's 125,233 verified
+  frontier.
+- Both portfolios were exact-valid and supplied **0 strict row updates**;
+  rebuilt output stayed at 125,233.
+- Evidence: `evals/harvest-20261204-wave3-audit.json`.
+
 ## 2026-12-03 — late Kaggle refresh and optimizer timeout
 
 - Audited the Ishan dataset updated at 23:54 UTC, Avazaku's live-range

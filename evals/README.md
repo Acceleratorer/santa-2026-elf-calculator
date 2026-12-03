@@ -204,3 +204,11 @@ valid; the audit found **0 strict row updates** and rebuilt the same frontier.
 No duplicate submission was made.
 
 Evidence: `harvest-20261204-wave2-audit.json`.
+
+## 2026-12-03 third public-kernel wave
+
+Mahdi's refreshed public merger and ByteTraveller's 125,233 verified frontier
+were exact-audited against 125,233. Both complete portfolios were valid; the
+audit found **0 strict row updates** and rebuilt the same frontier.
+
+Evidence: `harvest-20261204-wave3-audit.json`.

@@ -633,3 +633,8 @@ The fresh seven-artifact wave was exact-valid but supplied zero strict row updat
 ### 2026-12-03 — frontier 125,229
 
 A fresh Ishan dataset refresh supplied `scored_0953` at 169 instructions (170→169). The exact-valid frontier is now **125,229** and Kaggle submission `59308881` matches. The next search should target new lineage bytes or a materially different synthesis state. Evidence: `evals/live-refresh-20261203.json`.
+
+
+### 2026-12-03 16:26 UTC — post-frontier public wave
+
+The latest Mahdi submission-harvest dataset (159 complete portfolios) and seven fresh public kernels were exact-audited against 125,229. All accepted rows were valid and yielded zero strict updates; the rebuilt output stayed at 125,229. The CLI leader is Smart Santa at 122,651, leaving a verified 2,578-instruction gap. Require new lineage bytes or a materially different synthesis state before repeating this harvest family. Evidence: `evals/live-refresh-20261203-harvest-wave.json`, `evals/live-refresh-20261203-new-kernels.json`, `evals/live-refresh-20261203-ozertuu-asterios.json`, and `evals/leaderboard-refresh-20261203T1626Z.json`.

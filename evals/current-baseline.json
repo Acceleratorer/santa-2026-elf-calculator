@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-03T15:51:04Z",
+  "checked_at_utc": "2026-12-03T16:26:02Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2379,10 +2379,10 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-03T15:51:04Z",
+    "checked_at_utc": "2026-12-03T16:26:02Z",
     "best_score": 122651,
     "second_score": 122652,
-    "best_team_name": "Smart Santa 🎅",
+    "best_team_name": "Smart Santa \ud83c\udf85",
     "second_team_name": "ghostmaxxx",
     "visibility": "public leaderboard",
     "gap_to_snapshot": 2578,
@@ -2701,14 +2701,14 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-03T15:51:04Z",
+    "checked_at_utc": "2026-12-03T16:26:02Z",
     "competition": "santa-2026",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
     "source": "Kaggle CLI",
     "visible_rows": 20,
     "top3": [
       {
-        "team_name": "Smart Santa 🎅",
+        "team_name": "Smart Santa \ud83c\udf85",
         "score": 122651,
         "team_id": 17385452
       },
@@ -2726,13 +2726,13 @@
     "verified_local_frontier": 125229,
     "gap_to_verified_local": 2578,
     "top1_reached": false,
-    "raw_capture": "work/leaderboard-20261203T1545Z.json"
+    "raw_capture": "work/leaderboard-20261203T1626Z.json"
   },
-  "latest_new_artifacts_audit": "evals/live-refresh-20261203.json",
+  "latest_new_artifacts_audit": "evals/live-refresh-20261203-harvest-wave.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261203T1551Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261203T1626Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
-  "latest_post_frontier_audit": "evals/live-refresh-20261203.json",
+  "latest_post_frontier_audit": "evals/live-refresh-20261203-harvest-wave.json",
   "latest_leaderboard_history_snapshot": {
     "checked_at_utc": "2026-12-02T06:00:48Z",
     "competition": "santa-2026",
@@ -2754,5 +2754,15 @@
   "latest_frontier_refresh": "evals/live-refresh-20261203.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
   "latest_dataset_negative_control": "evals/harvest-20261203-post-frontier-datasets.json",
-  "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json"
+  "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json",
+  "latest_late_refresh_negative_control": {
+    "artifacts_audit": "evals/live-refresh-20261203-harvest-wave.json",
+    "new_kernel_audit": "evals/live-refresh-20261203-new-kernels.json",
+    "ozertuu_asterios_audit": "evals/live-refresh-20261203-ozertuu-asterios.json",
+    "frontier_score": 125229,
+    "strict_row_updates": 0,
+    "valid": true,
+    "output_sha256": "b46e0d057e71c674bd8e0a0567852964fd56ca5b728f04e8da5f67fd74ec9ad3",
+    "checked_at_utc": "2026-12-03T16:26:02Z"
+  }
 }

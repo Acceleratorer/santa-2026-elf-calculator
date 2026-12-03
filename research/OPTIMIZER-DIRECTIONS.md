@@ -1,3 +1,10 @@
+## 2026-12-03 12:46 UTC — new research gate
+
+- Four fresh complete public portfolios exact-audited against 125,230: **0 strict updates**, 0 invalid rows, output hash unchanged.
+- Alexahern benchmark v5.1 adds a stronger counting bound (32,768), closes the named 6–8 tail class under its measured scope, and leaves register pressure as the actionable search frontier.
+- Concrete target: `scored_0129` has a valid 255-value set but the best known schedule needs 49 registers; a 48-register schedule would save one instruction. Treat this as an open, bounded probe rather than a claim of infeasibility.
+- Do not submit until a register-aware candidate is exact-valid across all 1,000 rows.
+
 ## Latest checkpoint — 2026-12-03 12:30 UTC
 
 - Verified local frontier: **125,230 instructions** over all 1,000 scored puzzles.

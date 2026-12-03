@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-12-03T02:16:49Z",
+  "frontier_score": 125233,
+  "frontier_sha256": "588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d",
+  "puzzles": [
+    "scored_0139",
+    "scored_0172",
+    "scored_0269",
+    "scored_0527",
+    "scored_0582",
+    "scored_0688",
+    "scored_0724",
+    "scored_0764",
+    "scored_0817",
+    "scored_0839",
+    "scored_0861",
+    "scored_0903"
+  ],
+  "configurations": [
+    "balanced: rb=0.85 deep=0.4 pu0=0.02 pu1=0.0005",
+    "deep: rb=0.6 deep=0.1 pu0=0.04 pu1=0.0001",
+    "wide: rb=0.85 deep=0.2 pu0=0.08 pu1=0.00001"
+  ],
+  "attempted": 36,
+  "strict_row_updates": 0,
+  "invalid_candidates": 0,
+  "conclusion": "Fresh-first triwalk on the 12 puzzles changed by the 125233 frontier produced no strict shorter candidate across 36 exact-search runs."
+}

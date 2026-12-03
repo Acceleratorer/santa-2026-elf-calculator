@@ -33,6 +33,11 @@
 
 ## M4 — Close the public leaderboard gap · active
 
+- Verified local frontier: **125,233 instructions** across all 1,000 scored puzzles.
+- Kaggle CLI snapshot at 2026-12-03 02:08 UTC: `ghostmaxxx` **122,988**; verified gap **2,245 instructions**. Top 1 remains unreached.
+- The latest Alex refresh and eight additional public portfolios were exact-valid with **0 strict row updates**; see `evals/harvest-20261203-alex-0201.json` and `evals/harvest-20261203-public-refresh.json`.
+- A fresh-first triwalk pilot ran 36 searches across the 12 puzzles changed by the 125,233 frontier, with **0 strict updates**; raw output is ignored under `work/`.
+
 - Verified local frontier: **125,251 instructions**.
 - Kaggle public leaderboard snapshot at 2026-11-30 18:08 UTC: **123,393**.
 - Current gap at the latest live check: **1,964 instructions**. Lower scores rank higher.

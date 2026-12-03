@@ -2,21 +2,10 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton’s fresh Rudolph kernel supplied one exact-valid strict reduction on `scored_0606` (148 → 147). Kaggle submission `59296190` returned **125,231**, matching local replay. The latest Kaggle CLI snapshot at 12:01 UTC still shows `Smart Santa 🎅` at **122,651**, with `ghostmaxxx` at **122,652**; the exact-valid local frontier leaves a **2,580-instruction gap** and top 1 remains unreached. A replay of the 145 complete portfolios in the post-merge pool found no further strict update; three partial files were skipped by exact-ID filtering. Provenance is recorded in `evals/harvest-20261203-kernels-new.json`, `evals/harvest-20261203T1112Z.json`, `evals/harvest-20261204-postmerge-current.json`, `evals/leaderboard-refresh-20261203T1201Z.json`, and `evals/current-baseline.json`.
+## Current checkpoint — 2026-12-03 12:30 UTC
 
+The latest verified local portfolio is **125,230 instructions** across all 1,000 scored puzzles. Goodpjw's fresh Triwalk artifact supplied one exact-valid strict reduction on `scored_0558` (105 → 104). Independent replay passed all rows, and Kaggle submission `59301760` returned **125,230**, matching local replay. The live Kaggle CLI snapshot still shows `Smart Santa 🎅` at **122,651**, `ghostmaxxx` at **122,652**, and `wata` at **123,206**; the verified gap is **2,579 instructions** and top 1 remains unreached. Provenance is recorded in `evals/harvest-20261203T1211Z.json`, `evals/leaderboard-refresh-20261203T1230Z.json`, and `evals/current-baseline.json`.
 
-The preceding X-Ray dataset and three public-kernel audit covered 14
-SHA-256-unique complete portfolios and found no strict update. See
-`evals/harvest-20261202-new.json` and
-`milestones/2026-12-02-new-artifact-harvest.md`.
-
-An earlier public refresh checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. It is retained as historical evidence in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
-
-A read-only scan of all 261 Hansen `*.json.gz` artifacts decompressed successfully, walked 4,413,679 JSON nodes, and found 1,026 program-shaped values. None was a strict, validator-valid improvement over 125,262; details are in `evals/hansen-json-gz-audit-20261202.json`. A fresh public HYPERWALK/DAG-LNS merge then reached 125,260; a 25-row HYPERWALK hotspot probe found no further strict improvement.
-
-The Prvsiyan and later public refreshes are retained as historical provenance;
-the current frontier is recorded in the checkpoint above and in
-`evals/current-baseline.json`.
 
 ## Historical refresh — 2026-12-01 16:57 UTC
 

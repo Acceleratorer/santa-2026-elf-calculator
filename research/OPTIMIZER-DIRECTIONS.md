@@ -1,3 +1,11 @@
+## Latest checkpoint — 2026-12-03 12:30 UTC
+
+- Verified local frontier: **125,230 instructions** over all 1,000 scored puzzles.
+- Goodpjw Triwalk supplied `scored_0558` at 104 instructions, improving 105→104.
+- Kaggle submission **59301760** returned 125,230 and matched independent replay.
+- The public leader is 122,651; the local gap is 2,579. Top 1 remains unreached.
+- Continue only with new lineage bytes or a materially different synthesis state; the current repeated public pool has already been audited.
+
 # Optimizer directions
 
 ## Current state

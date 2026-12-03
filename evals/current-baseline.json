@@ -1,26 +1,26 @@
 {
-  "checked_at_utc": "2026-12-03T12:01:35Z",
+  "checked_at_utc": "2026-12-03T12:30:18Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125231,
+  "verified_local_score": 125230,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/harvest-20261203T1112Z.json",
+  "latest_refresh": "evals/harvest-20261203T1211Z.json",
   "current_frontier": {
-    "score": 125231,
-    "output_path": "work/harvest-20261203-kernels-new.csv",
-    "output_sha256": "0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919",
+    "score": 125230,
+    "output_path": "work/harvest-20261203T1211Z-merge.csv",
+    "output_sha256": "1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7",
     "strict_improvements": 1,
     "changed_puzzles": [
-      "scored_0606"
+      "scored_0558"
     ],
-    "source_artifact_sha256": "3f5ad028afe88f72c9fe1ef5ae62a35e91c1be2f57ce803593e0bae146b9c269",
-    "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
-    "source_version": "kernel run 2026-12-03T09:00:52Z"
+    "source_artifact_sha256": "28d1855b3f67f8b6c3d695bb64e723d945a5618bc7d38569f8e5e0a7fcb519d4",
+    "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-230",
+    "source_version": "kernel artifacts refreshed 2026-12-03T12:11Z"
   },
   "public_candidate_replays": [
     {
@@ -2379,13 +2379,13 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-03T12:01:35Z",
+    "checked_at_utc": "2026-12-03T12:30:18Z",
     "best_score": 122651,
     "second_score": 122652,
     "best_team_name": "Smart Santa 🎅",
     "second_team_name": "ghostmaxxx",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 2580,
+    "gap_to_snapshot": 2579,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
     "third_score": 123206,
@@ -2395,13 +2395,22 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59296190",
-    "file": "work/harvest-20261203-kernels-new.csv",
+    "ref": "59301760",
+    "file": "work/harvest-20261203T1211Z-merge.csv",
     "status": "COMPLETE",
-    "public_score": 125231,
+    "public_score": 125230,
     "exact_replay_matches": true
   },
   "submissions": [
+    {
+      "ref": "59301760",
+      "file": "work/harvest-20261203T1211Z-merge.csv",
+      "status": "COMPLETE",
+      "public_score": 125230,
+      "local_score": 125230,
+      "exact_replay_matches": true,
+      "message": "Goodpjw Triwalk artifact supplied scored_0558 105->104; independent replay matches Kaggle."
+    },
     {
       "ref": "59296190",
       "file": "harvest-20261203-kernels-new.csv",
@@ -2650,16 +2659,16 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 2580,
+  "local_gap_to_public_leader": 2579,
   "latest_harvest_audit": {
-    "record": "evals/harvest-20261204-postmerge-current.json",
-    "candidate_files_unique": 145,
-    "skipped_file_count": 3,
+    "record": "evals/harvest-20261203T1211Z.json",
+    "candidate_files_unique": 4,
+    "skipped_file_count": 0,
     "invalid_candidate_rows": 0,
-    "strict_row_updates": 0,
-    "score": 125231,
+    "strict_row_updates": 1,
+    "score": 125230,
     "valid": true,
-    "output_sha256": "0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919"
+    "output_sha256": "1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7"
   },
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -2672,7 +2681,7 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/harvest-20261204-postmerge-current.json",
+  "latest_negative_control": "evals/harvest-20261203T1211Z.json",
   "latest_optimizer_audit": "evals/congruence-and-fresh-kernel-audit-20261202.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
@@ -2683,7 +2692,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-03T12:01:35Z",
+    "checked_at_utc": "2026-12-03T12:30:18Z",
     "competition": "santa-2026",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
     "source": "Kaggle CLI",
@@ -2694,16 +2703,18 @@
     "second_team_name": "ghostmaxxx",
     "third_score": 123206,
     "third_team_name": "wata",
-    "verified_local_frontier": 125231,
-    "gap_to_verified_local": 2580,
+    "verified_local_frontier": 125230,
+    "gap_to_verified_local": 2579,
     "top1_reached": false,
-    "raw_capture": "work/leaderboard-20261203T1201Z.json"
+    "raw_capture": "work/leaderboard-20261203T1230Z.json",
+    "submission_ref": "59301760",
+    "submission_score": 125230
   },
-  "latest_new_artifacts_audit": "evals/harvest-20261204-postmerge-current.json",
+  "latest_new_artifacts_audit": "evals/harvest-20261203T1211Z.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261203T1201Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261203T1230Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
-  "latest_post_frontier_audit": "evals/harvest-20261204-postmerge-current.json",
+  "latest_post_frontier_audit": "evals/harvest-20261203T1211Z.json",
   "latest_leaderboard_history_snapshot": {
     "checked_at_utc": "2026-12-02T06:00:48Z",
     "competition": "santa-2026",
@@ -2722,7 +2733,7 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/frontier-refresh-20261203T1952Z.json",
+  "latest_frontier_refresh": "evals/harvest-20261203T1211Z.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
   "latest_dataset_negative_control": "evals/harvest-20261203-post-frontier-datasets.json",
   "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json"

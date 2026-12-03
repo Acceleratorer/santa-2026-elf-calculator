@@ -609,4 +609,16 @@ was made. Evidence: `evals/harvest-20261204-postmerge.json`.
 
 The newest Elias kernel output was exact-audited against the 125,232 frontier.
 One complete portfolio was accepted, with 0 strict updates and no submission.
-Evidence: `evals/harvest-20261204-elias.json`.\n
+Evidence: `evals/harvest-20261204-elias.json`.`r`n
+### 2026-12-03 — live-kernel harvest negative control
+
+The latest public kernel wave (Elf Forge, Fire_Fir, Junmiaotiao, Masakane, Mahdi) was exact-audited against 125,230. Four complete portfolios were valid and yielded 0 strict updates. The next useful gate is a new lineage or a structurally different synthesis state.
+
+Evidence: `evals/harvest-20261203-live.json`.
+
+
+### 2026-12-03 — register-wall and partial-bank follow-up
+
+The partial register-wall bank was audited row-wise (2,114 valid rows) and the highest-pressure 160 frontier rows were searched for algebraic graph rewrites. Neither path produced a strict exact-valid improvement. The next useful gate remains new lineage bytes or a synthesis state that changes the value/search space.
+
+Evidence: `evals/partial-bank-audit-20261203.json`, `evals/register-wall-rewrite-20261203.json`.

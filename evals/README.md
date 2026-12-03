@@ -233,4 +233,15 @@ Mahdi's refreshed public merger and ByteTraveller's 125,233 verified frontier
 were exact-audited against 125,233. Both complete portfolios were valid; the
 audit found **0 strict row updates** and rebuilt the same frontier.
 
-Evidence: `harvest-20261204-wave3-audit.json`.\n
+Evidence: `harvest-20261204-wave3-audit.json`.`r`n## 2026-12-03 live kernel wave
+
+- Downloaded the newest available public kernel outputs: Elf Forge, Fire_Fir, Junmiaotiao, Masakane, and Mahdi.
+- Exact-ID harvest accepted **4 complete portfolios**; all selected rows were valid and supplied **0 strict row updates** over the 125,230 frontier.
+- The rebuilt output stayed at 125,230; no duplicate submission was made.
+- Evidence: `evals/harvest-20261203-live.json`.
+
+## 2026-12-03 14:17 UTC — current frontier and negative controls
+
+The exact-valid local frontier remains **125,230 instructions** across all 1,000 scored puzzles. The fresh Kaggle CLI snapshot shows Smart Santa at **122,651**, ghostmaxxx at **122,652**, and wata at **123,206**; the verified local gap is **2,579 instructions**, so top 1 has not been reached.
+
+Three follow-up audits were negative controls: the live public-kernel wave found 0 strict updates, the 2,114-row register-wall bank found 0 strict updates, and graph rewrites over 160 pressure-48 rows found 0 strict exact-valid updates. No duplicate submission was made. Evidence: `evals/harvest-20261203-live.json`, `evals/partial-bank-audit-20261203.json`, `evals/register-wall-rewrite-20261203.json`, and `evals/leaderboard-refresh-20261203T1415Z.json`.

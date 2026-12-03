@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-12-03T14:14:49Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7",
+  "frontier_path": "work/harvest-20261203T1355-merge.csv",
+  "frontier_score": 125230,
+  "candidate_files_unique": 4,
+  "candidate_artifacts": [
+    {
+      "path": "work/kaggle-refresh/20261203-live-kienngx__elf-forge-public-frontier/submission.csv",
+      "sha256": "fe96b3eaeca9c4511f1d91c2dab0985cd2af72324a9e4d3d35a9591e07015c32"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-live-firefir__santa-2026-open-frontier-overview-lb-125-235/submission.csv",
+      "sha256": "cf529e71be304693268f5b9c661867763099ffdbc3e9b0b568c4ef1d2d06b97d"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-live-junmiaotiao__santa2026-elf-calculator/submission.csv",
+      "sha256": "d3096bd5528ecf529d40ada969991eb422d74f0415f29eae5330580d5c270cc8"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-live-mahdiseddigh__santa-2026-public-submission-merger/submission.csv",
+      "sha256": "3a4fef1536093b2e22ae9a032aeefa04d7c757d9b789de79fbb97f86fcd09e05"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125230,
+  "valid": true,
+  "output_path": "work/harvest-20261203-live-merge.csv",
+  "output_sha256": "1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7",
+  "changes": []
+}

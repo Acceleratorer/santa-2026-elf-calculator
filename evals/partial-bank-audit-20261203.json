@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-03T14:12:12Z",
+  "source": "work/kaggle-refresh/20261203-1355-wall-dataset/bank.csv",
+  "frontier": "work/harvest-20261203T1355-merge.csv",
+  "frontier_score": 125230,
+  "rows_scanned": 2114,
+  "invalid_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125230,
+  "valid": true,
+  "changes": [],
+  "output": "work/partial-bank-1355-merge.csv",
+  "output_sha256": "1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7"
+}

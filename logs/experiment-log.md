@@ -1,3 +1,9 @@
+## 2026-12-03 register-aware `scored_0129` probe
+
+- Audited the 255-value DAG and confirmed the supplied order reaches a 49-register wall.
+- Ran 20,000 bounded randomized topological list schedules with exact validation; 0 valid 48-register candidates and 0 strict row updates.
+- No Kaggle submission was made. Evidence: `evals/register-aware-0129-negative-20261203.json`.
+
 ## 2026-12-03 — post-125230 artifact and benchmark audit
 
 - Audited four newly run complete Kaggle portfolios from Elias, Mahdi, Ozertuu, and Ishan against 125,230.

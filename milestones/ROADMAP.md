@@ -1,3 +1,7 @@
+## 2026-12-03 register-aware scheduling checkpoint
+
+The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: its published order peaks at 49 registers, and a 20,000-attempt randomized topological scheduler found no exact-valid 48-register schedule. Keep the frontier at 125,230; future work needs a changed value set, rematerialization, or new public lineage bytes.
+
 ## 2026-12-03 12:46 UTC — post-125230 negative control
 
 - Four fresh complete portfolios were valid but supplied **0 strict updates** against 125,230.

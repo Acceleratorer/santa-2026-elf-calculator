@@ -1,6 +1,12 @@
 # Research sources
 
-Last checked 2026-12-03 12:30 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-03 15:51 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-03 15:51 UTC frontier refresh
+
+- [Ishan Karnick — Frontier Programs](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs) was refreshed at 15:27 UTC and replayed locally. Its submission supplied `scored_0953` at 169 instructions, improving the merged frontier from 125,230 to **125,229**.
+- [Evgen Dvorkin — Arithmetic Program Atlas](https://www.kaggle.com/datasets/evgendvorkin/santa-2026-arithmetic-program-atlas), [Sefa Cicek — HYPERWALK programs](https://www.kaggle.com/datasets/sefacicek46/santa-2026-hyperwalk-programs-127988), and [Alex Chilton — Rudolph programs](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs) were also audited; they supplied no strict rows.
+- Exact replay and Kaggle submission `59308881` agree at 125,229. Evidence: `evals/live-refresh-20261203.json`, `evals/leaderboard-refresh-20261203T1551Z.json`, and `evals/current-baseline.json`.
 
 ## Competition pages and data
 

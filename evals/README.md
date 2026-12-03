@@ -247,3 +247,9 @@ The exact-valid local frontier remains **125,230 instructions** across all 1,000
 Three follow-up audits were negative controls: the live public-kernel wave found 0 strict updates, the 2,114-row register-wall bank found 0 strict updates, and graph rewrites over 160 pressure-48 rows found 0 strict exact-valid updates. No duplicate submission was made. Evidence: `evals/harvest-20261203-live.json`, `evals/partial-bank-audit-20261203.json`, `evals/register-wall-rewrite-20261203.json`, and `evals/leaderboard-refresh-20261203T1415Z.json`.
 - `low-jaccard-recombination-20261203.json` records the ten-row sequential shared-trunk CP-SAT negative control.
 - `harvest-20261203-wave2.json` records the seven-artifact public-kernel negative control.
+
+## 2026-12-03 15:51 UTC frontier refresh
+
+The Ishan frontier dataset supplied one strict exact-valid reduction on `scored_0953` (170 → 169). The four-dataset audit passed all 1,000 rows and rebuilt **125,229** instructions; Kaggle submission `59308881` returned the same score. Evgeny, Sefa, and Alex artifacts supplied zero additional strict rows.
+
+Evidence: `live-refresh-20261203.json`, `leaderboard-refresh-20261203T1551Z.json`, and `current-baseline.json`.

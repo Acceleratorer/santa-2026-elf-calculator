@@ -629,3 +629,7 @@ The first sequential low-Jaccard shared-trunk synthesis probe was exact-valid bu
 ### 2026-12-03 — second live-kernel wave negative control
 
 The fresh seven-artifact wave was exact-valid but supplied zero strict row updates over 125,230. Keep the frontier unchanged and require new lineage bytes or a different synthesis state before repeating this harvest family. Evidence: `evals/harvest-20261203-wave2.json`.
+
+### 2026-12-03 — frontier 125,229
+
+A fresh Ishan dataset refresh supplied `scored_0953` at 169 instructions (170→169). The exact-valid frontier is now **125,229** and Kaggle submission `59308881` matches. The next search should target new lineage bytes or a materially different synthesis state. Evidence: `evals/live-refresh-20261203.json`.

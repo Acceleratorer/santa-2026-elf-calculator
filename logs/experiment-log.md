@@ -1191,3 +1191,7 @@ A sequential CP-SAT recombination probe used four loadable submission banks plus
 ### 2026-12-03 — second live-kernel wave negative control
 
 Seven fresh public candidate artifacts (Sharad v66, Sefa beam-dict, Pablo, Hyzentech, Ghazaros, Subrata, and Linjunren W14b) were exact-audited against the 125,230 frontier. All accepted rows were valid and yielded zero strict updates; the frontier stayed unchanged and no submission was made. Evidence: `evals/harvest-20261203-wave2.json`.
+
+### 2026-12-03 — frontier 125,229
+
+The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `scored_0953` (170→169). Evgeny Atlas, Sefa HYPERWALK, and Alex Rudolph artifacts were audited in the same batch and supplied no additional strict rows. Exact replay passed all 1,000 rows at **125,229**; Kaggle submission **59308881** returned **125,229**. The live leader is Smart Santa at **122,651**, leaving a verified gap of **2,578**. Evidence: `evals/live-refresh-20261203.json`, `evals/leaderboard-refresh-20261203T1551Z.json`.

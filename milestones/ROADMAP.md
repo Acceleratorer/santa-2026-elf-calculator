@@ -33,16 +33,11 @@
 
 ## M4 — Close the public leaderboard gap · active
 
-- Verified local frontier: **125,232 instructions** across all 1,000 scored puzzles. The 125,233 figure below is historical context from the prior refresh.
-- Kaggle CLI snapshot at 2026-12-03 02:08 UTC: `ghostmaxxx` **122,988**; verified gap **2,245 instructions**. Top 1 remains unreached.
-- The latest Alex refresh and eight additional public portfolios were exact-valid with **0 strict row updates**; see `evals/harvest-20261203-alex-0201.json` and `evals/harvest-20261203-public-refresh.json`.
-- A fresh-first triwalk pilot ran 36 searches across the 12 puzzles changed by the 125,233 frontier, with **0 strict updates**; raw output is ignored under `work/`.
-
-- Verified local frontier: **125,251 instructions**.
-- Kaggle public leaderboard snapshot at 2026-11-30 18:08 UTC: **123,393**.
-- Current gap at the latest live check: **1,964 instructions**. Lower scores rank higher.
-- Latest source manifest: `evals/frontier-refresh-2026-12-01T1311Z.json`.
-- Keep local exact-replay scores separate from Kaggle submission scores.
+- Verified local frontier: **125,231 instructions** across all 1,000 scored puzzles.
+- Kaggle CLI snapshot after submission 59296190 at 2026-12-03 09:35 UTC: `Smart Santa 🎅` **122,654**, `ghostmaxxx` **122,922**, and `wata` **123,206**; verified gap **2,577 instructions**. Top 1 remains unreached. Evidence: `evals/leaderboard-refresh-20261203T0935Z.json`.
+- The latest Alex refresh and seven other complete portfolios were exact-valid with **1 strict row update** (`scored_0606` 148→147); see `evals/harvest-20261203-kernels-new.json`.
+- A prior fresh-first triwalk pilot ran 36 searches against the 125,233 frontier with **0 strict updates**; it remains historical negative-control evidence under `evals/` and raw output is ignored under `work/`.
+- The current source manifest is `evals/harvest-20261203-kernels-new.json`; keep local exact-replay scores separate from Kaggle submission scores.
 
 ### 2026-12-02 workspace audit checkpoint
 

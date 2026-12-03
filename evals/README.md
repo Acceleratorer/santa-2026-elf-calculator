@@ -1,3 +1,7 @@
+## Current checkpoint — 2026-12-03 09:35 UTC
+
+The exact-valid local frontier is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton's fresh Rudolph kernel supplied one strict row reduction (`scored_0606`, 148 → 147). Kaggle submission **59296190** returned 125,231 and matched exact replay. The latest Kaggle CLI snapshot shows `Smart Santa 🎅` at **122,654**, `ghostmaxxx` at **122,922**, and `wata` at **123,206**; the verified gap is **2,577 instructions** and top 1 remains unreached. Evidence: [`harvest-20261203-kernels-new.json`](harvest-20261203-kernels-new.json), [`leaderboard-refresh-20261203T0935Z.json`](leaderboard-refresh-20261203T0935Z.json), and [`current-baseline.json`](current-baseline.json).
+
 ## 2026-12-02 post-125233 rerun negative control
 
 The latest Rudolph kernel rerun plus refreshed Ishan and Hillside artifacts were audited against the exact-valid **125,233** frontier. Four SHA-256-unique complete portfolios were checked; all selected rows were valid and **0 strict row updates** were found. The rebuilt output remained byte-identical with SHA-256 `588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d`. No duplicate submission was made. Evidence: [`harvest-20261203-rerun-wave.json`](harvest-20261203-rerun-wave.json).
@@ -16,7 +20,7 @@ The final local Kaggle refresh audited **164 SHA-256-unique complete portfolios*
 
 # Evaluations
 
-## Current checkpoint — 2026-12-03 03:40 UTC
+## Historical checkpoint — 2026-12-03 03:40 UTC
 
 The exact-valid local frontier is **125,232 instructions**. The fresh `eldlabl0/elf-calculato-structural-analysis` kernel supplied one strict row reduction (`scored_0953`, 171 → 170). Its `submission.csv` artifact is SHA-256 `D3096BD5528ECF529D40ADA969991EB422D74F0415F29EAE5330580D5C270CC8`, from the completed kernel run at 2026-12-03 03:30:38 UTC. Kaggle submission `59283913` returned 125,232 and matched exact replay. The visible CLI leader is `ghostmaxxx` at **122,977**, leaving a **2,255-instruction gap**; top 1 has not been reached. Evidence: [`harvest-20261204-kernels-new.json`](harvest-20261204-kernels-new.json) and [`current-baseline.json`](current-baseline.json).
 

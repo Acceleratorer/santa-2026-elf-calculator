@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,232 instructions** across all 1,000 scored puzzles. A fresh `eldlabl0/elf-calculato-structural-analysis` kernel supplied one exact-valid strict reduction on `scored_0953` (171 → 170). Kaggle submission `59283913` returned **125,232**, matching local replay. The latest visible Kaggle CLI leader is `ghostmaxxx` at **122,977**, leaving a **2,255-instruction gap**; top 1 remains unreached. Provenance is recorded in `evals/harvest-20261204-kernels-new.json` and `evals/current-baseline.json`.
+The latest verified local portfolio is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton’s fresh Rudolph kernel supplied one exact-valid strict reduction on `scored_0606` (148 → 147). Kaggle submission `59296190` returned **125,231**, matching local replay. The latest Kaggle CLI leader is `Smart Santa 🎅` at **122,654**, with `ghostmaxxx` at **122,922**; the exact-valid local frontier leaves a **2,577-instruction gap** and top 1 remains unreached. Provenance is recorded in `evals/harvest-20261203-kernels-new.json`, `evals/leaderboard-refresh-20261203T0935Z.json`, and `evals/current-baseline.json`.
 
 
 The preceding X-Ray dataset and three public-kernel audit covered 14

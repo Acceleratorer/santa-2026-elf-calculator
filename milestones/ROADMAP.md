@@ -38,7 +38,7 @@
 - The latest Alex refresh and seven other complete portfolios were exact-valid with **1 strict row update** (`scored_0606` 148→147); see `evals/harvest-20261203-kernels-new.json`.
 - A prior fresh-first triwalk pilot ran 36 searches against the 125,233 frontier with **0 strict updates**; it remains historical negative-control evidence under `evals/` and raw output is ignored under `work/`.
 - The current source manifest is `evals/harvest-20261203-kernels-new.json`; keep local exact-replay scores separate from Kaggle submission scores.
-- The 11:05 UTC leaderboard refresh shows `Smart Santa 🎅` at 122,651 and `ghostmaxxx` at 122,652 (gap 2,580). Thirteen fresh complete portfolios plus a 250-row native `elfopt` pass supplied 0 strict updates; evidence is in `evals/harvest-20261203T1112Z.json`, `evals/native-elfopt-20261203T1105Z.json`, and `evals/leaderboard-refresh-20261203T1105Z.json`.
+- The latest post-frontier audit checked 13 fresh complete portfolios and a 250-row native `elfopt` pass: 0 strict updates and 0 invalid rows. See `evals/harvest-20261203T1112Z.json` and `evals/native-elfopt-20261203T1105Z.json`.
 
 ### 2026-12-02 workspace audit checkpoint
 

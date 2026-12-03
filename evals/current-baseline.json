@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-03T09:35:00Z",
+  "checked_at_utc": "2026-12-03T11:05:33Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2650,13 +2650,13 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 2577,
+  "local_gap_to_public_leader": 2580,
   "latest_harvest_audit": {
-    "record": "evals/harvest-20261203-kernels-new.json",
-    "candidate_files_unique": 8,
+    "record": "evals/harvest-20261203T1112Z.json",
+    "candidate_files_unique": 13,
     "skipped_file_count": 0,
     "invalid_candidate_rows": 0,
-    "strict_row_updates": 1,
+    "strict_row_updates": 0,
     "score": 125231,
     "valid": true,
     "output_sha256": "0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919"

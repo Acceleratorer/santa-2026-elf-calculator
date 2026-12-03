@@ -1103,6 +1103,7 @@
 ## 2026-12-03 — post-125232 kernel and harvest sweep
 
 - Downloaded the newest Raunak, ZhuRunda, Dennis, Navneet, and Mahdi artifacts after the 125,232 refresh.
-- Deduplicated **143 complete portfolios**; all selected rows were exact-valid and supplied **0 strict updates** over 125,232.
+- Accepted **143 complete portfolios** after exact-ID filtering; 3 partial/unknown-ID files were skipped. All selected rows were exact-valid and supplied **0 strict updates** over 125,232.
 - The rebuilt output stayed at 125,232; no duplicate Kaggle submission was made.
 - Evidence: `evals/harvest-20261204-postmerge.json`.
+

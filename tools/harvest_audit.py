@@ -23,9 +23,12 @@ from elfcalc.evaluation import evaluate
 from elfcalc.validation import ProgramValidationError, validate_program
 
 
-def candidate_files(roots: tuple[Path, ...], puzzle_count: int) -> list[Path]:
+def candidate_files(
+    roots: tuple[Path, ...], puzzle_ids: set[str]
+) -> tuple[list[tuple[Path, str]], list[dict[str, str]]]:
     seen: set[str] = set()
-    result: list[Path] = []
+    result: list[tuple[Path, str]] = []
+    skipped: list[dict[str, str]] = []
     for root in roots:
         for path in root.rglob("*.csv"):
             try:
@@ -34,19 +37,18 @@ def candidate_files(roots: tuple[Path, ...], puzzle_count: int) -> list[Path]:
                 if not header or not {"id", "program"}.issubset(header):
                     continue
                 with path.open(newline="", encoding="utf-8-sig") as handle:
-                    # The header was consumed above, so the remaining line
-                    # count is already the number of candidate rows. Do not
-                    # subtract another row: many valid CSVs have no trailing
-                    # blank line.
-                    if sum(1 for _ in handle) < puzzle_count:
-                        continue
+                    rows = list(csv.DictReader(handle))
+                row_ids = [row.get("id") for row in rows]
+                if len(row_ids) != len(puzzle_ids) or set(row_ids) != puzzle_ids:
+                    skipped.append({"path": str(path), "reason": "candidate IDs do not exactly match puzzle IDs"})
+                    continue
                 digest = hashlib.sha256(path.read_bytes()).hexdigest()
             except (OSError, UnicodeError, ValueError):
                 continue
             if digest not in seen:
                 seen.add(digest)
-                result.append(path)
-    return result
+                result.append((path, digest))
+    return result, skipped
 
 
 def audit(
@@ -61,8 +63,7 @@ def audit(
     base = evaluate(puzzles, selected)
     changes: list[dict[str, object]] = []
     invalid_rows = 0
-    files = candidate_files(roots, len(puzzles))
-    skipped_files: list[dict[str, str]] = []
+    files, skipped_files = candidate_files(roots, set(puzzles))
 
     def display_path(path: Path) -> str:
         try:
@@ -70,19 +71,24 @@ def audit(
         except ValueError:
             return str(path)
 
-    for path in files:
+    skipped_files = [
+        {"path": display_path(Path(entry["path"])), "reason": entry["reason"]}
+        for entry in skipped_files
+    ]
+
+    for path, _digest in files:
         try:
             programs = load_programs(path)
         except (CsvFormatError, OSError, UnicodeError, ValueError) as exc:
             skipped_files.append({"path": display_path(path), "reason": str(exc)})
             continue
         for puzzle_id, program in programs.items():
-            if puzzle_id not in selected or len(program) >= len(selected[puzzle_id]):
-                continue
             try:
                 validate_program(puzzles[puzzle_id], program)
             except ProgramValidationError:
                 invalid_rows += 1
+                continue
+            if puzzle_id not in selected or len(program) >= len(selected[puzzle_id]):
                 continue
             changes.append(
                 {
@@ -103,6 +109,10 @@ def audit(
         "frontier_path": display_path(frontier_path),
         "frontier_score": base.total_instructions,
         "candidate_files_unique": len(files),
+        "candidate_artifacts": [
+            {"path": display_path(path), "sha256": digest}
+            for path, digest in files
+        ],
         "skipped_files": skipped_files,
         "skipped_file_count": len(skipped_files),
         "invalid_candidate_rows": invalid_rows,

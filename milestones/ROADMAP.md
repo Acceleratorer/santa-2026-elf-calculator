@@ -577,6 +577,7 @@ The independent Atlas arithmetic optimizer was exact-valid on all 1,000 rows aft
 ## 2026-12-03 — post-125232 public sweep negative control
 
 The newest Raunak, ZhuRunda, Dennis, Navneet, and Mahdi artifacts were
-exact-audited as 143 deduplicated complete portfolios. All selected rows were
+exact-audited as 143 accepted complete portfolios; 3 partial/unknown-ID files were skipped. All selected rows were
 valid and no row was shorter than the 125,232 frontier. No duplicate submission
 was made. Evidence: `evals/harvest-20261204-postmerge.json`.
+

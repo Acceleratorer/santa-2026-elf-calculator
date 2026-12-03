@@ -70,6 +70,59 @@ class HarvestAuditTests(unittest.TestCase):
             self.assertEqual(report["skipped_file_count"], 1)
             self.assertEqual(json.loads(report_path.read_text())["score"], 1)
 
+    def test_rejects_incomplete_portfolios(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            puzzles = root / "puzzles.csv"
+            frontier = root / "frontier.csv"
+            candidates = root / "candidates"
+            candidates.mkdir()
+            with puzzles.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.writer(handle)
+                writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
+                writer.writerow(("p", "[2,3]", "[5]", 20, 4))
+                writer.writerow(("q", "[2,3]", "[5]", 20, 4))
+            program = '[["+",0,1,2]]'
+            with frontier.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.writer(handle)
+                writer.writerow(("id", "program"))
+                writer.writerow(("p", program))
+                writer.writerow(("q", program))
+            with (candidates / "partial.csv").open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.writer(handle)
+                writer.writerow(("id", "program"))
+                writer.writerow(("p", program))
+
+            report = audit(puzzles, frontier, (candidates,), root / "out.csv", root / "report.json")
+
+            self.assertEqual(report["candidate_files_unique"], 0)
+            self.assertEqual(report["strict_row_updates"], 0)
+
+    def test_validates_tied_rows_before_improvement_filter(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            puzzles = root / "puzzles.csv"
+            frontier = root / "frontier.csv"
+            candidates = root / "candidates"
+            candidates.mkdir()
+            with puzzles.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.writer(handle)
+                writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
+                writer.writerow(("p", "[2,3]", "[5]", 20, 4))
+            valid = '[["+",0,1,2]]'
+            invalid = '[["-",0,1,2]]'
+            for path, program in ((frontier, valid), (candidates / "invalid.csv", invalid)):
+                with path.open("w", newline="", encoding="utf-8") as handle:
+                    writer = csv.writer(handle)
+                    writer.writerow(("id", "program"))
+                    writer.writerow(("p", program))
+
+            report = audit(puzzles, frontier, (candidates,), root / "out.csv", root / "report.json")
+
+            self.assertEqual(report["invalid_candidate_rows"], 1)
+            self.assertEqual(report["strict_row_updates"], 0)
+            self.assertEqual(len(report["candidate_artifacts"]), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

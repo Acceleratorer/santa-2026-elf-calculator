@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T21:38:52Z",
+  "checked_at_utc": "2026-12-03T02:35:35Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2387,13 +2387,13 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-02T21:38:52Z",
-    "best_score": 122999,
-    "second_score": 123009,
+    "checked_at_utc": "2026-12-03T02:35:35Z",
+    "best_score": 122977,
+    "second_score": 122987,
     "best_team_name": "ghostmaxxx",
     "second_team_name": "Smart Santa 🎅",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 2234,
+    "gap_to_snapshot": 2256,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20",
     "third_score": 123237,

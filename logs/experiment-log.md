@@ -41,6 +41,12 @@
 
 # Experiment log
 
+## 2026-12-03 — post-merge leaderboard snapshot
+
+- Kaggle CLI now reports `ghostmaxxx` at **122,977** and `Smart Santa 🎅` at **122,987**.
+- The exact-valid local frontier remains **125,233**, leaving a verified gap of **2,256 instructions**. Top 1 remains unreached.
+- No new leader artifact was exposed; no duplicate submission was made.
+
 ## 2026-12-03 — second public-kernel wave
 
 - Downloaded and exact-audited five additional public kernel outputs from

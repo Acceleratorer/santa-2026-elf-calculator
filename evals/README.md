@@ -19,8 +19,8 @@ The final local Kaggle refresh audited **164 SHA-256-unique complete portfolios*
 ## Current checkpoint — 2026-12-03
 
 The exact-valid local frontier is **125,233 instructions**. The latest Kaggle
-CLI leaderboard check has `ghostmaxxx` at **122,988**, so the verified gap is
-2,245 instructions and top 1 has not been reached. The latest submission
+CLI leaderboard check has `ghostmaxxx` at **122,977**, so the verified gap is
+2,256 instructions and top 1 has not been reached. The latest submission
 `59269105` returned 125,233 and matched exact replay. Evidence:
 [`frontier-refresh-20261203T1952Z.json`](frontier-refresh-20261203T1952Z.json) and
 [`atakan-v15-practice-scored-20261203.json`](atakan-v15-practice-scored-20261203.json).

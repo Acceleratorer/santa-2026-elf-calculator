@@ -6,28 +6,17 @@
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125233,
+  "verified_local_score": 125232,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/frontier-refresh-20261203T1952Z.json",
+  "latest_refresh": "evals/harvest-20261204-kernels-new.json",
   "current_frontier": {
-    "score": 125233,
-    "output_path": "work/harvest-20261203-latest-sources.csv",
-    "output_sha256": "588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d",
-    "strict_improvements": 12,
+    "score": 125232,
+    "output_path": "work/harvest-20261204-kernels-new.csv",
+    "output_sha256": "70d0d3c899b01b0ba25d0b6df69b0901659118b3dc5b546a1046e875c1469149",
+    "strict_improvements": 1,
     "changed_puzzles": [
-      "scored_0139",
-      "scored_0172",
-      "scored_0269",
-      "scored_0527",
-      "scored_0582",
-      "scored_0688",
-      "scored_0724",
-      "scored_0764",
-      "scored_0817",
-      "scored_0839",
-      "scored_0861",
-      "scored_0903"
+      "scored_0953"
     ]
   },
   "public_candidate_replays": [
@@ -2403,13 +2392,21 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59269105",
-    "file": "work/harvest-20261203-latest-sources.csv",
+    "ref": "59283913",
+    "file": "work/harvest-20261204-kernels-new.csv",
     "status": "COMPLETE",
-    "public_score": 125233,
+    "public_score": 125232,
     "exact_replay_matches": true
   },
   "submissions": [
+    {
+      "ref": "59283913",
+      "file": "harvest-20261204-kernels-new.csv",
+      "status": "COMPLETE",
+      "public_score": 125232,
+      "local_score": 125232,
+      "exact_replay_matches": true
+    },
     {
       "ref": "59244197",
       "file": "merge-125256.csv",
@@ -2641,16 +2638,16 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 2234,
+  "local_gap_to_public_leader": 2255,
   "latest_harvest_audit": {
-    "record": "evals/harvest-20261203-latest-sources.json",
-    "candidate_files_unique": 16,
-    "skipped_file_count": 1,
+    "record": "evals/harvest-20261204-kernels-new.json",
+    "candidate_files_unique": 4,
+    "skipped_file_count": 0,
     "invalid_candidate_rows": 0,
-    "strict_row_updates": 12,
-    "score": 125233,
+    "strict_row_updates": 1,
+    "score": 125232,
     "valid": true,
-    "output_sha256": "588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d"
+    "output_sha256": "70d0d3c899b01b0ba25d0b6df69b0901659118b3dc5b546a1046e875c1469149"
   },
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -2674,20 +2671,18 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-02T21:38:52Z",
-    "best_score": 122999,
+    "checked_at_utc": "2026-12-03T03:40:52Z",
+    "best_score": 122977,
     "best_team_name": "ghostmaxxx",
-    "verified_local_frontier": 125233,
-    "gap_to_verified_local": 2234,
+    "verified_local_frontier": 125232,
+    "gap_to_verified_local": 2255,
     "top1_reached": false,
     "source": "Kaggle CLI",
-    "second_team_name": "Smart Santa 🎅",
-    "third_team_name": "wata",
-    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20",
-    "second_score": 123009,
-    "third_score": 123237
+    "visible_rows": 1,
+    "note": "The refresh returned one visible leaderboard row; prior second/third scores remain in the historical snapshot above.",
+    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20"
   },
-  "latest_new_artifacts_audit": "evals/harvest-20261203-latest-sources.json",
+  "latest_new_artifacts_audit": "evals/harvest-20261204-kernels-new.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T1253Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",

@@ -563,3 +563,12 @@ Goodpjw/Ozertuu 125,256 artifacts supplied strict rows `scored_0015` (206→205)
 ### 2026-12-02 14:08 UTC — Atlas bounded probe
 
 The independent Atlas arithmetic optimizer was exact-valid on all 1,000 rows after a bounded 8-puzzle/5-engine probe, but produced zero strict savings over 125,251. Keep the frontier unchanged; prioritize new lineage bytes or a structurally different synthesis family.
+
+
+## 2026-12-03 — frontier refresh to 125,232
+
+- Fresh `eldlabl0/elf-calculato-structural-analysis` output supplied one strict exact-valid reduction on `scored_0953` (171 → 170).
+- Exact replay passed all 1,000 rows at **125,232 instructions**; output SHA-256 is `70d0d3c899b01b0ba25d0b6df69b0901659118b3dc5b546a1046e875c1469149`.
+- Kaggle submission **59283913** returned **125,232**, matching local replay.
+- The visible CLI leader is `ghostmaxxx` at **122,977**; the verified gap is **2,255 instructions**. Top 1 remains unreached.
+- Evidence: `evals/harvest-20261204-kernels-new.json`.

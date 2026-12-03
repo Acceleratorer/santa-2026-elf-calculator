@@ -2,7 +2,8 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,233 instructions** across all 1,000 scored puzzles. The latest Alex Rudolph refresh and eight additional public portfolios supplied no strict row below that frontier. The latest Kaggle CLI leader is `ghostmaxxx` at **122,988**, leaving a **2,245-instruction gap**. Provenance is recorded in `evals/frontier-refresh-20261203T1952Z.json` and `evals/harvest-20261203-public-refresh.json`.
+The latest verified local portfolio is **125,232 instructions** across all 1,000 scored puzzles. A fresh `eldlabl0/elf-calculato-structural-analysis` kernel supplied one exact-valid strict reduction on `scored_0953` (171 → 170). Kaggle submission `59283913` returned **125,232**, matching local replay. The latest visible Kaggle CLI leader is `ghostmaxxx` at **122,977**, leaving a **2,255-instruction gap**; top 1 remains unreached. Provenance is recorded in `evals/harvest-20261204-kernels-new.json` and `evals/current-baseline.json`.
+
 
 The preceding X-Ray dataset and three public-kernel audit covered 14
 SHA-256-unique complete portfolios and found no strict update. See

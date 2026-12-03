@@ -1170,4 +1170,17 @@ artifacts and also found zero strict updates; its compact provenance is kept in
 
 - Downloaded the newly completed `b05204047elias/santa-2026-1-in-3-puzzles-overshoot-its-target` output.
 - Exact-ID audit accepted one complete portfolio; all rows were valid and supplied **0 strict updates** over 125,232.
-- No duplicate Kaggle submission was made. Evidence: `evals/harvest-20261204-elias.json`.\n
+- No duplicate Kaggle submission was made. Evidence: `evals/harvest-20261204-elias.json`.`r`n
+## 2026-12-03 — live public-kernel wave
+
+- Downloaded and exact-audited the newest available Elf Forge, Fire_Fir, Junmiaotiao, Masakane, and Mahdi outputs against 125,230.
+- Four complete portfolios were accepted; all selected rows were valid, with 0 strict updates.
+- No duplicate Kaggle submission was made. Evidence: `evals/harvest-20261203-live.json`.
+
+
+## 2026-12-03 — register-wall and partial-bank follow-up
+
+- Rechecked the 2,114-row register-wall bank individually; every parsed row was valid, with 0 strict updates over 125,230.
+- Enumerated algebraic rewrites over the highest-pressure 160 scored rows; one shorter graph was found but could not be packed into 48 registers, leaving 0 strict exact-valid updates.
+- Fresh Kaggle CLI leaderboard snapshot: Smart Santa 122,651, ghostmaxxx 122,652, wata 123,206; verified local gap 2,579. No submission.
+- Evidence: `evals/partial-bank-audit-20261203.json`, `evals/register-wall-rewrite-20261203.json`, `evals/leaderboard-refresh-20261203T1415Z.json`.

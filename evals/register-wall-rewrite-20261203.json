@@ -1,0 +1,29 @@
+{
+  "checked_at_utc": "2026-12-03T14:11:00Z",
+  "frontier_path": "work/harvest-20261203T1355-merge.csv",
+  "frontier_score": 125230,
+  "selected_rows": 160,
+  "register_pressure": "48",
+  "returned_shorter_graphs": 1,
+  "packed_graphs": 0,
+  "strict_row_updates": 0,
+  "strict_savings": 0,
+  "target_scope": "highest-pressure 160 scored rows",
+  "result": "negative control: no strict exact-valid improvement",
+  "notable_row": {
+    "id": "scored_0470",
+    "base": 240,
+    "pressure": 48,
+    "patch_stats": {
+      "singles": 7,
+      "doubled": 6,
+      "shorter_patches": 1,
+      "unique_graphs": 1,
+      "cyclic": 1
+    },
+    "returned": 1,
+    "packed": 0,
+    "strict": 0
+  },
+  "source_sha256": "6a6f8fb41fd55feb31e04171463d1b923d91b24e451a850ae8958cc18401c50d"
+}

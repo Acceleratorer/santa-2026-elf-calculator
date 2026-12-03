@@ -195,3 +195,12 @@ leaderboard decision are unchanged; no duplicate submission was made.
 Evidence: `harvest-20261204-ishan-audit.json`,
 `harvest-20261204-avazaku-audit.json`, `harvest-20261204-alex-final-audit.json`,
 and `work/asterios-pair-practice-0018.json`.
+
+## 2026-12-03 second public-kernel wave
+
+Five additional public kernel outputs (Elias, Dennis, Fire_Fir, Subrata, and
+Jinusun) were exact-audited against 125,233. All five complete portfolios were
+valid; the audit found **0 strict row updates** and rebuilt the same frontier.
+No duplicate submission was made.
+
+Evidence: `harvest-20261204-wave2-audit.json`.

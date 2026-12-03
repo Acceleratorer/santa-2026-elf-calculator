@@ -41,6 +41,14 @@
 
 # Experiment log
 
+## 2026-12-03 — second public-kernel wave
+
+- Downloaded and exact-audited five additional public kernel outputs from
+  Elias, Dennis, Fire_Fir, Subrata, and Jinusun.
+- All five portfolios were complete and valid; **0 strict row updates** were
+  found against the 125,233 frontier. No duplicate submission was made.
+- Evidence: `evals/harvest-20261204-wave2-audit.json`.
+
 ## 2026-12-03 — late Kaggle refresh and optimizer timeout
 
 - Audited the Ishan dataset updated at 23:54 UTC, Avazaku's live-range

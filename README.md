@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton’s fresh Rudolph kernel supplied one exact-valid strict reduction on `scored_0606` (148 → 147). Kaggle submission `59296190` returned **125,231**, matching local replay. The latest Kaggle CLI leader is `Smart Santa 🎅` at **122,654**, with `ghostmaxxx` at **122,922**; the exact-valid local frontier leaves a **2,577-instruction gap** and top 1 remains unreached. Provenance is recorded in `evals/harvest-20261203-kernels-new.json`, `evals/leaderboard-refresh-20261203T0935Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton’s fresh Rudolph kernel supplied one exact-valid strict reduction on `scored_0606` (148 → 147). Kaggle submission `59296190` returned **125,231**, matching local replay. The latest Kaggle CLI snapshot at 11:05 UTC shows `Smart Santa 🎅` at **122,651**, with `ghostmaxxx` at **122,652**; the exact-valid local frontier leaves a **2,580-instruction gap** and top 1 remains unreached. A 13-portfolio harvest and 250-row native optimizer pass found no further strict update. Provenance is recorded in `evals/harvest-20261203-kernels-new.json`, `evals/harvest-20261203T1112Z.json`, `evals/leaderboard-refresh-20261203T1105Z.json`, `evals/native-elfopt-20261203T1105Z.json`, and `evals/current-baseline.json`.
 
 
 The preceding X-Ray dataset and three public-kernel audit covered 14

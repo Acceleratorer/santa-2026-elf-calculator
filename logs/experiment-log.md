@@ -1095,7 +1095,7 @@
 - Replayed Atakan native frontier, interface-closure, and block profiles on the 12 puzzles changed by the 125,233 Rudolph frontier.
 - Ran 36 jobs total; all outputs were exact-valid and tied the parent. **0 strict row updates** and 0 invalid rows.
 - The shared profile was excluded because it emits a different output format; it was not counted as evidence.
-- Evidence: vals/atakan-current-changed-negative-20261203.json.
+- Evidence: evals/atakan-current-changed-negative-20261203.json.
 
 
 ## 2026-12-03 — Ishan 03:11 UTC dataset refresh
@@ -1103,7 +1103,7 @@
 - Downloaded the newly updated ishankarnick/santa-2026-frontier-programs dataset and audited its complete submission against the exact-valid 125,233 frontier.
 - The single candidate portfolio was valid with **0 strict row updates**; rebuilt output remained byte-identical.
 - No duplicate Kaggle submission was made.
-- Evidence: vals/harvest-20261203-ishan-0311.json.
+- Evidence: evals/harvest-20261203-ishan-0311.json.
 
 
 ## 2026-12-03 — eldlabl fresh-kernel frontier refresh
@@ -1130,3 +1130,9 @@
 - Downloaded the newly completed `b05204047elias/santa-2026-1-in-3-puzzles-overshoot-its-target` output.
 - Exact-ID audit accepted one complete portfolio; all rows were valid and supplied **0 strict updates** over 125,232.
 - No duplicate Kaggle submission was made. Evidence: `evals/harvest-20261204-elias.json`.
+## 2026-12-03 — post-125231 harvest and native optimizer negative controls
+
+- Audited 13 SHA-256-unique complete portfolios from the newest Kaggle kernels, including the 11:00 UTC Rudolph run; every row was exact-valid and supplied 0 strict updates over 125,231.
+- Ran the native `elfopt` binary on the 250 longest frontier programs at 4 seconds per puzzle with 8 workers; output stayed valid at 125,231 with 0 strict improvements.
+- Kaggle CLI at 11:05 UTC showed `Smart Santa 🎅` 122,651 and `ghostmaxxx` 122,652; the verified local gap is 2,580 and top 1 remains unreached.
+- Evidence: `evals/harvest-20261203T1112Z.json`, `evals/native-elfopt-20261203T1105Z.json`, and `evals/leaderboard-refresh-20261203T1105Z.json`.

@@ -1,3 +1,7 @@
+## 2026-12-03 register-aware `scored_0129` negative control
+
+A bounded register-aware scheduling probe tested the 255-value DAG for `scored_0129`. The published order reached a 49-register wall (48 registers available); 20,000 randomized exact list-scheduler attempts produced **0 valid 48-register candidates** and **0 strict row updates**. No submission was made. Evidence: [`register-aware-0129-negative-20261203.json`](register-aware-0129-negative-20261203.json).
+
 ## 2026-12-03 12:46 UTC — post-125230 artifact negative control
 
 Four newly run complete portfolios from Elias, Mahdi, Ozertuu, and Ishan were exact-audited against the 125,230 frontier. All selected rows were valid; the audit found **0 invalid candidate rows** and **0 strict row updates**, with the rebuilt output byte-identical at SHA-256 `1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7`. Benchmark v5.1 was downloaded for research only and contains no competition submission rows. Evidence: [`harvest-20261203T1245Z.json`](harvest-20261203T1245Z.json).

@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-12-03T13:30:00Z",
+  "scope": "scored_0129 fixed 255-value DAG register-aware scheduling",
+  "baseline": {
+    "frontier_instructions": 125230,
+    "row_instructions": 256,
+    "value_nodes": 255,
+    "registers": 48
+  },
+  "recipe_order_exact_peak_live": 50,
+  "published_order_allocator_peak_registers": 49,
+  "search": {
+    "engine": "custom randomized topological list scheduler",
+    "iterations": 20000,
+    "modes": 4,
+    "valid_48_register_candidates": 0,
+    "strict_row_updates": 0
+  },
+  "result": "negative_control",
+  "submission_made": false,
+  "notes": [
+    "The 255-value DAG is valid but its supplied order reaches a 49-register wall.",
+    "20,000 bounded randomized schedules produced no exact-valid 48-register program.",
+    "No candidate was merged or submitted."
+  ]
+}

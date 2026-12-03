@@ -41,11 +41,28 @@
 
 # Experiment log
 
+## 2026-12-03 — second public-kernel wave
+
+- Downloaded and exact-audited five additional public kernel outputs from
+  Elias, Dennis, Fire_Fir, Subrata, and Jinusun.
+- All five portfolios were complete and valid; **0 strict row updates** were
+  found against the 125,233 frontier. No duplicate submission was made.
+- Evidence: `evals/harvest-20261204-wave2-audit.json`.
+
+## 2026-12-03 — third public-kernel wave
+
+- Audited Mahdi's refreshed public merger and ByteTraveller's 125,233 verified
+  frontier.
+- Both portfolios were exact-valid and supplied **0 strict row updates**;
+  rebuilt output stayed at 125,233.
+- Evidence: `evals/harvest-20261204-wave3-audit.json`.
+
 ## 2026-12-03 — late Kaggle refresh and optimizer timeout
 
 - Audited the Ishan dataset updated at 23:54 UTC, Avazaku's live-range
   compactor output, and Alex Chilton's completed Rudolph kernel against the
   exact-valid 125,233 frontier.
+- Re-audited Ishan's 01:00 UTC dataset refresh; it also tied the frontier.
 - The three fresh complete portfolios were exact-valid and supplied **0 strict
   row updates**. Alex's kernel log also reports merged and polished output at
   125,233.
@@ -56,6 +73,7 @@
 - Kaggle CLI still reports `ghostmaxxx` at **122,988**. The verified local
   gap is **2,245** instructions; top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-ishan-audit.json`,
+  `evals/harvest-20261204-ishan-0100-audit.json`,
   `evals/harvest-20261204-avazaku-audit.json`,
   `evals/harvest-20261204-alex-final-audit.json`,
   `evals/harvest-20261204-late-audit.json`, and

@@ -7,6 +7,7 @@ frontier:
 
 - Ishan's dataset updated at 23:54 UTC: 1 unique complete portfolio, 0
   invalid rows, and 0 strict updates.
+- Ishan's 01:00 UTC dataset refresh also supplied 0 strict updates.
 - Avazaku's live-range compactor output: 1 unique complete portfolio, 0
   invalid rows, and 0 strict updates.
 - Alex Chilton's completed Rudolph kernel: merged and polished output at
@@ -24,6 +25,7 @@ submission was made because every new candidate tied the frontier.
 Evidence:
 
 - [`evals/harvest-20261204-ishan-audit.json`](../evals/harvest-20261204-ishan-audit.json)
+- [`evals/harvest-20261204-ishan-0100-audit.json`](../evals/harvest-20261204-ishan-0100-audit.json)
 - [`evals/harvest-20261204-avazaku-audit.json`](../evals/harvest-20261204-avazaku-audit.json)
 - [`evals/harvest-20261204-alex-final-audit.json`](../evals/harvest-20261204-alex-final-audit.json)
 - [`evals/harvest-20261204-late-audit.json`](../evals/harvest-20261204-late-audit.json)

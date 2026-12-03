@@ -581,3 +581,10 @@ exact-audited as 143 accepted complete portfolios; 3 partial/unknown-ID files we
 valid and no row was shorter than the 125,232 frontier. No duplicate submission
 was made. Evidence: `evals/harvest-20261204-postmerge.json`.
 
+
+
+## 2026-12-03 — Elias 04:09 UTC negative control
+
+The newest Elias kernel output was exact-audited against the 125,232 frontier.
+One complete portfolio was accepted, with 0 strict updates and no submission.
+Evidence: `evals/harvest-20261204-elias.json`.

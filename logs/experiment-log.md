@@ -1098,3 +1098,11 @@
 - Kaggle submission **59283913** completed with public score **125,232**, matching exact replay.
 - The visible CLI leader is `ghostmaxxx` at **122,977**; the verified gap is **2,255 instructions**. Top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-kernels-new.json`.
+
+
+## 2026-12-03 — post-125232 kernel and harvest sweep
+
+- Downloaded the newest Raunak, ZhuRunda, Dennis, Navneet, and Mahdi artifacts after the 125,232 refresh.
+- Deduplicated **143 complete portfolios**; all selected rows were exact-valid and supplied **0 strict updates** over 125,232.
+- The rebuilt output stayed at 125,232; no duplicate Kaggle submission was made.
+- Evidence: `evals/harvest-20261204-postmerge.json`.

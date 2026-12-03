@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-03T09:35:00Z",
+  "checked_at_utc": "2026-12-03T11:05:33Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 125231,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/harvest-20261203-kernels-new.json",
+  "latest_refresh": "evals/harvest-20261203T1112Z.json",
   "current_frontier": {
     "score": 125231,
     "output_path": "work/harvest-20261203-kernels-new.csv",
@@ -2650,13 +2650,13 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 2577,
+  "local_gap_to_public_leader": 2580,
   "latest_harvest_audit": {
-    "record": "evals/harvest-20261203-kernels-new.json",
-    "candidate_files_unique": 8,
+    "record": "evals/harvest-20261203T1112Z.json",
+    "candidate_files_unique": 13,
     "skipped_file_count": 0,
     "invalid_candidate_rows": 0,
-    "strict_row_updates": 1,
+    "strict_row_updates": 0,
     "score": 125231,
     "valid": true,
     "output_sha256": "0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919"
@@ -2672,7 +2672,7 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/optimizer-negative-2026-12-01T1340Z.json",
+  "latest_negative_control": "evals/native-elfopt-20261203T1105Z.json",
   "latest_optimizer_audit": "evals/congruence-and-fresh-kernel-audit-20261202.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
@@ -2683,24 +2683,24 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-03T09:35:00Z",
-    "best_score": 122654,
+    "checked_at_utc": "2026-12-03T11:05:33Z",
+    "best_score": 122651,
     "best_team_name": "Smart Santa 🎅",
-    "second_score": 122922,
+    "second_score": 122652,
     "second_team_name": "ghostmaxxx",
     "third_score": 123206,
     "third_team_name": "wata",
     "verified_local_frontier": 125231,
-    "gap_to_verified_local": 2577,
+    "gap_to_verified_local": 2580,
     "top1_reached": false,
     "source": "Kaggle CLI",
     "visible_rows": 20,
     "command": "kaggle competitions leaderboard -c santa-2026 -s -v --page-size 20",
-    "raw_capture": "work/leaderboard-20261203T0935Z.txt"
+    "raw_capture": "work/leaderboard-20261203T1105Z.json"
   },
-  "latest_new_artifacts_audit": "evals/harvest-20261203-kernels-new.json",
+  "latest_new_artifacts_audit": "evals/harvest-20261203T1112Z.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261203T0935Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261203T1105Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json",
   "latest_leaderboard_history_snapshot": {

@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton’s fresh Rudolph kernel supplied one exact-valid strict reduction on `scored_0606` (148 → 147). Kaggle submission `59296190` returned **125,231**, matching local replay. The latest Kaggle CLI leader is `Smart Santa 🎅` at **122,654**, with `ghostmaxxx` at **122,922**; the exact-valid local frontier leaves a **2,577-instruction gap** and top 1 remains unreached. Provenance is recorded in `evals/harvest-20261203-kernels-new.json`, `evals/leaderboard-refresh-20261203T0935Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton’s fresh Rudolph kernel supplied one exact-valid strict reduction on `scored_0606` (148 → 147). Kaggle submission `59296190` returned **125,231**, matching local replay. The latest Kaggle CLI snapshot at 11:05 UTC shows `Smart Santa 🎅` at **122,651**, with `ghostmaxxx` at **122,652**; the exact-valid local frontier leaves a **2,580-instruction gap** and top 1 remains unreached. A 13-portfolio harvest and 250-row native optimizer pass found no further strict update. Provenance is recorded in `evals/harvest-20261203-kernels-new.json`, `evals/harvest-20261203T1112Z.json`, `evals/leaderboard-refresh-20261203T1105Z.json`, `evals/native-elfopt-20261203T1105Z.json`, and `evals/current-baseline.json`.
 
 
 The preceding X-Ray dataset and three public-kernel audit covered 14
@@ -10,7 +10,7 @@ SHA-256-unique complete portfolios and found no strict update. See
 `evals/harvest-20261202-new.json` and
 `milestones/2026-12-02-new-artifact-harvest.md`.
 
-The latest public refresh and harvest audit checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. Details are in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
+An earlier public refresh checked 19 current candidates plus 78 historical submissions; 77 harvest portfolios were valid and no row was shorter than the frontier. It is retained as historical evidence in `evals/public-refresh-negative-2026-12-02T2122Z.json` and `evals/peephole-negative-2026-12-02T2129Z.json`.
 
 A read-only scan of all 261 Hansen `*.json.gz` artifacts decompressed successfully, walked 4,413,679 JSON nodes, and found 1,026 program-shaped values. None was a strict, validator-valid improvement over 125,262; details are in `evals/hansen-json-gz-audit-20261202.json`. A fresh public HYPERWALK/DAG-LNS merge then reached 125,260; a 25-row HYPERWALK hotspot probe found no further strict improvement.
 
@@ -49,9 +49,9 @@ Set the source folder and run the checks:
 
 Replace `data/raw/candidate.csv` with the candidate file you want to evaluate. Candidate files stay local. Keep Kaggle credentials outside this repository.
 
-## Reproduce the recorded frontier
+## Reproduce the historical 125,303 public pool
 
-The exact public-input manifest is in evals/public-audit-inputs.json. It pins 380 unique candidate files across 523 candidate paths, lists 143 duplicate paths separately, and records source links plus available retrieval/run versions. Legacy files without an immutable Kaggle version are marked as such. Raw files are excluded from Git under data/raw; download or restore the pinned versions before replaying.
+The exact public-input manifest is in evals/public-audit-inputs.json. It pins the historical 125,303 public pool (380 unique candidate files across 523 candidate paths); it is a historical reproducibility record, not the current 125,231 frontier. The current frontier's exact replay and 11:12 UTC harvest evidence are recorded in `evals/harvest-20261203-kernels-new.json` and `evals/harvest-20261203T1112Z.json`; the generated CSV and raw Kaggle files stay ignored under `work/` and `data/raw/`.
 
     $manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json
     if ((Get-FileHash -LiteralPath $manifest.puzzles_path -Algorithm SHA256).Hash -ne $manifest.puzzles_sha256) { throw 'Puzzle hash mismatch' }

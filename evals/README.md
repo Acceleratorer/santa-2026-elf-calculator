@@ -1,6 +1,6 @@
-## Current checkpoint — 2026-12-03 09:35 UTC
+## Current checkpoint — 2026-12-03 11:05 UTC
 
-The exact-valid local frontier is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton's fresh Rudolph kernel supplied one strict row reduction (`scored_0606`, 148 → 147). Kaggle submission **59296190** returned 125,231 and matched exact replay. The latest Kaggle CLI snapshot shows `Smart Santa 🎅` at **122,654**, `ghostmaxxx` at **122,922**, and `wata` at **123,206**; the verified gap is **2,577 instructions** and top 1 remains unreached. Evidence: [`harvest-20261203-kernels-new.json`](harvest-20261203-kernels-new.json), [`leaderboard-refresh-20261203T0935Z.json`](leaderboard-refresh-20261203T0935Z.json), and [`current-baseline.json`](current-baseline.json).
+The exact-valid local frontier is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton's fresh Rudolph kernel supplied one strict row reduction (`scored_0606`, 148 → 147). Kaggle submission **59296190** returned 125,231 and matched exact replay. The 11:05 UTC Kaggle CLI snapshot shows `Smart Santa 🎅` at **122,651**, `ghostmaxxx` at **122,652**, and `wata` at **123,206**; the verified gap is **2,580 instructions** and top 1 remains unreached. A fresh audit of 13 complete public portfolios and a 250-row native `elfopt` run found **0 strict row updates** and **0 invalid rows**. Evidence: [`harvest-20261203T1112Z.json`](harvest-20261203T1112Z.json), [`native-elfopt-20261203T1105Z.json`](native-elfopt-20261203T1105Z.json), [`leaderboard-refresh-20261203T1105Z.json`](leaderboard-refresh-20261203T1105Z.json), and [`current-baseline.json`](current-baseline.json).
 
 ## 2026-12-02 post-125233 rerun negative control
 
@@ -90,12 +90,12 @@ Only compact evaluation metadata is committed. Full public portfolios stay in ig
 
 ## 2026-11-30 14:28 UTC refresh
 
-The latest public refresh merged 14 complete sources and reached **125,289 instructions**, saving 12 across 11 puzzles. Every selected program is valid; the output hash is `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`. The leaderboard check was 123,400, leaving a 1,889-instruction gap.
+An earlier public refresh merged 14 complete sources and reached **125,289 instructions**, saving 12 across 11 puzzles. Every selected program was valid; the output hash is `4944A7175AB6033CB1509722BA0F3FF9CA7D366C364DD3AB2FBFCC38C724D5BE`. The leaderboard check was 123,400, leaving a 1,889-instruction gap.
 
 
 ## 2026-11-30 14:50 UTC refresh
 
-The latest public refresh merged 10 complete sources and reached **125,288 instructions**, saving one instruction on `scored_0549`. Every selected program is valid; the output hash is `B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC`. Submission `59163024` returned 125,288.
+An earlier public refresh merged 10 complete sources and reached **125,288 instructions**, saving one instruction on `scored_0549`. Every selected program was valid; the output hash is `B42543A28997624C137D54BA39CE67BF6E37B96890FF3B66BAE5540109C6EDBC`. Submission `59163024` returned 125,288.
 
 ## 2026-11-30 15:44 UTC refresh
 

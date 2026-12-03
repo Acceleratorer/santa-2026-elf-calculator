@@ -572,3 +572,12 @@ The independent Atlas arithmetic optimizer was exact-valid on all 1,000 rows aft
 - Kaggle submission **59283913** returned **125,232**, matching local replay.
 - The visible CLI leader is `ghostmaxxx` at **122,977**; the verified gap is **2,255 instructions**. Top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-kernels-new.json`.
+
+
+## 2026-12-03 — post-125232 public sweep negative control
+
+The newest Raunak, ZhuRunda, Dennis, Navneet, and Mahdi artifacts were
+exact-audited as 143 accepted complete portfolios; 3 partial/unknown-ID files were skipped. All selected rows were
+valid and no row was shorter than the 125,232 frontier. No duplicate submission
+was made. Evidence: `evals/harvest-20261204-postmerge.json`.
+

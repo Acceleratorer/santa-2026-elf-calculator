@@ -41,6 +41,22 @@
 
 # Experiment log
 
+## 2026-12-03 — Alex kernel refresh to 125,231
+
+- Downloaded 12 newly run competition kernels; 8 complete portfolios were unique and exact-audited with 0 invalid candidate rows.
+- Alex Chilton’s Rudolph output shortened `scored_0606` from 148 to 147 instructions. The rebuilt 1,000-puzzle frontier is **125,231**, SHA-256 `0a942c9e...7b7919`.
+- Kaggle submission **59296190** completed at public score **125,231**, matching exact replay.
+- The post-submission Kaggle CLI leader is `Smart Santa 🎅` at **122,654**; the verified gap is **2,577 instructions** and top 1 remains unreached.
+- Evidence: `evals/harvest-20261203-kernels-new.json`, `evals/leaderboard-refresh-20261203T0935Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-03 — 09:10 UTC leaderboard refresh
+
+- Kaggle CLI reports `ghostmaxxx` at **122,933**, `Smart Santa 🎅` at **122,943**, and `wata` at **123,206**.
+- The exact-valid local frontier remains **125,232**, leaving a verified gap of **2,299 instructions**. Top 1 remains unreached.
+- No new candidate artifact was available and no duplicate submission was made.
+- Evidence: `evals/leaderboard-refresh-20261203T0910Z.json`; raw CLI capture is retained under ignored `work/`.
+
+
 ## 2026-12-03 — post-merge leaderboard snapshot
 
 - Kaggle CLI now reports `ghostmaxxx` at **122,977** and `Smart Santa 🎅` at **122,987**.

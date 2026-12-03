@@ -1,0 +1,58 @@
+{
+  "checked_at_utc": "2026-12-03T09:32:47Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "70d0d3c899b01b0ba25d0b6df69b0901659118b3dc5b546a1046e875c1469149",
+  "frontier_path": "work/harvest-20261204-kernels-new.csv",
+  "frontier_score": 125232,
+  "candidate_files_unique": 8,
+  "candidate_artifacts": [
+    {
+      "path": "work/kaggle-refresh/20261203-kernels/alexchilton-rudolph-the-red-nosed-register-allocator/submission.csv",
+      "sha256": "3f5ad028afe88f72c9fe1ef5ae62a35e91c1be2f57ce803593e0bae146b9c269"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-kernels/b05204047elias-santa-2026-1-in-3-puzzles-overshoot-its-target/submission.csv",
+      "sha256": "bf89b85480ff2539912ae13ee75022b4cc77cb42f2f7dffdf724bbec6636762a"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-kernels/georgymamarin-santa-2026-fork-the-frontier-find-the-room-left/submission.csv",
+      "sha256": "76a4765c5e46adc29e6eb0fee5b2cd7f31abd7dac9f8703896dbd1489faffc9b"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-kernels/goodpjw2008-santa-2026-triwalk-live-annealing-lb-125-231/submission.csv",
+      "sha256": "cc3594fa33a17909251e52f5ccbaf95c4b245ebec12e97cba94e5263ee36803f"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-kernels/goodpjw2008-santa-2026-triwalk-live-annealing-lb-125-231/submission_live_merge.csv",
+      "sha256": "69dd0b5540cd2b65f7d4a3aa47c7da603486ee06d31382acc49bb00d0659d0c7"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-kernels/kienngx-elf-forge-public-frontier/submission.csv",
+      "sha256": "fe96b3eaeca9c4511f1d91c2dab0985cd2af72324a9e4d3d35a9591e07015c32"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-kernels/ozertuu-santa-2026-verified-frontier-lb-125-231/submission.csv",
+      "sha256": "1040d15c0cab050c23669afac7ccce3fceaf352fd3288076456ae07da7a3b461"
+    },
+    {
+      "path": "work/kaggle-refresh/20261203-kernels/zhurunda-santa-2026-verified-frontier-cf-audit/submission.csv",
+      "sha256": "34a69a0a66dadcbc898103b475b7c4a4baa3ca3877faf56a89b0d79c62477def"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 125231,
+  "valid": true,
+  "output_path": "work/harvest-20261203-kernels-new.csv",
+  "output_sha256": "0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919",
+  "changes": [
+    {
+      "puzzle_id": "scored_0606",
+      "previous_instructions": 148,
+      "instructions": 147,
+      "source": "work/kaggle-refresh/20261203-kernels/alexchilton-rudolph-the-red-nosed-register-allocator/submission.csv"
+    }
+  ]
+}

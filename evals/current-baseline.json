@@ -1,26 +1,26 @@
 {
-  "checked_at_utc": "2026-12-03T03:40:52Z",
+  "checked_at_utc": "2026-12-03T09:35:00Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125232,
+  "verified_local_score": 125231,
   "invalid_programs": 0,
   "top1_reached": false,
   "latest_refresh": "evals/harvest-20261204-kernels-new.json",
   "current_frontier": {
-    "score": 125232,
-    "output_path": "work/harvest-20261204-kernels-new.csv",
-    "output_sha256": "70d0d3c899b01b0ba25d0b6df69b0901659118b3dc5b546a1046e875c1469149",
+    "score": 125231,
+    "output_path": "work/harvest-20261203-kernels-new.csv",
+    "output_sha256": "0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919",
     "strict_improvements": 1,
     "changed_puzzles": [
-      "scored_0953"
+      "scored_0606"
     ],
-    "source_artifact_sha256": "d3096bd5528ecf529d40ada969991eb422d74f0415f29eae5330580d5c270cc8",
-    "source_ref": "eldlabl0/elf-calculato-structural-analysis",
-    "source_version": "kernel run 2026-12-03T03:30:38Z"
+    "source_artifact_sha256": "3f5ad028afe88f72c9fe1ef5ae62a35e91c1be2f57ce803593e0bae146b9c269",
+    "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+    "source_version": "kernel run 2026-12-03T09:00:52Z"
   },
   "public_candidate_replays": [
     {
@@ -2395,13 +2395,22 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59283913",
-    "file": "work/harvest-20261204-kernels-new.csv",
+    "ref": "59296190",
+    "file": "work/harvest-20261203-kernels-new.csv",
     "status": "COMPLETE",
-    "public_score": 125232,
+    "public_score": 125231,
     "exact_replay_matches": true
   },
   "submissions": [
+    {
+      "ref": "59296190",
+      "file": "harvest-20261203-kernels-new.csv",
+      "status": "COMPLETE",
+      "public_score": 125231,
+      "local_score": 125231,
+      "exact_replay_matches": true,
+      "message": "Alex Rudolph refresh supplied scored_0606 148->147; exact replay matches Kaggle."
+    },
     {
       "ref": "59283913",
       "file": "harvest-20261204-kernels-new.csv",
@@ -2641,16 +2650,16 @@
       "exact_replay_matches": true
     }
   ],
-  "local_gap_to_public_leader": 2255,
+  "local_gap_to_public_leader": 2577,
   "latest_harvest_audit": {
-    "record": "evals/harvest-20261204-kernels-new.json",
-    "candidate_files_unique": 4,
+    "record": "evals/harvest-20261203-kernels-new.json",
+    "candidate_files_unique": 8,
     "skipped_file_count": 0,
     "invalid_candidate_rows": 0,
     "strict_row_updates": 1,
-    "score": 125232,
+    "score": 125231,
     "valid": true,
-    "output_sha256": "70d0d3c899b01b0ba25d0b6df69b0901659118b3dc5b546a1046e875c1469149"
+    "output_sha256": "0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919"
   },
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -2674,20 +2683,24 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-03T03:40:52Z",
-    "best_score": 122977,
-    "best_team_name": "ghostmaxxx",
-    "verified_local_frontier": 125232,
-    "gap_to_verified_local": 2255,
+    "checked_at_utc": "2026-12-03T09:35:00Z",
+    "best_score": 122654,
+    "best_team_name": "Smart Santa 🎅",
+    "second_score": 122922,
+    "second_team_name": "ghostmaxxx",
+    "third_score": 123206,
+    "third_team_name": "wata",
+    "verified_local_frontier": 125231,
+    "gap_to_verified_local": 2577,
     "top1_reached": false,
     "source": "Kaggle CLI",
-    "visible_rows": 1,
-    "note": "The refresh returned one visible leaderboard row; prior second/third scores remain in the historical snapshot above.",
-    "command": "kaggle competitions leaderboard santa-2026 -s -v --page-size 20"
+    "visible_rows": 20,
+    "command": "kaggle competitions leaderboard -c santa-2026 -s -v --page-size 20",
+    "raw_capture": "work/leaderboard-20261203T0935Z.txt"
   },
-  "latest_new_artifacts_audit": "evals/harvest-20261204-kernels-new.json",
+  "latest_new_artifacts_audit": "evals/harvest-20261203-kernels-new.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261202T1253Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261203T0935Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json",
   "latest_leaderboard_history_snapshot": {

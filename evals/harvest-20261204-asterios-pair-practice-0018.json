@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-03T00:41:00Z",
+  "kind": "optimizer-practice-single-row",
+  "optimizer": "Asterios elf_pair",
+  "puzzle_id": "practice_0018",
+  "parent_instructions": 313,
+  "candidate_instructions": 313,
+  "strict_savings": 0,
+  "practice_score": 32532,
+  "practice_valid": true,
+  "source_sha256": "b2f53607e851066674364d145e1516a9c32b8196cb980fbab07f4f7719f5578a",
+  "binary_sha256": "81cb026706b507d403873034c7c0d9da7d520ca1b5ea029392b7e2b5d03ad1a0",
+  "optimizer_args": ["8", "30", "2", "40"],
+  "decision": "No scored holdout: bounded single-row run tied; wider 20-row run timed out"
+}

@@ -41,6 +41,26 @@
 
 # Experiment log
 
+## 2026-12-03 — late Kaggle refresh and optimizer timeout
+
+- Audited the Ishan dataset updated at 23:54 UTC, Avazaku's live-range
+  compactor output, and Alex Chilton's completed Rudolph kernel against the
+  exact-valid 125,233 frontier.
+- The three fresh complete portfolios were exact-valid and supplied **0 strict
+  row updates**. Alex's kernel log also reports merged and polished output at
+  125,233.
+- Asterios `elf_pair` tied the longest practice puzzle at 313 instructions in
+  the bounded single-row run; its earlier 20-row run timed out after 600
+  seconds before emitting a candidate. No scored result or submission was
+  produced.
+- Kaggle CLI still reports `ghostmaxxx` at **122,988**. The verified local
+  gap is **2,245** instructions; top 1 remains unreached.
+- Evidence: `evals/harvest-20261204-ishan-audit.json`,
+  `evals/harvest-20261204-avazaku-audit.json`,
+  `evals/harvest-20261204-alex-final-audit.json`,
+  `evals/harvest-20261204-late-audit.json`, and
+  `evals/harvest-20261204-xray-audit.json`.
+
 ## 2026-12-02 — excess-0 lineage and live-kernel audit
 
 - Exact-replayed Sefa's `verified-excess0-lineages-pool`: **551/551** lineage rows valid, 551 distinct program contents across 363 puzzles, and **0 strict improvements** over the 125,259 frontier; 163 puzzle rows tied the frontier length.

@@ -19,8 +19,8 @@ The final local Kaggle refresh audited **164 SHA-256-unique complete portfolios*
 ## Current checkpoint — 2026-12-03
 
 The exact-valid local frontier is **125,233 instructions**. The latest Kaggle
-CLI leaderboard check has `ghostmaxxx` at **122,999**, so the verified gap is
-2,234 instructions and top 1 has not been reached. The latest submission
+CLI leaderboard check has `ghostmaxxx` at **122,988**, so the verified gap is
+2,245 instructions and top 1 has not been reached. The latest submission
 `59269105` returned 125,233 and matched exact replay. Evidence:
 [`frontier-refresh-20261203T1952Z.json`](frontier-refresh-20261203T1952Z.json) and
 [`atakan-v15-practice-scored-20261203.json`](atakan-v15-practice-scored-20261203.json).
@@ -184,3 +184,14 @@ The newest Asterios public artifact shortened `scored_0294` from 143 to 142 inst
 ## 2026-12-01 frontier refresh — 125,262
 
 Goodpjw's latest Triwalk artifact shortened `scored_0294` from 142 to 141 instructions. Exact replay and Kaggle submission 59215775 both returned 125,262. Evidence: `evals/frontier-refresh-2026-12-01T1707Z.json`.
+## 2026-12-03 late refresh
+
+The newest Ishan, Avazaku, and Alex artifacts were exact-audited against the
+125,233 frontier. Each complete portfolio was valid and supplied **0 strict
+row updates**. Asterios `elf_pair` tied `practice_0018` at 313 instructions;
+its wider 20-row run timed out before producing a candidate. The frontier and
+leaderboard decision are unchanged; no duplicate submission was made.
+
+Evidence: `harvest-20261204-ishan-audit.json`,
+`harvest-20261204-avazaku-audit.json`, `harvest-20261204-alex-final-audit.json`,
+and `work/asterios-pair-practice-0018.json`.

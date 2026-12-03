@@ -1,6 +1,6 @@
 # Research sources
 
-Last checked 2026-11-30 02:54 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the [latest frontier refresh](FRONTIER-REFRESH-2026-11-30T0203Z.md).
+Last checked 2026-12-03 00:41 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals/.
 
 ## Competition pages and data
 

@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-03T00:13:42Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d",
+  "frontier_path": "work/harvest-20261203-latest-sources.csv",
+  "frontier_score": 125233,
+  "candidate_files_unique": 1,
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125233,
+  "valid": true,
+  "output_path": "work/harvest-20261204-avazaku.csv",
+  "output_sha256": "588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d",
+  "changes": []
+}

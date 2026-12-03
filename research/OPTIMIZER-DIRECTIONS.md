@@ -2,9 +2,9 @@
 
 ## Current state
 
-- Verified local frontier: 125,303 instructions over all 1,000 scored puzzles.
-- Best public leaderboard score at the 2026-11-30 02:54 UTC check: 123,500; local gap: 1,803.
-- Kaggle submission `59134871` returned 125,303. The local replay score and submission score are both recorded separately.
+- Verified local frontier: 125,233 instructions over all 1,000 scored puzzles.
+- Best public leaderboard score at the latest 2026-12-03 UTC check: 122,988; local gap: 2,245.
+- Kaggle submission `59269105` returned 125,233. The local replay score and submission score are both recorded separately.
 - The exact public pool is pinned in evals/public-audit-inputs.json. Raw source files stay under ignored data/raw.
 
 ## What the latest sources say
@@ -24,6 +24,11 @@ The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpj
 5. Refresh the public pool and leaderboard before every new submission. Require a verified local result below the current public score; record the Kaggle submission score separately.
 
 ## Reproducibility
+
+The late 2026-12-03 refresh checked new Ishan, Avazaku, and Alex artifacts with
+zero strict row updates. Asterios `elf_pair` tied the longest practice puzzle
+and timed out on a wider bounded probe. Continue only with new lineage bytes or
+a materially different synthesis state.
 
 - Latest input hashes, sources, and exact build output: evals/public-audit-inputs.json.
 - Latest frontier and leaderboard comparison: evals/frontier-refresh-2026-11-30T0203Z.json.

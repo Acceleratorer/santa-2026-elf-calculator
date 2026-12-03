@@ -62,6 +62,7 @@
 - Audited the Ishan dataset updated at 23:54 UTC, Avazaku's live-range
   compactor output, and Alex Chilton's completed Rudolph kernel against the
   exact-valid 125,233 frontier.
+- Re-audited Ishan's 01:00 UTC dataset refresh; it also tied the frontier.
 - The three fresh complete portfolios were exact-valid and supplied **0 strict
   row updates**. Alex's kernel log also reports merged and polished output at
   125,233.
@@ -72,6 +73,7 @@
 - Kaggle CLI still reports `ghostmaxxx` at **122,988**. The verified local
   gap is **2,245** instructions; top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-ishan-audit.json`,
+  `evals/harvest-20261204-ishan-0100-audit.json`,
   `evals/harvest-20261204-avazaku-audit.json`,
   `evals/harvest-20261204-alex-final-audit.json`,
   `evals/harvest-20261204-late-audit.json`, and

@@ -1088,3 +1088,13 @@
 - The single candidate portfolio was valid with **0 strict row updates**; rebuilt output remained byte-identical.
 - No duplicate Kaggle submission was made.
 - Evidence: vals/harvest-20261203-ishan-0311.json.
+
+
+## 2026-12-03 — eldlabl fresh-kernel frontier refresh
+
+- Downloaded five current Kaggle kernel outputs (Alex, Eldlabl, Sharad, Masakane, and Amanatar) and deduplicated four complete portfolios.
+- The exact harvest audit found one strict, validator-valid reduction: `scored_0953` 171 → 170.
+- Exact replay passed all 1,000 scored puzzles at **125,232 instructions**; output SHA-256 is `70d0d3c899b01b0ba25d0b6df69b0901659118b3dc5b546a1046e875c1469149`.
+- Kaggle submission **59283913** completed with public score **125,232**, matching exact replay.
+- The visible CLI leader is `ghostmaxxx` at **122,977**; the verified gap is **2,255 instructions**. Top 1 remains unreached.
+- Evidence: `evals/harvest-20261204-kernels-new.json`.

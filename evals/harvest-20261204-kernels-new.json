@@ -1,0 +1,36 @@
+{
+  "checked_at_utc": "2026-12-03T03:34:34Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d",
+  "frontier_path": "work/harvest-20261204-live-audit.csv",
+  "frontier_score": 125233,
+  "candidate_files_unique": 4,
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 125232,
+  "valid": true,
+  "output_path": "work/harvest-20261204-kernels-new.csv",
+  "output_sha256": "70d0d3c899b01b0ba25d0b6df69b0901659118b3dc5b546a1046e875c1469149",
+  "changes": [
+    {
+      "puzzle_id": "scored_0953",
+      "previous_instructions": 171,
+      "instructions": 170,
+      "source": "work/kaggle-refresh/20261204-kernels/eldlabl/submission.csv"
+    }
+  ],
+  "candidate_sources": [
+    {
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "kernel_status": "COMPLETE",
+      "source_run_utc": "2026-12-03T03:30:38Z",
+      "artifact_name": "submission.csv",
+      "artifact_sha256": "d3096bd5528ecf529d40ada969991eb422d74f0415f29eae5330580d5c270cc8",
+      "artifact_path": "work/kaggle-refresh/20261204-kernels/eldlabl/submission.csv"
+    }
+  ],
+  "immutable_source_version": "kernel run 2026-12-03T03:30:38Z; Kaggle files API creationDate 3:30 am UTC"
+}

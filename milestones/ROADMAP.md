@@ -622,3 +622,10 @@ Evidence: `evals/harvest-20261203-live.json`.
 The partial register-wall bank was audited row-wise (2,114 valid rows) and the highest-pressure 160 frontier rows were searched for algebraic graph rewrites. Neither path produced a strict exact-valid improvement. The next useful gate remains new lineage bytes or a synthesis state that changes the value/search space.
 
 Evidence: `evals/partial-bank-audit-20261203.json`, `evals/register-wall-rewrite-20261203.json`.
+### 2026-12-03 — shared-trunk recombination gate
+
+The first sequential low-Jaccard shared-trunk synthesis probe was exact-valid but yielded zero strict savings on the ten thickest-ice rows. The next useful experiment must change the synthesis state or add new lineage bytes; rerunning the same recipe family is not scheduled. Evidence: `evals/low-jaccard-recombination-20261203.json`.
+
+### 2026-12-03 — second live-kernel wave negative control
+
+The fresh seven-artifact wave was exact-valid but supplied zero strict row updates over 125,230. Keep the frontier unchanged and require new lineage bytes or a different synthesis state before repeating this harvest family. Evidence: `evals/harvest-20261203-wave2.json`.

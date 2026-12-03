@@ -245,3 +245,5 @@ Evidence: `harvest-20261204-wave3-audit.json`.`r`n## 2026-12-03 live kernel wave
 The exact-valid local frontier remains **125,230 instructions** across all 1,000 scored puzzles. The fresh Kaggle CLI snapshot shows Smart Santa at **122,651**, ghostmaxxx at **122,652**, and wata at **123,206**; the verified local gap is **2,579 instructions**, so top 1 has not been reached.
 
 Three follow-up audits were negative controls: the live public-kernel wave found 0 strict updates, the 2,114-row register-wall bank found 0 strict updates, and graph rewrites over 160 pressure-48 rows found 0 strict exact-valid updates. No duplicate submission was made. Evidence: `evals/harvest-20261203-live.json`, `evals/partial-bank-audit-20261203.json`, `evals/register-wall-rewrite-20261203.json`, and `evals/leaderboard-refresh-20261203T1415Z.json`.
+- `low-jaccard-recombination-20261203.json` records the ten-row sequential shared-trunk CP-SAT negative control.
+- `harvest-20261203-wave2.json` records the seven-artifact public-kernel negative control.

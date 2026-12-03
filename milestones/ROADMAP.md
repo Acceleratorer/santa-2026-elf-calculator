@@ -33,7 +33,7 @@
 
 ## M4 â€” Close the public leaderboard gap Â· active
 
-- Verified local frontier: **125,233 instructions** across all 1,000 scored puzzles.
+- Verified local frontier: **125,232 instructions** across all 1,000 scored puzzles. The 125,233 figure below is historical context from the prior refresh.
 - Kaggle CLI snapshot at 2026-12-03 02:08 UTC: `ghostmaxxx` **122,988**; verified gap **2,245 instructions**. Top 1 remains unreached.
 - The latest Alex refresh and eight additional public portfolios were exact-valid with **0 strict row updates**; see `evals/harvest-20261203-alex-0201.json` and `evals/harvest-20261203-public-refresh.json`.
 - A fresh-first triwalk pilot ran 36 searches across the 12 puzzles changed by the 125,233 frontier, with **0 strict updates**; raw output is ignored under `work/`.
@@ -509,7 +509,7 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - Evidence: `evals/post-125258-zhu-ishan-audit-20261202.json`.
 
 
-### 2026-12-02 — Mahdi/Ishan 03:23–03:32 UTC checkpoint
+### 2026-12-02 ï¿½ Mahdi/Ishan 03:23ï¿½03:32 UTC checkpoint
 
 - The newest Mahdi submission harvest and Ishan frontier dataset were exact-audited across 112 unique complete portfolios.
 - Both refreshes were valid but yielded **0 strict updates**; the 125,258 frontier hash did not change.
@@ -517,7 +517,7 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - Evidence: `evals/post-125258-mahdi-ishan-refresh-20261202.json`.
 
 
-### 2026-12-02 — Navneet beam/dictionary checkpoint
+### 2026-12-02 ï¿½ Navneet beam/dictionary checkpoint
 
 - The distinct backward beam/dictionary solver from Navneet was locally probed on 100 high-headroom puzzles with two published configurations.
 - It yielded **0 strict updates** against 125,258; the public 125,271 portfolio is also weaker.
@@ -525,7 +525,7 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - Evidence: `evals/post-125258-live-kernels-20261202.json`.
 
 
-### 2026-12-02 — 05:39–05:50 UTC fresh-lineage checkpoint
+### 2026-12-02 ï¿½ 05:39ï¿½05:50 UTC fresh-lineage checkpoint
 
 - Ishan, Sharad v65, Kaliden register-rewrite, and Masakane artifacts were checked after the latest live refresh.
 - The complete portfolios were valid but yielded **0 strict updates**; Sharad's new run converged to the existing 125,258 frontier.
@@ -533,7 +533,7 @@ The reusable Goutam generator was isolated with AST extraction and validated aga
 - Evidence: `evals/post-125258-kaliden-sharad-masakane-ishan-20261202.json`.
 
 
-### 2026-12-02 — 06:00 UTC leaderboard checkpoint
+### 2026-12-02 ï¿½ 06:00 UTC leaderboard checkpoint
 
 - The 06:00:48 UTC public snapshot confirms `ghostmaxxx` 123,123, `Smart Manoj` 123,176, and `wata` 123,269.
 - Local 125,258 remains 2,135 instructions behind the leader; top 1 is not reached.

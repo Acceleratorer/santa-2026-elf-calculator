@@ -20,5 +20,17 @@
       "instructions": 170,
       "source": "work/kaggle-refresh/20261204-kernels/eldlabl/submission.csv"
     }
-  ]
+  ],
+  "candidate_sources": [
+    {
+      "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+      "source_url": "https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis",
+      "kernel_status": "COMPLETE",
+      "source_run_utc": "2026-12-03T03:30:38Z",
+      "artifact_name": "submission.csv",
+      "artifact_sha256": "d3096bd5528ecf529d40ada969991eb422d74f0415f29eae5330580d5c270cc8",
+      "artifact_path": "work/kaggle-refresh/20261204-kernels/eldlabl/submission.csv"
+    }
+  ],
+  "immutable_source_version": "kernel run 2026-12-03T03:30:38Z; Kaggle files API creationDate 3:30 am UTC"
 }

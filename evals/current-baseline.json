@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-03T02:35:35Z",
+  "checked_at_utc": "2026-12-03T03:40:52Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -17,7 +17,10 @@
     "strict_improvements": 1,
     "changed_puzzles": [
       "scored_0953"
-    ]
+    ],
+    "source_artifact_sha256": "d3096bd5528ecf529d40ada969991eb422d74f0415f29eae5330580d5c270cc8",
+    "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+    "source_version": "kernel run 2026-12-03T03:30:38Z"
   },
   "public_candidate_replays": [
     {

@@ -16,7 +16,11 @@ The final local Kaggle refresh audited **164 SHA-256-unique complete portfolios*
 
 # Evaluations
 
-## Current checkpoint — 2026-12-03
+## Current checkpoint — 2026-12-03 03:40 UTC
+
+The exact-valid local frontier is **125,232 instructions**. The fresh `eldlabl0/elf-calculato-structural-analysis` kernel supplied one strict row reduction (`scored_0953`, 171 → 170). Its `submission.csv` artifact is SHA-256 `D3096BD5528ECF529D40ADA969991EB422D74F0415F29EAE5330580D5C270CC8`, from the completed kernel run at 2026-12-03 03:30:38 UTC. Kaggle submission `59283913` returned 125,232 and matched exact replay. The visible CLI leader is `ghostmaxxx` at **122,977**, leaving a **2,255-instruction gap**; top 1 has not been reached. Evidence: [`harvest-20261204-kernels-new.json`](harvest-20261204-kernels-new.json) and [`current-baseline.json`](current-baseline.json).
+
+## Historical checkpoint — 2026-12-03 02:35 UTC
 
 The exact-valid local frontier is **125,233 instructions**. The latest Kaggle
 CLI leaderboard check has `ghostmaxxx` at **122,977**, so the verified gap is

@@ -18,7 +18,7 @@ The Prvsiyan and later public refreshes are retained as historical provenance;
 the current frontier is recorded in the checkpoint above and in
 `evals/current-baseline.json`.
 
-## Latest verified refresh — 2026-12-01 16:57 UTC
+## Historical refresh — 2026-12-01 16:57 UTC
 
 A fresh Asterios public kernel artifact supplied one strict row improvement: `scored_0294` (143 → 142). Exact replay passed all 1,000 rows at **125,263 instructions**. Kaggle submission `59215390` returned **125,263**, matching local replay. The public leader is `ghostmaxxx` at 123,288, so the verified gap is 1,975 instructions. Full provenance is in `evals/frontier-refresh-2026-12-01T1657Z.json`.
 

@@ -1,5 +1,13 @@
 # Milestones
 
+## 2026-12-03 12:01 UTC — post-merge pool negative control
+
+- Replayed the post-merge Kaggle pool against the **125,231** exact-valid frontier.
+- The audit accepted **145 complete SHA-256-unique portfolios**, skipped 3 partial files by exact-ID filtering, found **0 invalid candidate rows**, and found **0 strict row updates**.
+- The rebuilt portfolio stayed valid at 125,231 with output SHA-256 `0a942c9ce2ff8060683276e3bb4816659b05b3a4f9861f9337e9bde1157b7919`.
+- Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
+- Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
+
 ## M0 — Establish the competition baseline · complete
 
 - Fetch the official puzzle files and inspect the objective and referee rules.
@@ -583,4 +591,4 @@ was made. Evidence: `evals/harvest-20261204-postmerge.json`.
 
 The newest Elias kernel output was exact-audited against the 125,232 frontier.
 One complete portfolio was accepted, with 0 strict updates and no submission.
-Evidence: `evals/harvest-20261204-elias.json`.
+Evidence: `evals/harvest-20261204-elias.json`.\n

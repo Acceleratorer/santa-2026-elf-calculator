@@ -3,7 +3,7 @@
 ## Current state
 
 - Verified local frontier: 125,231 instructions over all 1,000 scored puzzles.
-- Best public leaderboard score at the latest 2026-12-03 11:05 UTC check: 122,651; local gap: 2,580.
+- Best public leaderboard score at the latest 2026-12-03 12:01 UTC check: 122,651; local gap: 2,580.
 - Kaggle submission `59296190` returned 125,231. The local replay score and submission score are both recorded separately.
 - The exact public pool is pinned in evals/public-audit-inputs.json. Raw source files stay under ignored data/raw.
 
@@ -27,11 +27,12 @@ The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpj
 
 The late 2026-12-03 refresh checked new Ishan, Avazaku, and Alex artifacts with
 zero strict row updates. Asterios `elf_pair` tied the longest practice puzzle
-and timed out on a wider bounded probe. Continue only with new lineage bytes or
-a materially different synthesis state.
+and timed out on a wider bounded probe. The post-merge pool replay also found
+zero strict updates against 125,231. Continue only with new lineage bytes or a
+materially different synthesis state.
 
 - Latest input hashes, sources, and exact build output: evals/public-audit-inputs.json.
-- Latest frontier and leaderboard comparison: evals/leaderboard-refresh-20261203T1105Z.json and evals/current-baseline.json.
+- Latest frontier and leaderboard comparison: evals/leaderboard-refresh-20261203T1201Z.json and evals/current-baseline.json.
 - Latest no-op candidate probe: evals/live-probe-2026-11-30T0010Z.json.
 - Historical optimizer pilots: evals/README.md and logs/experiment-log.md.
-- Competition resources: [data](https://www.kaggle.com/competitions/santa-2026/data), [code](https://www.kaggle.com/competitions/santa-2026/code), [models](https://www.kaggle.com/competitions/santa-2026/models), and [discussion](https://www.kaggle.com/competitions/santa-2026/discussion).
+- Competition resources: [data](https://www.kaggle.com/competitions/santa-2026/data), [code](https://www.kaggle.com/competitions/santa-2026/code), [models](https://www.kaggle.com/competitions/santa-2026/models), and [discussion](https://www.kaggle.com/competitions/santa-2026/discussion).\n

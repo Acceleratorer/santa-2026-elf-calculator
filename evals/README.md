@@ -1,6 +1,6 @@
-## Current checkpoint — 2026-12-03 11:05 UTC
+## Current checkpoint — 2026-12-03 12:01 UTC
 
-The exact-valid local frontier is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton's fresh Rudolph kernel supplied one strict row reduction (`scored_0606`, 148 → 147). Kaggle submission **59296190** returned 125,231 and matched exact replay. The 11:05 UTC Kaggle CLI snapshot shows `Smart Santa 🎅` at **122,651**, `ghostmaxxx` at **122,652**, and `wata` at **123,206**; the verified gap is **2,580 instructions** and top 1 remains unreached. A fresh audit of 13 complete public portfolios and a 250-row native `elfopt` run found **0 strict row updates** and **0 invalid rows**. Evidence: [`harvest-20261203T1112Z.json`](harvest-20261203T1112Z.json), [`native-elfopt-20261203T1105Z.json`](native-elfopt-20261203T1105Z.json), [`leaderboard-refresh-20261203T1105Z.json`](leaderboard-refresh-20261203T1105Z.json), and [`current-baseline.json`](current-baseline.json).
+The exact-valid local frontier is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton's fresh Rudolph kernel supplied one strict row reduction (`scored_0606`, 148 → 147). Kaggle submission **59296190** returned 125,231 and matched exact replay. The 12:01 UTC Kaggle CLI snapshot still shows `Smart Santa 🎅` at **122,651**, `ghostmaxxx` at **122,652**, and `wata` at **123,206**; the verified gap is **2,580 instructions** and top 1 remains unreached. A replay of 145 complete post-merge portfolios found **0 strict row updates**, **0 invalid rows**, and the same output hash; three partial files were skipped by exact-ID filtering. Evidence: [`harvest-20261204-postmerge-current.json`](harvest-20261204-postmerge-current.json), [`leaderboard-refresh-20261203T1201Z.json`](leaderboard-refresh-20261203T1201Z.json), [`harvest-20261203T1112Z.json`](harvest-20261203T1112Z.json), [`native-elfopt-20261203T1105Z.json`](native-elfopt-20261203T1105Z.json), and [`current-baseline.json`](current-baseline.json).
 
 ## 2026-12-02 post-125233 rerun negative control
 
@@ -221,4 +221,4 @@ Mahdi's refreshed public merger and ByteTraveller's 125,233 verified frontier
 were exact-audited against 125,233. Both complete portfolios were valid; the
 audit found **0 strict row updates** and rebuilt the same frontier.
 
-Evidence: `harvest-20261204-wave3-audit.json`.
+Evidence: `harvest-20261204-wave3-audit.json`.\n

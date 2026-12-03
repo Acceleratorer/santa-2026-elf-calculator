@@ -2,7 +2,7 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-The latest verified local portfolio is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton’s fresh Rudolph kernel supplied one exact-valid strict reduction on `scored_0606` (148 → 147). Kaggle submission `59296190` returned **125,231**, matching local replay. The latest Kaggle CLI snapshot at 11:05 UTC shows `Smart Santa 🎅` at **122,651**, with `ghostmaxxx` at **122,652**; the exact-valid local frontier leaves a **2,580-instruction gap** and top 1 remains unreached. A 13-portfolio harvest and 250-row native optimizer pass found no further strict update. Provenance is recorded in `evals/harvest-20261203-kernels-new.json`, `evals/harvest-20261203T1112Z.json`, `evals/leaderboard-refresh-20261203T1105Z.json`, `evals/native-elfopt-20261203T1105Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton’s fresh Rudolph kernel supplied one exact-valid strict reduction on `scored_0606` (148 → 147). Kaggle submission `59296190` returned **125,231**, matching local replay. The latest Kaggle CLI snapshot at 12:01 UTC still shows `Smart Santa 🎅` at **122,651**, with `ghostmaxxx` at **122,652**; the exact-valid local frontier leaves a **2,580-instruction gap** and top 1 remains unreached. A replay of the 145 complete portfolios in the post-merge pool found no further strict update; three partial files were skipped by exact-ID filtering. Provenance is recorded in `evals/harvest-20261203-kernels-new.json`, `evals/harvest-20261203T1112Z.json`, `evals/harvest-20261204-postmerge-current.json`, `evals/leaderboard-refresh-20261203T1201Z.json`, and `evals/current-baseline.json`.
 
 
 The preceding X-Ray dataset and three public-kernel audit covered 14
@@ -128,4 +128,4 @@ Fresh Goodpjw/Ozertuu/Zhurunda artifacts supplied four strict improvements: `sco
 - Deduplicated **450 loadable candidate CSVs** from `data/raw` and the fresh Kaggle refresh workspace; 12 bank/pool files with duplicate IDs were recorded and skipped.
 - The exact validator found **0 invalid improving rows and 0 strict improvements** over 125,269; the rebuilt output stayed valid at 125,269.
 - Re-run the audit with `python tools/harvest_audit.py`; details are in `evals/harvest-all-20261201.json`.
-- Kaggle CLI currently reports `ghostmaxxx` at 123,300; top 1 remains unreached.
+- Kaggle CLI currently reports `ghostmaxxx` at 123,300; top 1 remains unreached.\n

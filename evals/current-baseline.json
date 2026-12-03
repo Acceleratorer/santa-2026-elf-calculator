@@ -9,7 +9,7 @@
   "verified_local_score": 125231,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/harvest-20261204-kernels-new.json",
+  "latest_refresh": "evals/harvest-20261203-kernels-new.json",
   "current_frontier": {
     "score": 125231,
     "output_path": "work/harvest-20261203-kernels-new.csv",

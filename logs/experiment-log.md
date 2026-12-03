@@ -1184,3 +1184,10 @@ artifacts and also found zero strict updates; its compact provenance is kept in
 - Enumerated algebraic rewrites over the highest-pressure 160 scored rows; one shorter graph was found but could not be packed into 48 registers, leaving 0 strict exact-valid updates.
 - Fresh Kaggle CLI leaderboard snapshot: Smart Santa 122,651, ghostmaxxx 122,652, wata 123,206; verified local gap 2,579. No submission.
 - Evidence: `evals/partial-bank-audit-20261203.json`, `evals/register-wall-rewrite-20261203.json`, `evals/leaderboard-refresh-20261203T1415Z.json`.
+### 2026-12-03 — low-Jaccard shared-trunk recombination negative control
+
+A sequential CP-SAT recombination probe used four loadable submission banks plus the 125,230 frontier on the ten thickest-ice rows (`scored_0183`, `scored_0218`, `scored_0069`, `scored_0744`, `scored_0051`, `scored_0729`, `scored_0405`, `scored_0321`, `scored_0450`, `scored_0774`). Cross-recipes and bridge-recipes were enabled with a 10-second per-row limit and exact 48-register scheduling. Every solver objective tied the current row length; no shorter exact-valid program was produced, so strict updates and total gain were both zero. No submission was made. Evidence: `evals/low-jaccard-recombination-20261203.json`.
+
+### 2026-12-03 — second live-kernel wave negative control
+
+Seven fresh public candidate artifacts (Sharad v66, Sefa beam-dict, Pablo, Hyzentech, Ghazaros, Subrata, and Linjunren W14b) were exact-audited against the 125,230 frontier. All accepted rows were valid and yielded zero strict updates; the frontier stayed unchanged and no submission was made. Evidence: `evals/harvest-20261203-wave2.json`.

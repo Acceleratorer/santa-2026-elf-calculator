@@ -1072,3 +1072,11 @@
 - Used three fresh-first configurations (balanced, deep, and wide) at 20 seconds per job; all emitted programs were replay-safe or tied the input.
 - Found **0 strict row improvements** and kept the frontier unchanged. No duplicate Kaggle submission was made.
 - Evidence: evals/fresh-first-triwalk-negative-20261203.json.
+
+
+## 2026-12-03 — Atakan current-changed negative control
+
+- Replayed Atakan native frontier, interface-closure, and block profiles on the 12 puzzles changed by the 125,233 Rudolph frontier.
+- Ran 36 jobs total; all outputs were exact-valid and tied the parent. **0 strict row updates** and 0 invalid rows.
+- The shared profile was excluded because it emits a different output format; it was not counted as evidence.
+- Evidence: vals/atakan-current-changed-negative-20261203.json.

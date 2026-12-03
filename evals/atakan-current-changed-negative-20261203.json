@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-12-03T03:15:00Z",
+  "frontier_score": 125233,
+  "frontier_sha256": "588ad434036f951d687fe01cbecd6fa6b293ce026d104584dd902e07c719720d",
+  "puzzles": [
+    "scored_0139",
+    "scored_0172",
+    "scored_0269",
+    "scored_0527",
+    "scored_0582",
+    "scored_0688",
+    "scored_0724",
+    "scored_0764",
+    "scored_0817",
+    "scored_0839",
+    "scored_0861",
+    "scored_0903"
+  ],
+  "profiles": [
+    "frontier:24 4200 9 10 9 911 20000",
+    "closure:8 24 2 911 20000",
+    "blocks:24 8 4 2 911 20000"
+  ],
+  "attempted": 36,
+  "exact_valid_outputs": 36,
+  "strict_row_updates": 0,
+  "invalid_rows": 0,
+  "excluded_profile": "shared (different output format; not counted)",
+  "conclusion": "Atakan native frontier, interface-closure, and block profiles were replayed on the 12 puzzles changed by the 125233 Rudolph frontier. All 36 outputs were exact-valid and tied the parent.",
+  "evidence": [
+    "work/atakan-current-frontier-20261203.log",
+    "work/atakan-current-closure-20261203.log",
+    "work/atakan-current-blocks-20261203.log"
+  ]
+}

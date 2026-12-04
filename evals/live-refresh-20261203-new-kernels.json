@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-12-03T16:21:28Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "b46e0d057e71c674bd8e0a0567852964fd56ca5b728f04e8da5f67fd74ec9ad3",
+  "frontier_path": "work/live-refresh-20261203/merged.csv",
+  "frontier_score": 125229,
+  "candidate_files_unique": 3,
+  "candidate_artifacts": [
+    {
+      "path": "work/live-refresh-20261203/alex-1600/submission.csv",
+      "sha256": "3b9735b367ae01f0136874d984679142374d5c6d359df013e7eb292e8cc95eef"
+    },
+    {
+      "path": "work/live-refresh-20261203/amer-1544/submission.csv",
+      "sha256": "c09901c6d7c179e95d810db531537124e7771f3e8cbaf5af944ae8ce56362eec"
+    },
+    {
+      "path": "work/live-refresh-20261203/mahdi-merger-1536/submission.csv",
+      "sha256": "7b0d11567aa523d67c4c55c63f179540d71d18bf32ed22f92536f8bdfcf56bf6"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125229,
+  "valid": true,
+  "output_path": "work/live-refresh-20261203/merged-new-kernels.csv",
+  "output_sha256": "b46e0d057e71c674bd8e0a0567852964fd56ca5b728f04e8da5f67fd74ec9ad3",
+  "changes": []
+}

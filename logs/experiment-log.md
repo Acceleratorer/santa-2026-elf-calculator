@@ -1195,3 +1195,12 @@ Seven fresh public candidate artifacts (Sharad v66, Sefa beam-dict, Pablo, Hyzen
 ### 2026-12-03 — frontier 125,229
 
 The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `scored_0953` (170→169). Evgeny Atlas, Sefa HYPERWALK, and Alex Rudolph artifacts were audited in the same batch and supplied no additional strict rows. Exact replay passed all 1,000 rows at **125,229**; Kaggle submission **59308881** returned **125,229**. The live leader is Smart Santa at **122,651**, leaving a verified gap of **2,578**. Evidence: `evals/live-refresh-20261203.json`, `evals/leaderboard-refresh-20261203T1551Z.json`.
+
+
+## 2026-12-03 — 16:26 UTC post-frontier artifact wave
+
+- Downloaded Mahdi's updated `santa-2026-submission-harvest` dataset and the newest Alex, Avazaku, Amer, Mahdi, ZhuRunda, Jinusun, and Pablo public kernel outputs.
+- Exact-ID audit covered **159 SHA-256-unique complete portfolios** from the harvest plus four fresh complete kernel outputs; incomplete/unknown-ID files were skipped and no candidate row was invalid.
+- Every accepted row remained at or above the verified 125,229 frontier; strict exact-valid updates: **0**. The rebuilt output stayed valid at 125,229 with SHA-256 `b46e0d057e71c674bd8e0a0567852964fd56ca5b728f04e8da5f67fd74ec9ad3`.
+- Fresh Kaggle CLI snapshot: Smart Santa 122,651, ghostmaxxx 122,652, wata 123,183; verified local gap 2,578. No duplicate submission was made.
+- Evidence: `evals/live-refresh-20261203-harvest-wave.json`, `evals/live-refresh-20261203-new-kernels.json`, `evals/live-refresh-20261203-ozertuu-asterios.json`, and `evals/leaderboard-refresh-20261203T1626Z.json`.

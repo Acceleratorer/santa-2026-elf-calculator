@@ -253,3 +253,13 @@ Three follow-up audits were negative controls: the live public-kernel wave found
 The Ishan frontier dataset supplied one strict exact-valid reduction on `scored_0953` (170 → 169). The four-dataset audit passed all 1,000 rows and rebuilt **125,229** instructions; Kaggle submission `59308881` returned the same score. Evgeny, Sefa, and Alex artifacts supplied zero additional strict rows.
 
 Evidence: `live-refresh-20261203.json`, `leaderboard-refresh-20261203T1551Z.json`, and `current-baseline.json`.
+
+
+## 2026-12-03 16:26 UTC post-frontier wave
+
+- `live-refresh-20261203-harvest-wave.json` — Mahdi harvest, 159 SHA-256-unique complete portfolios; 3 incomplete/unknown-ID files skipped; 0 invalid rows and 0 strict updates.
+- `live-refresh-20261203-new-kernels.json` — four newest kernel outputs; 0 strict updates.
+- `live-refresh-20261203-ozertuu-asterios.json` — refreshed Ozertuu/Asterios artifacts; 0 strict updates.
+- `leaderboard-refresh-20261203T1626Z.json` — Kaggle CLI top three and 2,578-instruction verified gap.
+
+All three audits rebuilt the same exact-valid output hash `b46e0d057e71c674bd8e0a0567852964fd56ca5b728f04e8da5f67fd74ec9ad3`; no duplicate submission was made.

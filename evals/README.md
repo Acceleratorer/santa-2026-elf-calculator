@@ -263,3 +263,11 @@ Evidence: `live-refresh-20261203.json`, `leaderboard-refresh-20261203T1551Z.json
 - `leaderboard-refresh-20261203T1626Z.json` — Kaggle CLI top three and 2,578-instruction verified gap.
 
 All three audits rebuilt the same exact-valid output hash `b46e0d057e71c674bd8e0a0567852964fd56ca5b728f04e8da5f67fd74ec9ad3`; no duplicate submission was made.
+
+
+## 2026-12-05 frontier 125,176
+
+- `live-refresh-20261205-wave.json` — 20 unique complete portfolios, 0 invalid rows, 24 strict updates, exact-valid score 125,176.
+- `leaderboard-refresh-20261205T1542Z.json` — CLI top three and verified 2,569-instruction gap.
+- Submission `59399620` is COMPLETE with public score 125,176; exact replay matches.
+- Output hash: `7ffcdcfeb00fb71607433942f748f1a0581d57eeb9bc6c94f59a29b1391aab29`.

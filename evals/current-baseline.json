@@ -1,26 +1,55 @@
 {
-  "checked_at_utc": "2026-12-03T16:26:02Z",
+  "checked_at_utc": "2026-12-05T16:26:14Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125229,
+  "verified_local_score": 125176,
   "invalid_programs": 0,
   "top1_reached": false,
   "latest_refresh": "evals/live-refresh-20261203.json",
   "current_frontier": {
-    "score": 125229,
-    "output_path": "work/live-refresh-20261203/merged.csv",
-    "output_sha256": "b46e0d057e71c674bd8e0a0567852964fd56ca5b728f04e8da5f67fd74ec9ad3",
-    "strict_improvements": 1,
+    "score": 125176,
+    "output_path": "work/live-refresh-20261205/merged-wave.csv",
+    "output_sha256": "7ffcdcfeb00fb71607433942f748f1a0581d57eeb9bc6c94f59a29b1391aab29",
+    "strict_improvements": 24,
     "changed_puzzles": [
-      "scored_0953"
+      "scored_0051",
+      "scored_0106",
+      "scored_0129",
+      "scored_0154",
+      "scored_0183",
+      "scored_0345",
+      "scored_0346",
+      "scored_0385",
+      "scored_0397",
+      "scored_0493",
+      "scored_0502",
+      "scored_0526",
+      "scored_0645",
+      "scored_0703",
+      "scored_0706",
+      "scored_0712",
+      "scored_0780",
+      "scored_0850",
+      "scored_0853",
+      "scored_0854",
+      "scored_0899",
+      "scored_0952",
+      "scored_0953",
+      "scored_0982"
     ],
-    "source_artifact_sha256": "ef5176ac9b623b94cbf350356e9cfd8358e39f36ef374397140c35fa3896968d",
-    "source_ref": "ishankarnick/santa-2026-frontier-programs",
-    "source_version": "dataset updated 2026-12-03T15:27:47.577Z; artifact retrieved 2026-12-03T15:39Z"
+    "source_artifact_sha256": "28b8e0d57f38891c330d9280e460ec9d62ed5002f054671474de2b52f3c5b0d9",
+    "source_ref": "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-176",
+    "source_refs": [
+      "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-176",
+      "kindasomethin/santa-2026-exact-portfolio-frontier-125224",
+      "jinusun/santa-2026-lb-125-222-register-wall-atlas",
+      "mahdiseddigh/santa-2026-public-submission-merger"
+    ],
+    "source_version": "kernel run 2026-12-05T15:10:17.287Z; artifact retrieved 2026-12-05T15:33Z"
   },
   "public_candidate_replays": [
     {
@@ -2379,29 +2408,56 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-03T16:26:02Z",
-    "best_score": 122651,
-    "second_score": 122652,
+    "checked_at_utc": "2026-12-05T16:26:14Z",
+    "best_score": 122607,
+    "second_score": 122608,
     "best_team_name": "Smart Santa \ud83c\udf85",
     "second_team_name": "ghostmaxxx",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 2578,
+    "gap_to_snapshot": 2569,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "third_score": 123183,
+    "third_score": 122846,
     "third_team_name": "wata"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59308881",
-    "file": "work/live-refresh-20261203/merged.csv",
+    "ref": "59399620",
+    "file": "work/live-refresh-20261205/merged-wave.csv",
     "status": "COMPLETE",
-    "public_score": 125229,
+    "public_score": 125176,
     "exact_replay_matches": true
   },
   "submissions": [
+    {
+      "ref": "59399620",
+      "file": "work/live-refresh-20261205/merged-wave.csv",
+      "status": "COMPLETE",
+      "public_score": 125176,
+      "local_score": 125176,
+      "exact_replay_matches": true,
+      "message": "Goodpjw live annealing supplied 24 strict rows; exact replay and Kaggle match."
+    },
+    {
+      "ref": "59353404",
+      "file": "work/live-refresh-20261204/merged-wave2.csv",
+      "status": "COMPLETE",
+      "public_score": 125220,
+      "local_score": 125220,
+      "exact_replay_matches": true,
+      "message": "Mahdi merger supplied scored_0527 and scored_0638 strict rows."
+    },
+    {
+      "ref": "59352160",
+      "file": "work/live-refresh-20261204/merged-wave.csv",
+      "status": "COMPLETE",
+      "public_score": 125222,
+      "local_score": 125222,
+      "exact_replay_matches": true,
+      "message": "Kindasomethin and Jinusun supplied seven strict rows."
+    },
     {
       "ref": "59308881",
       "file": "work/live-refresh-20261203/merged.csv",
@@ -2470,6 +2526,38 @@
       "message": "Asterios refresh supplied scored_0294 143->142; exact replay matches Kaggle."
     },
     {
+      "ref": "59207665",
+      "file": "merge-current-1210.csv",
+      "status": "COMPLETE",
+      "public_score": 125264,
+      "local_score": 125264,
+      "exact_replay_matches": true
+    },
+    {
+      "ref": "59197798",
+      "file": "merge-current-1201.csv",
+      "status": "COMPLETE",
+      "public_score": 125269,
+      "local_score": 125269,
+      "exact_replay_matches": true
+    },
+    {
+      "ref": "59177789",
+      "file": "merge-ozertuu-2229.csv",
+      "status": "COMPLETE",
+      "public_score": 125276,
+      "local_score": 125276,
+      "exact_replay_matches": true
+    },
+    {
+      "ref": "59177557",
+      "file": "merge-jin-20261202.csv",
+      "status": "COMPLETE",
+      "public_score": 125277,
+      "local_score": 125277,
+      "exact_replay_matches": true
+    },
+    {
       "ref": "59174880",
       "file": "frontier-plus-2026-12-02T0045Z.csv",
       "status": "COMPLETE",
@@ -2533,93 +2621,11 @@
       "message": "Verified 126566 frontier from 2026-11-30 00:52 UTC public refresh"
     },
     {
-      "ref": "59056872",
-      "file": "frontier-plus-2355Z-all.csv",
-      "public_score": 127159,
-      "status": "COMPLETE"
-    },
-    {
-      "ref": "59063433",
-      "file": "frontier-plus-2026-11-28T1713Z.csv",
-      "public_score": 126825,
-      "status": "COMPLETE"
-    },
-    {
-      "ref": "59064547",
-      "file": "frontier-plus-2026-11-28T1713Z-datasets.csv",
+      "ref": "59130036",
+      "file": "frontier-plus-2026-11-30T0010Z.csv",
       "status": "COMPLETE",
-      "public_score": 126819,
-      "message": "Verified 126819 frontier with latest public datasets"
-    },
-    {
-      "ref": "59066772",
-      "file": "frontier-plus-2026-11-28T1913Z.csv",
-      "status": "COMPLETE",
-      "public_score": 126816,
-      "message": "Verified 126816 frontier from the 2026-11-28 19:13 UTC refresh"
-    },
-    {
-      "ref": "59112767",
-      "file": "frontier-plus-2026-11-29T1554Z.csv",
-      "status": "COMPLETE",
-      "public_score": 126616,
-      "message": "Verified 126616 frontier from the 2026-11-29 15:54 UTC refresh"
-    },
-    {
-      "ref": "59116559",
-      "file": "frontier-plus-2026-11-29T1741Z.csv",
-      "public_score": 126601,
-      "status": "COMPLETE",
-      "message": "Verified 126601 frontier from the 2026-11-29 17:41 UTC refresh"
-    },
-    {
-      "ref": "59118139",
-      "file": "frontier-plus-2026-11-30Tcurrent.csv",
-      "status": "COMPLETE",
-      "public_score": 126597,
-      "message": "Verified 126597 frontier from the 2026-11-29 18:53 UTC refresh"
-    },
-    {
-      "ref": "59121492",
-      "file": "frontier-plus-2026-11-30Tcurrent.csv",
-      "status": "COMPLETE",
-      "public_score": 126593,
-      "message": "Verified 126593 frontier; exact replay across 1000 puzzles"
-    },
-    {
-      "ref": "59122830",
-      "file": "frontier-plus-2026-11-30Tcurrent.csv",
-      "status": "COMPLETE",
-      "public_score": 126586,
-      "message": "Verified 126586 frontier; exact replay across 1000 puzzles"
-    },
-    {
-      "ref": "59123856",
-      "file": "frontier-plus-2026-11-30Tcurrent.csv",
-      "status": "COMPLETE",
-      "public_score": 126583,
-      "message": "Verified 126583 frontier; exact replay across 1000 puzzles"
-    },
-    {
-      "ref": "59125044",
-      "file": "frontier-plus-2026-11-29T2212Z.csv",
-      "status": "COMPLETE",
-      "public_score": 126581,
-      "message": "Verified 126581 frontier; exact replay across 1000 puzzles"
-    },
-    {
-      "ref": "59125883",
-      "file": "frontier-plus-2026-11-29T2245Z.csv",
-      "status": "COMPLETE",
-      "public_score": 126579,
-      "message": "Verified 126579 frontier; exact replay across 1000 puzzles"
-    },
-    {
-      "ref": "59126621",
-      "file": "frontier-plus-2026-11-29T2307Z.csv",
-      "status": "COMPLETE",
-      "public_score": 126576,
-      "message": "Verified 126576 frontier; exact replay across 1000 puzzles"
+      "public_score": 126568,
+      "message": "Verified 126568 frontier from latest 126570 kernels"
     },
     {
       "ref": "59127778",
@@ -2629,56 +2635,97 @@
       "message": "Verified 126572 frontier; latest public kernel replay across 1000 puzzles"
     },
     {
-      "ref": "59130036",
-      "file": "frontier-plus-2026-11-30T0010Z.csv",
+      "ref": "59126621",
+      "file": "frontier-plus-2026-11-29T2307Z.csv",
       "status": "COMPLETE",
-      "public_score": 126568,
-      "message": "Verified 126568 frontier from latest 126570 kernels"
+      "public_score": 126576,
+      "message": "Verified 126576 frontier; exact replay across 1000 puzzles"
     },
     {
-      "ref": "59177557",
-      "file": "merge-jin-20261202.csv",
+      "ref": "59125883",
+      "file": "frontier-plus-2026-11-29T2245Z.csv",
       "status": "COMPLETE",
-      "public_score": 125277,
-      "local_score": 125277,
-      "exact_replay_matches": true
+      "public_score": 126579,
+      "message": "Verified 126579 frontier; exact replay across 1000 puzzles"
     },
     {
-      "ref": "59177789",
-      "file": "merge-ozertuu-2229.csv",
+      "ref": "59125044",
+      "file": "frontier-plus-2026-11-29T2212Z.csv",
       "status": "COMPLETE",
-      "public_score": 125276,
-      "local_score": 125276,
-      "exact_replay_matches": true
+      "public_score": 126581,
+      "message": "Verified 126581 frontier; exact replay across 1000 puzzles"
     },
     {
-      "ref": "59197798",
-      "file": "merge-current-1201.csv",
+      "ref": "59123856",
+      "file": "frontier-plus-2026-11-30Tcurrent.csv",
       "status": "COMPLETE",
-      "public_score": 125269,
-      "local_score": 125269,
-      "exact_replay_matches": true
+      "public_score": 126583,
+      "message": "Verified 126583 frontier; exact replay across 1000 puzzles"
     },
     {
-      "ref": "59207665",
-      "file": "merge-current-1210.csv",
+      "ref": "59122830",
+      "file": "frontier-plus-2026-11-30Tcurrent.csv",
       "status": "COMPLETE",
-      "public_score": 125264,
-      "local_score": 125264,
-      "exact_replay_matches": true
+      "public_score": 126586,
+      "message": "Verified 126586 frontier; exact replay across 1000 puzzles"
+    },
+    {
+      "ref": "59121492",
+      "file": "frontier-plus-2026-11-30Tcurrent.csv",
+      "status": "COMPLETE",
+      "public_score": 126593,
+      "message": "Verified 126593 frontier; exact replay across 1000 puzzles"
+    },
+    {
+      "ref": "59118139",
+      "file": "frontier-plus-2026-11-30Tcurrent.csv",
+      "status": "COMPLETE",
+      "public_score": 126597,
+      "message": "Verified 126597 frontier from the 2026-11-29 18:53 UTC refresh"
+    },
+    {
+      "ref": "59116559",
+      "file": "frontier-plus-2026-11-29T1741Z.csv",
+      "public_score": 126601,
+      "status": "COMPLETE",
+      "message": "Verified 126601 frontier from the 2026-11-29 17:41 UTC refresh"
+    },
+    {
+      "ref": "59112767",
+      "file": "frontier-plus-2026-11-29T1554Z.csv",
+      "status": "COMPLETE",
+      "public_score": 126616,
+      "message": "Verified 126616 frontier from the 2026-11-29 15:54 UTC refresh"
+    },
+    {
+      "ref": "59066772",
+      "file": "frontier-plus-2026-11-28T1913Z.csv",
+      "status": "COMPLETE",
+      "public_score": 126816,
+      "message": "Verified 126816 frontier from the 2026-11-28 19:13 UTC refresh"
+    },
+    {
+      "ref": "59064547",
+      "file": "frontier-plus-2026-11-28T1713Z-datasets.csv",
+      "status": "COMPLETE",
+      "public_score": 126819,
+      "message": "Verified 126819 frontier with latest public datasets"
+    },
+    {
+      "ref": "59063433",
+      "file": "frontier-plus-2026-11-28T1713Z.csv",
+      "public_score": 126825,
+      "status": "COMPLETE"
+    },
+    {
+      "ref": "59056872",
+      "file": "frontier-plus-2355Z-all.csv",
+      "public_score": 127159,
+      "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 2578,
-  "latest_harvest_audit": {
-    "record": "evals/live-refresh-20261203.json",
-    "candidate_files_unique": 7,
-    "skipped_file_count": 0,
-    "invalid_candidate_rows": 0,
-    "strict_row_updates": 1,
-    "score": 125229,
-    "valid": true,
-    "output_sha256": "b46e0d057e71c674bd8e0a0567852964fd56ca5b728f04e8da5f67fd74ec9ad3"
-  },
+  "local_gap_to_public_leader": 2569,
+  "latest_harvest_audit": "evals/live-refresh-20261205-wave.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -2701,7 +2748,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-03T16:26:02Z",
+    "checked_at_utc": "2026-12-05T16:26:14Z",
     "competition": "santa-2026",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
     "source": "Kaggle CLI",
@@ -2709,30 +2756,30 @@
     "top3": [
       {
         "team_name": "Smart Santa \ud83c\udf85",
-        "score": 122651,
+        "score": 122607,
         "team_id": 17385452
       },
       {
         "team_name": "ghostmaxxx",
-        "score": 122652,
+        "score": 122608,
         "team_id": 17409261
       },
       {
         "team_name": "wata",
-        "score": 123183,
+        "score": 122846,
         "team_id": 17386277
       }
     ],
-    "verified_local_frontier": 125229,
-    "gap_to_verified_local": 2578,
+    "verified_local_frontier": 125176,
+    "gap_to_verified_local": 2569,
     "top1_reached": false,
-    "raw_capture": "work/leaderboard-20261203T1626Z.json"
+    "raw_capture": "work/leaderboard-20261205T1542Z.json"
   },
-  "latest_new_artifacts_audit": "evals/live-refresh-20261203-harvest-wave.json",
+  "latest_new_artifacts_audit": "evals/live-refresh-20261205-wave.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261203T1626Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261205T1542Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
-  "latest_post_frontier_audit": "evals/live-refresh-20261203-harvest-wave.json",
+  "latest_post_frontier_audit": "evals/live-refresh-20261205-wave.json",
   "latest_leaderboard_history_snapshot": {
     "checked_at_utc": "2026-12-02T06:00:48Z",
     "competition": "santa-2026",
@@ -2751,7 +2798,7 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/live-refresh-20261203.json",
+  "latest_frontier_refresh": "evals/live-refresh-20261205-wave.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
   "latest_dataset_negative_control": "evals/harvest-20261203-post-frontier-datasets.json",
   "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json",
@@ -2764,5 +2811,15 @@
     "valid": true,
     "output_sha256": "b46e0d057e71c674bd8e0a0567852964fd56ca5b728f04e8da5f67fd74ec9ad3",
     "checked_at_utc": "2026-12-03T16:26:02Z"
+  },
+  "latest_december5_wave": {
+    "record": "evals/live-refresh-20261205-wave.json",
+    "candidate_files_unique": 20,
+    "strict_row_updates": 24,
+    "score": 125176,
+    "valid": true,
+    "output_sha256": "7ffcdcfeb00fb71607433942f748f1a0581d57eeb9bc6c94f59a29b1391aab29",
+    "submission_ref": "59399620",
+    "checked_at_utc": "2026-12-05T16:26:14Z"
   }
 }

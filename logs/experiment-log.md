@@ -1204,3 +1204,12 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Every accepted row remained at or above the verified 125,229 frontier; strict exact-valid updates: **0**. The rebuilt output stayed valid at 125,229 with SHA-256 `b46e0d057e71c674bd8e0a0567852964fd56ca5b728f04e8da5f67fd74ec9ad3`.
 - Fresh Kaggle CLI snapshot: Smart Santa 122,651, ghostmaxxx 122,652, wata 123,183; verified local gap 2,578. No duplicate submission was made.
 - Evidence: `evals/live-refresh-20261203-harvest-wave.json`, `evals/live-refresh-20261203-new-kernels.json`, `evals/live-refresh-20261203-ozertuu-asterios.json`, and `evals/leaderboard-refresh-20261203T1626Z.json`.
+
+
+## 2026-12-05 — frontier 125,176
+
+- Downloaded 20 complete public portfolios from the newest Goodpjw, ByteTraveller, Alex, Asterios, Jinusun, ELDLABL0, Georgy, Ozertuu, Mirza, Evgeny, ZhuRunda, Mahdi, Kindasomethin, Shadesh, Avazaku, Jakiduy, Raunak, and Sharad outputs.
+- Exact-ID audit found 0 invalid candidate rows and **24 strict updates**, all supplied by Goodpjw's 125,176 artifact.
+- Exact replay passed all 1,000 rows at **125,176**; output SHA-256 `7ffcdcfeb00fb71607433942f748f1a0581d57eeb9bc6c94f59a29b1391aab29`. Kaggle submission **59399620** returned **125,176**.
+- CLI leaderboard snapshot: Smart Santa 122,607, ghostmaxxx 122,608, wata 122,846; verified local gap 2,569. No top-1 claim.
+- Evidence: `evals/live-refresh-20261205-wave.json`, `evals/leaderboard-refresh-20261205T1542Z.json`, and `evals/current-baseline.json`.

@@ -2,9 +2,9 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-03 16:26 UTC
+## Current checkpoint — 2026-12-05 16:26 UTC
 
-The latest verified local portfolio is **125,229 instructions** across all 1,000 scored puzzles. Ishan Karnick's refreshed frontier supplied one exact-valid strict reduction on `scored_0953` (170 → 169). Independent replay passed all rows, and Kaggle submission `59308881` returned **125,229**, matching local replay. The 16:26 UTC post-frontier audit covered 159 harvest portfolios plus fresh public kernels and found zero further strict rows. The live Kaggle CLI snapshot shows `Smart Santa 🎅` at **122,651**, `ghostmaxxx` at **122,652**, and `wata` at **123,183**; the verified gap is **2,578 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261203.json`, `evals/live-refresh-20261203-harvest-wave.json`, `evals/leaderboard-refresh-20261203T1626Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **125,176 instructions** across all 1,000 scored puzzles. Goodpjw's live annealing artifact supplied 24 exact-valid strict reductions, including `scored_0645` (173 → 166) and `scored_0712` (174 → 168). Independent replay passed all rows, and Kaggle submission `59399620` returned **125,176**, matching local replay. The latest public wave audited 20 complete portfolios. The live Kaggle CLI snapshot shows `Smart Santa 🎅` at **122,607**, `ghostmaxxx` at **122,608**, and `wata` at **122,846**; the verified gap is **2,569 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261205-wave.json`, `evals/leaderboard-refresh-20261205T1542Z.json`, and `evals/current-baseline.json`.
 
 
 ## Historical refresh — 2026-12-01 16:57 UTC

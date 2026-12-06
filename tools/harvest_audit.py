@@ -71,7 +71,7 @@ def audit(
     base = evaluate(puzzles, selected)
     changes: list[dict[str, object]] = []
     invalid_rows = 0
-    files, skipped_files = candidate_files(roots, set(puzzles), (output_path,))
+    files, skipped_files = candidate_files(roots, set(puzzles), (output_path, frontier_path))
 
     def display_path(path: Path) -> str:
         try:

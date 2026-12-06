@@ -172,6 +172,33 @@ class HarvestAuditTests(unittest.TestCase):
             self.assertEqual(first["candidate_files_unique"], 1)
             self.assertEqual(second["candidate_files_unique"], 1)
 
+    def test_does_not_count_frontier_when_root_contains_frontier(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            puzzles = root / "puzzles.csv"
+            candidates = root / "candidates"
+            candidates.mkdir()
+            with puzzles.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.writer(handle)
+                writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
+                writer.writerow(("p", "[2,3]", "[5]", 20, 4))
+            program = '[["+",0,1,2]]'
+            for path in (candidates / "frontier.csv", candidates / "candidate.csv"):
+                with path.open("w", newline="", encoding="utf-8") as handle:
+                    writer = csv.writer(handle)
+                    writer.writerow(("id", "program"))
+                    writer.writerow(("p", program))
+
+            report = audit(
+                puzzles,
+                candidates / "frontier.csv",
+                (candidates,),
+                root / "out.csv",
+                root / "report.json",
+            )
+
+            self.assertEqual(report["candidate_files_unique"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

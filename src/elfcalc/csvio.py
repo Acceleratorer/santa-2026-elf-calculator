@@ -18,6 +18,10 @@ class CsvFormatError(ValueError):
     """Raised when a competition CSV is missing required fields or has duplicate IDs."""
 
 
+class MissingProgramColumnsError(CsvFormatError):
+    """Raised when a CSV is not a submission-shaped program file."""
+
+
 def load_puzzles(path: Path) -> dict[str, Puzzle]:
     puzzles: dict[str, Puzzle] = {}
     with path.open(newline="", encoding="utf-8-sig") as handle:
@@ -46,14 +50,14 @@ def _load_programs_from_handle(handle: object, source: Path | str) -> dict[str, 
     programs: dict[str, Program] = {}
     reader = csv.DictReader(handle)
     if not {"id", "program"}.issubset(reader.fieldnames or []):
-        raise CsvFormatError(f"{source}: expected id and program columns")
+        raise MissingProgramColumnsError(f"{source}: expected id and program columns")
     for row in reader:
         program_id = row["id"]
         if program_id in programs:
             raise CsvFormatError(f"{source}: duplicate puzzle ID {program_id!r}")
         try:
             programs[program_id] = json.loads(row["program"])
-        except json.JSONDecodeError as exc:
+        except (TypeError, json.JSONDecodeError) as exc:
             raise CsvFormatError(f"{source}: invalid program JSON for {program_id!r}: {exc}") from exc
     return programs
 

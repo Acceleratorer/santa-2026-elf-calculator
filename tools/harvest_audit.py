@@ -7,12 +7,12 @@ record plus a rebuilt submission. Raw Kaggle files remain outside Git.
 
 from __future__ import annotations
 
-import csv
 import argparse
 import hashlib
 import json
 import sys
 import time
+from collections.abc import Iterator
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from elfcalc.csvio import (
     CsvFormatError,
-    load_programs,
+    MissingProgramColumnsError,
     load_programs_bytes,
     load_puzzles,
     write_submission,
@@ -34,10 +34,10 @@ def candidate_files(
     puzzle_ids: set[str],
     excluded: tuple[Path, ...] = (),
     excluded_digests: tuple[str, ...] = (),
-) -> tuple[list[tuple[Path, str, dict[str, object]]], list[dict[str, str]]]:
+    skipped: list[dict[str, str]] | None = None,
+) -> Iterator[tuple[Path, str, dict[str, object]]]:
     seen: set[str] = set(excluded_digests)
-    result: list[tuple[Path, str, dict[str, object]]] = []
-    skipped: list[dict[str, str]] = []
+    skipped = skipped if skipped is not None else []
     excluded_paths = {path.resolve() for path in excluded}
     for root in roots:
         for path in root.rglob("*.csv"):
@@ -47,9 +47,9 @@ def candidate_files(
                 content = path.read_bytes()
                 try:
                     programs = load_programs_bytes(content, path)
+                except MissingProgramColumnsError:
+                    continue
                 except CsvFormatError as exc:
-                    if "expected id and program columns" in str(exc):
-                        continue
                     skipped.append({"path": str(path), "reason": str(exc)})
                     continue
                 row_ids = list(programs)
@@ -61,8 +61,7 @@ def candidate_files(
                 continue
             if digest not in seen:
                 seen.add(digest)
-                result.append((path, digest, programs))
-    return result, skipped
+                yield path, digest, programs
 
 
 def audit(
@@ -79,11 +78,14 @@ def audit(
     base = evaluate(puzzles, selected)
     changes: list[dict[str, object]] = []
     invalid_rows = 0
-    files, skipped_files = candidate_files(
+    skipped_files: list[dict[str, str]] = []
+    candidate_artifacts: list[dict[str, str]] = []
+    candidates = candidate_files(
         roots,
         set(puzzles),
         (output_path, frontier_path),
         (frontier_digest,),
+        skipped_files,
     )
 
     def display_path(path: Path) -> str:
@@ -92,12 +94,8 @@ def audit(
         except ValueError:
             return str(path)
 
-    skipped_files = [
-        {"path": display_path(Path(entry["path"])), "reason": entry["reason"]}
-        for entry in skipped_files
-    ]
-
-    for path, _digest, programs in files:
+    for path, digest, programs in candidates:
+        candidate_artifacts.append({"path": display_path(path), "sha256": digest})
         for puzzle_id, program in programs.items():
             try:
                 validate_program(puzzles[puzzle_id], program)
@@ -116,6 +114,11 @@ def audit(
             )
             selected[puzzle_id] = program
 
+    skipped_files = [
+        {"path": display_path(Path(entry["path"])), "reason": entry["reason"]}
+        for entry in skipped_files
+    ]
+
     write_submission(output_path, puzzles.keys(), selected)
     result = evaluate(puzzles, selected)
     report = {
@@ -124,11 +127,8 @@ def audit(
         "frontier_sha256": frontier_digest,
         "frontier_path": display_path(frontier_path),
         "frontier_score": base.total_instructions,
-        "candidate_files_unique": len(files),
-        "candidate_artifacts": [
-            {"path": display_path(path), "sha256": digest}
-            for path, digest, _programs in files
-        ],
+        "candidate_files_unique": len(candidate_artifacts),
+        "candidate_artifacts": candidate_artifacts,
         "skipped_files": skipped_files,
         "skipped_file_count": len(skipped_files),
         "invalid_candidate_rows": invalid_rows,

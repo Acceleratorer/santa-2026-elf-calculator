@@ -2829,7 +2829,7 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/live-refresh-20261207-new-kernels2.json",
+  "latest_negative_control": "evals/live-refresh-20261207-prvsiyan-json.json",
   "latest_optimizer_audit": "evals/native-elfopt-20261206T2217Z.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
@@ -2880,7 +2880,7 @@
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261206T2206Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
-  "latest_post_frontier_audit": "evals/live-refresh-20261207-new-kernels2.json",
+  "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
     "checked_at_utc": "2026-12-02T06:00:48Z",
     "competition": "santa-2026",
@@ -2901,7 +2901,7 @@
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
   "latest_frontier_refresh": "evals/live-refresh-20261206-wave5.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
-  "latest_dataset_negative_control": "evals/harvest-20261203-post-frontier-datasets.json",
+  "latest_dataset_negative_control": "evals/live-refresh-20261207-new-datasets.json",
   "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json",
   "latest_late_refresh_negative_control": {
     "artifacts_audit": "evals/live-refresh-20261203-harvest-wave.json",

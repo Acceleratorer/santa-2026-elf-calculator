@@ -13,6 +13,11 @@ Last checked 2026-12-06 22:06 UTC. Kaggle pages and public artifacts change freq
 - [Viktor Barbarich — animated search output](https://www.kaggle.com/code/viktorbarbarich/search-animated-in-3blue1brown-style-125-096) and [Viktor's two-free-points output](https://www.kaggle.com/code/viktorbarbarich/two-free-points-fit-it-into-48-registers) were downloaded; their unique submission bytes tied the 125,096 frontier.
 - [Borui — live leaderboard and baseline intel](https://www.kaggle.com/code/boruikang/santa-2026-live-leaderboard-and-baseline-intel) produced no submission CSV. No strict update was found. Evidence: `evals/live-refresh-20261207-new-kernels2.json`.
 
+## 2026-12-06 22:24 UTC dataset negative control
+
+- Fresh versions of [Ishan Karnick's frontier programs](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs), [Viktor Barbarich's best programs](https://www.kaggle.com/datasets/viktorbarbarich/santa-2026-best-programs-explained), [Viktor's value-graph programs](https://www.kaggle.com/datasets/viktorbarbarich/santa-2026-value-graph-lns-programs), and [Prvsiyan's programs](https://www.kaggle.com/datasets/prvsiyan/santa-is-not-happy-programs) were downloaded and exact-audited.
+- The updated Prvsiyan compressed JSON map was independently converted to a 1,000-row CSV and replayed; no candidate row beat 125,096. Evidence: `evals/live-refresh-20261207-new-datasets.json` and `evals/live-refresh-20261207-prvsiyan-json.json`.
+
 ## 2026-12-06 20:57 UTC frontier refresh
 
 - [Kindasomethin — Exact Portfolio Checkpoints](https://www.kaggle.com/datasets/kindasomethin/santa-2026-exact-portfolio-checkpoints) supplied 11 strict exact-valid rows, lowering the merged frontier from 125,113 to **125,099**.

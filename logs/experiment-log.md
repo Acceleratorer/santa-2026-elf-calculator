@@ -1260,3 +1260,9 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - The 22:06–22:09 UTC kernel sweep downloaded three outputs; one unique submission CSV was exact-audited and supplied **0 strict updates** over 125,096. Two outputs were non-submission or byte-identical.
 - A bounded native `elfopt` pass over the 50 longest frontier rows (2 seconds per row, 4 workers) returned **0 strict improvements** and a valid 125,096 portfolio.
 - No duplicate Kaggle submission was made. Evidence: `evals/live-refresh-20261207-new-kernels2.json` and `evals/native-elfopt-20261206T2217Z.json`.
+
+## 2026-12-06 — post-125096 dataset negative control
+
+- Downloaded freshly updated Ishan, Viktor, and Prvsiyan datasets; four unique CSV portfolios were exact-audited and the refreshed Prvsiyan `programs.json.xz` map was converted to CSV and replayed.
+- All selected rows were valid and supplied **0 strict updates** over 125,096. No duplicate Kaggle submission was made.
+- Evidence: `evals/live-refresh-20261207-new-datasets.json` and `evals/live-refresh-20261207-prvsiyan-json.json`.

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T16:26:14Z",
+  "checked_at_utc": "2026-12-05T19:22:11Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 125176,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261203.json",
+  "latest_refresh": "evals/live-refresh-20261205-wave.json",
   "current_frontier": {
     "score": 125176,
     "output_path": "work/live-refresh-20261205/merged-wave.csv",
@@ -2408,17 +2408,18 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-05T16:26:14Z",
+    "checked_at_utc": "2026-12-05T19:22:11Z",
     "best_score": 122607,
     "second_score": 122608,
-    "best_team_name": "Smart Santa \ud83c\udf85",
+    "best_team_name": "Smart Santa 🎅",
     "second_team_name": "ghostmaxxx",
     "visibility": "public leaderboard",
     "gap_to_snapshot": 2569,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
     "third_score": 122846,
-    "third_team_name": "wata"
+    "third_team_name": "wata",
+    "raw_capture": "work/leaderboard-20261205T192211Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -2748,14 +2749,14 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-05T16:26:14Z",
+    "checked_at_utc": "2026-12-05T19:22:11Z",
     "competition": "santa-2026",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
     "source": "Kaggle CLI",
     "visible_rows": 20,
     "top3": [
       {
-        "team_name": "Smart Santa \ud83c\udf85",
+        "team_name": "Smart Santa 🎅",
         "score": 122607,
         "team_id": 17385452
       },
@@ -2773,11 +2774,11 @@
     "verified_local_frontier": 125176,
     "gap_to_verified_local": 2569,
     "top1_reached": false,
-    "raw_capture": "work/leaderboard-20261205T1542Z.json"
+    "raw_capture": "work/leaderboard-20261205T192211Z.raw.txt"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261205-wave.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261205T1542Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261205T1922Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261205-wave.json",
   "latest_leaderboard_history_snapshot": {

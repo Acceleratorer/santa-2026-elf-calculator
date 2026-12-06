@@ -1213,3 +1213,8 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Exact replay passed all 1,000 rows at **125,176**; output SHA-256 `7ffcdcfeb00fb71607433942f748f1a0581d57eeb9bc6c94f59a29b1391aab29`. Kaggle submission **59399620** returned **125,176**.
 - CLI leaderboard snapshot: Smart Santa 122,607, ghostmaxxx 122,608, wata 122,846; verified local gap 2,569. No top-1 claim.
 - Evidence: `evals/live-refresh-20261205-wave.json`, `evals/leaderboard-refresh-20261205T1542Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-05 — leaderboard refresh
+
+- Rechecked the public leaderboard with the Kaggle CLI at 19:22 UTC. The visible top three stayed at 122,607, 122,608, and 122,846; the exact-valid local frontier remains 125,176, with a verified gap of 2,569 instructions. No duplicate submission was made.
+- Evidence: `evals/leaderboard-refresh-20261205T1922Z.json`.

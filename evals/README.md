@@ -271,3 +271,5 @@ All three audits rebuilt the same exact-valid output hash `b46e0d057e71c674bd8e0
 - `leaderboard-refresh-20261205T1542Z.json` — CLI top three and verified 2,569-instruction gap.
 - Submission `59399620` is COMPLETE with public score 125,176; exact replay matches.
 - Output hash: `7ffcdcfeb00fb71607433942f748f1a0581d57eeb9bc6c94f59a29b1391aab29`.
+
+- `leaderboard-refresh-20261205T1922Z.json` — fresh CLI check; top three unchanged and the verified gap remains 2,569 instructions.

@@ -32,6 +32,10 @@ The final local Kaggle refresh audited **164 SHA-256-unique complete portfolios*
 
 # Evaluations
 
+## Current checkpoint — 2026-12-06 20:57 UTC
+
+The exact-valid local frontier is **125,098 instructions** across all 1,000 scored puzzles. A new checkpoint harvest audited 300 SHA-256-unique complete portfolios and supplied 11 strict row updates, lowering 125,113 to 125,099. Seven kernel artifacts from five public sources were then audited and Alex Chilton supplied one more strict row (`scored_0424`, 194→193), lowering the frontier to 125,098. Both replays were valid; Kaggle submissions `59458485` and `59458570` returned 125,099 and 125,098 respectively. The 20:57 UTC CLI snapshot reports `Smart Santa 🎅` at **122,585**, `ghostmaxxx` at **122,586**, and `wata` at **122,680**, leaving a verified gap of **2,513 instructions**. Top 1 remains unreached. Evidence: [`live-refresh-20261206-wave4.json`](live-refresh-20261206-wave4.json), [`live-refresh-20261206-wave5.json`](live-refresh-20261206-wave5.json), [`leaderboard-refresh-20261206T2057Z.json`](leaderboard-refresh-20261206T2057Z.json), and [`current-baseline.json`](current-baseline.json).
+
 ## Historical checkpoint — 2026-12-03 03:40 UTC
 
 The exact-valid local frontier is **125,232 instructions**. The fresh `eldlabl0/elf-calculato-structural-analysis` kernel supplied one strict row reduction (`scored_0953`, 171 → 170). Its `submission.csv` artifact is SHA-256 `D3096BD5528ECF529D40ADA969991EB422D74F0415F29EAE5330580D5C270CC8`, from the completed kernel run at 2026-12-03 03:30:38 UTC. Kaggle submission `59283913` returned 125,232 and matched exact replay. The visible CLI leader is `ghostmaxxx` at **122,977**, leaving a **2,255-instruction gap**; top 1 has not been reached. Evidence: [`harvest-20261204-kernels-new.json`](harvest-20261204-kernels-new.json) and [`current-baseline.json`](current-baseline.json).

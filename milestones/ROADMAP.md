@@ -658,3 +658,7 @@ The next public kernel wave supplied 5 strict exact-valid rows and lowered the f
 ### 2026-12-06 14:12 UTC — frontier 125,113
 
 The refreshed Alex Rudolph dataset supplied one strict exact-valid row (`scored_0154`, 149→148), lowering the frontier from 125,114 to 125,113. The merged portfolio is valid across all 1,000 scored puzzles and Kaggle submission 59444460 matches. The CLI leader is Smart Santa at 122,596, leaving a 2,517-instruction verified gap. Continue with genuinely new lineage bytes or a materially different synthesis state. Evidence: `evals/live-refresh-20261206-wave3.json`, `evals/leaderboard-refresh-20261206T1412Z.json`.
+
+### 2026-12-06 20:57 UTC — frontier 125,098
+
+The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113 to 125,099. Seven kernel artifacts from five public sources supplied one more Alex Chilton row (`scored_0424`, 194→193), lowering the frontier to 125,098. Both merged portfolios replayed valid across all 1,000 puzzles; Kaggle submissions 59458485 and 59458570 match. The CLI leader is Smart Santa at 122,585, leaving a 2,513-instruction verified gap. Continue with genuinely new lineage bytes or a materially different synthesis state. Evidence: `evals/live-refresh-20261206-wave4.json`, `evals/live-refresh-20261206-wave5.json`, and `evals/leaderboard-refresh-20261206T2057Z.json`.

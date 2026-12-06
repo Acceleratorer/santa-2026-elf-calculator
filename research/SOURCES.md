@@ -1,6 +1,12 @@
 # Research sources
 
-Last checked 2026-12-06 20:57 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-06 22:06 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-06 22:06 UTC frontier refresh
+
+- [Avazaku — Live-Range Compactor](https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor) supplied two strict exact-valid rows (`scored_0154`, 148→147, and `scored_0531`, 174→173), lowering the merged frontier from 125,098 to **125,096**.
+- The same wave audited fresh outputs from [Jinusun](https://www.kaggle.com/code/jinusun/santa-2026-lb-125-096-register-wall-atlas), [ELDLABL0](https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis), [Sefa Cicek](https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-096), [Ozertuu](https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-125-096), [Goodpjw](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-096), [Kindasomethin](https://www.kaggle.com/code/kindasomethin/santa-2026-exact-portfolio-frontier-125097), and [Mahdi Seddigh](https://www.kaggle.com/code/mahdiseddigh/santa-2026-public-submission-merger); no additional strict rows were selected.
+- Exact replay and Kaggle submission `59460550` agree at 125,096. Evidence: `evals/live-refresh-20261207-new-kernels.json`, `evals/leaderboard-refresh-20261206T2206Z.json`, and `evals/current-baseline.json`.
 
 ## 2026-12-06 20:57 UTC frontier refresh
 

@@ -2816,7 +2816,7 @@
     "top1_reached": false,
     "raw_capture": "work/live-refresh-20261207/leaderboard.raw.json"
   },
-  "latest_new_artifacts_audit": "evals/live-refresh-20261206-wave3.json",
+  "latest_new_artifacts_audit": "evals/live-refresh-20261206-wave5.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261206T2057Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",

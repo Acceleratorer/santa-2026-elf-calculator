@@ -1,0 +1,81 @@
+{
+  "checked_at_utc": "2026-12-04T14:58:35Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "80f76a20c4dcc1ba059617810bc2c4a5131d79c9a95233799da08a2d05949235",
+  "frontier_path": "work/live-refresh-20261204/merged-wave.csv",
+  "frontier_score": 125222,
+  "candidate_files_unique": 10,
+  "candidate_artifacts": [
+    {
+      "path": "work/live-refresh-20261204/cindysun-0736/submission.csv",
+      "sha256": "0929aa8ad388fb46be17280223b86081359ca38a475bc4f905cc72c6bbaafeda"
+    },
+    {
+      "path": "work/live-refresh-20261204/vignesh-pack-0650/submission.csv",
+      "sha256": "4c21e8eb31a2c18ba36a1cce4c30149f4e5e8b0749034a453d73dfebf40d6db0"
+    },
+    {
+      "path": "work/live-refresh-20261204/vignesh-hyperwalk-0650/submission.csv",
+      "sha256": "84789582b370b185042273d6967fe93cdedc0b6820b534fb5fa9d622e2dad1ac"
+    },
+    {
+      "path": "work/live-refresh-20261204/subrata-0647/submission.csv",
+      "sha256": "1d1971aecaa29e4ab779df455087001cee393da4265c2762810a123c420bff61"
+    },
+    {
+      "path": "work/live-refresh-20261204/mahdi-0636/submission.csv",
+      "sha256": "723e39b7d485a5228e1dcea100be82d2c454eb7bc6ad8b442b7b91bdf27d0930"
+    },
+    {
+      "path": "work/live-refresh-20261204/avikdas-0450/submission.csv",
+      "sha256": "7916702911d11df160172ed8353fc667c0831894f6d3051a7bab225af73dc23b"
+    },
+    {
+      "path": "work/live-refresh-20261204/sharad-v67-0247/submission.csv",
+      "sha256": "ee133737cb4bd8eae6d534a00854ace6a11e271066c350bfc8be4070f3f6ba12"
+    },
+    {
+      "path": "work/live-refresh-20261204/sharad-v67-0247/submission_live_merge.csv",
+      "sha256": "5a082064ccbeb7036e2e0376eb65a53fc7ebb737de5563044ddd5afa869691af"
+    },
+    {
+      "path": "work/live-refresh-20261204/knightfork-0201/broken_json.csv",
+      "sha256": "769b025d24c78ff3758a0e8e1f8dd2e0a5eebeb113e62cf7d137167a46e844e4"
+    },
+    {
+      "path": "work/live-refresh-20261204/knightfork-0201/broken_register.csv",
+      "sha256": "bdcb85f96f743c01ef280c588d995e4c9e18abd646aa7d3fd9f9c76112bef13a"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/live-refresh-20261204/knightfork-0201/broken_missing.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261204/knightfork-0201/broken_json.csv",
+      "reason": "work\\live-refresh-20261204\\knightfork-0201\\broken_json.csv: invalid program JSON for 'scored_0002': Expecting value: line 1 column 1 (char 0)"
+    }
+  ],
+  "skipped_file_count": 2,
+  "invalid_candidate_rows": 1,
+  "strict_row_updates": 2,
+  "score": 125220,
+  "valid": true,
+  "output_path": "work/live-refresh-20261204/merged-wave2.csv",
+  "output_sha256": "9bc0741455f699b502aec8e0c23031740a71bf928f5ae162221aaa11a072319a",
+  "changes": [
+    {
+      "puzzle_id": "scored_0527",
+      "previous_instructions": 196,
+      "instructions": 195,
+      "source": "work/live-refresh-20261204/mahdi-0636/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0638",
+      "previous_instructions": 250,
+      "instructions": 249,
+      "source": "work/live-refresh-20261204/mahdi-0636/submission.csv"
+    }
+  ]
+}

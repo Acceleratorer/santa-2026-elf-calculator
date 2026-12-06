@@ -638,3 +638,8 @@ A fresh Ishan dataset refresh supplied `scored_0953` at 169 instructions (170→
 ### 2026-12-03 16:26 UTC — post-frontier public wave
 
 The latest Mahdi submission-harvest dataset (159 complete portfolios) and seven fresh public kernels were exact-audited against 125,229. All accepted rows were valid and yielded zero strict updates; the rebuilt output stayed at 125,229. The CLI leader is Smart Santa at 122,651, leaving a verified 2,578-instruction gap. Require new lineage bytes or a materially different synthesis state before repeating this harvest family. Evidence: `evals/live-refresh-20261203-harvest-wave.json`, `evals/live-refresh-20261203-new-kernels.json`, `evals/live-refresh-20261203-ozertuu-asterios.json`, and `evals/leaderboard-refresh-20261203T1626Z.json`.
+
+
+### 2026-12-05 16:26 UTC — frontier 125,176
+
+The newest public wave found 24 strict exact-valid rows and lowered the frontier from 125,220 to 125,176. Goodpjw's live annealing output supplied every strict update; the merged portfolio is valid across all 1,000 scored puzzles and Kaggle submission 59399620 matches. The CLI leader is Smart Santa at 122,607, leaving a 2,569-instruction verified gap. Next search should target new lineage bytes or a materially different synthesis state. Evidence: `evals/live-refresh-20261205-wave.json`, `evals/leaderboard-refresh-20261205T1542Z.json`.

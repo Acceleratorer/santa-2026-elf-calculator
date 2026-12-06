@@ -1246,3 +1246,11 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Both replays passed all 1,000 rows; Kaggle submissions **59458485** and **59458570** returned 125,099 and 125,098.
 - Fresh CLI leaderboard snapshot: Smart Santa 122,585, ghostmaxxx 122,586, wata 122,680; verified local gap 2,513. No top-1 claim.
 - Evidence: `evals/live-refresh-20261206-wave4.json`, `evals/live-refresh-20261206-wave5.json`, `evals/leaderboard-refresh-20261206T2057Z.json`, and `evals/current-baseline.json`.
+## 2026-12-06 — frontier 125,096
+
+- Downloaded the nine newest public kernel outputs from the 21:33–22:01 UTC wave; eight complete CSV portfolios were accepted and one Alex output had no downloadable file.
+- Exact-ID audit found **0 invalid candidate rows** and **2 strict updates** from Avazaku: `scored_0154` 148→147 and `scored_0531` 174→173.
+- Independent replay passed all 1,000 scored puzzles at **125,096**; output SHA-256 is `246ab588130794b6fe6ae8004ace977d60f9e5599a433cd15fd0c2fae0a6f98b`.
+- Kaggle submission **59460550** completed with public score **125,096**, matching exact replay.
+- Fresh CLI leaderboard snapshot at 22:06 UTC: Smart Santa 122,585, ghostmaxxx 122,586, wata 122,680; verified gap **2,511**. Top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261207-new-kernels.json`, `evals/leaderboard-refresh-20261206T2206Z.json`, and `evals/current-baseline.json`.

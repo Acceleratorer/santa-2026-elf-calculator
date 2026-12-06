@@ -32,6 +32,10 @@ The final local Kaggle refresh audited **164 SHA-256-unique complete portfolios*
 
 # Evaluations
 
+## Current checkpoint — 2026-12-06 22:06 UTC
+
+The exact-valid local frontier is **125,096 instructions** across all 1,000 scored puzzles. Eight SHA-256-unique complete public kernel portfolios were audited against 125,098; all selected rows were valid and Avazaku supplied two strict updates (`scored_0154`, 148→147, and `scored_0531`, 174→173). Exact replay and Kaggle submission **59460550** returned 125,096. The 22:06 UTC CLI snapshot reports `Smart Santa 🎅` at **122,585**, `ghostmaxxx` at **122,586**, and `wata` at **122,680**, leaving a verified gap of **2,511 instructions**. Top 1 remains unreached. Evidence: [`live-refresh-20261207-new-kernels.json`](live-refresh-20261207-new-kernels.json), [`leaderboard-refresh-20261206T2206Z.json`](leaderboard-refresh-20261206T2206Z.json), and [`current-baseline.json`](current-baseline.json).
+
 ## Current checkpoint — 2026-12-06 20:57 UTC
 
 The exact-valid local frontier is **125,098 instructions** across all 1,000 scored puzzles. A new checkpoint harvest audited 300 SHA-256-unique complete portfolios and supplied 11 strict row updates, lowering 125,113 to 125,099. Seven kernel artifacts from five public sources were then audited and Alex Chilton supplied one more strict row (`scored_0424`, 194→193), lowering the frontier to 125,098. Both replays were valid; Kaggle submissions `59458485` and `59458570` returned 125,099 and 125,098 respectively. The 20:57 UTC CLI snapshot reports `Smart Santa 🎅` at **122,585**, `ghostmaxxx` at **122,586**, and `wata` at **122,680**, leaving a verified gap of **2,513 instructions**. Top 1 remains unreached. Evidence: [`live-refresh-20261206-wave4.json`](live-refresh-20261206-wave4.json), [`live-refresh-20261206-wave5.json`](live-refresh-20261206-wave5.json), [`leaderboard-refresh-20261206T2057Z.json`](leaderboard-refresh-20261206T2057Z.json), and [`current-baseline.json`](current-baseline.json).

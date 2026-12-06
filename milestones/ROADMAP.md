@@ -643,3 +643,8 @@ The latest Mahdi submission-harvest dataset (159 complete portfolios) and seven 
 ### 2026-12-05 16:26 UTC — frontier 125,176
 
 The newest public wave found 24 strict exact-valid rows and lowered the frontier from 125,220 to 125,176. Goodpjw's live annealing output supplied every strict update; the merged portfolio is valid across all 1,000 scored puzzles and Kaggle submission 59399620 matches. The CLI leader is Smart Santa at 122,607, leaving a 2,569-instruction verified gap. Next search should target new lineage bytes or a materially different synthesis state. Evidence: `evals/live-refresh-20261205-wave.json`, `evals/leaderboard-refresh-20261205T1542Z.json`.
+
+
+### 2026-12-06 07:25 UTC — frontier 125,137
+
+The newest public kernel wave supplied 29 strict exact-valid rows and lowered the frontier from 125,176 to 125,137. Alex's Rudolph output supplied 28 rows and Goodpjw supplied one; the merged portfolio is valid across all 1,000 scored puzzles and Kaggle submission 59428717 matches. The CLI leader is Smart Santa at 122,596, leaving a 2,541-instruction verified gap. Continue with new lineage bytes or a materially different synthesis state. Evidence: `evals/live-refresh-20261206-wave.json`, `evals/leaderboard-refresh-20261206T0725Z.json`.

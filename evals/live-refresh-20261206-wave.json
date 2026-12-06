@@ -1,0 +1,262 @@
+{
+  "checked_at_utc": "2026-12-06T07:18:04Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "7ffcdcfeb00fb71607433942f748f1a0581d57eeb9bc6c94f59a29b1391aab29",
+  "frontier_path": "work/live-refresh-20261205/merged-wave.csv",
+  "frontier_score": 125176,
+  "candidate_files_unique": 17,
+  "candidate_artifacts": [
+    {
+      "path": "work/live-refresh-20261206/alex-rudolph/submission.csv",
+      "sha256": "f5c8142edd78850f1787fdc88b9a68bc1e99e6cf8a34efdc9fbc57288d71ec19"
+    },
+    {
+      "path": "work/live-refresh-20261206/asterios/submission.csv",
+      "sha256": "dc7ddd439c92a23a54e53384f1e33e2de7028bbc5051f5ab61ec3b6bdcc4efc5"
+    },
+    {
+      "path": "work/live-refresh-20261206/eldlabl-structural/submission.csv",
+      "sha256": "722f14f1f193db3005e051dc24543b0abe9e14907ccf6646302d3af501b41b1c"
+    },
+    {
+      "path": "work/live-refresh-20261206/goodpjw-125137/submission.csv",
+      "sha256": "146c1facc85375ca4cf5c7eaf5014c40322f913a7c70013010964d65206a7b51"
+    },
+    {
+      "path": "work/live-refresh-20261206/goodpjw-125137/submission_live_merge.csv",
+      "sha256": "c0fcff6ee5a60fad81dee934e909eb2a4d31c705ab36aa1b7e0a16e1ddfd383d"
+    },
+    {
+      "path": "work/live-refresh-20261206/hillside-frontier/frontier_ledger.csv",
+      "sha256": "56eafe143503162e1fc968f00c4ea1c68bd3613d4f3b2a7ef8731c09948375c1"
+    },
+    {
+      "path": "work/live-refresh-20261206/hillside-frontier/submission.csv",
+      "sha256": "077541f6148e7129fa2d8c11cd5dfdca23fc9a5d5f802350411738ca4d1a9a04"
+    },
+    {
+      "path": "work/live-refresh-20261206/jakiduy-125141/submission.csv",
+      "sha256": "4358852434e0a07eeda73167ccc375df6a69914eb5a26fe78f844454a068da2c"
+    },
+    {
+      "path": "work/live-refresh-20261206/jinusun-125138/submission.csv",
+      "sha256": "ca385a7ba21619b62873bf200be534e23dd7ba251b67c5ccd3a6c08a029b4f14"
+    },
+    {
+      "path": "work/live-refresh-20261206/kindasomethin-125138/submission.csv",
+      "sha256": "abe4a418b2487f16970775c7750c308ffb3aeaa7df59801c4e84cb7cc82b3219"
+    },
+    {
+      "path": "work/live-refresh-20261206/mahdi-merger/submission.csv",
+      "sha256": "b6642987576d7c7e090e199573fd84df77c1dfca78f3b957adf4a0dd44930c89"
+    },
+    {
+      "path": "work/live-refresh-20261206/ozertuu-125137/submission.csv",
+      "sha256": "909852e708650d3669aee30aefd3acb4c7f7f827acb8cf7a3d00567ff7d2e8d0"
+    },
+    {
+      "path": "work/live-refresh-20261206/santiago-ssa/submission.csv",
+      "sha256": "df311912f9920a8eb1e7d778606ae9b411034d64aba7300b60b6fe039583a589"
+    },
+    {
+      "path": "work/live-refresh-20261206/sharad-v70-125148/submission.csv",
+      "sha256": "c334f5bdbd4188c7ae679565607f6c9ccbc33e3393aa01b20c2708e78fd4aa45"
+    },
+    {
+      "path": "work/live-refresh-20261206/sharad-v70-125148/submission_live_merge.csv",
+      "sha256": "6fb6dc97c10b39d9a23cfc8c66f29d984a8b26525628d8f4ab291a86c3a7b425"
+    },
+    {
+      "path": "work/live-refresh-20261206/viktor-125139/submission.csv",
+      "sha256": "dac4301596d0a08f95f5fc5b3be903d09ee8e2e0a6fd534827091e2f078cb96d"
+    },
+    {
+      "path": "work/live-refresh-20261206/zhurunda-audit/submission.csv",
+      "sha256": "abeef6147702a2e8ba1b88647f7008ff8e5473fb439118f026fe40f2cba2fa44"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 29,
+  "score": 125137,
+  "valid": true,
+  "output_path": "work/live-refresh-20261206/merged-wave.csv",
+  "output_sha256": "726369b988ff8879cc6a3c7f507a79585d98e48bb30a09a24abf4cadc1d2b185",
+  "changes": [
+    {
+      "puzzle_id": "scored_0094",
+      "previous_instructions": 237,
+      "instructions": 236,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0110",
+      "previous_instructions": 154,
+      "instructions": 152,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0146",
+      "previous_instructions": 249,
+      "instructions": 247,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0156",
+      "previous_instructions": 109,
+      "instructions": 108,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0172",
+      "previous_instructions": 148,
+      "instructions": 147,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0235",
+      "previous_instructions": 185,
+      "instructions": 184,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0338",
+      "previous_instructions": 166,
+      "instructions": 165,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0412",
+      "previous_instructions": 166,
+      "instructions": 164,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0444",
+      "previous_instructions": 229,
+      "instructions": 228,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0452",
+      "previous_instructions": 192,
+      "instructions": 191,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0565",
+      "previous_instructions": 201,
+      "instructions": 200,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0610",
+      "previous_instructions": 252,
+      "instructions": 251,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0663",
+      "previous_instructions": 168,
+      "instructions": 167,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0673",
+      "previous_instructions": 154,
+      "instructions": 152,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0685",
+      "previous_instructions": 166,
+      "instructions": 164,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0757",
+      "previous_instructions": 120,
+      "instructions": 119,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0782",
+      "previous_instructions": 141,
+      "instructions": 139,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0786",
+      "previous_instructions": 230,
+      "instructions": 229,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0838",
+      "previous_instructions": 133,
+      "instructions": 131,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0843",
+      "previous_instructions": 134,
+      "instructions": 133,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0850",
+      "previous_instructions": 164,
+      "instructions": 163,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0860",
+      "previous_instructions": 133,
+      "instructions": 130,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0900",
+      "previous_instructions": 152,
+      "instructions": 151,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0912",
+      "previous_instructions": 198,
+      "instructions": 197,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0915",
+      "previous_instructions": 175,
+      "instructions": 174,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0968",
+      "previous_instructions": 151,
+      "instructions": 150,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0970",
+      "previous_instructions": 217,
+      "instructions": 216,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0990",
+      "previous_instructions": 166,
+      "instructions": 164,
+      "source": "work/live-refresh-20261206/alex-rudolph/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0986",
+      "previous_instructions": 163,
+      "instructions": 162,
+      "source": "work/live-refresh-20261206/goodpjw-125137/submission.csv"
+    }
+  ]
+}

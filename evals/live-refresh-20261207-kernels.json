@@ -1,0 +1,54 @@
+{
+  "checked_at_utc": "2026-12-06T20:55:46Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "70036ef8fb13a80bc04c72683b64e32567d42fdb006fc4482228a3cb3d050a3f",
+  "frontier_path": "work/live-refresh-20261207/merged.csv",
+  "frontier_score": 125099,
+  "candidate_files_unique": 7,
+  "candidate_artifacts": [
+    {
+      "path": "work/live-refresh-20261207-kernels/alexchilton/submission.csv",
+      "sha256": "4cfbf013ff61f1c1f8734c81a9d0ac6c151e7e5c6a2d1710df2eac56a63e1aef"
+    },
+    {
+      "path": "work/live-refresh-20261207-kernels/goodpjw/submission.csv",
+      "sha256": "791811489c5e51db624e55ebcbd88495b5de17ff655aa4db295b7b19d09c545b"
+    },
+    {
+      "path": "work/live-refresh-20261207-kernels/goodpjw/submission_live_merge.csv",
+      "sha256": "05aff6c60bada0bf0dab19683b1c696fdd8f08a51a8d69f1167dae5f7fd326ea"
+    },
+    {
+      "path": "work/live-refresh-20261207-kernels/hillside/frontier_ledger.csv",
+      "sha256": "697f399fb01e754cb80229832d6ab9abedcceab579d1a94780b7f22fe0c9ad89"
+    },
+    {
+      "path": "work/live-refresh-20261207-kernels/hillside/submission.csv",
+      "sha256": "6d799c699c076683efe631295c993ee66697167019956e89f7cf086eab621e0d"
+    },
+    {
+      "path": "work/live-refresh-20261207-kernels/jinusun/submission.csv",
+      "sha256": "df1eaddaab607f85bdc755b7c6692c4fb2f65a48b155ae0597d4afa4e52a41e8"
+    },
+    {
+      "path": "work/live-refresh-20261207-kernels/kindasomethin/submission.csv",
+      "sha256": "a4937c7b12830a4c07dbf1ffcf019c3f550eb18899c206666b178d131077acf9"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 125098,
+  "valid": true,
+  "output_path": "work/live-refresh-20261207/merged-kernels.csv",
+  "output_sha256": "74a4f32c2e187a727b01b5bb8bda458249e320ab0cf3f39090253a013d9ca121",
+  "changes": [
+    {
+      "puzzle_id": "scored_0424",
+      "previous_instructions": 194,
+      "instructions": 193,
+      "source": "work/live-refresh-20261207-kernels/alexchilton/submission.csv"
+    }
+  ]
+}

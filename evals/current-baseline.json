@@ -1,33 +1,48 @@
 {
-  "checked_at_utc": "2026-12-06T14:12:27Z",
+  "checked_at_utc": "2026-12-06T20:57:50Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125113,
+  "verified_local_score": 125098,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261206-wave3.json",
+  "latest_refresh": "evals/live-refresh-20261207-kernels.json",
   "current_frontier": {
-    "score": 125113,
-    "output_path": "work/live-refresh-20261206-wave3/merged-wave3-all-clean.csv",
-    "output_sha256": "2fc62ca1252a0c5d1d72cb71a4b7b9bf58ca6ec7985a9af079590890682e0bd3",
-    "strict_improvements": 1,
+    "score": 125098,
+    "output_path": "work/live-refresh-20261207/merged-kernels.csv",
+    "output_sha256": "74a4f32c2e187a727b01b5bb8bda458249e320ab0cf3f39090253a013d9ca121",
+    "strict_improvements": 12,
     "changed_puzzles": [
-      "scored_0154"
+      "scored_0023",
+      "scored_0424",
+      "scored_0502",
+      "scored_0626",
+      "scored_0703",
+      "scored_0733",
+      "scored_0745",
+      "scored_0817",
+      "scored_0900",
+      "scored_0968",
+      "scored_0986"
     ],
-    "source_artifact_sha256": "3fd615cd2491c8408f075b839780ae4d0a03338b3e4c6f2f93fa8ddbb492f1a2",
-    "source_ref": "alexchilton/santa-2026-rudolph-programs",
+    "source_artifact_sha256": "4cfbf013ff61f1c1f8734c81a9d0ac6c151e7e5c6a2d1710df2eac56a63e1aef",
+    "source_ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
     "source_refs": [
-      "alexchilton/santa-2026-rudolph-programs",
-      "alexchilton/rudolph-the-red-nosed-register-allocator",
-      "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-114",
       "kindasomethin/santa-2026-exact-portfolio-checkpoints",
-      "mahdiseddigh/santa-2026-submission-harvest"
+      "mahdiseddigh/santa-2026-submission-harvest",
+      "lucifer19/elf-calculator-x-ray-programs",
+      "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "hillsidecollective/hillside-open-frontier-verified",
+      "ozertuu/santa-2026-sota-portfolio-lb-125-098",
+      "jinusun/santa-2026-lb-125-098-register-wall-atlas",
+      "eldlabl0/elf-calculato-structural-analysis",
+      "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-098",
+      "kindasomethin/santa-2026-exact-portfolio-frontier-125099"
     ],
-    "source_version": "2026-12-06 13:49 UTC kernel and dataset wave"
+    "source_version": "2026-12-06 20:52–20:55 UTC artifact and kernel wave"
   },
   "public_candidate_replays": [
     {
@@ -2386,32 +2401,50 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-06T14:12:27Z",
-    "best_score": 122596,
-    "second_score": 122597,
+    "checked_at_utc": "2026-12-06T20:57:50Z",
+    "best_score": 122585,
+    "second_score": 122586,
     "best_team_name": "Smart Santa 🎅",
     "second_team_name": "ghostmaxxx",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 2517,
+    "gap_to_snapshot": 2513,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "third_score": 122750,
+    "third_score": 122680,
     "third_team_name": "wata",
-    "raw_capture": "work/leaderboard-20261206T1412Z.raw.txt"
+    "raw_capture": "work/live-refresh-20261207/leaderboard.raw.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59444460",
-    "file": "work/live-refresh-20261206-wave3/merged-wave3-all-clean.csv",
+    "ref": "59458570",
+    "file": "work/live-refresh-20261207/merged-kernels.csv",
     "status": "COMPLETE",
-    "public_score": 125113,
-    "local_score": 125113,
+    "public_score": 125098,
+    "local_score": 125098,
     "exact_replay_matches": true,
-    "message": "Alex Rudolph dataset supplied scored_0154 149->148; exact replay and Kaggle match."
+    "message": "Alex Chilton kernel supplied scored_0424 194->193 after the 125099 artifact harvest."
   },
   "submissions": [
+    {
+      "ref": "59458570",
+      "file": "work/live-refresh-20261207/merged-kernels.csv",
+      "status": "COMPLETE",
+      "public_score": 125098,
+      "local_score": 125098,
+      "exact_replay_matches": true,
+      "message": "Alex Chilton kernel supplied scored_0424 194->193 after the 125099 artifact harvest."
+    },
+    {
+      "ref": "59458485",
+      "file": "work/live-refresh-20261207/merged.csv",
+      "status": "COMPLETE",
+      "public_score": 125099,
+      "local_score": 125099,
+      "exact_replay_matches": true,
+      "message": "Kindasomethin checkpoint artifact supplied 11 strict rows."
+    },
     {
       "ref": "59444460",
       "file": "work/live-refresh-20261206-wave3/merged-wave3-all-clean.csv",
@@ -2732,7 +2765,7 @@
       "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 2517,
+  "local_gap_to_public_leader": 2513,
   "latest_harvest_audit": "evals/live-refresh-20261206-wave3.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -2756,7 +2789,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-06T14:12:27Z",
+    "checked_at_utc": "2026-12-06T20:57:50Z",
     "competition": "santa-2026",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
     "source": "Kaggle CLI",
@@ -2764,29 +2797,28 @@
     "top3": [
       {
         "team_name": "Smart Santa 🎅",
-        "score": 122596,
+        "score": 122585,
         "team_id": 17385452
       },
       {
         "team_name": "ghostmaxxx",
-        "score": 122597,
+        "score": 122586,
         "team_id": 17409261
       },
       {
         "team_name": "wata",
-        "score": 122750,
+        "score": 122680,
         "team_id": 17386277
       }
     ],
-    "verified_local_frontier": 125113,
-    "gap_to_verified_local": 2517,
+    "verified_local_frontier": 125098,
+    "gap_to_verified_local": 2513,
     "top1_reached": false,
-    "raw_capture": "work/leaderboard-20261206T1412Z.raw.txt",
-    "raw_capture_with_cli_banner": "work/leaderboard-20261206T1412Z.raw.txt"
+    "raw_capture": "work/live-refresh-20261207/leaderboard.raw.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261206-wave3.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261206T1412Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261206T2057Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261206-wave3.json",
   "latest_leaderboard_history_snapshot": {
@@ -2861,5 +2893,27 @@
     "output_sha256": "2fc62ca1252a0c5d1d72cb71a4b7b9bf58ca6ec7985a9af079590890682e0bd3",
     "submission_ref": "59444460",
     "checked_at_utc": "2026-12-06T14:12:27Z"
+  },
+  "latest_december6_wave4": {
+    "record": "evals/live-refresh-20261207-wave.json",
+    "candidate_files_unique": 300,
+    "skipped_file_count": 56,
+    "strict_row_updates": 11,
+    "score": 125099,
+    "valid": true,
+    "output_sha256": "70036ef8fb13a80bc04c72683b64e32567d42fdb006fc4482228a3cb3d050a3f",
+    "submission_ref": "59458485",
+    "checked_at_utc": "2026-12-06T20:52:27Z"
+  },
+  "latest_december6_wave5": {
+    "record": "evals/live-refresh-20261207-kernels.json",
+    "candidate_files_unique": 7,
+    "skipped_file_count": 0,
+    "strict_row_updates": 1,
+    "score": 125098,
+    "valid": true,
+    "output_sha256": "74a4f32c2e187a727b01b5bb8bda458249e320ab0cf3f39090253a013d9ca121",
+    "submission_ref": "59458570",
+    "checked_at_utc": "2026-12-06T20:55:46Z"
   }
 }

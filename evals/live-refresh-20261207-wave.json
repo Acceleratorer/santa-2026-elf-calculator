@@ -1,0 +1,1511 @@
+{
+  "checked_at_utc": "2026-12-06T20:52:27Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "2fc62ca1252a0c5d1d72cb71a4b7b9bf58ca6ec7985a9af079590890682e0bd3",
+  "frontier_path": "work/live-refresh-20261206-wave3/merged-wave3-all-clean.csv",
+  "frontier_score": 125113,
+  "candidate_files_unique": 300,
+  "candidate_artifacts": [
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125099.csv",
+      "sha256": "a4937c7b12830a4c07dbf1ffcf019c3f550eb18899c206666b178d131077acf9"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125100.csv",
+      "sha256": "8b2384b9ca983b24ba770ef50bba6fb366b66b1c8d80382312a4ef64dfdd45b7"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125101.csv",
+      "sha256": "e72ad2d86a7c6c4cd9e93abd196b74a07ccf9b10610d2190bd426ccf356fc7a3"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125102.csv",
+      "sha256": "8215333104e5888c5c2735a37ce25384a9f704f30d41ee0e1072390fdf183c2d"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125104.csv",
+      "sha256": "e74a9cabf40b66a33e49eca012eb75df5746c7f7baf7a9b9828abe97aa2fe611"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125105.csv",
+      "sha256": "d56d6ae4b75509c1f6842f1a9b12aabe7bffd4114ad907083838dc291e1dd024"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125106.csv",
+      "sha256": "85c3ce7bc463fb27a97089c85f78f3c827b103ea8bbc01b142166bb54ac46d68"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125109.csv",
+      "sha256": "91c125e4886b4075b31e6e141dd6265c45df3dd7157e0490ce0e1ab08a738c53"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125110.csv",
+      "sha256": "eec463014666fe675e9b2ec98082319c399c53794a9f15f4c382570e8efd2445"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125113.csv",
+      "sha256": "90fcdc6b400462c6540640bf7fdfd3b43461c1f019371b8366f348bf5fca6347"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125114.csv",
+      "sha256": "0f6d9c7e48341b649a4d6fb1bac2f7764debd938efcf5c83c3d3069c038daf00"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125117.csv",
+      "sha256": "4fac660714223e9c7239b43fdae65f83241a9d9a0b728d73023955a38faa3433"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125119.csv",
+      "sha256": "6230f979d86c88a5cf21d1799ea689574614ad29941fc83f9eeab80d3b0e18ec"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125122.csv",
+      "sha256": "d4e1b81b5fbe7b6be3df1c06defc9578a7ec5b70c7ce912726e32e1f37046026"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125124.csv",
+      "sha256": "0793eb8bc3868b1c2eb9ef9a0008f903002e3ee7f835684c6fb7e2246817b9a9"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125126.csv",
+      "sha256": "3a25837f2c6ebbc369d5b72b8366dd4496daccc39989db58c3376e3562412cc8"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125127.csv",
+      "sha256": "f6327e41f3ebef2d90a06055d4dc90a69498820412648c69b0b9021427748f0c"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125128.csv",
+      "sha256": "2a8cacbb0ef9324037c24defe2cda3956360ee3ee5561d6381994209449435c2"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125132.csv",
+      "sha256": "af4f15520d722b8951691f2a07dc30a9d43fd5b7bba5550facf88e2c33d29395"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125138.csv",
+      "sha256": "abe4a418b2487f16970775c7750c308ffb3aeaa7df59801c4e84cb7cc82b3219"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125139.csv",
+      "sha256": "b5839e469f6f3c822d601f65c2b19d61146b44cbde738963fcd1289951cbf490"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125187.csv",
+      "sha256": "493fc513fb7833bc966cb42fc733459891378cc7ba88808904389cb3c75adba4"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125190.csv",
+      "sha256": "dd06fa64627376c4f881e905a9a186afafe2c8570a305fdcfd4eb751a12f513d"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125213.csv",
+      "sha256": "a26cc5535eb896c35f8c9822e6812eb8b113000962dfc14975ed6231e13685ad"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125220.csv",
+      "sha256": "a10b4e11d290a9036c0a0d8a40d1d088396827c68025a11f5e3f996d118ce25f"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125221.csv",
+      "sha256": "3219169f7e6ee939f2537ca05cba7a0aec86c83b18be7a84e61484b0b4c6f24b"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125222.csv",
+      "sha256": "79227f56cca9e0bfe69ded2db7d5bad40bc4db76ec63c1c11073bd92ea350add"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125224.csv",
+      "sha256": "ca5fd39a6b13bf6494d3bde45b074300cfbd3aebe7c857532f6b86691143e15c"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_125228.csv",
+      "sha256": "a6f0bb25fa974db5ff9ff32f9746f59ec712765daffba9859322143ba5178269"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_126871.csv",
+      "sha256": "757cd5b67acc903b88a4750a906c1a2c47d427f46b13ceda3b658b1b0c5f801e"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_126883.csv",
+      "sha256": "8dda021d51304b8d585aa14df4e1ddd202d9d8c84b36bf3fc448d39526945914"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_126884.csv",
+      "sha256": "d8385eb261a6d56aeb42b6d1beaa6f327d6e96c2f339fd55eea59ed010344bd3"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/submission_128173.csv",
+      "sha256": "0c9c85ac6eebe7dddae35e6442896105ffd7f4dabfb8836455a89b17c7f6fa2d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-01913ef021df8e30f929f957f48f69226b65ad44f7912d99f36ca09103bfb514.csv",
+      "sha256": "01913ef021df8e30f929f957f48f69226b65ad44f7912d99f36ca09103bfb514"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-01e0a46ef0663b36cc4e7d7e972834a7903ec4fe922c9285bcbf171a2c134ec0.csv",
+      "sha256": "01e0a46ef0663b36cc4e7d7e972834a7903ec4fe922c9285bcbf171a2c134ec0"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-01e648719abbe4e0674e9783e4100c0c2eecb4d8875814bfa02839ad28bc2392.csv",
+      "sha256": "01e648719abbe4e0674e9783e4100c0c2eecb4d8875814bfa02839ad28bc2392"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-03a5512aabc7060239b291ac25d7095ae70439109e2c1aabae12f518e54196c3.csv",
+      "sha256": "03a5512aabc7060239b291ac25d7095ae70439109e2c1aabae12f518e54196c3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-03e082d2f3c0331aec51e09c6f0b0798ff07954db1353c68dafd30f9d2ef6b8e.csv",
+      "sha256": "03e082d2f3c0331aec51e09c6f0b0798ff07954db1353c68dafd30f9d2ef6b8e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-04a2d60ee28cb7ce1d8c9ae2eb4e9d1a69cd4960e4e6dbb4ae30bfc433a8c4f1.csv",
+      "sha256": "04a2d60ee28cb7ce1d8c9ae2eb4e9d1a69cd4960e4e6dbb4ae30bfc433a8c4f1"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-04cc6f401dcdfa738516377e84a168302ccad81e3bd3f46982263e5807b1002b.csv",
+      "sha256": "04cc6f401dcdfa738516377e84a168302ccad81e3bd3f46982263e5807b1002b"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-05ae4f767fc76f2e97271584112ea3b1f59fb81e2a940e6f0719be8c32c9cff5.csv",
+      "sha256": "05ae4f767fc76f2e97271584112ea3b1f59fb81e2a940e6f0719be8c32c9cff5"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-0694c889c7cac20a0ad43aab8ceb3016fc571dc757ce98e2a8b59d11b151700c.csv",
+      "sha256": "0694c889c7cac20a0ad43aab8ceb3016fc571dc757ce98e2a8b59d11b151700c"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-06dd7e475ae5d2e6d1f9769d7522401a02caeef184fda8ee813aa1989c508db5.csv",
+      "sha256": "06dd7e475ae5d2e6d1f9769d7522401a02caeef184fda8ee813aa1989c508db5"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-07101f31ed508551d61c846d43e7b48a86ca1a309c14c2ee17ec43783c79fb0d.csv",
+      "sha256": "07101f31ed508551d61c846d43e7b48a86ca1a309c14c2ee17ec43783c79fb0d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-0929aa8ad388fb46be17280223b86081359ca38a475bc4f905cc72c6bbaafeda.csv",
+      "sha256": "0929aa8ad388fb46be17280223b86081359ca38a475bc4f905cc72c6bbaafeda"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-09a6dc6006857817baa83660854b1033313fc638b3132a62e111b0b3ce68fafd.csv",
+      "sha256": "09a6dc6006857817baa83660854b1033313fc638b3132a62e111b0b3ce68fafd"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-0b9a725ad06d17a18e4cdf12f2d0ee59b92e5def816f954bd06c9d67cd602bf7.csv",
+      "sha256": "0b9a725ad06d17a18e4cdf12f2d0ee59b92e5def816f954bd06c9d67cd602bf7"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-0c72493d16f02c222e60b1fb505490e36895364221908dbeac669d6b448eccbe.csv",
+      "sha256": "0c72493d16f02c222e60b1fb505490e36895364221908dbeac669d6b448eccbe"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-0f1517e3baa08b6f492236bf0733f0ffb12baed777c521e58a62b9d686342f85.csv",
+      "sha256": "0f1517e3baa08b6f492236bf0733f0ffb12baed777c521e58a62b9d686342f85"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-0f20524f82cef4ab9456583ae399a5574254b3a4e758a9629ba83854b8fe7f65.csv",
+      "sha256": "0f20524f82cef4ab9456583ae399a5574254b3a4e758a9629ba83854b8fe7f65"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-0f87bb69407063b8b88fc880eb7b558950c5a9c80ab7fffd97a0fed325e9bf4f.csv",
+      "sha256": "0f87bb69407063b8b88fc880eb7b558950c5a9c80ab7fffd97a0fed325e9bf4f"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1019f70e11622ca48dccbaea1463096838394a766d85d89a91d1bd37171ba45a.csv",
+      "sha256": "1019f70e11622ca48dccbaea1463096838394a766d85d89a91d1bd37171ba45a"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1040d15c0cab050c23669afac7ccce3fceaf352fd3288076456ae07da7a3b461.csv",
+      "sha256": "1040d15c0cab050c23669afac7ccce3fceaf352fd3288076456ae07da7a3b461"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-10865531cf133dc2f9fc34fd69f0ec513bd0f47e4cee9dd339822f2fd163a6a8.csv",
+      "sha256": "10865531cf133dc2f9fc34fd69f0ec513bd0f47e4cee9dd339822f2fd163a6a8"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-13b68a0be75152094c8aab7954f509caddbb451f76b03f23b6ff2122a980d8a1.csv",
+      "sha256": "13b68a0be75152094c8aab7954f509caddbb451f76b03f23b6ff2122a980d8a1"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-15308fed45ead1b6906f441339812db010900f9d375c1514370065a3e235987e.csv",
+      "sha256": "15308fed45ead1b6906f441339812db010900f9d375c1514370065a3e235987e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1803a9ebf406084d11988cd6d949279f2355951e3a319680d4714a6feb554479.csv",
+      "sha256": "1803a9ebf406084d11988cd6d949279f2355951e3a319680d4714a6feb554479"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1812faada9a57af26d34a25f35dafe1372c2bba1ba890208f3cf180453094438.csv",
+      "sha256": "1812faada9a57af26d34a25f35dafe1372c2bba1ba890208f3cf180453094438"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1870069c8bd41b6cd7713e943826db657a6bb5314720ba3b7e918b21cb839d76.csv",
+      "sha256": "1870069c8bd41b6cd7713e943826db657a6bb5314720ba3b7e918b21cb839d76"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-187f12059cbba58d60735a4edc3b750cbced52952d376892082759af01013a33.csv",
+      "sha256": "187f12059cbba58d60735a4edc3b750cbced52952d376892082759af01013a33"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-18bb10dac3377e3bc58a9c440252388c533bab966909f99ffb263baba78eb078.csv",
+      "sha256": "18bb10dac3377e3bc58a9c440252388c533bab966909f99ffb263baba78eb078"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1aa774df3d3867740e08514bd554774e698682dec3a738e0aebbfc132b20353d.csv",
+      "sha256": "1aa774df3d3867740e08514bd554774e698682dec3a738e0aebbfc132b20353d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1b8b39a833f295b59f9e2d1daf357c3f13a363b8a78e0fd163d3c22c7e5a1177.csv",
+      "sha256": "1b8b39a833f295b59f9e2d1daf357c3f13a363b8a78e0fd163d3c22c7e5a1177"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1d1971aecaa29e4ab779df455087001cee393da4265c2762810a123c420bff61.csv",
+      "sha256": "1d1971aecaa29e4ab779df455087001cee393da4265c2762810a123c420bff61"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1d3cec64985e1790a21b3b2df91bb948429c18b365f4eea2d9d590516aa2c50c.csv",
+      "sha256": "1d3cec64985e1790a21b3b2df91bb948429c18b365f4eea2d9d590516aa2c50c"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1da1fede2ac7d850ee6126ee10a695eb4abbd12e83642d08a577aada28c33758.csv",
+      "sha256": "1da1fede2ac7d850ee6126ee10a695eb4abbd12e83642d08a577aada28c33758"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1e998de86fd897730404ebbd1e227751e15b435a69b06f26e3145f27d3db48e6.csv",
+      "sha256": "1e998de86fd897730404ebbd1e227751e15b435a69b06f26e3145f27d3db48e6"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1f7532b5914bb4cf6396c45f17d50547f28f3bb1e6a2570bdbafd0990bbc597b.csv",
+      "sha256": "1f7532b5914bb4cf6396c45f17d50547f28f3bb1e6a2570bdbafd0990bbc597b"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-1f7abf1d272c9b93ee79a0f695e5412c3c0442b51995c243c3bd36ea883e39cd.csv",
+      "sha256": "1f7abf1d272c9b93ee79a0f695e5412c3c0442b51995c243c3bd36ea883e39cd"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-214bd8b2213371b5b280d428cef530e37f1ffbd9f68d49759242fa050be6ef27.csv",
+      "sha256": "214bd8b2213371b5b280d428cef530e37f1ffbd9f68d49759242fa050be6ef27"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-23516ea4bb5b6eb44aad033198ed108ecfe1a3362b96e4417c42be32e21d4f3d.csv",
+      "sha256": "23516ea4bb5b6eb44aad033198ed108ecfe1a3362b96e4417c42be32e21d4f3d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-23b872fffe3afec52cfb9244dcfae2c6c2146e39cdbda1e01eaee56e72e9a50d.csv",
+      "sha256": "23b872fffe3afec52cfb9244dcfae2c6c2146e39cdbda1e01eaee56e72e9a50d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-2424071a374a834c32f44e296540aaaf42a496709474e934751df46af02eaa8c.csv",
+      "sha256": "2424071a374a834c32f44e296540aaaf42a496709474e934751df46af02eaa8c"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-262c6aade02f83cc3690c8978234808b671b9f1476e8a43b374e1eadc35a76e0.csv",
+      "sha256": "262c6aade02f83cc3690c8978234808b671b9f1476e8a43b374e1eadc35a76e0"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-2659f1d7ab678c74f5aff81654a180cbefc6cb098d76a8bb21bfc5e48b09dc48.csv",
+      "sha256": "2659f1d7ab678c74f5aff81654a180cbefc6cb098d76a8bb21bfc5e48b09dc48"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-28509bf42cca268c592ec84f91b403c7376cc2ad10cc93abc49e20ac5a49ac57.csv",
+      "sha256": "28509bf42cca268c592ec84f91b403c7376cc2ad10cc93abc49e20ac5a49ac57"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-28b5210fe6e93855a22d3710a00e3e97f89f687213a030071728e5c10d0fc5bc.csv",
+      "sha256": "28b5210fe6e93855a22d3710a00e3e97f89f687213a030071728e5c10d0fc5bc"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-28d1855b3f67f8b6c3d695bb64e723d945a5618bc7d38569f8e5e0a7fcb519d4.csv",
+      "sha256": "28d1855b3f67f8b6c3d695bb64e723d945a5618bc7d38569f8e5e0a7fcb519d4"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-28db48d5ca2d99697b21999d108215ae57be0ca1782b201f2045d0d1c879ce26.csv",
+      "sha256": "28db48d5ca2d99697b21999d108215ae57be0ca1782b201f2045d0d1c879ce26"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-2ae53022053a192f778886ba6a0df80b0a8fb0da9eb614b1fb83e3e4e9efc1c3.csv",
+      "sha256": "2ae53022053a192f778886ba6a0df80b0a8fb0da9eb614b1fb83e3e4e9efc1c3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-2ece678a74c5fc5a8321f59a3a9bdc4e7605daa25b2154984e17126391399dcd.csv",
+      "sha256": "2ece678a74c5fc5a8321f59a3a9bdc4e7605daa25b2154984e17126391399dcd"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-2f60ee494b1a6920f62f21909c7c0829f9c386a81a33e3b7aefd3cf8445f03ef.csv",
+      "sha256": "2f60ee494b1a6920f62f21909c7c0829f9c386a81a33e3b7aefd3cf8445f03ef"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-2fdb6196a61759f6c6b5760a6f1f8dcd8dc9b6569e6450c82606b9cc0dace159.csv",
+      "sha256": "2fdb6196a61759f6c6b5760a6f1f8dcd8dc9b6569e6450c82606b9cc0dace159"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-3085e7e2fa07d5a6223e18d758621e25157b8e78899b53c8dabbea5dc0f42841.csv",
+      "sha256": "3085e7e2fa07d5a6223e18d758621e25157b8e78899b53c8dabbea5dc0f42841"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-31285133c685a8db0874a935b8cdd88336a0c7576199cde7ec87d86a77f6853f.csv",
+      "sha256": "31285133c685a8db0874a935b8cdd88336a0c7576199cde7ec87d86a77f6853f"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-32820346a72c6b43913b3af74e9109bc6b9f26c8db4861d4688b433e01ae0852.csv",
+      "sha256": "32820346a72c6b43913b3af74e9109bc6b9f26c8db4861d4688b433e01ae0852"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-33ed2ff88bc97ad73f406a4afaa2d410650e371933b9d3e3dc0d7df4d093f63c.csv",
+      "sha256": "33ed2ff88bc97ad73f406a4afaa2d410650e371933b9d3e3dc0d7df4d093f63c"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-35bb0bb876466ea52fd0a71859b5ef74edaa36e5e51b21f6bfcd802881364641.csv",
+      "sha256": "35bb0bb876466ea52fd0a71859b5ef74edaa36e5e51b21f6bfcd802881364641"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-373404bca0693b151c6d66a0694ac7363567d88a03a309f6b7902ad4f9bcae13.csv",
+      "sha256": "373404bca0693b151c6d66a0694ac7363567d88a03a309f6b7902ad4f9bcae13"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-37aa76da32183be077764e85b4236fc8ebe8f547b7d35597d2ef8be7e3eb9a41.csv",
+      "sha256": "37aa76da32183be077764e85b4236fc8ebe8f547b7d35597d2ef8be7e3eb9a41"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-3c4485282048db0271517c58ca45d417f8240f8f336be424f33cfa4aca654499.csv",
+      "sha256": "3c4485282048db0271517c58ca45d417f8240f8f336be424f33cfa4aca654499"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-3c879c95d7a4500cad43324bad898293f8033ec35c7e014706e669eb86ddc724.csv",
+      "sha256": "3c879c95d7a4500cad43324bad898293f8033ec35c7e014706e669eb86ddc724"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-3d060cb96f67bffc24b00acb50b12bb2458a85d62ffd87b2bdfabdf54909db08.csv",
+      "sha256": "3d060cb96f67bffc24b00acb50b12bb2458a85d62ffd87b2bdfabdf54909db08"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-3da340eb75789854af93a17506b5422604e7d74eb51f60e2f3646d29c21425d3.csv",
+      "sha256": "3da340eb75789854af93a17506b5422604e7d74eb51f60e2f3646d29c21425d3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-3e8e3c67683d255b58a1f924c08e25282b2cf858b85c5ba769c0ea84634a5274.csv",
+      "sha256": "3e8e3c67683d255b58a1f924c08e25282b2cf858b85c5ba769c0ea84634a5274"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-3f5ad028afe88f72c9fe1ef5ae62a35e91c1be2f57ce803593e0bae146b9c269.csv",
+      "sha256": "3f5ad028afe88f72c9fe1ef5ae62a35e91c1be2f57ce803593e0bae146b9c269"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-3f9181e823d9c5f43933340759be6f375181a05c7fa2cb827d92b29aa3d17d84.csv",
+      "sha256": "3f9181e823d9c5f43933340759be6f375181a05c7fa2cb827d92b29aa3d17d84"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-4358852434e0a07eeda73167ccc375df6a69914eb5a26fe78f844454a068da2c.csv",
+      "sha256": "4358852434e0a07eeda73167ccc375df6a69914eb5a26fe78f844454a068da2c"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-46cbcb5af0b77610c3618cce1686b9de903243d53813d9dedc5710361cbfa656.csv",
+      "sha256": "46cbcb5af0b77610c3618cce1686b9de903243d53813d9dedc5710361cbfa656"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-47ee669d22b1994ba7706c0c97a86b8ddb63166e52cd8e5202b82be024cf91f8.csv",
+      "sha256": "47ee669d22b1994ba7706c0c97a86b8ddb63166e52cd8e5202b82be024cf91f8"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-48746b4d641d1d93abe0ef6612707f90613b8c30623238866d172865880d8bd3.csv",
+      "sha256": "48746b4d641d1d93abe0ef6612707f90613b8c30623238866d172865880d8bd3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-4974a6a3d70989c5575a152053cbbed7f0e4dc6a162c49695b1837ede8492edf.csv",
+      "sha256": "4974a6a3d70989c5575a152053cbbed7f0e4dc6a162c49695b1837ede8492edf"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-49a0fb57bfa85ea3df14deb33b38f8f996adec90bf69b655c7d39230c556be25.csv",
+      "sha256": "49a0fb57bfa85ea3df14deb33b38f8f996adec90bf69b655c7d39230c556be25"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-4a53b36a31852b204b8028ca0797380a4abb79f10235f826086a9d2bb50e7fe9.csv",
+      "sha256": "4a53b36a31852b204b8028ca0797380a4abb79f10235f826086a9d2bb50e7fe9"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-4c4823643ad71d1338a18116fe853bc7e8f5f8991af88a765065311b1f789007.csv",
+      "sha256": "4c4823643ad71d1338a18116fe853bc7e8f5f8991af88a765065311b1f789007"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-4d2c744febb2cf0b0d0a6a334b239d155d948350042efa06994cd1bb9842f972.csv",
+      "sha256": "4d2c744febb2cf0b0d0a6a334b239d155d948350042efa06994cd1bb9842f972"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-4d3837ae82c8b0d68fc6233957b0a2312c202440a1d23b209d4e80ccf8df419e.csv",
+      "sha256": "4d3837ae82c8b0d68fc6233957b0a2312c202440a1d23b209d4e80ccf8df419e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-4e030fd7e15719c0e8e539831aa35d532658196ca1c5946cd45e336f1574f370.csv",
+      "sha256": "4e030fd7e15719c0e8e539831aa35d532658196ca1c5946cd45e336f1574f370"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-4ed70b668d55bc668faceb342c7d90be899443c921df8d6bf714685ebf81d5cb.csv",
+      "sha256": "4ed70b668d55bc668faceb342c7d90be899443c921df8d6bf714685ebf81d5cb"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-506bcee3206fb87fcc0b6828f2a9a4b2ff568ca41ad6b8e48391a0b3da048b89.csv",
+      "sha256": "506bcee3206fb87fcc0b6828f2a9a4b2ff568ca41ad6b8e48391a0b3da048b89"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-50c69a3d46fce45c2a9e43e78fc08aab94b230c8e86dbf27d0f705c10e423137.csv",
+      "sha256": "50c69a3d46fce45c2a9e43e78fc08aab94b230c8e86dbf27d0f705c10e423137"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-51eaf2fa8451551db02275efd23defbcc153490a953ecd18a9197188d781b5d6.csv",
+      "sha256": "51eaf2fa8451551db02275efd23defbcc153490a953ecd18a9197188d781b5d6"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-5244ca894b6d2d77c69ece2a6aa3ea89594c3f5a362203d337e3913964c66a55.csv",
+      "sha256": "5244ca894b6d2d77c69ece2a6aa3ea89594c3f5a362203d337e3913964c66a55"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-53b55f38bb9ba0abd0c0b5455b465e52fe4c7789c221aea9f957152d91f4623a.csv",
+      "sha256": "53b55f38bb9ba0abd0c0b5455b465e52fe4c7789c221aea9f957152d91f4623a"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-555200275f499ba407a00ca796abc4fbf4fe1b71743ecccdc779eda9776e1484.csv",
+      "sha256": "555200275f499ba407a00ca796abc4fbf4fe1b71743ecccdc779eda9776e1484"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-5783cedbaf17ae4b73252f290465b7217db6d90381873b59da51bf2375e06b85.csv",
+      "sha256": "5783cedbaf17ae4b73252f290465b7217db6d90381873b59da51bf2375e06b85"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-592c4c07a865f794c03487a8fc79aafa8e23cb6b0257f235ba4c2a0956af45dc.csv",
+      "sha256": "592c4c07a865f794c03487a8fc79aafa8e23cb6b0257f235ba4c2a0956af45dc"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-5a7ee11180ca1e4eb82899c4689de9e76526d39d3bba91358c20ff320fda78ce.csv",
+      "sha256": "5a7ee11180ca1e4eb82899c4689de9e76526d39d3bba91358c20ff320fda78ce"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-5a9108e62dbccb1a15901960df437d44275e88b9332127089b04d3d58e36b5fd.csv",
+      "sha256": "5a9108e62dbccb1a15901960df437d44275e88b9332127089b04d3d58e36b5fd"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-5acc2f77a5a28a030be71c3406786dd32cd1a04afd188835da468732821964b7.csv",
+      "sha256": "5acc2f77a5a28a030be71c3406786dd32cd1a04afd188835da468732821964b7"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-5d48494297dd842dff8127906e2a15eefa49fe333dd10c12d8f124034247eaf7.csv",
+      "sha256": "5d48494297dd842dff8127906e2a15eefa49fe333dd10c12d8f124034247eaf7"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-5f219f8587eefe77ff0f1a0ec4d41e6c451e2b806f976b271994b3903681baa5.csv",
+      "sha256": "5f219f8587eefe77ff0f1a0ec4d41e6c451e2b806f976b271994b3903681baa5"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-602a301c2d447f010e878e5a831ef67015b5f1f7f69ea535869dec8244e0843a.csv",
+      "sha256": "602a301c2d447f010e878e5a831ef67015b5f1f7f69ea535869dec8244e0843a"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-605ac313b0af7628d834232e9eb57adf56f3b0e5cffd3187e8f6ca8e7b0fcf7f.csv",
+      "sha256": "605ac313b0af7628d834232e9eb57adf56f3b0e5cffd3187e8f6ca8e7b0fcf7f"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-606ca7251f519f6a3ef8d2dfcb6155cd08ae16f87e6988e81b6aa10ba4ce62f3.csv",
+      "sha256": "606ca7251f519f6a3ef8d2dfcb6155cd08ae16f87e6988e81b6aa10ba4ce62f3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-616624734c0f615c1a2839616936491274f3c78e741279d97a8730450beafa0f.csv",
+      "sha256": "616624734c0f615c1a2839616936491274f3c78e741279d97a8730450beafa0f"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-632b7b35f8f02ecc9020c6368cd740cf7a0c724139b47e0da4b61202835f8b0d.csv",
+      "sha256": "632b7b35f8f02ecc9020c6368cd740cf7a0c724139b47e0da4b61202835f8b0d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-63b61118cf346f52a125d7c428f7c22449acbed52d4b7a446b4715ba9f72d7f6.csv",
+      "sha256": "63b61118cf346f52a125d7c428f7c22449acbed52d4b7a446b4715ba9f72d7f6"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-651f4333f14839dbe42b3634203a78e1ce1de9aac75e37c243a1d5baaaf64da1.csv",
+      "sha256": "651f4333f14839dbe42b3634203a78e1ce1de9aac75e37c243a1d5baaaf64da1"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-65bf4cf466651778500e1e1f46f9d09f5e47518efbcb919159cb6588b1191585.csv",
+      "sha256": "65bf4cf466651778500e1e1f46f9d09f5e47518efbcb919159cb6588b1191585"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-66acd75c8a455edda1da4acbbf1dc375b09e55a89edde7cc6955aee4977459c1.csv",
+      "sha256": "66acd75c8a455edda1da4acbbf1dc375b09e55a89edde7cc6955aee4977459c1"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-66fe0d8c15efd693a3a896a7ddc04e92825db17a6af8fe0ed22816d604e6eb39.csv",
+      "sha256": "66fe0d8c15efd693a3a896a7ddc04e92825db17a6af8fe0ed22816d604e6eb39"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-676c86be7899f71569e63410cd6ea668a2c473ce3b30b3879b6dc3f1e0391db3.csv",
+      "sha256": "676c86be7899f71569e63410cd6ea668a2c473ce3b30b3879b6dc3f1e0391db3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-67e6b562cfdc27ea952ceacbc03c6d5b3bfb74e83a09c41b973353c6717a8074.csv",
+      "sha256": "67e6b562cfdc27ea952ceacbc03c6d5b3bfb74e83a09c41b973353c6717a8074"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-68c70830b56cf704f6ec9261fb292955828327a04384b97f9cfdf684b8abb53d.csv",
+      "sha256": "68c70830b56cf704f6ec9261fb292955828327a04384b97f9cfdf684b8abb53d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-69fe16ea9664ae91af5e02daf7821976f48ba321254840e51645429965242fc9.csv",
+      "sha256": "69fe16ea9664ae91af5e02daf7821976f48ba321254840e51645429965242fc9"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-6a2a992ea49071706aaa92c82765bf9dc83b12dc3cf88aecf70179cb01c5e7f4.csv",
+      "sha256": "6a2a992ea49071706aaa92c82765bf9dc83b12dc3cf88aecf70179cb01c5e7f4"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-6a69f80eff9acdbf2312084f6cdbe7c08a32c8a983455bdcd80a1331a9ef2451.csv",
+      "sha256": "6a69f80eff9acdbf2312084f6cdbe7c08a32c8a983455bdcd80a1331a9ef2451"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-6aa6f19dfedbe95a14d698c106ee526d7650a27facee3e1b43667759b3d4cd1b.csv",
+      "sha256": "6aa6f19dfedbe95a14d698c106ee526d7650a27facee3e1b43667759b3d4cd1b"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-6ce11c66efcff3f3735ac92756851fcb0d3ec1d1b6d410b654fe428b5c717936.csv",
+      "sha256": "6ce11c66efcff3f3735ac92756851fcb0d3ec1d1b6d410b654fe428b5c717936"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-6d25c3b10fd0f26f94d30381a6157c4df946fd9ff4c2ce4f1a64e7cbde0f5895.csv",
+      "sha256": "6d25c3b10fd0f26f94d30381a6157c4df946fd9ff4c2ce4f1a64e7cbde0f5895"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-6d630e4d6bb4223b7e54bc8f5501330e66729bd2cfd4276ee5cdb50eb397943a.csv",
+      "sha256": "6d630e4d6bb4223b7e54bc8f5501330e66729bd2cfd4276ee5cdb50eb397943a"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-6f5ab062456711404df127514c7ff6d9d609184878471283c1f2e2402cb3bc6d.csv",
+      "sha256": "6f5ab062456711404df127514c7ff6d9d609184878471283c1f2e2402cb3bc6d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-70021811f8426583a7375bf4fc49abb29572f87a2b9adf76a7fc347a0d858527.csv",
+      "sha256": "70021811f8426583a7375bf4fc49abb29572f87a2b9adf76a7fc347a0d858527"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-70d07226db378d970ab409750eb45da5a0297591eab450786f2b716b7d75f537.csv",
+      "sha256": "70d07226db378d970ab409750eb45da5a0297591eab450786f2b716b7d75f537"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-719f46a61295306cf339164032fa846ed52d80403564d9d9ac2eaf7564a7a5f4.csv",
+      "sha256": "719f46a61295306cf339164032fa846ed52d80403564d9d9ac2eaf7564a7a5f4"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7340134840215fd7ac36ece9f19dac9675725d577e8ec334b4372fc8c5024e41.csv",
+      "sha256": "7340134840215fd7ac36ece9f19dac9675725d577e8ec334b4372fc8c5024e41"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-737f64d02c89c513109f48658d11684ea32cdf7b5f1c05179b4b862045950118.csv",
+      "sha256": "737f64d02c89c513109f48658d11684ea32cdf7b5f1c05179b4b862045950118"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-744ecb029d4715f7d6151b33d0fd00c78b950e14f43ae18f51767cc28aa2bc8f.csv",
+      "sha256": "744ecb029d4715f7d6151b33d0fd00c78b950e14f43ae18f51767cc28aa2bc8f"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7556470059bbf6620c1e8cb5e8a31dc4cff7d2af8a3eac5f7a80972fd6d5c3c3.csv",
+      "sha256": "7556470059bbf6620c1e8cb5e8a31dc4cff7d2af8a3eac5f7a80972fd6d5c3c3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-76550bfe64474b14560be8e3dba0ec6b33706923e7df7b39cac84e348371784d.csv",
+      "sha256": "76550bfe64474b14560be8e3dba0ec6b33706923e7df7b39cac84e348371784d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7674a77b925f0a565f357f42d266754c1c28d9964d1b68fef4ecc2797e9fbc63.csv",
+      "sha256": "7674a77b925f0a565f357f42d266754c1c28d9964d1b68fef4ecc2797e9fbc63"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-76f4d8804a178084431d3611ecc1a45db2ec5523ceb33063d0d22f6b23c1f88e.csv",
+      "sha256": "76f4d8804a178084431d3611ecc1a45db2ec5523ceb33063d0d22f6b23c1f88e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7790c91b9102d1dc47c6cccf59436313c5523c2b6a3d678b0439415c2b69cfec.csv",
+      "sha256": "7790c91b9102d1dc47c6cccf59436313c5523c2b6a3d678b0439415c2b69cfec"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-78a4790180a8b66273f2d4d9eff903ae4879cdc7c8cd55697819576dc5157f7a.csv",
+      "sha256": "78a4790180a8b66273f2d4d9eff903ae4879cdc7c8cd55697819576dc5157f7a"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7912e669158ae431a15d8a44c01b9fbca136e621a3bb36059d78d0f03fdc6218.csv",
+      "sha256": "7912e669158ae431a15d8a44c01b9fbca136e621a3bb36059d78d0f03fdc6218"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7916702911d11df160172ed8353fc667c0831894f6d3051a7bab225af73dc23b.csv",
+      "sha256": "7916702911d11df160172ed8353fc667c0831894f6d3051a7bab225af73dc23b"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-79655ee6adb517ecf4fc6178da422532e31853e882aa48c7c09b183eb879d58d.csv",
+      "sha256": "79655ee6adb517ecf4fc6178da422532e31853e882aa48c7c09b183eb879d58d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7a92f5c9e666d68d867c3abbf23e82b67c168c5307673083bff4fbc4c97fe8b7.csv",
+      "sha256": "7a92f5c9e666d68d867c3abbf23e82b67c168c5307673083bff4fbc4c97fe8b7"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7ae4aae765c77f9d6b46daa321d32e297f06107aac9d7c419b678c99e2d9a596.csv",
+      "sha256": "7ae4aae765c77f9d6b46daa321d32e297f06107aac9d7c419b678c99e2d9a596"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7bc3aeacab607ca84d6da7d551fcf17cbd75df989362bd7b26605ba67361bed6.csv",
+      "sha256": "7bc3aeacab607ca84d6da7d551fcf17cbd75df989362bd7b26605ba67361bed6"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7c7e0e53fe5312a84464eef6baf54e145ce7e8ee668572df0002e97875df3fc9.csv",
+      "sha256": "7c7e0e53fe5312a84464eef6baf54e145ce7e8ee668572df0002e97875df3fc9"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7cb8884a559ee3f46b501c5b1465b8126837fbdaa3871597fc5ed8eae8d0b3e5.csv",
+      "sha256": "7cb8884a559ee3f46b501c5b1465b8126837fbdaa3871597fc5ed8eae8d0b3e5"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7cb933926f52cf248d0b54fe1e4b61bf93123332f199a66deec42d14b7ba7787.csv",
+      "sha256": "7cb933926f52cf248d0b54fe1e4b61bf93123332f199a66deec42d14b7ba7787"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7daad49e0c5b6d69b859e054bde7d18e874d71beb6cfadc6b29818d38de1e178.csv",
+      "sha256": "7daad49e0c5b6d69b859e054bde7d18e874d71beb6cfadc6b29818d38de1e178"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7db3d202dfbb6a08e0e04dbd892bd1b30b0c59d4f96bf87aee83ffb79c595d34.csv",
+      "sha256": "7db3d202dfbb6a08e0e04dbd892bd1b30b0c59d4f96bf87aee83ffb79c595d34"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7db87e87815e30deb4e446de4dada31e94b04fb8790d45a6bad08b17b3a10668.csv",
+      "sha256": "7db87e87815e30deb4e446de4dada31e94b04fb8790d45a6bad08b17b3a10668"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7f8041af0a91e593fb3b7353b551342356b40574f4bcb00df66ae8eae734050e.csv",
+      "sha256": "7f8041af0a91e593fb3b7353b551342356b40574f4bcb00df66ae8eae734050e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-7fdf282be469d7e2d9469ea4bded26b8ac3ec9255934f6bb7aa1024ba6b6e37e.csv",
+      "sha256": "7fdf282be469d7e2d9469ea4bded26b8ac3ec9255934f6bb7aa1024ba6b6e37e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-80950b1f1e4725fb339413ec3dedab6ac9e23924cd60a6c70269f7579d3dc5cc.csv",
+      "sha256": "80950b1f1e4725fb339413ec3dedab6ac9e23924cd60a6c70269f7579d3dc5cc"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-8103c25a6fc3b79fcc1a2737631529606d24e18024474c47cc466eea3af6ea6d.csv",
+      "sha256": "8103c25a6fc3b79fcc1a2737631529606d24e18024474c47cc466eea3af6ea6d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-82b1a07d4a2ec895f95d95c88decb025610748462dac190572d2569981d6a7b8.csv",
+      "sha256": "82b1a07d4a2ec895f95d95c88decb025610748462dac190572d2569981d6a7b8"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-84171f7a559342330091402da559366d47cf9a5d31e7eacf4e8e249a8e3c0748.csv",
+      "sha256": "84171f7a559342330091402da559366d47cf9a5d31e7eacf4e8e249a8e3c0748"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-85392f3970ca1c6c6755dad7d64bdd6ba9a07055bb296bd3278e21986b49c701.csv",
+      "sha256": "85392f3970ca1c6c6755dad7d64bdd6ba9a07055bb296bd3278e21986b49c701"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-86965195a4b8a5e366f1255d5255b014fcb46b8b4fbf04c654517c0fd672a4f1.csv",
+      "sha256": "86965195a4b8a5e366f1255d5255b014fcb46b8b4fbf04c654517c0fd672a4f1"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-88b1007d0d83bbf56f3bea2a6ba7317cb2fa181d4f499fc22d7d6691d3fc7337.csv",
+      "sha256": "88b1007d0d83bbf56f3bea2a6ba7317cb2fa181d4f499fc22d7d6691d3fc7337"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-89f0a7d1ec94b79488400ef992a750ebcf0e10cd9eefcee86c05d49a995c5670.csv",
+      "sha256": "89f0a7d1ec94b79488400ef992a750ebcf0e10cd9eefcee86c05d49a995c5670"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-8a861a4bd30270723cfeadd3e88962ea7aa2a522f7aef2147ea5aec111bfff42.csv",
+      "sha256": "8a861a4bd30270723cfeadd3e88962ea7aa2a522f7aef2147ea5aec111bfff42"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-8b37e3997a5afbae50ccae6ab2a44a5c31d36f3fe29d076dbfa870c8d4d60003.csv",
+      "sha256": "8b37e3997a5afbae50ccae6ab2a44a5c31d36f3fe29d076dbfa870c8d4d60003"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-8bff153f10b98467675b0666d972eaecd34fe2216237e3bf57646f730018deb3.csv",
+      "sha256": "8bff153f10b98467675b0666d972eaecd34fe2216237e3bf57646f730018deb3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-8c08acd9280a45ddaf3f5bae6d68f498d52b825156dd1a2e8f294a661ed8995f.csv",
+      "sha256": "8c08acd9280a45ddaf3f5bae6d68f498d52b825156dd1a2e8f294a661ed8995f"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-8ca4976230e7ce8a79f7e2f1673f0dd16f4a34469f29ae7bfaab0835c884ac0a.csv",
+      "sha256": "8ca4976230e7ce8a79f7e2f1673f0dd16f4a34469f29ae7bfaab0835c884ac0a"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-8d9e65baff997d5faa15cb654546a296457650436603928de0b07413cfa7e559.csv",
+      "sha256": "8d9e65baff997d5faa15cb654546a296457650436603928de0b07413cfa7e559"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-8f4757fa3fc245f0ef34f0f5520bc1165adecbb0e6e0dde557fda77218378b83.csv",
+      "sha256": "8f4757fa3fc245f0ef34f0f5520bc1165adecbb0e6e0dde557fda77218378b83"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-8f76a0f41766f8dab0397fb21ac4ee41a6bfb693baeb720ee85f00be675b2310.csv",
+      "sha256": "8f76a0f41766f8dab0397fb21ac4ee41a6bfb693baeb720ee85f00be675b2310"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-90634bee1ce20f5c445353cf723672e01546c4cea27b961b30d812f7c5f2603d.csv",
+      "sha256": "90634bee1ce20f5c445353cf723672e01546c4cea27b961b30d812f7c5f2603d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-90d01dcbbf953926c894c7f389c30bbfc8d367968b8cc98925b271b837541dc8.csv",
+      "sha256": "90d01dcbbf953926c894c7f389c30bbfc8d367968b8cc98925b271b837541dc8"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-9311c4c260cf4e83da19dc988f27d982c5aa7975140939f6a5927cddbd549c86.csv",
+      "sha256": "9311c4c260cf4e83da19dc988f27d982c5aa7975140939f6a5927cddbd549c86"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-932507ab2d797b69251a97b961bf21d3dc71db1f275b44316a38c304fd67a589.csv",
+      "sha256": "932507ab2d797b69251a97b961bf21d3dc71db1f275b44316a38c304fd67a589"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-99436abf27e94cfbfc15dfd6c28e110fe7db1cfc0293350bdffa32e96470be84.csv",
+      "sha256": "99436abf27e94cfbfc15dfd6c28e110fe7db1cfc0293350bdffa32e96470be84"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-9b7f5018313e1aa9acb800430a9517fb9dd7c95b426e50829bc2aecbeefafab6.csv",
+      "sha256": "9b7f5018313e1aa9acb800430a9517fb9dd7c95b426e50829bc2aecbeefafab6"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-9e872c1fb203095a76974a045f78d7bc28b6b5768cad4676d5ce56268d5238c8.csv",
+      "sha256": "9e872c1fb203095a76974a045f78d7bc28b6b5768cad4676d5ce56268d5238c8"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-9ee6737c64a0ef7c40ed38ce8c74c2d94088bbcae865d1cb30f42749367f9d64.csv",
+      "sha256": "9ee6737c64a0ef7c40ed38ce8c74c2d94088bbcae865d1cb30f42749367f9d64"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-9f44362b2dc1bf020f150df214ce538983d92a43f83e9aab81452cbc79de3bc3.csv",
+      "sha256": "9f44362b2dc1bf020f150df214ce538983d92a43f83e9aab81452cbc79de3bc3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-a21df633de7578314776c716a25de0a1001a376ab989d6708da7f85dcac81360.csv",
+      "sha256": "a21df633de7578314776c716a25de0a1001a376ab989d6708da7f85dcac81360"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-a3d204b152d4694fb1cb9b7b8e0d6593b79e304cf1a25c283fd442ad4cd31bda.csv",
+      "sha256": "a3d204b152d4694fb1cb9b7b8e0d6593b79e304cf1a25c283fd442ad4cd31bda"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-a59cc1e224967ac20177497df58977fa5ff81b229f7a6e381196dbc0bcc6c358.csv",
+      "sha256": "a59cc1e224967ac20177497df58977fa5ff81b229f7a6e381196dbc0bcc6c358"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-a668eeed04c8e0f91291fedb7f774398a7f7ead072451c03db792077606ddc98.csv",
+      "sha256": "a668eeed04c8e0f91291fedb7f774398a7f7ead072451c03db792077606ddc98"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-a780ec69f7bb31f15a907b80ceccc8218d6ef6dd0a02dcb4bcf1daa461b5a5cc.csv",
+      "sha256": "a780ec69f7bb31f15a907b80ceccc8218d6ef6dd0a02dcb4bcf1daa461b5a5cc"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-a962a8581e65ed6096adc668bc20d29d895c51925f361441b4c161d31415cdbc.csv",
+      "sha256": "a962a8581e65ed6096adc668bc20d29d895c51925f361441b4c161d31415cdbc"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-a9bd623dbb5aa4190c86f59470915fd3682f8c102b1f838ae9df62cfec8b33a3.csv",
+      "sha256": "a9bd623dbb5aa4190c86f59470915fd3682f8c102b1f838ae9df62cfec8b33a3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-abd4a42acbd359989fcf9985a989f250aa59b7c896d167694ba5bece22d5647e.csv",
+      "sha256": "abd4a42acbd359989fcf9985a989f250aa59b7c896d167694ba5bece22d5647e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-ac61437626544e6170c6dc054aada16f3f082a96c3a206447dc2c65d4745c598.csv",
+      "sha256": "ac61437626544e6170c6dc054aada16f3f082a96c3a206447dc2c65d4745c598"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-ad39a6a883719512264424cec6f3a6668472136cffaefee358129bb9581f77b6.csv",
+      "sha256": "ad39a6a883719512264424cec6f3a6668472136cffaefee358129bb9581f77b6"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-aefedbcf8812f8110503b2e438449824b05e0518cac4b65fa4bb0eba9f1a182c.csv",
+      "sha256": "aefedbcf8812f8110503b2e438449824b05e0518cac4b65fa4bb0eba9f1a182c"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b280d30f98503d4315a6f84e16d901fc36293cdb00330cec3a422e24f923f21c.csv",
+      "sha256": "b280d30f98503d4315a6f84e16d901fc36293cdb00330cec3a422e24f923f21c"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b315a74f09ad5d9f53e88392af5013d982235da60d17d4b7835cfbacbf0dc55a.csv",
+      "sha256": "b315a74f09ad5d9f53e88392af5013d982235da60d17d4b7835cfbacbf0dc55a"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b3f7f919538bd74fded32415d96a985053ca1dade8218b18049abd71e73782b0.csv",
+      "sha256": "b3f7f919538bd74fded32415d96a985053ca1dade8218b18049abd71e73782b0"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b56dbd8c2a4a37ce2d7321db12c97a73f533b681add1f0c6f7cbd60c72cc0b4e.csv",
+      "sha256": "b56dbd8c2a4a37ce2d7321db12c97a73f533b681add1f0c6f7cbd60c72cc0b4e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b5838aaa9565585c4b5c3ac7db4b21d89f99035eec6b11a7eea5414c618fb059.csv",
+      "sha256": "b5838aaa9565585c4b5c3ac7db4b21d89f99035eec6b11a7eea5414c618fb059"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b5d42451c435e21e998ef435bf45360ae7aba85f9bc94c5dbe2eddbbfc01d264.csv",
+      "sha256": "b5d42451c435e21e998ef435bf45360ae7aba85f9bc94c5dbe2eddbbfc01d264"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b5efaa07327907af51888fe19ff7dd972169fcb235cd71fb75b3abf53e04c605.csv",
+      "sha256": "b5efaa07327907af51888fe19ff7dd972169fcb235cd71fb75b3abf53e04c605"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b6269e9838793e6cc86e66b2ef1e47d3c3da2c6432526d026518114a8dd85e47.csv",
+      "sha256": "b6269e9838793e6cc86e66b2ef1e47d3c3da2c6432526d026518114a8dd85e47"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b73990975f177bc7d41d34926526d27af0e0aa5e02dbd98df58f3df7af6dbf17.csv",
+      "sha256": "b73990975f177bc7d41d34926526d27af0e0aa5e02dbd98df58f3df7af6dbf17"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b7dfbd71d3fdaff1f17e78c967c14d7188727029a0529c261d5e1b9064199154.csv",
+      "sha256": "b7dfbd71d3fdaff1f17e78c967c14d7188727029a0529c261d5e1b9064199154"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b8e456de21d0eb40ef984d81bb1cae306490c0681c76560774fa97f05b627ef7.csv",
+      "sha256": "b8e456de21d0eb40ef984d81bb1cae306490c0681c76560774fa97f05b627ef7"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-b999c4220d2c0a650bf938972c2ec6202e9d1222a7e6986e5017b301ce6fdaac.csv",
+      "sha256": "b999c4220d2c0a650bf938972c2ec6202e9d1222a7e6986e5017b301ce6fdaac"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-ba2d6245eae063816ab47ba572dac22a2fd8f467381054593807d3343152290b.csv",
+      "sha256": "ba2d6245eae063816ab47ba572dac22a2fd8f467381054593807d3343152290b"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-bf2cba347c46e211225d03666f523ea5b432445d0ca6e1faa484aef98dc879df.csv",
+      "sha256": "bf2cba347c46e211225d03666f523ea5b432445d0ca6e1faa484aef98dc879df"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c09901c6d7c179e95d810db531537124e7771f3e8cbaf5af944ae8ce56362eec.csv",
+      "sha256": "c09901c6d7c179e95d810db531537124e7771f3e8cbaf5af944ae8ce56362eec"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c1282ce1fa42bef5336a30902b67e6576322936d4a25cda795221f874a8d089b.csv",
+      "sha256": "c1282ce1fa42bef5336a30902b67e6576322936d4a25cda795221f874a8d089b"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c19c1a630e12a735a94234250a28ff6c35b5013d78dac6a977bbfb1411a83fba.csv",
+      "sha256": "c19c1a630e12a735a94234250a28ff6c35b5013d78dac6a977bbfb1411a83fba"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c22a3c3f81d7e22d1c9d02ae677b0365f518b7ff35438fda9ec477903e90984e.csv",
+      "sha256": "c22a3c3f81d7e22d1c9d02ae677b0365f518b7ff35438fda9ec477903e90984e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c24ac70b0127c3afb6da9adbdcfa75ba91866c13d3c358b3ccaf24c921d1c400.csv",
+      "sha256": "c24ac70b0127c3afb6da9adbdcfa75ba91866c13d3c358b3ccaf24c921d1c400"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c2d63972d7ef779c1624781c3a66cadd81bb54e0b1483ee1cd875bfc0542f179.csv",
+      "sha256": "c2d63972d7ef779c1624781c3a66cadd81bb54e0b1483ee1cd875bfc0542f179"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c334f5bdbd4188c7ae679565607f6c9ccbc33e3393aa01b20c2708e78fd4aa45.csv",
+      "sha256": "c334f5bdbd4188c7ae679565607f6c9ccbc33e3393aa01b20c2708e78fd4aa45"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c731df4122d1a4e97aa66305a7903ecf33d32ae290b35e6bf011fffda6332e0e.csv",
+      "sha256": "c731df4122d1a4e97aa66305a7903ecf33d32ae290b35e6bf011fffda6332e0e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c78ca44218b0b8ee381072842dd0dea59297458315b3919cc1f85a35fe4ef396.csv",
+      "sha256": "c78ca44218b0b8ee381072842dd0dea59297458315b3919cc1f85a35fe4ef396"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c8fe9408740356d82c9f04aedfe7c3fb1ba4981b851d99cd71fac4a540985604.csv",
+      "sha256": "c8fe9408740356d82c9f04aedfe7c3fb1ba4981b851d99cd71fac4a540985604"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c9dfed3a9dcbb66d5b680a8bdb97214db762fce9ab69dcd904b60fc34c5443f9.csv",
+      "sha256": "c9dfed3a9dcbb66d5b680a8bdb97214db762fce9ab69dcd904b60fc34c5443f9"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-ca1ecf778a748df046c9add904161548ed67cdba667d474d6dc6f422652f2d18.csv",
+      "sha256": "ca1ecf778a748df046c9add904161548ed67cdba667d474d6dc6f422652f2d18"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-ca385a7ba21619b62873bf200be534e23dd7ba251b67c5ccd3a6c08a029b4f14.csv",
+      "sha256": "ca385a7ba21619b62873bf200be534e23dd7ba251b67c5ccd3a6c08a029b4f14"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-cbc683d00573232f199b4393cdaabe13a839a19957806f27a3719cbde77ea271.csv",
+      "sha256": "cbc683d00573232f199b4393cdaabe13a839a19957806f27a3719cbde77ea271"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-cbefb483d46429fca99c1c384123421e1615969a797e8c972b1e93edbfba7b6d.csv",
+      "sha256": "cbefb483d46429fca99c1c384123421e1615969a797e8c972b1e93edbfba7b6d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-cc3594fa33a17909251e52f5ccbaf95c4b245ebec12e97cba94e5263ee36803f.csv",
+      "sha256": "cc3594fa33a17909251e52f5ccbaf95c4b245ebec12e97cba94e5263ee36803f"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-cca64f3468b02e8a763b9ddf0a9ac67ccdeb9569168f9324af0ebc79866e1e6a.csv",
+      "sha256": "cca64f3468b02e8a763b9ddf0a9ac67ccdeb9569168f9324af0ebc79866e1e6a"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-cca9b5a1c30cb1f514ca74e01ea37db40cde65388ec176cd8dc1ee548b865649.csv",
+      "sha256": "cca9b5a1c30cb1f514ca74e01ea37db40cde65388ec176cd8dc1ee548b865649"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-ccedf2e54668350d00d639168f154b0e302d2d15009e01ce05101f6674645389.csv",
+      "sha256": "ccedf2e54668350d00d639168f154b0e302d2d15009e01ce05101f6674645389"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-cdccec1fb5fb12810d313c272627debda5a9fe7d7e5c9386a461e714c148cfa0.csv",
+      "sha256": "cdccec1fb5fb12810d313c272627debda5a9fe7d7e5c9386a461e714c148cfa0"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-cf402dbcf442ea33eedf68f301706e66e397d44dfafca52b29e1442d73d81d03.csv",
+      "sha256": "cf402dbcf442ea33eedf68f301706e66e397d44dfafca52b29e1442d73d81d03"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-cf529e71be304693268f5b9c661867763099ffdbc3e9b0b568c4ef1d2d06b97d.csv",
+      "sha256": "cf529e71be304693268f5b9c661867763099ffdbc3e9b0b568c4ef1d2d06b97d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-d06176db832e7f822dbc7d2df48a3d8567660bfccaaf42fc0b0ef1189c7eed0f.csv",
+      "sha256": "d06176db832e7f822dbc7d2df48a3d8567660bfccaaf42fc0b0ef1189c7eed0f"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-d19e4702beef3a95dab237b8eb18c685e654ae8bb4ba1992815a25cf36b7b34e.csv",
+      "sha256": "d19e4702beef3a95dab237b8eb18c685e654ae8bb4ba1992815a25cf36b7b34e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-d3096bd5528ecf529d40ada969991eb422d74f0415f29eae5330580d5c270cc8.csv",
+      "sha256": "d3096bd5528ecf529d40ada969991eb422d74f0415f29eae5330580d5c270cc8"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-d35879a3da6cbb8d9ece36043da8fb82a92f5c9d83f94f9c9e6c566f1af56402.csv",
+      "sha256": "d35879a3da6cbb8d9ece36043da8fb82a92f5c9d83f94f9c9e6c566f1af56402"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-d3a785d3c3c1d7c91f4b46532b9826490f3606ab415cf01a56b1ee3ced8467cd.csv",
+      "sha256": "d3a785d3c3c1d7c91f4b46532b9826490f3606ab415cf01a56b1ee3ced8467cd"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-d3ca5e896c5e33dadf78be2bb3069048e40e42eb662355381cb0df56477d1378.csv",
+      "sha256": "d3ca5e896c5e33dadf78be2bb3069048e40e42eb662355381cb0df56477d1378"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-d4947caeb1d7b7ec1d1df749d660f5f1dbcba67ed081609aafe4444dcd44aeb0.csv",
+      "sha256": "d4947caeb1d7b7ec1d1df749d660f5f1dbcba67ed081609aafe4444dcd44aeb0"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-d81b5de02d18a598bbb1f74bef4b631cbbc4a724edfe9c9c860ca08ee7f60896.csv",
+      "sha256": "d81b5de02d18a598bbb1f74bef4b631cbbc4a724edfe9c9c860ca08ee7f60896"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-d8375276cbdd648a48606400c617182adca0a486a85e4d3f69136fa1438b0536.csv",
+      "sha256": "d8375276cbdd648a48606400c617182adca0a486a85e4d3f69136fa1438b0536"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-d9e59778092d2191f4bc4ad581f8173c4695326f945f79c01027a8d41aa1907d.csv",
+      "sha256": "d9e59778092d2191f4bc4ad581f8173c4695326f945f79c01027a8d41aa1907d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-dac4301596d0a08f95f5fc5b3be903d09ee8e2e0a6fd534827091e2f078cb96d.csv",
+      "sha256": "dac4301596d0a08f95f5fc5b3be903d09ee8e2e0a6fd534827091e2f078cb96d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-db6bb1e2f19087c1bd27a553f861790bb3beab147eb1274a778e93be31169ed0.csv",
+      "sha256": "db6bb1e2f19087c1bd27a553f861790bb3beab147eb1274a778e93be31169ed0"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-dd77a2924e275fe4baba645421f5733cd5815c9863b512595ee63c57a5a08f55.csv",
+      "sha256": "dd77a2924e275fe4baba645421f5733cd5815c9863b512595ee63c57a5a08f55"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-de3e40019810f9ce8d6eaebcca449b1348e5a1f8ca90372399fcbeff5c2056e3.csv",
+      "sha256": "de3e40019810f9ce8d6eaebcca449b1348e5a1f8ca90372399fcbeff5c2056e3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-df311912f9920a8eb1e7d778606ae9b411034d64aba7300b60b6fe039583a589.csv",
+      "sha256": "df311912f9920a8eb1e7d778606ae9b411034d64aba7300b60b6fe039583a589"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-df6f9fab3cdf490e51e9598ae5d05ae7bc1456efbb0869d50b6155af21adc213.csv",
+      "sha256": "df6f9fab3cdf490e51e9598ae5d05ae7bc1456efbb0869d50b6155af21adc213"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-df78eb077dae368ba6226271d44188fa9f5027579ba7d156fa12f7f15d4c4f69.csv",
+      "sha256": "df78eb077dae368ba6226271d44188fa9f5027579ba7d156fa12f7f15d4c4f69"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-dfc5b563eb279a55dc877bf2e69af8385ee1cda32ef245b51d5130baa1a86437.csv",
+      "sha256": "dfc5b563eb279a55dc877bf2e69af8385ee1cda32ef245b51d5130baa1a86437"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-e0950bd14c32b0b2611d3807b03dad1e15baf0ef0ada60ddad84331ee28a5bd3.csv",
+      "sha256": "e0950bd14c32b0b2611d3807b03dad1e15baf0ef0ada60ddad84331ee28a5bd3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-e74e55c64a53c61ffdc2a692486014b1337b67d71f7667cc85f76747671fc09a.csv",
+      "sha256": "e74e55c64a53c61ffdc2a692486014b1337b67d71f7667cc85f76747671fc09a"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-e87b2d876b1269653843102c88909d3c6099d0de3655e8f1f65c96d5d0fe67ff.csv",
+      "sha256": "e87b2d876b1269653843102c88909d3c6099d0de3655e8f1f65c96d5d0fe67ff"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-e89c2e747a93482078db34423dd494ae5a953ba77d63d6d0921a858b9eb3d754.csv",
+      "sha256": "e89c2e747a93482078db34423dd494ae5a953ba77d63d6d0921a858b9eb3d754"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-e8e5575792fcad056418c7dd0d627cbd66cbf2f4cb79d79bad8bc8672fe2351f.csv",
+      "sha256": "e8e5575792fcad056418c7dd0d627cbd66cbf2f4cb79d79bad8bc8672fe2351f"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-eaa632e3bea5c370467d2ad354893ed9d4ea892f9998ed141cdd35e4bf20bcf9.csv",
+      "sha256": "eaa632e3bea5c370467d2ad354893ed9d4ea892f9998ed141cdd35e4bf20bcf9"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-ec442c3f00ebb6e0824ce1e63949d186503bca38ca8bfe1019933acfdb7798ff.csv",
+      "sha256": "ec442c3f00ebb6e0824ce1e63949d186503bca38ca8bfe1019933acfdb7798ff"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-ece39ce9fc7072c06c0a095f93ea4e467dab2f973b0703f2e46c2d2c70a9c05b.csv",
+      "sha256": "ece39ce9fc7072c06c0a095f93ea4e467dab2f973b0703f2e46c2d2c70a9c05b"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-ee133737cb4bd8eae6d534a00854ace6a11e271066c350bfc8be4070f3f6ba12.csv",
+      "sha256": "ee133737cb4bd8eae6d534a00854ace6a11e271066c350bfc8be4070f3f6ba12"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f0768ee0c844e0416db00d0fb3d3d1eedc2c74ee2282278ad19189ec8d4a6a93.csv",
+      "sha256": "f0768ee0c844e0416db00d0fb3d3d1eedc2c74ee2282278ad19189ec8d4a6a93"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f124eae494c7667267792b0f09119fa0823f14622d0eb6094136a36d62698ee5.csv",
+      "sha256": "f124eae494c7667267792b0f09119fa0823f14622d0eb6094136a36d62698ee5"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f19af5fea488808d4a0f2e673de146027f24c71693d67ea74b86aaffeb084ad7.csv",
+      "sha256": "f19af5fea488808d4a0f2e673de146027f24c71693d67ea74b86aaffeb084ad7"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f24ba4f36fbb54078e5f778d33d237cf034321fed94b5efb3e92d8c51867cf1e.csv",
+      "sha256": "f24ba4f36fbb54078e5f778d33d237cf034321fed94b5efb3e92d8c51867cf1e"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f29c4fe5794bedad3300bc8d8add78b97731aa418307b627252b74967bcf5cc3.csv",
+      "sha256": "f29c4fe5794bedad3300bc8d8add78b97731aa418307b627252b74967bcf5cc3"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f3e06b85cdc66bbce0bbe5e4a05d2522551faf70e17fee589bf529beb4cce2d9.csv",
+      "sha256": "f3e06b85cdc66bbce0bbe5e4a05d2522551faf70e17fee589bf529beb4cce2d9"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f43f088dd6a555b7122c711151583d585fdbe461b1f0e53f095c4149891e5458.csv",
+      "sha256": "f43f088dd6a555b7122c711151583d585fdbe461b1f0e53f095c4149891e5458"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f4e5682deb7c914c88d760d77fc4acda38ad3c226f6871a3df69e1e88203c346.csv",
+      "sha256": "f4e5682deb7c914c88d760d77fc4acda38ad3c226f6871a3df69e1e88203c346"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f5131b49097e2068a9a6e7cd2fd57ecde7c14daf147353fabd0d268f565e5406.csv",
+      "sha256": "f5131b49097e2068a9a6e7cd2fd57ecde7c14daf147353fabd0d268f565e5406"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f5c8142edd78850f1787fdc88b9a68bc1e99e6cf8a34efdc9fbc57288d71ec19.csv",
+      "sha256": "f5c8142edd78850f1787fdc88b9a68bc1e99e6cf8a34efdc9fbc57288d71ec19"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f732dcc8c375c5c3129b68f431da2b6513b306d061bb69adcd9de33450f58f8d.csv",
+      "sha256": "f732dcc8c375c5c3129b68f431da2b6513b306d061bb69adcd9de33450f58f8d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-f9a774a8834e56285aab97ba45815873dfa93aa5f9f4ec6a19462213b801a94d.csv",
+      "sha256": "f9a774a8834e56285aab97ba45815873dfa93aa5f9f4ec6a19462213b801a94d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-fb317b1f3b977067495bbf8fb3e45a07bc220db356fa0d925e1fa5d83c06a94f.csv",
+      "sha256": "fb317b1f3b977067495bbf8fb3e45a07bc220db356fa0d925e1fa5d83c06a94f"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-fc09717e47aa28d7baa9e18446bb8aa9c4439c1a1100c08172a4bf71555c0e33.csv",
+      "sha256": "fc09717e47aa28d7baa9e18446bb8aa9c4439c1a1100c08172a4bf71555c0e33"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-fe413e35f3ebaec0738a832efd70ab7fe0508774b48981da196f747bef3afe1d.csv",
+      "sha256": "fe413e35f3ebaec0738a832efd70ab7fe0508774b48981da196f747bef3afe1d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-fe61d18fa8a8c87124a84b817bff2d140bf19e6b0e88daebbb09f251fcae31dc.csv",
+      "sha256": "fe61d18fa8a8c87124a84b817bff2d140bf19e6b0e88daebbb09f251fcae31dc"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-fe74275095876f1d4df04ff8bccd713540fecda6b662c5fbd9f7b859c5b0aa94.csv",
+      "sha256": "fe74275095876f1d4df04ff8bccd713540fecda6b662c5fbd9f7b859c5b0aa94"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-fe84f79cf9c3802935ad3a084ffd6c36df551e7b3dbfc03bf3ea2bf15e96af1d.csv",
+      "sha256": "fe84f79cf9c3802935ad3a084ffd6c36df551e7b3dbfc03bf3ea2bf15e96af1d"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-fe96b3eaeca9c4511f1d91c2dab0985cd2af72324a9e4d3d35a9591e07015c32.csv",
+      "sha256": "fe96b3eaeca9c4511f1d91c2dab0985cd2af72324a9e4d3d35a9591e07015c32"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_anchor_v2.csv",
+      "sha256": "dec43a70903bd17c7fd0fd5118bbf9f15194fcf9735ee17c3abb59589a137d73"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_anchor_v3.csv",
+      "sha256": "17bf5add669325081c501dcfdd7164dc5346931290e875d48fe6c8ce98caf640"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_anchor_v4.csv",
+      "sha256": "d6f6596d9f3627e51f01a34ff0157012c2fc942a963228036a7db6d8f68a3cfc"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_scored_v10.csv",
+      "sha256": "adcdf3f64f0d999fc3409af5e98317c3262b026717d983b2b7324bbd239da99e"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_scored_v11.csv",
+      "sha256": "6519b4ee6d5ee56f6d223b591814a2c48d09df8b491cc4f73318e1f00dac5428"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_scored_v3.csv",
+      "sha256": "237dc869de1856e5d275e12ccd3dc9db423f3cc3ec4841b3a9e486d0acaa92e0"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_scored_v4.csv",
+      "sha256": "54ad2030ba70c09186fc602b111408e951c8e3ee3d837510c641323235e317fe"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_scored_v5.csv",
+      "sha256": "f5dd8cbcb17ae94687ae3a70df04ef0637da2edf47f02ac2d1c07ac51a892b97"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_scored_v6.csv",
+      "sha256": "ce274a00d9a15ee3a53cf8791754a7d320bc027eb0a408055c691df2e3e88460"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_scored_v7.csv",
+      "sha256": "87f6dfd82183c2ddfcc20604e68e7a49b766c4921d55fbab5fac76f3c02440cd"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_scored_v8.csv",
+      "sha256": "e862331144d65d911460a3c598b5097ae017eefb3a6c3f67513881a492f22c40"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_scored_v9.csv",
+      "sha256": "50bff227947bb2e28aceda4bb787fb1a973847e3b4dca0947fda8cd57e19683a"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125100.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125101.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125102.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125104.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125105.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125106.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125109.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125110.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125113.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125114.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125117.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125119.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125122.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125124.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125126.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125127.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125128.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125132.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125138.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125139.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125187.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125190.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125213.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125220.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125221.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125222.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125224.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_125228.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_126871.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/delta_vs_checkpoint_138441.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/patch_vs_public_138485.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-kindasomethin/patch_vs_public_138645.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-13d6ade4d1e9bae0d3bf9512782f0cd931157582c185b2cfe49724b76127d316.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-c6aacc032be47d3ded15e9a2e98d52683df42432e644e368e909f0c6f2af0c5b.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-mahdiseddigh/submission-e64d0f03a24e6b7b191107d269b9d4fc47352251ede8bfd1f8121d1e9c74f5d7.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v10.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v11.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v12.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v13.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v14.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v15.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v20.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v21.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v22.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v23.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v24.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v25.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v26.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v27.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v28.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v29.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v5.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v6.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v7.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v8.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/live-refresh-20261207-lucifer19/xray_public_patch_v9.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    }
+  ],
+  "skipped_file_count": 56,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 11,
+  "score": 125099,
+  "valid": true,
+  "output_path": "work/live-refresh-20261207/merged.csv",
+  "output_sha256": "70036ef8fb13a80bc04c72683b64e32567d42fdb006fc4482228a3cb3d050a3f",
+  "changes": [
+    {
+      "puzzle_id": "scored_0023",
+      "previous_instructions": 149,
+      "instructions": 148,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    },
+    {
+      "puzzle_id": "scored_0424",
+      "previous_instructions": 196,
+      "instructions": 194,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    },
+    {
+      "puzzle_id": "scored_0502",
+      "previous_instructions": 152,
+      "instructions": 151,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    },
+    {
+      "puzzle_id": "scored_0626",
+      "previous_instructions": 149,
+      "instructions": 148,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    },
+    {
+      "puzzle_id": "scored_0703",
+      "previous_instructions": 158,
+      "instructions": 157,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    },
+    {
+      "puzzle_id": "scored_0733",
+      "previous_instructions": 91,
+      "instructions": 88,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    },
+    {
+      "puzzle_id": "scored_0745",
+      "previous_instructions": 165,
+      "instructions": 164,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    },
+    {
+      "puzzle_id": "scored_0817",
+      "previous_instructions": 152,
+      "instructions": 151,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    },
+    {
+      "puzzle_id": "scored_0900",
+      "previous_instructions": 150,
+      "instructions": 149,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    },
+    {
+      "puzzle_id": "scored_0968",
+      "previous_instructions": 150,
+      "instructions": 149,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    },
+    {
+      "puzzle_id": "scored_0986",
+      "previous_instructions": 160,
+      "instructions": 159,
+      "source": "work/live-refresh-20261207-kindasomethin/submission_125099.csv"
+    }
+  ]
+}

@@ -1254,3 +1254,9 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Kaggle submission **59460550** completed with public score **125,096**, matching exact replay.
 - Fresh CLI leaderboard snapshot at 22:06 UTC: Smart Santa 122,585, ghostmaxxx 122,586, wata 122,680; verified gap **2,511**. Top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261207-new-kernels.json`, `evals/leaderboard-refresh-20261206T2206Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-06 — post-125096 negative controls
+
+- The 22:06–22:09 UTC kernel sweep downloaded three outputs; one unique submission CSV was exact-audited and supplied **0 strict updates** over 125,096. Two outputs were non-submission or byte-identical.
+- A bounded native `elfopt` pass over the 50 longest frontier rows (2 seconds per row, 4 workers) returned **0 strict improvements** and a valid 125,096 portfolio.
+- No duplicate Kaggle submission was made. Evidence: `evals/live-refresh-20261207-new-kernels2.json` and `evals/native-elfopt-20261206T2217Z.json`.

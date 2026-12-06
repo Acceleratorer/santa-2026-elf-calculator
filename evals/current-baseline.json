@@ -2829,8 +2829,8 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/harvest-20261203T1211Z.json",
-  "latest_optimizer_audit": "evals/congruence-and-fresh-kernel-audit-20261202.json",
+  "latest_negative_control": "evals/live-refresh-20261207-new-kernels2.json",
+  "latest_optimizer_audit": "evals/native-elfopt-20261206T2217Z.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
     "duplicate_bank": "evals/duplicate-bank-audit-20261202.json",
@@ -2880,7 +2880,7 @@
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261206T2206Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
-  "latest_post_frontier_audit": "evals/live-refresh-20261207-new-kernels.json",
+  "latest_post_frontier_audit": "evals/live-refresh-20261207-new-kernels2.json",
   "latest_leaderboard_history_snapshot": {
     "checked_at_utc": "2026-12-02T06:00:48Z",
     "competition": "santa-2026",

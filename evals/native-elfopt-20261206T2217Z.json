@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-06T22:17:17Z",
+  "frontier_path": "work/live-refresh-20261207/merged-kernels-new.csv",
+  "frontier_score": 125096,
+  "binary": "work/native/elfopt-latest.exe",
+  "count": 50,
+  "seconds_per_puzzle": 2,
+  "jobs": 4,
+  "strict_improvements": 0,
+  "score": 125096,
+  "valid": true,
+  "output_path": "work/live-refresh-20261207/native-top50.csv",
+  "submission_made": false
+}

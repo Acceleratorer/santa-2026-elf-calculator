@@ -8,6 +8,11 @@ Last checked 2026-12-06 22:06 UTC. Kaggle pages and public artifacts change freq
 - The same wave audited fresh outputs from [Jinusun](https://www.kaggle.com/code/jinusun/santa-2026-lb-125-096-register-wall-atlas), [ELDLABL0](https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis), [Sefa Cicek](https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-096), [Ozertuu](https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-125-096), [Goodpjw](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-096), [Kindasomethin](https://www.kaggle.com/code/kindasomethin/santa-2026-exact-portfolio-frontier-125097), and [Mahdi Seddigh](https://www.kaggle.com/code/mahdiseddigh/santa-2026-public-submission-merger); no additional strict rows were selected.
 - Exact replay and Kaggle submission `59460550` agree at 125,096. Evidence: `evals/live-refresh-20261207-new-kernels.json`, `evals/leaderboard-refresh-20261206T2206Z.json`, and `evals/current-baseline.json`.
 
+## 2026-12-06 22:09 UTC negative control
+
+- [Viktor Barbarich — animated search output](https://www.kaggle.com/code/viktorbarbarich/search-animated-in-3blue1brown-style-125-096) and [Viktor's two-free-points output](https://www.kaggle.com/code/viktorbarbarich/two-free-points-fit-it-into-48-registers) were downloaded; their unique submission bytes tied the 125,096 frontier.
+- [Borui — live leaderboard and baseline intel](https://www.kaggle.com/code/boruikang/santa-2026-live-leaderboard-and-baseline-intel) produced no submission CSV. No strict update was found. Evidence: `evals/live-refresh-20261207-new-kernels2.json`.
+
 ## 2026-12-06 20:57 UTC frontier refresh
 
 - [Kindasomethin — Exact Portfolio Checkpoints](https://www.kaggle.com/datasets/kindasomethin/santa-2026-exact-portfolio-checkpoints) supplied 11 strict exact-valid rows, lowering the merged frontier from 125,113 to **125,099**.

@@ -9,7 +9,7 @@
   "verified_local_score": 125098,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261207-kernels.json",
+  "latest_refresh": "evals/live-refresh-20261206-wave5.json",
   "current_frontier": {
     "score": 125098,
     "output_path": "work/live-refresh-20261207/merged-kernels.csv",
@@ -2766,7 +2766,7 @@
     }
   ],
   "local_gap_to_public_leader": 2513,
-  "latest_harvest_audit": "evals/live-refresh-20261206-wave3.json",
+  "latest_harvest_audit": "evals/live-refresh-20261206-wave5.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -2820,7 +2820,7 @@
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261206T2057Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
-  "latest_post_frontier_audit": "evals/live-refresh-20261206-wave3.json",
+  "latest_post_frontier_audit": "evals/live-refresh-20261206-wave5.json",
   "latest_leaderboard_history_snapshot": {
     "checked_at_utc": "2026-12-02T06:00:48Z",
     "competition": "santa-2026",
@@ -2839,7 +2839,7 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/live-refresh-20261206-wave3.json",
+  "latest_frontier_refresh": "evals/live-refresh-20261206-wave5.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
   "latest_dataset_negative_control": "evals/harvest-20261203-post-frontier-datasets.json",
   "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json",
@@ -2895,7 +2895,7 @@
     "checked_at_utc": "2026-12-06T14:12:27Z"
   },
   "latest_december6_wave4": {
-    "record": "evals/live-refresh-20261207-wave.json",
+    "record": "evals/live-refresh-20261206-wave4.json",
     "candidate_files_unique": 300,
     "skipped_file_count": 56,
     "strict_row_updates": 11,
@@ -2906,7 +2906,7 @@
     "checked_at_utc": "2026-12-06T20:52:27Z"
   },
   "latest_december6_wave5": {
-    "record": "evals/live-refresh-20261207-kernels.json",
+    "record": "evals/live-refresh-20261206-wave5.json",
     "candidate_files_unique": 7,
     "skipped_file_count": 0,
     "strict_row_updates": 1,

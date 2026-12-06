@@ -1245,4 +1245,4 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - The new Kindasomethin checkpoint harvest supplied 11 strict exact-valid rows, lowering the frontier from 125,113 to 125,099. Seven latest public kernels then supplied one more row from Alex Chilton (`scored_0424`, 194→193), lowering the frontier to 125,098.
 - Both replays passed all 1,000 rows; Kaggle submissions **59458485** and **59458570** returned 125,099 and 125,098.
 - Fresh CLI leaderboard snapshot: Smart Santa 122,585, ghostmaxxx 122,586, wata 122,680; verified local gap 2,513. No top-1 claim.
-- Evidence: `evals/live-refresh-20261207-wave.json`, `evals/live-refresh-20261207-kernels.json`, `evals/leaderboard-refresh-20261206T2057Z.json`, and `evals/current-baseline.json`.
+- Evidence: `evals/live-refresh-20261206-wave4.json`, `evals/live-refresh-20261206-wave5.json`, `evals/leaderboard-refresh-20261206T2057Z.json`, and `evals/current-baseline.json`.

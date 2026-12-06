@@ -24,13 +24,16 @@ from elfcalc.validation import ProgramValidationError, validate_program
 
 
 def candidate_files(
-    roots: tuple[Path, ...], puzzle_ids: set[str]
+    roots: tuple[Path, ...], puzzle_ids: set[str], excluded: tuple[Path, ...] = ()
 ) -> tuple[list[tuple[Path, str]], list[dict[str, str]]]:
     seen: set[str] = set()
     result: list[tuple[Path, str]] = []
     skipped: list[dict[str, str]] = []
+    excluded_paths = {path.resolve() for path in excluded}
     for root in roots:
         for path in root.rglob("*.csv"):
+            if path.resolve() in excluded_paths:
+                continue
             try:
                 with path.open(newline="", encoding="utf-8-sig") as handle:
                     header = next(csv.reader(handle), None)
@@ -41,6 +44,11 @@ def candidate_files(
                 row_ids = [row.get("id") for row in rows]
                 if len(row_ids) != len(puzzle_ids) or set(row_ids) != puzzle_ids:
                     skipped.append({"path": str(path), "reason": "candidate IDs do not exactly match puzzle IDs"})
+                    continue
+                try:
+                    load_programs(path)
+                except (CsvFormatError, OSError, UnicodeError, ValueError) as exc:
+                    skipped.append({"path": str(path), "reason": str(exc)})
                     continue
                 digest = hashlib.sha256(path.read_bytes()).hexdigest()
             except (OSError, UnicodeError, ValueError):
@@ -63,7 +71,7 @@ def audit(
     base = evaluate(puzzles, selected)
     changes: list[dict[str, object]] = []
     invalid_rows = 0
-    files, skipped_files = candidate_files(roots, set(puzzles))
+    files, skipped_files = candidate_files(roots, set(puzzles), (output_path,))
 
     def display_path(path: Path) -> str:
         try:

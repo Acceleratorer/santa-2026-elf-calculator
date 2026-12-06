@@ -1,6 +1,6 @@
 # Research sources
 
-Last checked 2026-12-06 07:25 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-06 11:18 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
 
 ## 2026-12-03 15:51 UTC frontier refresh
 
@@ -224,3 +224,9 @@ Across the 14:24–14:55 refreshes, 25 new candidate paths contained 17 new uniq
 
 - [Alex Chilton — Rudolph the Red-Nosed Register Allocator](https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator) — newest complete output; exact audit supplied 28 strict rows.
 - [Goodpjw — Santa 2026 Triwalk Live Annealing LB 125,137](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-137), [Ozertuu — SOTA Portfolio LB 125,137](https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-125-137), [Kindasomethin — Exact Portfolio Frontier 125,138](https://www.kaggle.com/code/kindasomethin/santa-2026-exact-portfolio-frontier-125138), [Jinusun — LB 125,138 Register Wall Atlas](https://www.kaggle.com/code/jinusun/santa-2026-lb-125-138-register-wall-atlas), [Victor Barbarich — Search Animated 125,139](https://www.kaggle.com/code/viktorbarbarich/search-animated-in-3blue1brown-style-125-139), [Jakiduy — SOTA Portfolio Merge 125,141](https://www.kaggle.com/code/jakiduy/santa-2026-sota-portfolio-merge-lb-125-141), and [Sharad9369 — v70 Triwalk 125,148](https://www.kaggle.com/code/sharad9369/santa-2026-v70-base-fork-triwalk-lb-125-148) — complete lineage sources audited in the same wave; Goodpjw supplied the remaining strict row.
+
+
+## 2026-12-06 frontier 125,129
+
+- [ELDLABL0 — Elf Calculato Structural Analysis](https://www.kaggle.com/code/eldlabl0/elf-calculato-structural-analysis) — latest complete output; exact audit supplied four strict rows.
+- [Goodpjw — Santa 2026 Triwalk Live Annealing LB 125,129](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-129), [Ozertuu — SOTA Portfolio LB 125,130](https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-125-130), [Jinusun — LB 125,130 Register Wall Atlas](https://www.kaggle.com/code/jinusun/santa-2026-lb-125-130-register-wall-atlas), [Kindasomethin — Exact Portfolio Frontier 125,132](https://www.kaggle.com/code/kindasomethin/santa-2026-exact-portfolio-frontier-125132), [Raunak Dey — Elf Calculator 125,132](https://www.kaggle.com/code/raunakdey07/santa-2026-elf-calculator-125132), and [Victor Barbarich — Search Animated 125,131](https://www.kaggle.com/code/viktorbarbarich/search-animated-in-3blue1brown-style-125-131) — complete lineage sources audited in the same wave.

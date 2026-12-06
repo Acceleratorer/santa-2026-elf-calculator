@@ -2,9 +2,9 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-06 11:18 UTC
+## Current checkpoint — 2026-12-06 14:12 UTC
 
-The latest verified local portfolio is **125,129 instructions** across all 1,000 scored puzzles. ELDLABL0 supplied four exact-valid strict reductions and Goodpjw supplied one more; independent replay passed all rows, and Kaggle submission `59438040` returned **125,129**, matching local replay. The latest public wave audited 26 complete portfolios. The live Kaggle CLI snapshot shows `Smart Santa 🎅` at **122,596**, `ghostmaxxx` at **122,597**, and `wata` at **122,750**; the verified gap is **2,533 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261206-wave2.json`, `evals/leaderboard-refresh-20261206T1118Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **125,113 instructions** across all 1,000 scored puzzles. The refreshed Alex Rudolph dataset supplied one exact-valid strict reduction (`scored_0154`, 149→148); independent replay passed all rows, and Kaggle submission `59444460` returned **125,113**, matching local replay. The full wave audited 314 SHA-256-unique complete portfolios with 33 incomplete or non-submission files skipped. The live Kaggle CLI snapshot shows `Smart Santa 🎅` at **122,596**, `ghostmaxxx` at **122,597**, and `wata` at **122,750**; the verified gap is **2,517 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261206-wave3.json`, `evals/leaderboard-refresh-20261206T1412Z.json`, and `evals/current-baseline.json`.
 
 
 ## Historical refresh — 2026-12-01 16:57 UTC

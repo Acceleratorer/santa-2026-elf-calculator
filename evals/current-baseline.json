@@ -1,39 +1,33 @@
 {
-  "checked_at_utc": "2026-12-06T11:18:09Z",
+  "checked_at_utc": "2026-12-06T14:12:27Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125129,
+  "verified_local_score": 125113,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261206-wave2.json",
+  "latest_refresh": "evals/live-refresh-20261206-wave3.json",
   "current_frontier": {
-    "score": 125129,
-    "output_path": "work/live-refresh-20261206-wave2/merged-wave.csv",
-    "output_sha256": "23837a57a0383b5bfee97c67ba298a0d8ecacd14fe90fcaf529bd1628fbf9360",
-    "strict_improvements": 5,
+    "score": 125113,
+    "output_path": "work/live-refresh-20261206-wave3/merged-wave3-all-clean.csv",
+    "output_sha256": "2fc62ca1252a0c5d1d72cb71a4b7b9bf58ca6ec7985a9af079590890682e0bd3",
+    "strict_improvements": 1,
     "changed_puzzles": [
-      "scored_0026",
-      "scored_0408",
-      "scored_0575",
-      "scored_0986",
-      "scored_0026"
+      "scored_0154"
     ],
-    "source_artifact_sha256": "4da13e9e8a2cff3d8d658f35d74b6c28b1a7ccf4ec7d18d01c67a517da0569e8",
-    "source_ref": "eldlabl0/elf-calculato-structural-analysis",
+    "source_artifact_sha256": "3fd615cd2491c8408f075b839780ae4d0a03338b3e4c6f2f93fa8ddbb492f1a2",
+    "source_ref": "alexchilton/santa-2026-rudolph-programs",
     "source_refs": [
-      "eldlabl0/elf-calculato-structural-analysis",
-      "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-129",
-      "viktorbarbarich/search-animated-in-3blue1brown-style-125-131",
-      "ozertuu/santa-2026-sota-portfolio-lb-125-130",
-      "jinusun/santa-2026-lb-125-130-register-wall-atlas",
-      "kindasomethin/santa-2026-exact-portfolio-frontier-125132",
-      "raunakdey07/santa-2026-elf-calculator-125132"
+      "alexchilton/santa-2026-rudolph-programs",
+      "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-114",
+      "kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "mahdiseddigh/santa-2026-submission-harvest"
     ],
-    "source_version": "kernel outputs retrieved in the 2026-12-06 08:00Z wave"
+    "source_version": "2026-12-06 13:49 UTC kernel and dataset wave"
   },
   "public_candidate_replays": [
     {
@@ -2392,32 +2386,41 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-06T11:18:09Z",
+    "checked_at_utc": "2026-12-06T14:12:27Z",
     "best_score": 122596,
     "second_score": 122597,
     "best_team_name": "Smart Santa 🎅",
     "second_team_name": "ghostmaxxx",
     "visibility": "public leaderboard",
-    "gap_to_snapshot": 2533,
+    "gap_to_snapshot": 2517,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
     "third_score": 122750,
     "third_team_name": "wata",
-    "raw_capture": "work/leaderboard-20261206T111809Z.json"
+    "raw_capture": "work/leaderboard-20261206T1412Z.raw.txt"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "59438040",
-    "file": "work/live-refresh-20261206-wave2/merged-wave.csv",
+    "ref": "59444460",
+    "file": "work/live-refresh-20261206-wave3/merged-wave3-all-clean.csv",
     "status": "COMPLETE",
-    "public_score": 125129,
-    "local_score": 125129,
+    "public_score": 125113,
+    "local_score": 125113,
     "exact_replay_matches": true,
-    "message": "ELDLABL0 and Goodpjw supplied 5 strict rows; exact replay and Kaggle match."
+    "message": "Alex Rudolph dataset supplied scored_0154 149->148; exact replay and Kaggle match."
   },
   "submissions": [
+    {
+      "ref": "59444460",
+      "file": "work/live-refresh-20261206-wave3/merged-wave3-all-clean.csv",
+      "status": "COMPLETE",
+      "public_score": 125113,
+      "local_score": 125113,
+      "exact_replay_matches": true,
+      "message": "Alex Rudolph dataset supplied scored_0154 149->148; exact replay and Kaggle match."
+    },
     {
       "ref": "59438040",
       "file": "work/live-refresh-20261206-wave2/merged-wave.csv",
@@ -2729,8 +2732,8 @@
       "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 2533,
-  "latest_harvest_audit": "evals/live-refresh-20261206-wave2.json",
+  "local_gap_to_public_leader": 2517,
+  "latest_harvest_audit": "evals/live-refresh-20261206-wave3.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -2753,7 +2756,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-06T11:18:09Z",
+    "checked_at_utc": "2026-12-06T14:12:27Z",
     "competition": "santa-2026",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
     "source": "Kaggle CLI",
@@ -2775,16 +2778,17 @@
         "team_id": 17386277
       }
     ],
-    "verified_local_frontier": 125129,
-    "gap_to_verified_local": 2533,
+    "verified_local_frontier": 125113,
+    "gap_to_verified_local": 2517,
     "top1_reached": false,
-    "raw_capture": "work/leaderboard-20261206T111809Z.raw.txt"
+    "raw_capture": "work/leaderboard-20261206T1412Z.raw.txt",
+    "raw_capture_with_cli_banner": "work/leaderboard-20261206T1412Z.raw.txt"
   },
-  "latest_new_artifacts_audit": "evals/live-refresh-20261206-wave2.json",
+  "latest_new_artifacts_audit": "evals/live-refresh-20261206-wave3.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261206T1118Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261206T1412Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
-  "latest_post_frontier_audit": "evals/live-refresh-20261206-wave2.json",
+  "latest_post_frontier_audit": "evals/live-refresh-20261206-wave3.json",
   "latest_leaderboard_history_snapshot": {
     "checked_at_utc": "2026-12-02T06:00:48Z",
     "competition": "santa-2026",
@@ -2803,7 +2807,7 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/live-refresh-20261206-wave2.json",
+  "latest_frontier_refresh": "evals/live-refresh-20261206-wave3.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
   "latest_dataset_negative_control": "evals/harvest-20261203-post-frontier-datasets.json",
   "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json",
@@ -2846,5 +2850,16 @@
     "output_sha256": "23837a57a0383b5bfee97c67ba298a0d8ecacd14fe90fcaf529bd1628fbf9360",
     "submission_ref": "59438040",
     "checked_at_utc": "2026-12-06T11:18:09Z"
+  },
+  "latest_december6_wave3": {
+    "record": "evals/live-refresh-20261206-wave3.json",
+    "candidate_files_unique": 314,
+    "skipped_file_count": 33,
+    "strict_row_updates": 1,
+    "score": 125113,
+    "valid": true,
+    "output_sha256": "2fc62ca1252a0c5d1d72cb71a4b7b9bf58ca6ec7985a9af079590890682e0bd3",
+    "submission_ref": "59444460",
+    "checked_at_utc": "2026-12-06T14:12:27Z"
   }
 }

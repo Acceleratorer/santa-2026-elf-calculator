@@ -273,3 +273,11 @@ All three audits rebuilt the same exact-valid output hash `b46e0d057e71c674bd8e0
 - Output hash: `7ffcdcfeb00fb71607433942f748f1a0581d57eeb9bc6c94f59a29b1391aab29`.
 
 - `leaderboard-refresh-20261205T1922Z.json` — fresh CLI check; top three unchanged and the verified gap remains 2,569 instructions.
+
+
+## 2026-12-06 frontier 125,137
+
+- `live-refresh-20261206-wave.json` — 17 unique complete portfolios, 0 invalid rows, 29 strict updates, exact-valid score 125,137.
+- `leaderboard-refresh-20261206T0725Z.json` — post-submit CLI top three and verified 2,541-instruction gap.
+- Submission `59428717` is COMPLETE with public score 125,137; exact replay matches.
+- Output hash: `726369b988ff8879cc6a3c7f507a79585d98e48bb30a09a24abf4cadc1d2b185`.

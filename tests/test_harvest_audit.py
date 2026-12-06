@@ -52,11 +52,11 @@ class HarvestAuditTests(unittest.TestCase):
                 writer = csv.writer(handle)
                 writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
                 writer.writerow(("p", "[2,3]", "[5]", 20, 4))
-            program = '[["+",0,1,2]]'
-            for path, line_terminator in (
-                (frontier, "\n"),
-                (candidates / "valid.csv", "\r\n"),
-            ):
+            programs = (
+                (frontier, "[[\"+\", 0, 1, 2]]", "\n"),
+                (candidates / "valid.csv", '[["+",0,1,2]]', "\r\n"),
+            )
+            for path, program, line_terminator in programs:
                 with path.open("w", newline="", encoding="utf-8") as handle:
                     writer = csv.writer(handle, lineterminator=line_terminator)
                     writer.writerow(("id", "program"))
@@ -164,11 +164,11 @@ class HarvestAuditTests(unittest.TestCase):
                 writer = csv.writer(handle)
                 writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
                 writer.writerow(("p", "[2,3]", "[5]", 20, 4))
-            program = '[["+",0,1,2]]'
-            for path, line_terminator in (
-                (frontier, "\n"),
-                (candidates / "valid.csv", "\r\n"),
-            ):
+            programs = (
+                (frontier, "[[\"+\", 0, 1, 2]]", "\n"),
+                (candidates / "valid.csv", '[["+",0,1,2]]', "\r\n"),
+            )
+            for path, program, line_terminator in programs:
                 with path.open("w", newline="", encoding="utf-8") as handle:
                     writer = csv.writer(handle, lineterminator=line_terminator)
                     writer.writerow(("id", "program"))
@@ -180,6 +180,7 @@ class HarvestAuditTests(unittest.TestCase):
 
             self.assertEqual(first["candidate_files_unique"], 1)
             self.assertEqual(second["candidate_files_unique"], 1)
+            self.assertNotIn(str(output), [item["path"] for item in second["candidate_artifacts"]])
 
     def test_does_not_count_frontier_when_root_contains_frontier(self):
         with tempfile.TemporaryDirectory() as directory:

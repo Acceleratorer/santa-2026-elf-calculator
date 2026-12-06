@@ -648,3 +648,8 @@ The newest public wave found 24 strict exact-valid rows and lowered the frontier
 ### 2026-12-06 07:25 UTC — frontier 125,137
 
 The newest public kernel wave supplied 29 strict exact-valid rows and lowered the frontier from 125,176 to 125,137. Alex's Rudolph output supplied 28 rows and Goodpjw supplied one; the merged portfolio is valid across all 1,000 scored puzzles and Kaggle submission 59428717 matches. The CLI leader is Smart Santa at 122,596, leaving a 2,541-instruction verified gap. Continue with new lineage bytes or a materially different synthesis state. Evidence: `evals/live-refresh-20261206-wave.json`, `evals/leaderboard-refresh-20261206T0725Z.json`.
+
+
+### 2026-12-06 11:18 UTC — frontier 125,129
+
+The next public kernel wave supplied 5 strict exact-valid rows and lowered the frontier from 125,137 to 125,129. ELDLABL0 supplied four rows and Goodpjw supplied one; the merged portfolio is valid across all 1,000 scored puzzles and Kaggle submission 59438040 matches. The CLI leader is Smart Santa at 122,596, leaving a 2,533-instruction verified gap. Continue with new lineage bytes or a materially different synthesis state. Evidence: `evals/live-refresh-20261206-wave2.json`, `evals/leaderboard-refresh-20261206T1118Z.json`.

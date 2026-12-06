@@ -18,7 +18,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from elfcalc.csvio import CsvFormatError, load_programs, load_puzzles, write_submission
+from elfcalc.csvio import (
+    CsvFormatError,
+    load_programs,
+    load_programs_bytes,
+    load_puzzles,
+    write_submission,
+)
 from elfcalc.evaluation import evaluate
 from elfcalc.validation import ProgramValidationError, validate_program
 
@@ -70,8 +76,9 @@ def audit(
     report_path: Path,
 ) -> dict[str, object]:
     puzzles = load_puzzles(puzzles_path)
-    selected = load_programs(frontier_path)
-    frontier_digest = hashlib.sha256(frontier_path.read_bytes()).hexdigest()
+    frontier_bytes = frontier_path.read_bytes()
+    selected = load_programs_bytes(frontier_bytes, frontier_path)
+    frontier_digest = hashlib.sha256(frontier_bytes).hexdigest()
     base = evaluate(puzzles, selected)
     changes: list[dict[str, object]] = []
     invalid_rows = 0

@@ -24,17 +24,15 @@ from elfcalc.validation import ProgramValidationError, validate_program
 
 
 def candidate_files(
-    roots: tuple[Path, ...], puzzle_ids: set[str], excluded: tuple[Path, ...] = ()
+    roots: tuple[Path, ...],
+    puzzle_ids: set[str],
+    excluded: tuple[Path, ...] = (),
+    excluded_digests: tuple[str, ...] = (),
 ) -> tuple[list[tuple[Path, str]], list[dict[str, str]]]:
-    seen: set[str] = set()
+    seen: set[str] = set(excluded_digests)
     result: list[tuple[Path, str]] = []
     skipped: list[dict[str, str]] = []
     excluded_paths = {path.resolve() for path in excluded}
-    for path in excluded:
-        try:
-            seen.add(hashlib.sha256(path.read_bytes()).hexdigest())
-        except OSError:
-            continue
     for root in roots:
         for path in root.rglob("*.csv"):
             if path.resolve() in excluded_paths:
@@ -73,10 +71,16 @@ def audit(
 ) -> dict[str, object]:
     puzzles = load_puzzles(puzzles_path)
     selected = load_programs(frontier_path)
+    frontier_digest = hashlib.sha256(frontier_path.read_bytes()).hexdigest()
     base = evaluate(puzzles, selected)
     changes: list[dict[str, object]] = []
     invalid_rows = 0
-    files, skipped_files = candidate_files(roots, set(puzzles), (output_path, frontier_path))
+    files, skipped_files = candidate_files(
+        roots,
+        set(puzzles),
+        (output_path, frontier_path),
+        (frontier_digest,),
+    )
 
     def display_path(path: Path) -> str:
         try:
@@ -118,7 +122,7 @@ def audit(
     report = {
         "checked_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "puzzles_sha256": hashlib.sha256(puzzles_path.read_bytes()).hexdigest(),
-        "frontier_sha256": hashlib.sha256(frontier_path.read_bytes()).hexdigest(),
+        "frontier_sha256": frontier_digest,
         "frontier_path": display_path(frontier_path),
         "frontier_score": base.total_instructions,
         "candidate_files_unique": len(files),

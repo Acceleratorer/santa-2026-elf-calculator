@@ -1232,3 +1232,10 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Exact replay passed all 1,000 rows at **125,129**; output SHA-256 is `23837a57a0383b5bfee97c67ba298a0d8ecacd14fe90fcaf529bd1628fbf9360`. Kaggle submission **59438040** returned **125,129**.
 - Fresh CLI leaderboard snapshot: Smart Santa 122,596, ghostmaxxx 122,597, wata 122,750; verified local gap 2,533. No top-1 claim.
 - Evidence: `evals/live-refresh-20261206-wave2.json`, `evals/leaderboard-refresh-20261206T1118Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-06 — frontier 125,113
+
+- Downloaded the newest public kernel outputs and refreshed frontier pools, then exact-ID audited 314 SHA-256-unique complete portfolios. Thirty-three incomplete/non-submission files were skipped; all accepted rows were valid and **1 strict update** remained: Alex Rudolph's `scored_0154` (149→148).
+- Exact replay passed all 1,000 rows at **125,113**; output SHA-256 is `2fc62ca1252a0c5d1d72cb71a4b7b9bf58ca6ec7985a9af079590890682e0bd3`. Kaggle submission **59444460** returned **125,113**.
+- Fresh CLI leaderboard snapshot: Smart Santa 122,596, ghostmaxxx 122,597, wata 122,750; verified local gap 2,517. No top-1 claim.
+- Evidence: `evals/live-refresh-20261206-wave3.json`, `evals/leaderboard-refresh-20261206T1412Z.json`, and `evals/current-baseline.json`.

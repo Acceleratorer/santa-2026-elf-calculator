@@ -7,56 +7,62 @@ record plus a rebuilt submission. Raw Kaggle files remain outside Git.
 
 from __future__ import annotations
 
-import csv
 import argparse
 import hashlib
 import json
 import sys
 import time
+from collections.abc import Iterator
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from elfcalc.csvio import CsvFormatError, load_programs, load_puzzles, write_submission
+from elfcalc.csvio import (
+    CsvFormatError,
+    MissingProgramColumnsError,
+    load_programs_bytes,
+    load_puzzles,
+    write_submission,
+)
 from elfcalc.evaluation import evaluate
 from elfcalc.validation import ProgramValidationError, validate_program
 
 
 def candidate_files(
-    roots: tuple[Path, ...], puzzle_ids: set[str], excluded: tuple[Path, ...] = ()
-) -> tuple[list[tuple[Path, str]], list[dict[str, str]]]:
-    seen: set[str] = set()
-    result: list[tuple[Path, str]] = []
-    skipped: list[dict[str, str]] = []
+    roots: tuple[Path, ...],
+    puzzle_ids: set[str],
+    excluded: tuple[Path, ...] = (),
+    excluded_digests: tuple[str, ...] = (),
+    skipped: list[dict[str, str]] | None = None,
+) -> Iterator[tuple[Path, str, dict[str, object]]]:
+    seen: set[str] = set(excluded_digests)
+    skipped = skipped if skipped is not None else []
     excluded_paths = {path.resolve() for path in excluded}
     for root in roots:
         for path in root.rglob("*.csv"):
             if path.resolve() in excluded_paths:
                 continue
             try:
-                with path.open(newline="", encoding="utf-8-sig") as handle:
-                    header = next(csv.reader(handle), None)
-                if not header or not {"id", "program"}.issubset(header):
+                content = path.read_bytes()
+                try:
+                    programs = load_programs_bytes(content, path)
+                except MissingProgramColumnsError:
                     continue
-                with path.open(newline="", encoding="utf-8-sig") as handle:
-                    rows = list(csv.DictReader(handle))
-                row_ids = [row.get("id") for row in rows]
+                except CsvFormatError as exc:
+                    skipped.append({"path": str(path), "reason": str(exc)})
+                    continue
+                row_ids = list(programs)
                 if len(row_ids) != len(puzzle_ids) or set(row_ids) != puzzle_ids:
                     skipped.append({"path": str(path), "reason": "candidate IDs do not exactly match puzzle IDs"})
                     continue
-                try:
-                    load_programs(path)
-                except (CsvFormatError, OSError, UnicodeError, ValueError) as exc:
-                    skipped.append({"path": str(path), "reason": str(exc)})
-                    continue
-                digest = hashlib.sha256(path.read_bytes()).hexdigest()
-            except (OSError, UnicodeError, ValueError):
+                digest = hashlib.sha256(content).hexdigest()
+            except (OSError, UnicodeError, ValueError) as exc:
+                skipped.append({"path": str(path), "reason": str(exc)})
                 continue
             if digest not in seen:
                 seen.add(digest)
-                result.append((path, digest))
-    return result, skipped
+                yield path, digest, programs
 
 
 def audit(
@@ -67,11 +73,21 @@ def audit(
     report_path: Path,
 ) -> dict[str, object]:
     puzzles = load_puzzles(puzzles_path)
-    selected = load_programs(frontier_path)
+    frontier_bytes = frontier_path.read_bytes()
+    selected = load_programs_bytes(frontier_bytes, frontier_path)
+    frontier_digest = hashlib.sha256(frontier_bytes).hexdigest()
     base = evaluate(puzzles, selected)
     changes: list[dict[str, object]] = []
     invalid_rows = 0
-    files, skipped_files = candidate_files(roots, set(puzzles), (output_path,))
+    skipped_files: list[dict[str, str]] = []
+    candidate_artifacts: list[dict[str, str]] = []
+    candidates = candidate_files(
+        roots,
+        set(puzzles),
+        (output_path, frontier_path),
+        (frontier_digest,),
+        skipped_files,
+    )
 
     def display_path(path: Path) -> str:
         try:
@@ -79,17 +95,8 @@ def audit(
         except ValueError:
             return str(path)
 
-    skipped_files = [
-        {"path": display_path(Path(entry["path"])), "reason": entry["reason"]}
-        for entry in skipped_files
-    ]
-
-    for path, _digest in files:
-        try:
-            programs = load_programs(path)
-        except (CsvFormatError, OSError, UnicodeError, ValueError) as exc:
-            skipped_files.append({"path": display_path(path), "reason": str(exc)})
-            continue
+    for path, digest, programs in candidates:
+        candidate_artifacts.append({"path": display_path(path), "sha256": digest})
         for puzzle_id, program in programs.items():
             try:
                 validate_program(puzzles[puzzle_id], program)
@@ -108,19 +115,21 @@ def audit(
             )
             selected[puzzle_id] = program
 
+    skipped_files = [
+        {"path": display_path(Path(entry["path"])), "reason": entry["reason"]}
+        for entry in skipped_files
+    ]
+
     write_submission(output_path, puzzles.keys(), selected)
     result = evaluate(puzzles, selected)
     report = {
         "checked_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "puzzles_sha256": hashlib.sha256(puzzles_path.read_bytes()).hexdigest(),
-        "frontier_sha256": hashlib.sha256(frontier_path.read_bytes()).hexdigest(),
+        "frontier_sha256": frontier_digest,
         "frontier_path": display_path(frontier_path),
         "frontier_score": base.total_instructions,
-        "candidate_files_unique": len(files),
-        "candidate_artifacts": [
-            {"path": display_path(path), "sha256": digest}
-            for path, digest in files
-        ],
+        "candidate_files_unique": len(candidate_artifacts),
+        "candidate_artifacts": candidate_artifacts,
         "skipped_files": skipped_files,
         "skipped_file_count": len(skipped_files),
         "invalid_candidate_rows": invalid_rows,

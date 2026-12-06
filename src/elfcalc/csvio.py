@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import csv
+import io
 import json
 import os
 import tempfile
@@ -15,6 +16,10 @@ MAX_PROGRAM_CELL_BYTES = 131_072
 
 class CsvFormatError(ValueError):
     """Raised when a competition CSV is missing required fields or has duplicate IDs."""
+
+
+class MissingProgramColumnsError(CsvFormatError):
+    """Raised when a CSV is not a submission-shaped program file."""
 
 
 def load_puzzles(path: Path) -> dict[str, Puzzle]:
@@ -41,21 +46,31 @@ def load_puzzles(path: Path) -> dict[str, Puzzle]:
     return puzzles
 
 
-def load_programs(path: Path) -> dict[str, Program]:
+def _load_programs_from_handle(handle: object, source: Path | str) -> dict[str, Program]:
     programs: dict[str, Program] = {}
-    with path.open(newline="", encoding="utf-8-sig") as handle:
-        reader = csv.DictReader(handle)
-        if not {"id", "program"}.issubset(reader.fieldnames or []):
-            raise CsvFormatError(f"{path}: expected id and program columns")
-        for row in reader:
-            program_id = row["id"]
-            if program_id in programs:
-                raise CsvFormatError(f"{path}: duplicate puzzle ID {program_id!r}")
-            try:
-                programs[program_id] = json.loads(row["program"])
-            except json.JSONDecodeError as exc:
-                raise CsvFormatError(f"{path}: invalid program JSON for {program_id!r}: {exc}") from exc
+    reader = csv.DictReader(handle)
+    if not {"id", "program"}.issubset(reader.fieldnames or []):
+        raise MissingProgramColumnsError(f"{source}: expected id and program columns")
+    for row in reader:
+        program_id = row["id"]
+        if program_id in programs:
+            raise CsvFormatError(f"{source}: duplicate puzzle ID {program_id!r}")
+        try:
+            programs[program_id] = json.loads(row["program"])
+        except (TypeError, json.JSONDecodeError) as exc:
+            raise CsvFormatError(f"{source}: invalid program JSON for {program_id!r}: {exc}") from exc
     return programs
+
+
+def load_programs(path: Path) -> dict[str, Program]:
+    with path.open(newline="", encoding="utf-8-sig") as handle:
+        return _load_programs_from_handle(handle, path)
+
+
+def load_programs_bytes(content: bytes, source: Path | str) -> dict[str, Program]:
+    with io.BytesIO(content) as raw:
+        with io.TextIOWrapper(raw, encoding="utf-8-sig", newline="") as handle:
+            return _load_programs_from_handle(handle, source)
 
 
 def write_submission(path: Path, puzzle_ids: Iterable[str], programs: dict[str, Program]) -> None:

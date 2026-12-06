@@ -1,0 +1,29 @@
+{
+  "checked_at_utc": "2026-12-06T14:12:27Z",
+  "competition": "santa-2026",
+  "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
+  "source": "Kaggle CLI",
+  "visible_rows": 20,
+  "top3": [
+    {
+      "team_name": "Smart Santa 🎅",
+      "score": 122596,
+      "team_id": 17385452
+    },
+    {
+      "team_name": "ghostmaxxx",
+      "score": 122597,
+      "team_id": 17409261
+    },
+    {
+      "team_name": "wata",
+      "score": 122750,
+      "team_id": 17386277
+    }
+  ],
+  "verified_local_frontier": 125113,
+  "gap_to_verified_local": 2517,
+  "top1_reached": false,
+  "raw_capture": "work/leaderboard-20261206T1412Z.raw.txt",
+  "raw_capture_with_cli_banner": "work/leaderboard-20261206T1412Z.raw.txt"
+}

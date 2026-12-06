@@ -1,6 +1,12 @@
 # Research sources
 
-Last checked 2026-12-06 11:18 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-06 14:12 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-06 14:12 UTC frontier refresh
+
+- [Alex Chilton — Rudolph programs](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs) supplied `scored_0154` at 148 instructions, improving the merged exact-valid frontier from 125,114 to **125,113**.
+- The refresh also audited current outputs from [Goodpjw](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs), [Ishan Karnick](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs), [Viktor Barbarich](https://www.kaggle.com/datasets/viktorbarbarich/santa-2026-value-graph-lns-programs), [Ozertuu](https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs), [ZhuRunda](https://www.kaggle.com/datasets/zhurunda/santa-2026-verified-frontier-programs), [Mahdi](https://www.kaggle.com/datasets/mahdiseddigh/santa-2026-submission-harvest), and other public sources. The full audit covered 314 SHA-256-unique complete portfolios.
+- Exact replay and Kaggle submission `59444460` agree at 125,113. Evidence: `evals/live-refresh-20261206-wave3.json`, `evals/leaderboard-refresh-20261206T1412Z.json`, and `evals/current-baseline.json`.
 
 ## 2026-12-03 15:51 UTC frontier refresh
 

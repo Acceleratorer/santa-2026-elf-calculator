@@ -57,7 +57,8 @@ def candidate_files(
                     skipped.append({"path": str(path), "reason": "candidate IDs do not exactly match puzzle IDs"})
                     continue
                 digest = hashlib.sha256(content).hexdigest()
-            except (OSError, UnicodeError, ValueError):
+            except (OSError, UnicodeError, ValueError) as exc:
+                skipped.append({"path": str(path), "reason": str(exc)})
                 continue
             if digest not in seen:
                 seen.add(digest)

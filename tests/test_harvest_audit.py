@@ -183,9 +183,12 @@ class HarvestAuditTests(unittest.TestCase):
                 writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
                 writer.writerow(("p", "[2,3]", "[5]", 20, 4))
             program = '[["+",0,1,2]]'
-            for path in (candidates / "frontier.csv", candidates / "candidate.csv"):
+            for path, line_terminator in (
+                (candidates / "frontier.csv", "\n"),
+                (candidates / "candidate.csv", "\r\n"),
+            ):
                 with path.open("w", newline="", encoding="utf-8") as handle:
-                    writer = csv.writer(handle)
+                    writer = csv.writer(handle, lineterminator=line_terminator)
                     writer.writerow(("id", "program"))
                     writer.writerow(("p", program))
 

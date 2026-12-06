@@ -2829,7 +2829,7 @@
   },
   "latest_december6_wave": {
     "record": "evals/live-refresh-20261206-wave2.json",
-    "candidate_files_unique": 27,
+    "candidate_files_unique": 26,
     "strict_row_updates": 5,
     "score": 125129,
     "valid": true,
@@ -2839,7 +2839,7 @@
   },
   "latest_december6_wave2": {
     "record": "evals/live-refresh-20261206-wave2.json",
-    "candidate_files_unique": 27,
+    "candidate_files_unique": 26,
     "strict_row_updates": 5,
     "score": 125129,
     "valid": true,

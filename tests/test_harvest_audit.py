@@ -123,6 +123,55 @@ class HarvestAuditTests(unittest.TestCase):
             self.assertEqual(report["strict_row_updates"], 0)
             self.assertEqual(len(report["candidate_artifacts"]), 1)
 
+    def test_skips_unparseable_program_json_before_counting(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            puzzles = root / "puzzles.csv"
+            frontier = root / "frontier.csv"
+            candidates = root / "candidates"
+            candidates.mkdir()
+            with puzzles.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.writer(handle)
+                writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
+                writer.writerow(("p", "[2,3]", "[5]", 20, 4))
+            valid = '[["+",0,1,2]]'
+            for path, program in ((frontier, valid), (candidates / "invalid-json.csv", "not-json")):
+                with path.open("w", newline="", encoding="utf-8") as handle:
+                    writer = csv.writer(handle)
+                    writer.writerow(("id", "program"))
+                    writer.writerow(("p", program))
+
+            report = audit(puzzles, frontier, (candidates,), root / "out.csv", root / "report.json")
+
+            self.assertEqual(report["candidate_files_unique"], 0)
+            self.assertEqual(report["skipped_file_count"], 1)
+            self.assertIn("invalid program JSON", report["skipped_files"][0]["reason"])
+
+    def test_does_not_count_previous_output_when_rerunning(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            puzzles = root / "puzzles.csv"
+            frontier = root / "frontier.csv"
+            candidates = root / "candidates"
+            candidates.mkdir()
+            with puzzles.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.writer(handle)
+                writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
+                writer.writerow(("p", "[2,3]", "[5]", 20, 4))
+            program = '[["+",0,1,2]]'
+            for path in (frontier, candidates / "valid.csv"):
+                with path.open("w", newline="", encoding="utf-8") as handle:
+                    writer = csv.writer(handle)
+                    writer.writerow(("id", "program"))
+                    writer.writerow(("p", program))
+
+            output = candidates / "out.csv"
+            first = audit(puzzles, frontier, (candidates,), output, root / "first.json")
+            second = audit(puzzles, frontier, (candidates,), output, root / "second.json")
+
+            self.assertEqual(first["candidate_files_unique"], 1)
+            self.assertEqual(second["candidate_files_unique"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

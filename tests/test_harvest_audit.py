@@ -20,9 +20,12 @@ class HarvestAuditTests(unittest.TestCase):
                 writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
                 writer.writerow(("p", "[2,3]", "[5]", 20, 4))
             program = '[["+",0,1,2]]'
-            for path in (frontier, candidates / "valid.csv"):
+            for path, line_terminator in (
+                (frontier, "\n"),
+                (candidates / "valid.csv", "\r\n"),
+            ):
                 with path.open("w", newline="", encoding="utf-8") as handle:
-                    writer = csv.writer(handle, lineterminator="\n")
+                    writer = csv.writer(handle, lineterminator=line_terminator)
                     writer.writerow(("id", "program"))
                     writer.writerow(("p", program))
 
@@ -50,9 +53,12 @@ class HarvestAuditTests(unittest.TestCase):
                 writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
                 writer.writerow(("p", "[2,3]", "[5]", 20, 4))
             program = '[["+",0,1,2]]'
-            for path in (frontier, candidates / "valid.csv"):
+            for path, line_terminator in (
+                (frontier, "\n"),
+                (candidates / "valid.csv", "\r\n"),
+            ):
                 with path.open("w", newline="", encoding="utf-8") as handle:
-                    writer = csv.writer(handle)
+                    writer = csv.writer(handle, lineterminator=line_terminator)
                     writer.writerow(("id", "program"))
                     writer.writerow(("p", program))
             with (candidates / "bank.csv").open("w", newline="", encoding="utf-8") as handle:
@@ -159,9 +165,12 @@ class HarvestAuditTests(unittest.TestCase):
                 writer.writerow(("id", "starting_values", "targets", "value_limit", "registers"))
                 writer.writerow(("p", "[2,3]", "[5]", 20, 4))
             program = '[["+",0,1,2]]'
-            for path in (frontier, candidates / "valid.csv"):
+            for path, line_terminator in (
+                (frontier, "\n"),
+                (candidates / "valid.csv", "\r\n"),
+            ):
                 with path.open("w", newline="", encoding="utf-8") as handle:
-                    writer = csv.writer(handle)
+                    writer = csv.writer(handle, lineterminator=line_terminator)
                     writer.writerow(("id", "program"))
                     writer.writerow(("p", program))
 
@@ -191,6 +200,9 @@ class HarvestAuditTests(unittest.TestCase):
                     writer = csv.writer(handle, lineterminator=line_terminator)
                     writer.writerow(("id", "program"))
                     writer.writerow(("p", program))
+            (candidates / "frontier-copy.csv").write_bytes(
+                (candidates / "frontier.csv").read_bytes()
+            )
 
             report = audit(
                 puzzles,

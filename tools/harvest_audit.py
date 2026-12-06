@@ -30,6 +30,11 @@ def candidate_files(
     result: list[tuple[Path, str]] = []
     skipped: list[dict[str, str]] = []
     excluded_paths = {path.resolve() for path in excluded}
+    for path in excluded:
+        try:
+            seen.add(hashlib.sha256(path.read_bytes()).hexdigest())
+        except OSError:
+            continue
     for root in roots:
         for path in root.rglob("*.csv"):
             if path.resolve() in excluded_paths:

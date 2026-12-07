@@ -26,13 +26,13 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-06 22:06 UTC
+## Current status — 2026-12-07 09:10 UTC
 
-- Exact-valid frontier: **125,096** across 1,000 scored puzzles; submission `59460550` matched the local replay.
-- Public top 1 snapshot: **122,585**; verified gap: **2,511** instructions.
-- The newest public kernel wave yielded two strict rows; the next search should target genuinely new synthesis states or later kernel runs rather than repeat the same 125,096 lineages.
-- A post-merge kernel sweep and a bounded native optimizer pass over 50 hard rows yielded 0 strict updates; the next useful search needs a new synthesis state, not another replay of the same 125,096 bytes.
-- Evidence: `milestones/2026-12-06-frontier-125096.md`, `evals/live-refresh-20261207-new-kernels.json`, and `evals/leaderboard-refresh-20261206T2206Z.json`.
+- Exact-valid frontier: **125,095** across 1,000 scored puzzles; submission `59461725` matched the local replay.
+- Public top 1 snapshot: **122,577**; verified gap: **2,518** instructions.
+- The beam-dictionary kernel yielded one strict row (`scored_0154`, 147→146). The next search should target genuinely new synthesis states or later kernel runs rather than repeat the same 125,095 lineages.
+- The post-frontier dataset sweep, GPU-IO row-wise audit, and 13-engine bounded smoke wave yielded 0 strict updates; the next useful search needs a new synthesis state, not another replay of the same 125,095 bytes.
+- Evidence: `evals/live-refresh-20261207-latest-kernels.json`, `evals/live-refresh-20261207-engine-smoke.json`, and `evals/leaderboard-refresh-20261207T0910Z.json`.
 
 ## M0 — Establish the competition baseline · complete
 
@@ -670,3 +670,10 @@ The refreshed Alex Rudolph dataset supplied one strict exact-valid row (`scored_
 ### 2026-12-06 20:57 UTC — frontier 125,098
 
 The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113 to 125,099. Seven kernel artifacts from five public sources supplied one more Alex Chilton row (`scored_0424`, 194→193), lowering the frontier to 125,098. Both merged portfolios replayed valid across all 1,000 puzzles; Kaggle submissions 59458485 and 59458570 match. The CLI leader is Smart Santa at 122,585, leaving a 2,513-instruction verified gap. Continue with genuinely new lineage bytes or a materially different synthesis state. Evidence: `evals/live-refresh-20261206-wave4.json`, `evals/live-refresh-20261206-wave5.json`, and `evals/leaderboard-refresh-20261206T2057Z.json`.
+## Milestone — 2026-12-06 22:50 UTC
+
+- **Reached:** exact-valid frontier 125,095; public Kaggle submission 59461725 matches replay.
+- **Evidence:** beam-dictionary strict row `scored_0154` 147→146; output hash `ce19a0c88938549599ccf2256215b307a62735c262cb862699be4adbc69ae5cf`.
+- **Live target:** Smart Santa 122,585; gap 2,510; top 1 is not reached.
+- **Closed experiments:** refreshed late kernels and three datasets; GPU-IO row-wise audit (4,167 rows); CPU bilinear smoke; 13-engine C++ bounded wave. All were exact-valid and yielded no further strict rows.
+- **Next frontier:** refresh newly run Kaggle kernels/datasets, then focus on new search families or hidden top-1 lineage. Do not resubmit byte-identical portfolios.

@@ -1,0 +1,58 @@
+{
+  "checked_at_utc": "2026-12-06T22:50:30Z",
+  "competition": "santa-2026",
+  "frontier_score": 125096,
+  "frontier_path": "work/live-refresh-20261207/merged-kernels-new.csv",
+  "compiled_engine_count": 13,
+  "compiled_engines": [
+    "alg_refactor",
+    "hcub_synth",
+    "hyperwalk",
+    "mega_lns",
+    "mitm_cone7",
+    "pebble48_flex",
+    "rb_wrs",
+    "reverse_decompiler",
+    "reverse_trunk_lns",
+    "sin_lns",
+    "triwalk2",
+    "vb_lns_v3",
+    "vb_lns"
+  ],
+  "compile_evidence": {
+    "binary_dir": "work/refresh-20261207-latest/colab-smoke/bins",
+    "binary_count": 13,
+    "binary_extension": ".exe",
+    "driver": "work/refresh-20261207-latest/gpu-io/colab_proplus_driver.py",
+    "mode": "--smoke"
+  },
+  "cpu_bilinear_smoke": {
+    "driver": "work/refresh-20261207-latest/gpu-io/gpu_bilinear_driver.py",
+    "mode": "--cpu-smoke --limit 4 --secs 3",
+    "result_path": "work/refresh-20261207-latest/gpu-io-smoke.csv",
+    "result_rows": 0,
+    "result_header_only": true,
+    "strict_row_updates": 0
+  },
+  "bounded_cpp_wave": {
+    "driver": "work/refresh-20261207-latest/gpu-io/colab_proplus_driver.py",
+    "mode": "--smoke",
+    "result_path": "work/refresh-20261207-latest/colab-smoke/results_shard0.csv",
+    "submission_path": "work/refresh-20261207-latest/colab-smoke/submission_shard0.csv",
+    "result_rows": 0,
+    "submission_rows": 1000,
+    "strict_row_updates": 0,
+    "valid": true,
+    "score": 125096
+  },
+  "strict_row_updates": 0,
+  "invalid_candidate_rows": 0,
+  "score": 125096,
+  "valid": true,
+  "decision": "negative control; no submission made because the frontier did not improve",
+  "source_records": [
+    "evals/live-refresh-20261207-gpu-io-rowwise.json",
+    "evals/live-refresh-20261207-late.json",
+    "logs/experiment-log.md"
+  ]
+}

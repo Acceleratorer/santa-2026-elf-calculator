@@ -1266,3 +1266,17 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Downloaded freshly updated Ishan, Viktor, and Prvsiyan datasets; four unique CSV portfolios were exact-audited and the refreshed Prvsiyan `programs.json.xz` map was converted to CSV and replayed.
 - All selected rows were valid and supplied **0 strict updates** over 125,096. No duplicate Kaggle submission was made.
 - Evidence: `evals/live-refresh-20261207-new-datasets.json` and `evals/live-refresh-20261207-prvsiyan-json.json`.
+## 2026-12-06 22:50 UTC — beam-dictionary frontier update
+
+- Refreshed kernels that ran through 22:44 UTC and audited three unique complete submission CSVs against the exact-valid 125,096 frontier.
+- `sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-095` supplied one strict exact-valid row: `scored_0154`, 147 → 146. The merged portfolio is valid on 1,000/1,000 puzzles at 125,095 instructions.
+- Submission `59461725` returned public score 125,095. Output SHA-256: `ce19a0c88938549599ccf2256215b307a62735c262cb862699be4adbc69ae5cf`.
+- Live CLI top 1 remains Smart Santa at 122,585; verified gap is 2,510. No claim of top 1.
+- The latest Ishan/Kindasomethin/GPU-IO dataset sweep and GPU-IO row-wise audit found 0 strict updates. The bounded CPU/C++ engine wave compiled all 13 engines and found 0 wins.
+- Evidence: `evals/live-refresh-20261207-latest-kernels.json`, `evals/live-refresh-20261207-latest-datasets.json`, `evals/live-refresh-20261207-gpu-io-rowwise.json`, `evals/live-refresh-20261207-late.json`, and `evals/leaderboard-refresh-20261207T2250Z.json`.
+
+## 2026-12-07 09:10 UTC — leaderboard refresh
+
+- Refreshed the public leaderboard with the Kaggle CLI after the 125,095 submission.
+- The top three are Smart Santa 🎅 at 122,577, wata at 122,578, and ghostmaxxx at 122,586. The verified gap from the local exact-valid frontier is 2,518 instructions; top 1 remains unreached.
+- No new portfolio was submitted in this refresh. Evidence: `evals/leaderboard-refresh-20261207T0910Z.json` and `evals/current-baseline.json`.

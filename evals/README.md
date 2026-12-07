@@ -32,6 +32,14 @@ The final local Kaggle refresh audited **164 SHA-256-unique complete portfolios*
 
 # Evaluations
 
+## Current checkpoint — 2026-12-07 09:10 UTC
+
+The exact-valid frontier is **125,095 instructions** across all 1,000 scored puzzles. The late kernel wave audited three unique complete portfolios; the beam-dictionary portfolio supplied one strict row reduction (`scored_0154`, 147 → 146). Exact replay passed every row and produced SHA-256 `ce19a0c88938549599ccf2256215b307a62735c262cb862699be4adbc69ae5cf`. Kaggle submission **59461725** completed at public score **125,095**, matching local replay. The 09:10 UTC CLI snapshot reports `Smart Santa 🎅` at **122,577**, `wata` at **122,578**, and `ghostmaxxx` at **122,586**, leaving a verified gap of **2,518 instructions**; top 1 remains unreached.
+
+Evidence: [`live-refresh-20261207-latest-kernels.json`](live-refresh-20261207-latest-kernels.json), [`leaderboard-refresh-20261207T0910Z.json`](leaderboard-refresh-20261207T0910Z.json), [`current-baseline.json`](current-baseline.json), and [`live-refresh-20261207-latest-datasets.json`](live-refresh-20261207-latest-datasets.json).
+
+The GPU-IO dataset row-wise audit covered 4,167 parsed rows, including duplicate-ID filtered files, and found **0 strict updates**; CPU bilinear smoke and the 13-engine C++ bounded wave compiled and ran, but produced **0 wins**. The engine compile/smoke inventory is recorded in [`live-refresh-20261207-engine-smoke.json`](live-refresh-20261207-engine-smoke.json). The row-wise evidence is in [`live-refresh-20261207-gpu-io-rowwise.json`](live-refresh-20261207-gpu-io-rowwise.json) and [`live-refresh-20261207-late.json`](live-refresh-20261207-late.json).
+
 ## Current checkpoint — 2026-12-06 22:06 UTC
 
 The exact-valid local frontier is **125,096 instructions** across all 1,000 scored puzzles. Eight SHA-256-unique complete public kernel portfolios were audited against 125,098; all selected rows were valid and Avazaku supplied two strict updates (`scored_0154`, 148→147, and `scored_0531`, 174→173). Exact replay and Kaggle submission **59460550** returned 125,096. The 22:06 UTC CLI snapshot reports `Smart Santa 🎅` at **122,585**, `ghostmaxxx` at **122,586**, and `wata` at **122,680**, leaving a verified gap of **2,511 instructions**. Top 1 remains unreached. Evidence: [`live-refresh-20261207-new-kernels.json`](live-refresh-20261207-new-kernels.json), [`leaderboard-refresh-20261206T2206Z.json`](leaderboard-refresh-20261206T2206Z.json), and [`current-baseline.json`](current-baseline.json).

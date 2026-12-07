@@ -1,6 +1,12 @@
 # Research sources
 
-Last checked 2026-12-06 22:06 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-07 09:10 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-07 09:10 UTC leaderboard refresh
+
+- The live Kaggle CLI snapshot reports `Smart Santa 🎅` at **122,577**, `wata` at **122,578**, and `ghostmaxxx` at **122,586**.
+- The exact-valid local frontier remains **125,095**, leaving a verified gap of **2,518 instructions**. Top 1 remains unreached.
+- Evidence: [`evals/leaderboard-refresh-20261207T0910Z.json`](../evals/leaderboard-refresh-20261207T0910Z.json) and [`evals/current-baseline.json`](../evals/current-baseline.json).
 
 ## 2026-12-06 22:50 UTC late-wave sources
 

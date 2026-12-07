@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T22:50:30Z",
+  "checked_at_utc": "2026-12-07T09:10:18Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2419,41 +2419,41 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-06T22:50:30Z",
+    "checked_at_utc": "2026-12-07T09:10:18Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
       {
         "team_name": "Smart Santa 🎅",
-        "score": 122585,
-        "submission_date": "2026-12-06T16:29:20.973000",
+        "score": 122577,
+        "submission_date": "2026-12-07T08:47:35.616000",
         "team_id": 17385452
+      },
+      {
+        "team_name": "wata",
+        "score": 122578,
+        "submission_date": "2026-12-07T08:46:37.993000",
+        "team_id": 17386277
       },
       {
         "team_name": "ghostmaxxx",
         "score": 122586,
         "submission_date": "2026-12-06T16:28:17.890000",
         "team_id": 17409261
-      },
-      {
-        "team_name": "wata",
-        "score": 122612,
-        "submission_date": "2026-12-07T03:04:19.253000",
-        "team_id": 17386277
       }
     ],
-    "best_score": 122585,
-    "second_score": 122586,
-    "third_score": 122612,
+    "best_score": 122577,
+    "second_score": 122578,
+    "third_score": 122586,
     "best_team_name": "Smart Santa 🎅",
-    "second_team_name": "ghostmaxxx",
-    "third_team_name": "wata",
+    "second_team_name": "wata",
+    "third_team_name": "ghostmaxxx",
     "verified_local_frontier": 125095,
-    "gap_to_verified_local": 2510,
+    "gap_to_verified_local": 2518,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "raw_capture": "work/live-refresh-20261207/leaderboard-2250.json"
+    "raw_capture": "work/live-refresh-20261207/leaderboard-0910.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -2824,7 +2824,7 @@
       "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 2510,
+  "local_gap_to_public_leader": 2518,
   "latest_harvest_audit": "evals/live-refresh-20261206-wave5.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -2848,45 +2848,45 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-06T22:50:30Z",
+    "checked_at_utc": "2026-12-07T09:10:18Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
       {
         "team_name": "Smart Santa 🎅",
-        "score": 122585,
-        "submission_date": "2026-12-06T16:29:20.973000",
+        "score": 122577,
+        "submission_date": "2026-12-07T08:47:35.616000",
         "team_id": 17385452
+      },
+      {
+        "team_name": "wata",
+        "score": 122578,
+        "submission_date": "2026-12-07T08:46:37.993000",
+        "team_id": 17386277
       },
       {
         "team_name": "ghostmaxxx",
         "score": 122586,
         "submission_date": "2026-12-06T16:28:17.890000",
         "team_id": 17409261
-      },
-      {
-        "team_name": "wata",
-        "score": 122612,
-        "submission_date": "2026-12-07T03:04:19.253000",
-        "team_id": 17386277
       }
     ],
-    "best_score": 122585,
-    "second_score": 122586,
-    "third_score": 122612,
+    "best_score": 122577,
+    "second_score": 122578,
+    "third_score": 122586,
     "best_team_name": "Smart Santa 🎅",
-    "second_team_name": "ghostmaxxx",
-    "third_team_name": "wata",
+    "second_team_name": "wata",
+    "third_team_name": "ghostmaxxx",
     "verified_local_frontier": 125095,
-    "gap_to_verified_local": 2510,
+    "gap_to_verified_local": 2518,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "raw_capture": "work/live-refresh-20261207/leaderboard-2250.json"
+    "raw_capture": "work/live-refresh-20261207/leaderboard-0910.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261207-latest-kernels.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261206T2206Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261207T0910Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -2983,5 +2983,6 @@
     "output_sha256": "74a4f32c2e187a727b01b5bb8bda458249e320ab0cf3f39090253a013d9ca121",
     "submission_ref": "59458570",
     "checked_at_utc": "2026-12-06T20:55:46Z"
-  }
+  },
+  "latest_engine_smoke": "evals/live-refresh-20261207-engine-smoke.json"
 }

@@ -1274,3 +1274,9 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Live CLI top 1 remains Smart Santa at 122,585; verified gap is 2,510. No claim of top 1.
 - The latest Ishan/Kindasomethin/GPU-IO dataset sweep and GPU-IO row-wise audit found 0 strict updates. The bounded CPU/C++ engine wave compiled all 13 engines and found 0 wins.
 - Evidence: `evals/live-refresh-20261207-latest-kernels.json`, `evals/live-refresh-20261207-latest-datasets.json`, `evals/live-refresh-20261207-gpu-io-rowwise.json`, `evals/live-refresh-20261207-late.json`, and `evals/leaderboard-refresh-20261207T2250Z.json`.
+
+## 2026-12-07 09:10 UTC — leaderboard refresh
+
+- Refreshed the public leaderboard with the Kaggle CLI after the 125,095 submission.
+- The top three are Smart Santa 🎅 at 122,577, wata at 122,578, and ghostmaxxx at 122,586. The verified gap from the local exact-valid frontier is 2,518 instructions; top 1 remains unreached.
+- No new portfolio was submitted in this refresh. Evidence: `evals/leaderboard-refresh-20261207T0910Z.json` and `evals/current-baseline.json`.

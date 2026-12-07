@@ -2,6 +2,13 @@
 
 Last checked 2026-12-06 22:06 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
 
+## 2026-12-06 22:50 UTC late-wave sources
+
+- [Sefa Çiçek — Beam-Dict Open Frontier LB 125,095](https://www.kaggle.com/code/sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-095) supplied the strict `scored_0154` 147→146 row used in submission `59461725`.
+- [Ozertuu — SOTA Portfolio LB 125,095](https://www.kaggle.com/code/ozertuu/santa-2026-sota-portfolio-lb-125-095), [Sefa Çiçek — Hyperwalk LB 125,095](https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-095), and [Goodpjw — Triwalk LB 125,095](https://www.kaggle.com/code/goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-095) were replayed; no additional strict row beat 125,095.
+- [John Taylor AI — GPU-IO dataset](https://www.kaggle.com/datasets/johntaylorai/santa-2026-gpu-io) was refreshed with its C++ sources. All 13 engines compiled locally; bounded CPU/C++ runs produced no strict update. Keep the raw source under ignored `work/` and cite the row-wise audit in `evals/`.
+- The live CLI snapshot at 22:50 UTC reports Smart Santa 122,585, ghostmaxxx 122,586, and wata 122,612. The top-1 result remains unverified and unreached.
+
 ## 2026-12-06 22:06 UTC frontier refresh
 
 - [Avazaku — Live-Range Compactor](https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor) supplied two strict exact-valid rows (`scored_0154`, 148→147, and `scored_0531`, 174→173), lowering the merged frontier from 125,098 to **125,096**.

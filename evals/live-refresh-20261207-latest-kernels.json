@@ -1,0 +1,38 @@
+{
+  "checked_at_utc": "2026-12-06T22:49:03Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "246ab588130794b6fe6ae8004ace977d60f9e5599a433cd15fd0c2fae0a6f98b",
+  "frontier_path": "work/live-refresh-20261207/merged-kernels-new.csv",
+  "frontier_score": 125096,
+  "candidate_files_unique": 3,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261207-latest/kernels/beam-125095/submission.csv",
+      "sha256": "78eeee3557bd2b0861efe1b6ee9c46f8962e7315622b0f5a3577d88827fe9c79"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kernels/sota-125095/submission.csv",
+      "sha256": "2d293b9e8a4794b97667dbd6fe39ecd73817cdd34ed86260546612f05538ba53"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kernels/triwalk/submission.csv",
+      "sha256": "82fe792b4a3099ac9a4ce8621e234bff6aa0685bae62b9395768aaa0e52c2d66"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 125095,
+  "valid": true,
+  "output_path": "work/refresh-20261207-latest/merged-kernels.csv",
+  "output_sha256": "ce19a0c88938549599ccf2256215b307a62735c262cb862699be4adbc69ae5cf",
+  "changes": [
+    {
+      "puzzle_id": "scored_0154",
+      "previous_instructions": 147,
+      "instructions": 146,
+      "source": "work/refresh-20261207-latest/kernels/beam-125095/submission.csv"
+    }
+  ]
+}

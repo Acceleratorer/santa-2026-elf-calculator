@@ -1,0 +1,324 @@
+{
+  "checked_at_utc": "2026-12-06T22:37:02Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "246ab588130794b6fe6ae8004ace977d60f9e5599a433cd15fd0c2fae0a6f98b",
+  "frontier_path": "work/live-refresh-20261207/merged-kernels-new.csv",
+  "frontier_score": 125096,
+  "candidate_files_unique": 38,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261207-latest/ishank-frontier/submission.csv",
+      "sha256": "dcc201c90760bdd2143277eda0690a1f837cf0a2148a80eff3a7aee0bb87f422"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125096.csv",
+      "sha256": "5268e22bef729b1eae6387d387778a326a468ea6adb903b0d146a56addc147e9"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125097.csv",
+      "sha256": "97a8e1b531a8905e99b2097ce8b9494e2a75f543f3f901b0794ed1394947a213"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125098.csv",
+      "sha256": "c5edb6a1037ebd5f6e2d87a59db0e008329a8a22a9008eba832103a28afae662"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125099.csv",
+      "sha256": "a4937c7b12830a4c07dbf1ffcf019c3f550eb18899c206666b178d131077acf9"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125100.csv",
+      "sha256": "8b2384b9ca983b24ba770ef50bba6fb366b66b1c8d80382312a4ef64dfdd45b7"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125101.csv",
+      "sha256": "e72ad2d86a7c6c4cd9e93abd196b74a07ccf9b10610d2190bd426ccf356fc7a3"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125102.csv",
+      "sha256": "8215333104e5888c5c2735a37ce25384a9f704f30d41ee0e1072390fdf183c2d"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125104.csv",
+      "sha256": "e74a9cabf40b66a33e49eca012eb75df5746c7f7baf7a9b9828abe97aa2fe611"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125105.csv",
+      "sha256": "d56d6ae4b75509c1f6842f1a9b12aabe7bffd4114ad907083838dc291e1dd024"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125106.csv",
+      "sha256": "85c3ce7bc463fb27a97089c85f78f3c827b103ea8bbc01b142166bb54ac46d68"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125109.csv",
+      "sha256": "91c125e4886b4075b31e6e141dd6265c45df3dd7157e0490ce0e1ab08a738c53"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125110.csv",
+      "sha256": "eec463014666fe675e9b2ec98082319c399c53794a9f15f4c382570e8efd2445"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125113.csv",
+      "sha256": "90fcdc6b400462c6540640bf7fdfd3b43461c1f019371b8366f348bf5fca6347"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125114.csv",
+      "sha256": "0f6d9c7e48341b649a4d6fb1bac2f7764debd938efcf5c83c3d3069c038daf00"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125117.csv",
+      "sha256": "4fac660714223e9c7239b43fdae65f83241a9d9a0b728d73023955a38faa3433"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125119.csv",
+      "sha256": "6230f979d86c88a5cf21d1799ea689574614ad29941fc83f9eeab80d3b0e18ec"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125122.csv",
+      "sha256": "d4e1b81b5fbe7b6be3df1c06defc9578a7ec5b70c7ce912726e32e1f37046026"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125124.csv",
+      "sha256": "0793eb8bc3868b1c2eb9ef9a0008f903002e3ee7f835684c6fb7e2246817b9a9"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125126.csv",
+      "sha256": "3a25837f2c6ebbc369d5b72b8366dd4496daccc39989db58c3376e3562412cc8"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125127.csv",
+      "sha256": "f6327e41f3ebef2d90a06055d4dc90a69498820412648c69b0b9021427748f0c"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125128.csv",
+      "sha256": "2a8cacbb0ef9324037c24defe2cda3956360ee3ee5561d6381994209449435c2"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125132.csv",
+      "sha256": "af4f15520d722b8951691f2a07dc30a9d43fd5b7bba5550facf88e2c33d29395"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125138.csv",
+      "sha256": "abe4a418b2487f16970775c7750c308ffb3aeaa7df59801c4e84cb7cc82b3219"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125139.csv",
+      "sha256": "b5839e469f6f3c822d601f65c2b19d61146b44cbde738963fcd1289951cbf490"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125187.csv",
+      "sha256": "493fc513fb7833bc966cb42fc733459891378cc7ba88808904389cb3c75adba4"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125190.csv",
+      "sha256": "dd06fa64627376c4f881e905a9a186afafe2c8570a305fdcfd4eb751a12f513d"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125213.csv",
+      "sha256": "a26cc5535eb896c35f8c9822e6812eb8b113000962dfc14975ed6231e13685ad"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125220.csv",
+      "sha256": "a10b4e11d290a9036c0a0d8a40d1d088396827c68025a11f5e3f996d118ce25f"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125221.csv",
+      "sha256": "3219169f7e6ee939f2537ca05cba7a0aec86c83b18be7a84e61484b0b4c6f24b"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125222.csv",
+      "sha256": "79227f56cca9e0bfe69ded2db7d5bad40bc4db76ec63c1c11073bd92ea350add"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125224.csv",
+      "sha256": "ca5fd39a6b13bf6494d3bde45b074300cfbd3aebe7c857532f6b86691143e15c"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_125228.csv",
+      "sha256": "a6f0bb25fa974db5ff9ff32f9746f59ec712765daffba9859322143ba5178269"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_126871.csv",
+      "sha256": "757cd5b67acc903b88a4750a906c1a2c47d427f46b13ceda3b658b1b0c5f801e"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_126883.csv",
+      "sha256": "8dda021d51304b8d585aa14df4e1ddd202d9d8c84b36bf3fc448d39526945914"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_126884.csv",
+      "sha256": "d8385eb261a6d56aeb42b6d1beaa6f327d6e96c2f339fd55eea59ed010344bd3"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/submission_128173.csv",
+      "sha256": "0c9c85ac6eebe7dddae35e6442896105ffd7f4dabfb8836455a89b17c7f6fa2d"
+    },
+    {
+      "path": "work/refresh-20261207-latest/gpu-io/best.csv",
+      "sha256": "e3bd41823d7ae8b524424ed3603a11151bc3d08f4cae9ae6a2c323fea2ab438c"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125097.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125098.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125099.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125100.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125101.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125102.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125104.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125105.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125106.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125109.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125110.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125113.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125114.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125117.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125119.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125122.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125124.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125126.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125127.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125128.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125132.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125138.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125139.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125187.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125190.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125213.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125220.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125221.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125222.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125224.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_125228.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_126871.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/delta_vs_checkpoint_138441.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/patch_vs_public_138485.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/kindasomethin-checkpoints/patch_vs_public_138645.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261207-latest/gpu-io/v12_astra_filtered.csv",
+      "reason": "work\\refresh-20261207-latest\\gpu-io\\v12_astra_filtered.csv: duplicate puzzle ID 'scored_0003'"
+    },
+    {
+      "path": "work/refresh-20261207-latest/gpu-io/v12_bridges_filtered.csv",
+      "reason": "work\\refresh-20261207-latest\\gpu-io\\v12_bridges_filtered.csv: duplicate puzzle ID 'scored_0939'"
+    },
+    {
+      "path": "work/refresh-20261207-latest/gpu-io/v12_shard_filtered.csv",
+      "reason": "work\\refresh-20261207-latest\\gpu-io\\v12_shard_filtered.csv: duplicate puzzle ID 'scored_0257'"
+    }
+  ],
+  "skipped_file_count": 38,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125096,
+  "valid": true,
+  "output_path": "work/refresh-20261207-latest/merged.csv",
+  "output_sha256": "246ab588130794b6fe6ae8004ace977d60f9e5599a433cd15fd0c2fae0a6f98b",
+  "changes": []
+}

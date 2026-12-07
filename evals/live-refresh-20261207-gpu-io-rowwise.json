@@ -1,0 +1,37 @@
+{
+  "frontier_path": "work\\live-refresh-20261207\\merged-kernels-new.csv",
+  "frontier_score": 125096,
+  "files": [
+    "work\\live-refresh-20261207-late\\johntaylorai__santa-2026-gpu-io\\best.csv",
+    "work\\live-refresh-20261207-late\\johntaylorai__santa-2026-gpu-io\\v12_astra_filtered.csv",
+    "work\\live-refresh-20261207-late\\johntaylorai__santa-2026-gpu-io\\v12_bridges_filtered.csv",
+    "work\\live-refresh-20261207-late\\johntaylorai__santa-2026-gpu-io\\v12_shard_filtered.csv"
+  ],
+  "rows_seen": 4167,
+  "rows_parsed": 4167,
+  "unknown_ids": 0,
+  "invalid_rows": 0,
+  "strict_row_updates": 0,
+  "score": 125096,
+  "valid": true,
+  "output_path": "work\\live-refresh-20261207\\gpu-io-rowwise-merge.csv",
+  "changes": [],
+  "sources": {
+    "work\\live-refresh-20261207-late\\johntaylorai__santa-2026-gpu-io\\best.csv": {
+      "rows": 1000,
+      "strict_updates": 0
+    },
+    "work\\live-refresh-20261207-late\\johntaylorai__santa-2026-gpu-io\\v12_astra_filtered.csv": {
+      "rows": 1355,
+      "strict_updates": 0
+    },
+    "work\\live-refresh-20261207-late\\johntaylorai__santa-2026-gpu-io\\v12_bridges_filtered.csv": {
+      "rows": 457,
+      "strict_updates": 0
+    },
+    "work\\live-refresh-20261207-late\\johntaylorai__santa-2026-gpu-io\\v12_shard_filtered.csv": {
+      "rows": 1355,
+      "strict_updates": 0
+    }
+  }
+}

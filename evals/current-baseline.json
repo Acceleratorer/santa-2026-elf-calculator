@@ -1,38 +1,27 @@
 {
-  "checked_at_utc": "2026-12-06T22:06:34Z",
+  "checked_at_utc": "2026-12-06T22:50:30Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125096,
+  "verified_local_score": 125095,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261207-new-kernels.json",
+  "latest_refresh": "evals/live-refresh-20261207-latest-kernels.json",
   "current_frontier": {
-    "score": 125096,
-    "output_path": "work/live-refresh-20261207/merged-kernels-new.csv",
-    "output_sha256": "246ab588130794b6fe6ae8004ace977d60f9e5599a433cd15fd0c2fae0a6f98b",
-    "strict_improvements": 14,
+    "score": 125095,
+    "output_path": "work/refresh-20261207-latest/merged-kernels.csv",
+    "output_sha256": "ce19a0c88938549599ccf2256215b307a62735c262cb862699be4adbc69ae5cf",
+    "strict_improvements": 1,
     "changed_puzzles": [
-      "scored_0023",
-      "scored_0424",
-      "scored_0502",
-      "scored_0626",
-      "scored_0703",
-      "scored_0733",
-      "scored_0745",
-      "scored_0817",
-      "scored_0900",
-      "scored_0968",
-      "scored_0986",
-      "scored_0154",
-      "scored_0531"
+      "scored_0154"
     ],
-    "source_artifact_sha256": "d093ca136624d5cc3cf8ee820f02853c0eece556c5559b636b4f1459fdf8b779",
-    "source_ref": "avazaku/elf-calc-live-range-compactor",
+    "source_artifact_sha256": "78eeee3557bd2b0861efe1b6ee9c46f8962e7315622b0f5a3577d88827fe9c79",
+    "source_ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-095",
     "source_refs": [
+      "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-095",
       "kindasomethin/santa-2026-exact-portfolio-checkpoints",
       "mahdiseddigh/santa-2026-submission-harvest",
       "lucifer19/elf-calculator-x-ray-programs",
@@ -51,9 +40,19 @@
       "kindasomethin/santa-2026-exact-portfolio-frontier-125097",
       "mahdiseddigh/santa-2026-public-submission-merger"
     ],
-    "source_version": "2026-12-06 21:50–22:01 UTC kernel wave"
+    "source_version": "2026-12-06 22:44 UTC kernel wave"
   },
   "public_candidate_replays": [
+    {
+      "source_ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-095",
+      "source_url": "https://www.kaggle.com/code/sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-095",
+      "checked_at_utc": "2026-12-06T22:49:03Z",
+      "score": 125095,
+      "valid": true,
+      "sha256": "78eeee3557bd2b0861efe1b6ee9c46f8962e7315622b0f5a3577d88827fe9c79",
+      "path": "work/refresh-20261207-latest/kernels/beam-125095/submission.csv",
+      "kernel_run_utc": "2026-12-06T22:44:13.780000"
+    },
     {
       "source_ref": "avazaku/elf-calc-live-range-compactor",
       "source_url": "https://www.kaggle.com/code/avazaku/elf-calc-live-range-compactor",
@@ -2420,7 +2419,7 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-06T22:06:34Z",
+    "checked_at_utc": "2026-12-06T22:50:30Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
@@ -2439,36 +2438,45 @@
       },
       {
         "team_name": "wata",
-        "score": 122680,
-        "submission_date": "2026-12-06T15:01:15.316000",
+        "score": 122612,
+        "submission_date": "2026-12-07T03:04:19.253000",
         "team_id": 17386277
       }
     ],
     "best_score": 122585,
     "second_score": 122586,
-    "third_score": 122680,
+    "third_score": 122612,
     "best_team_name": "Smart Santa 🎅",
     "second_team_name": "ghostmaxxx",
     "third_team_name": "wata",
-    "verified_local_frontier": 125096,
-    "gap_to_verified_local": 2511,
+    "verified_local_frontier": 125095,
+    "gap_to_verified_local": 2510,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "raw_capture": "work/live-refresh-20261207/leaderboard-2206.json"
+    "raw_capture": "work/live-refresh-20261207/leaderboard-2250.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": 59460550,
-    "file": "work/live-refresh-20261207/merged-kernels-new.csv",
+    "ref": 59461725,
+    "file": "work/refresh-20261207-latest/merged-kernels.csv",
     "status": "COMPLETE",
-    "public_score": 125096,
-    "local_score": 125096,
+    "public_score": 125095,
+    "local_score": 125095,
     "exact_replay_matches": true,
-    "message": "Avazaku supplied scored_0154 148→147 and scored_0531 174→173 after the 125098 frontier."
+    "message": "Beam-dict kernel supplied scored_0154 147->146 after the 125096 frontier."
   },
   "submissions": [
+    {
+      "ref": 59461725,
+      "file": "work/refresh-20261207-latest/merged-kernels.csv",
+      "status": "COMPLETE",
+      "public_score": 125095,
+      "local_score": 125095,
+      "exact_replay_matches": true,
+      "message": "Beam-dict kernel supplied scored_0154 147->146 after the 125096 frontier."
+    },
     {
       "ref": 59460550,
       "file": "work/live-refresh-20261207/merged-kernels-new.csv",
@@ -2816,7 +2824,7 @@
       "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 2511,
+  "local_gap_to_public_leader": 2510,
   "latest_harvest_audit": "evals/live-refresh-20261206-wave5.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -2829,7 +2837,7 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/live-refresh-20261207-prvsiyan-json.json",
+  "latest_negative_control": "evals/live-refresh-20261207-gpu-io-rowwise.json",
   "latest_optimizer_audit": "evals/native-elfopt-20261206T2217Z.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
@@ -2840,7 +2848,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-06T22:06:34Z",
+    "checked_at_utc": "2026-12-06T22:50:30Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
@@ -2859,24 +2867,24 @@
       },
       {
         "team_name": "wata",
-        "score": 122680,
-        "submission_date": "2026-12-06T15:01:15.316000",
+        "score": 122612,
+        "submission_date": "2026-12-07T03:04:19.253000",
         "team_id": 17386277
       }
     ],
     "best_score": 122585,
     "second_score": 122586,
-    "third_score": 122680,
+    "third_score": 122612,
     "best_team_name": "Smart Santa 🎅",
     "second_team_name": "ghostmaxxx",
     "third_team_name": "wata",
-    "verified_local_frontier": 125096,
-    "gap_to_verified_local": 2511,
+    "verified_local_frontier": 125095,
+    "gap_to_verified_local": 2510,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "raw_capture": "work/live-refresh-20261207/leaderboard-2206.json"
+    "raw_capture": "work/live-refresh-20261207/leaderboard-2250.json"
   },
-  "latest_new_artifacts_audit": "evals/live-refresh-20261207-new-kernels.json",
+  "latest_new_artifacts_audit": "evals/live-refresh-20261207-latest-kernels.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261206T2206Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
@@ -2901,7 +2909,7 @@
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
   "latest_frontier_refresh": "evals/live-refresh-20261206-wave5.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
-  "latest_dataset_negative_control": "evals/live-refresh-20261207-new-datasets.json",
+  "latest_dataset_negative_control": "evals/live-refresh-20261207-latest-datasets.json",
   "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json",
   "latest_late_refresh_negative_control": {
     "artifacts_audit": "evals/live-refresh-20261203-harvest-wave.json",

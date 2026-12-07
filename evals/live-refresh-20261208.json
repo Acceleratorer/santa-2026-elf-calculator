@@ -1,0 +1,70 @@
+{
+  "checked_at_utc": "2026-12-07T18:14:27Z",
+  "competition": "santa-2026",
+  "frontier_before": {
+    "score": 125052,
+    "path": "work/refresh-20261207-live2/merged2.csv",
+    "sha256": "77c32ea77872ca39d5ded05484f2bbd115c2c8037ad9ad268ae52075bfbd680"
+  },
+  "frontier_after": {
+    "score": 125050,
+    "path": "work/refresh-20261208-live/merged.csv",
+    "sha256": "8112688637229c48da933a8fb6fb532972893a01d917fe46ee6de75f352fb8e1"
+  },
+  "scored_puzzles": 1000,
+  "candidate_files_unique": 75,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 2,
+  "changed_rows": [
+    {
+      "puzzle_id": "scored_0179",
+      "previous_instructions": 192,
+      "instructions": 191,
+      "source": "alexchilton/santa-2026-rudolph-programs"
+    },
+    {
+      "puzzle_id": "scored_0799",
+      "previous_instructions": 217,
+      "instructions": 216,
+      "source": "alexchilton/santa-2026-rudolph-programs"
+    }
+  ],
+  "local_replay": {
+    "valid": true,
+    "score": 125050,
+    "command": "PYTHONPATH=src py -3.12 -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261208-live/merged.csv"
+  },
+  "kaggle_submission": {
+    "ref": 59505725,
+    "file": "work/refresh-20261208-live/merged-125050.csv",
+    "status": "COMPLETE",
+    "public_score": 125050,
+    "local_score": 125050,
+    "exact_replay_matches": true,
+    "message": "Rudolph strict rows scored_0179 192->191 and scored_0799 217->216"
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-07T19:00:54Z",
+    "top3": [
+      {"team_name": "Smart Santa 🎅", "score": 122538, "team_id": 17385452},
+      {"team_name": "wata", "score": 122539, "team_id": 17386277},
+      {"team_name": "ghostmaxxx", "score": 122586, "team_id": 17409261}
+    ],
+    "top1_score": 122538,
+    "gap": 2512,
+    "top1_reached": false,
+    "raw_capture": "work/refresh-20261208-live/leaderboard-post-submit.txt"
+  },
+  "source_listing": {
+    "kernels": "work/refresh-20261208-live/kernels.json",
+    "datasets": "work/refresh-20261208-live/datasets.json",
+    "download_log": "work/refresh-20261208-live/download-log.json",
+    "kernel_runs_after_2026-12-07T15:55:33Z": 15,
+    "dataset_updates_after_2026-12-07T15:55:33Z": 12
+  },
+  "negative_control": {
+    "previous_audit": "work/refresh-20261207-live2/audit3.json",
+    "previous_strict_row_updates": 0,
+    "note": "This wave was positive; the previous 383-artifact wave was retained as a no-submit negative control."
+  }
+}

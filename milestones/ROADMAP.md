@@ -26,13 +26,13 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-07 19:00 UTC
+## Current status — 2026-12-07 20:25 UTC
 
-- Exact-valid frontier: **125,050** across 1,000 scored puzzles; submission `59505725` matched the local replay.
-- Public top 1 snapshot: **122,538**; verified gap: **2,512** instructions.
-- Alex Chilton's refreshed Rudolph dataset supplied two strict rows (`scored_0179`, 192→191; `scored_0799`, 217→216).
-- The prior 383-artifact wave was a no-submit negative control. The next search should target later lineage bytes or a materially different synthesis state rather than repeat the 125,050 inputs.
-- Evidence: `evals/live-refresh-20261208.json` and `evals/current-baseline.json`.
+- Exact-valid frontier: **125,048** across 1,000 scored puzzles; submission `59508646` matched the local replay.
+- Public top 1 snapshot: **122,535**; verified gap: **2,513** instructions.
+- Three successive Rudolph refreshes supplied four strict rows: `scored_0179`, `scored_0799`, `scored_0303`, and `scored_0328`.
+- A later 406-file wave yielded 0 strict updates; the next search should target later lineage bytes or a materially different synthesis state.
+- Evidence: `evals/live-refresh-20261208-final.json` and `evals/current-baseline.json`.
 
 ## M0 — Establish the competition baseline · complete
 
@@ -107,6 +107,18 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Output hash: `8112688637229c48da933a8fb6fb532972893a01d917fe46ee6de75f352fb8e1`.
 - Submitted as Kaggle submission `59505725`; Kaggle returned **125,050**, matching exact replay.
 - The latest public leader is **122,538**, leaving a **2,512-instruction** gap. Top 1 remains unreached.
+
+## M8 — Submit the 125,049 frontier · complete
+
+- Alex Chilton's Rudolph refresh supplied `scored_0303` 190→189.
+- Submitted as Kaggle submission `59508050`; Kaggle returned **125,049**, matching exact replay.
+
+## M9 — Submit the 125,048 frontier · complete
+
+- Alex Chilton's Rudolph refresh supplied `scored_0328` 197→196.
+- Output hash: `dd196bb7291e1e1ef4888f07c234759a2f32813d196c64b2ea145396a68bc956`.
+- Submitted as Kaggle submission `59508646`; Kaggle returned **125,048**, matching exact replay.
+- The latest public leader is **122,535**, leaving a **2,513-instruction** gap. Top 1 remains unreached.
 
 ## Next experiment sequence
 

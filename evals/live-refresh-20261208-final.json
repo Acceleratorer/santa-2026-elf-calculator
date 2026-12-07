@@ -1,0 +1,80 @@
+{
+  "checked_at_utc": "2026-12-07T20:24:25Z",
+  "competition": "santa-2026",
+  "frontier_before": 125052,
+  "frontier_after": 125048,
+  "scored_puzzles": 1000,
+  "strict_updates": [
+    {
+      "puzzle_id": "scored_0179",
+      "from": 192,
+      "to": 191,
+      "source": "alexchilton/santa-2026-rudolph-programs"
+    },
+    {
+      "puzzle_id": "scored_0799",
+      "from": 217,
+      "to": 216,
+      "source": "alexchilton/santa-2026-rudolph-programs"
+    },
+    {
+      "puzzle_id": "scored_0303",
+      "from": 190,
+      "to": 189,
+      "source": "alexchilton/santa-2026-rudolph-programs"
+    },
+    {
+      "puzzle_id": "scored_0328",
+      "from": 197,
+      "to": 196,
+      "source": "alexchilton/santa-2026-rudolph-programs"
+    }
+  ],
+  "frontiers": [
+    {
+      "score": 125050,
+      "path": "work/refresh-20261208-live/merged-125050.csv",
+      "sha256": "8112688637229c48da933a8fb6fb532972893a01d917fe46ee6de75f352fb8e1",
+      "submission_ref": 59505725,
+      "public_score": 125050
+    },
+    {
+      "score": 125049,
+      "path": "work/refresh-20261208-live/merged-125049.csv",
+      "sha256": "2d47bf57fd8e1462505f8e2e55fb3837c7d0fec3232a8ef6d0790f9db76b89da",
+      "submission_ref": 59508050,
+      "public_score": 125049
+    },
+    {
+      "score": 125048,
+      "path": "work/refresh-20261208-live/merged-125048.csv",
+      "sha256": "dd196bb7291e1e1ef4888f07c234759a2f32813d196c64b2ea145396a68bc956",
+      "submission_ref": 59508646,
+      "public_score": 125048
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "invalid_candidate_rows": 0,
+    "final_command": "PYTHONPATH=src py -3.12 -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261208-live/merged-wave3.csv"
+  },
+  "post_frontier_negative_control": {
+    "audit": "work/refresh-20261208-live/audit-wave4.json",
+    "candidate_files_unique": 406,
+    "strict_row_updates": 0,
+    "score": 125048,
+    "valid": true
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-07T20:25:16Z",
+    "top3": [
+      {"team_name": "Smart Santa 🎅", "score": 122535, "team_id": 17385452},
+      {"team_name": "wata", "score": 122536, "team_id": 17386277},
+      {"team_name": "ghostmaxxx", "score": 122586, "team_id": 17409261}
+    ],
+    "top1_score": 122535,
+    "gap": 2513,
+    "top1_reached": false,
+    "raw_capture": "work/refresh-20261208-live/leaderboard-post-125048.txt"
+  }
+}

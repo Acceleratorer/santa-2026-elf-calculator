@@ -278,3 +278,9 @@ Across the 14:24–14:55 refreshes, 25 new candidate paths contained 17 new uniq
 - [Alex Chilton — Santa 2026 Rudolph programs](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs) — refreshed dataset supplied two strict exact-valid rows: `scored_0179` 192→191 and `scored_0799` 217→216.
 - [Kindasomethin — Santa 2026 Exact Portfolio Checkpoints](https://www.kaggle.com/datasets/kindasomethin/santa-2026-exact-portfolio-checkpoints), [Ishan Karnick — Santa 2026 Frontier Programs](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs), [Goodpjw — Santa 2026 DAG-LNS programs](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs), [Ozertuu — Santa 2026 Verified Programs](https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs), and the refreshed public kernel family were audited as lineage inputs; only the two Rudolph rows were strict contributors in this wave.
 - The exact-valid merge and Kaggle result are recorded in [`evals/live-refresh-20261208.json`](../evals/live-refresh-20261208.json); raw downloads stay outside Git under `work/`.
+
+## 2026-12-07 frontier 125,048
+
+- [Alex Chilton — Santa 2026 Rudolph programs](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs) — later refreshes supplied `scored_0303` 190→189 and `scored_0328` 197→196.
+- [Evgen Dvorkin — Santa 2026 Arithmetic Program Atlas](https://www.kaggle.com/datasets/evgendvorkin/santa-2026-arithmetic-program-atlas) and [Raunak Dey — Santa 2026 Solver](https://www.kaggle.com/datasets/raunakdey07/santa-2026-solver) were included in the post-frontier audit; the 406-file wave yielded no strict update beyond 125,048.
+- The exact-valid merges, three Kaggle submissions, and the negative control are recorded in [`evals/live-refresh-20261208-final.json`](../evals/live-refresh-20261208-final.json); raw downloads stay outside Git under `work/`.

@@ -1,3 +1,19 @@
+## 2026-12-07 20:25 UTC — frontier 125,048
+
+- The next public wave was exact-audited against 125,049 and supplied one strict Rudolph reduction: `scored_0328` 197→196.
+- Exact replay passed all 1,000 scored puzzles at **125,048**. Output SHA-256: `dd196bb7291e1e1ef4888f07c234759a2f32813d196c64b2ea145396a68bc956`.
+- Kaggle submission **59508646** returned **125,048**, matching local replay. The public leader snapshot is Smart Santa at **122,535**, leaving a **2,513-instruction** gap.
+
+## 2026-12-07 20:03 UTC — frontier 125,049
+
+- The Rudolph refresh supplied one strict reduction: `scored_0303` 190→189.
+- Exact replay and Kaggle submission **59508050** both returned **125,049**.
+
+## 2026-12-07 20:25 UTC — post-frontier negative control
+
+- A later 406-file wave, including the newest arithmetic-atlas and solver outputs, was exact-valid and yielded **0 strict updates** over 125,048.
+- No duplicate submission was made. Evidence: `evals/live-refresh-20261208-final.json` and ignored `work/refresh-20261208-live/audit-wave4.json`.
+
 ## 2026-12-07 19:00 UTC — frontier 125,050
 
 - Refreshed 15 public kernel runs and 12 updated datasets published after the 125,052 checkpoint; 75 SHA-256-unique candidate files were audited.

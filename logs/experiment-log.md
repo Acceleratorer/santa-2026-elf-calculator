@@ -1,3 +1,11 @@
+## 2026-12-07 19:00 UTC — frontier 125,050
+
+- Refreshed 15 public kernel runs and 12 updated datasets published after the 125,052 checkpoint; 75 SHA-256-unique candidate files were audited.
+- Alex Chilton's Rudolph dataset supplied two strict exact-valid reductions: `scored_0179` 192→191 and `scored_0799` 217→216. No candidate rows were invalid.
+- Exact replay passed all 1,000 scored puzzles at **125,050**. Output SHA-256: `8112688637229c48da933a8fb6fb532972893a01d917fe46ee6de75f352fb8e1`.
+- Kaggle submission **59505725** returned **125,050**, matching local replay. The public leader snapshot is Smart Santa at **122,538**, leaving a **2,512-instruction** gap; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261208.json`; raw listings and downloads remain ignored under `work/refresh-20261208-live/`.
+
 ## 2026-12-03 register-aware `scored_0129` probe
 
 - Audited the 255-value DAG and confirmed the supplied order reaches a 49-register wall.

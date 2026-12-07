@@ -1,46 +1,56 @@
 {
-  "checked_at_utc": "2026-12-07T09:10:18Z",
+  "checked_at_utc": "2026-12-07T19:00:54Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125095,
+  "verified_local_score": 125050,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261207-latest-kernels.json",
+  "latest_refresh": "evals/live-refresh-20261208.json",
   "current_frontier": {
-    "score": 125095,
-    "output_path": "work/refresh-20261207-latest/merged-kernels.csv",
-    "output_sha256": "ce19a0c88938549599ccf2256215b307a62735c262cb862699be4adbc69ae5cf",
-    "strict_improvements": 1,
+    "score": 125050,
+    "output_path": "work/refresh-20261208-live/merged.csv",
+    "output_sha256": "8112688637229c48da933a8fb6fb532972893a01d917fe46ee6de75f352fb8e1",
+    "strict_improvements": 2,
     "changed_puzzles": [
-      "scored_0154"
+      "scored_0179",
+      "scored_0799"
     ],
-    "source_artifact_sha256": "78eeee3557bd2b0861efe1b6ee9c46f8962e7315622b0f5a3577d88827fe9c79",
-    "source_ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-095",
+    "source_artifact_sha256": "45136785ed05132705d9f9cb44802133c1a028e1235cee40a94a3ff6b83240e9",
+    "source_ref": "alexchilton/santa-2026-rudolph-programs",
     "source_refs": [
-      "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-095",
-      "kindasomethin/santa-2026-exact-portfolio-checkpoints",
-      "mahdiseddigh/santa-2026-submission-harvest",
-      "lucifer19/elf-calculator-x-ray-programs",
+      "jakiduy/santa-2026-sota-portfolio-merge-lb-125-074",
+      "viktorbarbarich/two-free-points-fit-it-into-48-registers",
+      "kindasomethin/santa-2026-exact-portfolio-frontier-125051",
+      "boruikang/santa-2026-live-intel-frontier-lb-125-051",
       "alexchilton/rudolph-the-red-nosed-register-allocator",
-      "hillsidecollective/hillside-open-frontier-verified",
-      "ozertuu/santa-2026-sota-portfolio-lb-125-098",
-      "jinusun/santa-2026-lb-125-098-register-wall-atlas",
       "eldlabl0/elf-calculato-structural-analysis",
-      "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-098",
-      "kindasomethin/santa-2026-exact-portfolio-frontier-125099",
-      "avazaku/elf-calc-live-range-compactor",
-      "jinusun/santa-2026-lb-125-096-register-wall-atlas",
-      "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-096",
-      "ozertuu/santa-2026-sota-portfolio-lb-125-096",
-      "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-096",
-      "kindasomethin/santa-2026-exact-portfolio-frontier-125097",
-      "mahdiseddigh/santa-2026-public-submission-merger"
+      "ghazarosbarseghyan91/santa-2026-error-chunk-merge",
+      "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-051",
+      "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-051",
+      "ozertuu/santa-2026-sota-portfolio-lb-125-051",
+      "dennis6886/santa-2026-132391-step-public-baseline",
+      "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-051",
+      "ghazarosbarseghyan91/santa-2026-verified-merge",
+      "sid0sid/value-dag-synthesis-register-exact-optimizer",
+      "viktorbarbarich/search-animated-in-3blue1brown-style-125-052",
+      "viktorbarbarich/santa-2026-value-graph-lns-programs",
+      "kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "boruikang/santa-2026-leaderboard-and-baseline-intel",
+      "ishankarnick/santa-2026-frontier-programs",
+      "johntaylorai/santa-2026-gpu-io",
+      "alexchilton/santa-2026-rudolph-programs",
+      "sefacicek46/santa-2026-hyperwalk-programs-127988",
+      "georgymamarin/santa-2026-two-program-lineages",
+      "goodpjw2008/santa-2026-dag-lns-programs",
+      "ozertuu/santa-2026-verified-programs",
+      "viktorbarbarich/santa-2026-best-programs-explained",
+      "mahdiseddigh/santa-2026-leaderboard-history"
     ],
-    "source_version": "2026-12-06 22:44 UTC kernel wave"
+    "source_version": "2026-12-07 public kernel and dataset refresh"
   },
   "public_candidate_replays": [
     {
@@ -2419,55 +2429,59 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-07T09:10:18Z",
+    "checked_at_utc": "2026-12-07T19:00:54Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
       {
         "team_name": "Smart Santa 🎅",
-        "score": 122577,
-        "submission_date": "2026-12-07T08:47:35.616000",
+        "score": 122538,
         "team_id": 17385452
       },
       {
         "team_name": "wata",
-        "score": 122578,
-        "submission_date": "2026-12-07T08:46:37.993000",
+        "score": 122539,
         "team_id": 17386277
       },
       {
         "team_name": "ghostmaxxx",
         "score": 122586,
-        "submission_date": "2026-12-06T16:28:17.890000",
         "team_id": 17409261
       }
     ],
-    "best_score": 122577,
-    "second_score": 122578,
+    "best_score": 122538,
+    "second_score": 122539,
     "third_score": 122586,
     "best_team_name": "Smart Santa 🎅",
     "second_team_name": "wata",
     "third_team_name": "ghostmaxxx",
-    "verified_local_frontier": 125095,
-    "gap_to_verified_local": 2518,
+    "verified_local_frontier": 125050,
+    "gap_to_verified_local": 2512,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "raw_capture": "work/live-refresh-20261207/leaderboard-0910.json"
+    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
+    "raw_capture": "work/refresh-20261208-live/leaderboard-post-submit.txt"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": 59461725,
-    "file": "work/refresh-20261207-latest/merged-kernels.csv",
+    "ref": 59505725,
+    "file": "work/refresh-20261208-live/merged-125050.csv",
     "status": "COMPLETE",
-    "public_score": 125095,
-    "local_score": 125095,
+    "public_score": 125050,
+    "local_score": 125050,
     "exact_replay_matches": true,
-    "message": "Beam-dict kernel supplied scored_0154 147->146 after the 125096 frontier."
+    "message": "Rudolph strict rows scored_0179 192->191 and scored_0799 217->216"
   },
   "submissions": [
+    {
+      "ref": "59505725",
+      "file": "merged-125050.csv",
+      "status": "COMPLETE",
+      "public_score": 125050,
+      "message": "Rudolph strict rows scored_0179 192->191 and scored_0799 217->216"
+    },
     {
       "ref": 59461725,
       "file": "work/refresh-20261207-latest/merged-kernels.csv",
@@ -2824,8 +2838,8 @@
       "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 2518,
-  "latest_harvest_audit": "evals/live-refresh-20261206-wave5.json",
+  "local_gap_to_public_leader": 2512,
+  "latest_harvest_audit": "evals/live-refresh-20261208.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -2848,43 +2862,40 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-07T09:10:18Z",
+    "checked_at_utc": "2026-12-07T19:00:54Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
       {
         "team_name": "Smart Santa 🎅",
-        "score": 122577,
-        "submission_date": "2026-12-07T08:47:35.616000",
+        "score": 122538,
         "team_id": 17385452
       },
       {
         "team_name": "wata",
-        "score": 122578,
-        "submission_date": "2026-12-07T08:46:37.993000",
+        "score": 122539,
         "team_id": 17386277
       },
       {
         "team_name": "ghostmaxxx",
         "score": 122586,
-        "submission_date": "2026-12-06T16:28:17.890000",
         "team_id": 17409261
       }
     ],
-    "best_score": 122577,
-    "second_score": 122578,
+    "best_score": 122538,
+    "second_score": 122539,
     "third_score": 122586,
     "best_team_name": "Smart Santa 🎅",
     "second_team_name": "wata",
     "third_team_name": "ghostmaxxx",
-    "verified_local_frontier": 125095,
-    "gap_to_verified_local": 2518,
+    "verified_local_frontier": 125050,
+    "gap_to_verified_local": 2512,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "raw_capture": "work/live-refresh-20261207/leaderboard-0910.json"
+    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
+    "raw_capture": "work/refresh-20261208-live/leaderboard-post-submit.txt"
   },
-  "latest_new_artifacts_audit": "evals/live-refresh-20261207-latest-kernels.json",
+  "latest_new_artifacts_audit": "evals/live-refresh-20261208.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
   "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261207T0910Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
@@ -2907,7 +2918,7 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/live-refresh-20261206-wave5.json",
+  "latest_frontier_refresh": "evals/live-refresh-20261208.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
   "latest_dataset_negative_control": "evals/live-refresh-20261207-latest-datasets.json",
   "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json",

@@ -1,6 +1,16 @@
 # Research sources
 
-Last checked 2026-12-11 06:47 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-11 16:49 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-11 16:49 UTC leaderboard refresh
+
+- The latest [Kaggle CLI leaderboard snapshot](../evals/leaderboard-refresh-20261211T1649Z.json) shows `Grinch's Ultimatum` at **122,120**, `Victor Mercklé` at **122,125**, and `wata` at **122,215** against the verified local frontier of **124,787**.
+
+## 2026-12-11 wave14 public refresh
+
+- [Alex Chilton — Rudolph programs](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs) supplied 22 strict rows; the retried [Rudolph allocator kernel](https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator) supplied two additional strict rows.
+- The surrounding wave included refreshed [Goodpjw DAG-LNS](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs), [Ishan Frontier Programs](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs), [Sefa Hyperwalk](https://www.kaggle.com/datasets/sefacicek46/santa-2026-hyperwalk-programs-127988), and other public artifacts; candidate bytes were exact-audited before selection.
+- The exact-valid merge, retry provenance, and leaderboard snapshot are pinned in [`evals/live-refresh-20261211-wave14.json`](../evals/live-refresh-20261211-wave14.json). Raw downloads remain outside Git under `work/`.
 
 ## 2026-12-10 wave13 public refresh
 

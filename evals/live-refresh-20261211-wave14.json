@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-12-11T12:43:56Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
+  "frontier_before": {
+    "score": 124819,
+    "path": "work/refresh-20261208-live/merged-124819.csv"
+  },
+  "candidate_files_unique": 32,
+  "skipped_file_count": 2,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 24,
+  "verified_local_score": 124787,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/refresh-20261208-live/merged-124787.csv",
+  "output_sha256": "FD3BDB49EB10FD35E3E11694943892E70404E524B53DF9F1E693467A611D82BE",
+  "selected_sources": [
+    "alexchilton/santa-2026-rudolph-programs",
+    "alexchilton/rudolph-the-red-nosed-register-allocator"
+  ],
+  "download_wave": {
+    "kernels_list": "work/refresh-20261208-live/kernels-live14.json",
+    "datasets_list": "work/refresh-20261208-live/datasets-live14.json",
+    "initial_log": "work/refresh-20261208-live/download-log14.json",
+    "retry_log": "work/refresh-20261208-live/retry14.json",
+    "initial_kernel_updates": 57,
+    "initial_dataset_updates": 20,
+    "retried_high_signal_kernels": 20
+  },
+  "submission": {
+    "ref": "59702655",
+    "status": "COMPLETE",
+    "public_score": 124787,
+    "local_score": 124787,
+    "exact_replay_matches": true,
+    "file": "work/refresh-20261208-live/merged-124787.csv"
+  },
+  "leaderboard": {
+    "checked_at_utc": "2026-12-11T12:43:56Z",
+    "source": "Kaggle CLI",
+    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
+    "top3": [
+      {"team_name": "Grinch's Ultimatum", "score": 122136, "team_id": 17392655},
+      {"team_name": "Victor Mercklé", "score": 122141, "team_id": 17387552},
+      {"team_name": "wata", "score": 122282, "team_id": 17386277}
+    ],
+    "best_score": 122136,
+    "best_team_name": "Grinch's Ultimatum",
+    "gap_to_verified_local": 2651,
+    "top1_reached": false,
+    "raw_capture": "work/refresh-20261208-live/leaderboard-post-124787.json"
+  },
+  "audit_command": "$env:PYTHONPATH='src'; py -3.12 tools/harvest_audit.py --puzzles data/raw/puzzles.csv --frontier work/refresh-20261208-live/merged-124819.csv --root work/refresh-20261208-live/datasets-new14 --root work/refresh-20261208-live/kernels-new14 --output work/refresh-20261208-live/merged-wave14-retry.csv --report work/refresh-20261208-live/audit-wave14-retry.json",
+  "replay_command": "$env:PYTHONPATH='src'; py -3.12 -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261208-live/merged-wave14-retry.csv"
+}

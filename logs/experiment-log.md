@@ -1326,3 +1326,12 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Kaggle submission **59702655** remains **COMPLETE** at **124,787**; no duplicate submission was made.
 - The public top three are `Grinch's Ultimatum` **122,120**, `Victor Mercklé` **122,125**, and `wata` **122,215**. The verified gap is **2,667** instructions; top 1 remains unreached.
 - Evidence: `evals/leaderboard-refresh-20261211T1649Z.json`; raw CLI output remains ignored under `work/refresh-20261208-live/`.
+
+## 2026-12-11 19:44 UTC — frontier 124,784 and submission 59716161
+
+- The wave15 listing refresh found 32 changed kernels and 16 relevant changed datasets; 36 unique complete candidate files were audited.
+- Alex Chilton's refreshed Rudolph dataset supplied `scored_0353` 137→135 and `scored_0475` 175→174. No invalid candidate rows were accepted.
+- Exact replay passed all 1,000 rows at **124,784**. Output SHA-256: `80253B9C15E5B0DDA12F4DAD375D877C6A1B9423E2B73374E3DAF122D31C870B`.
+- Kaggle submission **59716161** returned **124,784**, matching local replay.
+- The latest public top three are `Grinch's Ultimatum` **122,108**, `Victor Mercklé` **122,109**, and `wata` **122,215**. The verified gap is **2,676** instructions; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261211-wave15.json`, `evals/leaderboard-refresh-20261211T1944Z.json`, and raw artifacts under ignored `work/refresh-20261208-live/`.

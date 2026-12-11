@@ -1345,6 +1345,7 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - The latest public top three are `Grinch's Ultimatum` **122,106**, `Victor Mercklé` **122,107**, and `wata` **122,215**. The verified gap is **2,677** instructions; top 1 remains unreached.
 - Bounded native `elfopt` over the 250 longest rows found 0 strict updates. Evidence: `evals/live-refresh-20261211-wave16.json`, `evals/native-elfopt-20261211T2017Z.json`, and `evals/leaderboard-refresh-20261211T2017Z.json`.
 - A second bounded native `elfopt` pass over the 500 longest rows at 8 seconds per puzzle also found 0 strict updates. Evidence: `evals/native-elfopt-20261211T2051Z.json`.
+- The native `triwalk` engine tested the same 500 longest rows at 8 seconds per puzzle and found 0 strict updates. Evidence: `evals/native-triwalk-20261211T2135Z.json`.
 
 ## 2026-12-11 20:13 UTC — wave17 negative control
 

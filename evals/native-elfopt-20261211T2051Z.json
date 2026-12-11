@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-11T20:51:26Z",
+  "kind": "optimizer-negative-control",
+  "frontier": "work/refresh-20261208-live/merged-wave16.csv",
+  "frontier_score": 124783,
+  "binary": "work/native/elfopt-latest.exe",
+  "puzzles_tested": 500,
+  "seconds_per_puzzle": 8,
+  "jobs": 8,
+  "strict_improvements": 0,
+  "score": 124783,
+  "valid": true,
+  "output": "work/refresh-20261208-live/native-wave16-top500-8s.csv",
+  "submission_made": false
+}

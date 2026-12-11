@@ -40,7 +40,7 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Accepted one strict exact-valid row; exact replay passed 1,000/1,000 rows.
 - Output hash: `6DAC7B60C8DC2177A1653DA78D823E14CCF21672616366727432FDD427931567`.
 - Submitted as Kaggle submission `59716943`; Kaggle returned **124,783**, matching exact replay.
-- A bounded native `elfopt` pass over the 250 longest rows found 0 strict updates. The latest CLI leader is **122,106**, leaving a **2,677-instruction** gap. Top 1 remains unreached.
+- Bounded native `elfopt` passes over the 250 longest rows at 4 seconds and 500 longest rows at 8 seconds found 0 strict updates. The latest CLI leader is **122,106**, leaving a **2,677-instruction** gap. Top 1 remains unreached.
 
 ## M12 — Submit the 124,784 frontier · complete
 

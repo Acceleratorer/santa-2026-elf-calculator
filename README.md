@@ -2,9 +2,16 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-07 20:25 UTC
+## Current checkpoint — 2026-12-10 17:24 UTC
 
-The latest verified local portfolio is **125,048 instructions** across all 1,000 scored puzzles. Three successive Alex Chilton Rudolph refreshes supplied four exact-valid strict reductions: `scored_0179` (192→191), `scored_0799` (217→216), `scored_0303` (190→189), and `scored_0328` (197→196). Independent replay passed every row, and Kaggle submission `59508646` returned **125,048**, matching local replay. The latest Kaggle CLI snapshot shows `Smart Santa 🎅` at **122,535**, `wata` at **122,536**, and `ghostmaxxx` at **122,586**; the verified gap is **2,513 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261208-final.json` and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,819 instructions** across all 1,000 scored puzzles. Wave13 public refreshes supplied **68 exact-valid strict Rudolph reductions** over the 124,924 frontier. Independent replay passed every row, and Kaggle submission `59662862` returned **124,819**, matching local replay. The current Kaggle CLI snapshot shows `Victor Mercklé` at **122,284**, `Grinch's Ultimatum` at **122,285**, and `wata` at **122,299**; the verified gap is **2,535 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261210-wave13.json` and `evals/current-baseline.json`.
+
+## 2026-12-09/10 wave13 frontier
+
+- Fresh Kaggle listings through 13:42 UTC were downloaded into ignored `work/refresh-20261208-live/` and audited as 573 unique candidate files.
+- Alex Chilton's refreshed Rudolph artifact supplied 68 strict row reductions; no invalid candidate rows were accepted.
+- Exact replay passed all 1,000 rows at **124,819**. Output SHA-256: `676F300074D96F6FD5EDB571138531D6BC5EB3E2907FB9EF2FD5AD70ED308CDB`.
+- Kaggle submission **59662862** is COMPLETE at **124,819**, matching local replay. The public leaderboard top 1 is **122,284**; gap **2,535**. Evidence: `evals/live-refresh-20261210-wave13.json`.
 
 
 ## Historical refresh — 2026-12-01 16:57 UTC

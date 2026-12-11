@@ -26,13 +26,21 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-07 20:25 UTC
+## Current status — 2026-12-10 17:24 UTC
 
-- Exact-valid frontier: **125,048** across 1,000 scored puzzles; submission `59508646` matched the local replay.
-- Public top 1 snapshot: **122,535**; verified gap: **2,513** instructions.
-- Three successive Rudolph refreshes supplied four strict rows: `scored_0179`, `scored_0799`, `scored_0303`, and `scored_0328`.
-- A later 406-file wave yielded 0 strict updates; the next search should target later lineage bytes or a materially different synthesis state.
-- Evidence: `evals/live-refresh-20261208-final.json` and `evals/current-baseline.json`.
+- Exact-valid frontier: **124,819** across 1,000 scored puzzles; submission `59662862` matched the local replay.
+- Public top 1 snapshot: **122,284** (`Victor Mercklé`); verified gap: **2,535** instructions.
+- Wave13 supplied **68 strict Rudolph rows** from 573 unique candidate files; all accepted rows were exact-valid.
+- The next search should target genuinely new synthesis states or newly published lineage bytes; repeated 124,819 copies are already deduplicated.
+- Evidence: `evals/live-refresh-20261210-wave13.json` and `evals/current-baseline.json`.
+
+## M10 — Submit the 124,819 frontier · complete
+
+- Audited 42 updated public kernels and 20 updated datasets.
+- Accepted 68 strict exact-valid row reductions; exact replay passed 1,000/1,000 rows.
+- Output hash: `676F300074D96F6FD5EDB571138531D6BC5EB3E2907FB9EF2FD5AD70ED308CDB`.
+- Submitted as Kaggle submission `59662862`; Kaggle returned **124,819**, matching exact replay.
+- The live leader is **122,284**, leaving a **2,535-instruction** gap. Top 1 remains unreached.
 
 ## M0 — Establish the competition baseline · complete
 

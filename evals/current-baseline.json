@@ -1,31 +1,40 @@
 {
-  "checked_at_utc": "2026-12-07T20:25:16Z",
+  "checked_at_utc": "2026-12-11T06:47:30Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 125048,
+  "verified_local_score": 124819,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261208-final.json",
+  "latest_refresh": "evals/live-refresh-20261210-wave13.json",
   "current_frontier": {
-    "score": 125048,
-    "output_path": "work/refresh-20261208-live/merged-wave3.csv",
-    "output_sha256": "dd196bb7291e1e1ef4888f07c234759a2f32813d196c64b2ea145396a68bc956",
-    "strict_improvements": 4,
-    "changed_puzzles": [
-      "scored_0179",
-      "scored_0799",
-      "scored_0303",
-      "scored_0328"
-    ],
-    "source_artifact_sha256": "45136785ed05132705d9f9cb44802133c1a028e1235cee40a94a3ff6b83240e9",
+    "score": 124819,
+    "output_path": "work/refresh-20261208-live/merged-124819.csv",
+    "output_sha256": "676f300074d96f6fd5edb571138531d6bc5eb3e2907fb9ef2fd5ad70ed308cdb",
+    "strict_improvements": 68,
+    "changed_puzzles_count": 68,
+    "source_artifact_sha256": "4e8f00463ab2b854009aa218ba0babaadc45cdfcf8a5231a451a7b102cb43ee2",
     "source_ref": "alexchilton/santa-2026-rudolph-programs",
-    "source_version": "2026-12-07 Rudolph refresh through 20:02 UTC",
+    "source_version": "2026-12-09 Rudolph refresh through 13:30 UTC",
     "source_refs": [
       "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "romanrozen/santa-2026-polaris-frontier-merge",
+      "evgendvorkin/santa-2026-inside-the-elf-s-calculator",
+      "ozertuu/santa-2026-sota-portfolio-lb-124-917",
+      "jinusun/santa-2026-lb-124-918-register-wall-atlas",
+      "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-917",
+      "kindasomethin/santa-2026-exact-portfolio-frontier-124921",
+      "boruikang/santa-2026-live-intel-frontier-lb-124-919",
+      "leoprovorov/cut-regrow-value-set-search-santa-2026",
+      "raunakdey07/santa-2026-elf-calculator-124-924",
+      "prvsiyan/santa-is-not-happy",
+      "ishankarnick/santa-2026-frontier-programs",
+      "goodpjw2008/santa-2026-dag-lns-programs",
+      "kindasomethin/santa-2026-exact-portfolio-checkpoints",
+      "ozertuu/santa-2026-verified-programs",
       "kindasomethin/santa-2026-exact-portfolio-frontier-125049",
       "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-048",
       "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-048",
@@ -2416,52 +2425,70 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-07T20:25:16Z",
+    "checked_at_utc": "2026-12-11T06:47:30Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
       {
-        "team_name": "Smart Santa 🎅",
-        "score": 122535,
-        "team_id": 17385452
+        "team_name": "Victor Mercklé",
+        "score": 122284,
+        "team_id": 17387552
+      },
+      {
+        "team_name": "Grinch's Ultimatum",
+        "score": 122285,
+        "team_id": 17392655
       },
       {
         "team_name": "wata",
-        "score": 122536,
+        "score": 122299,
         "team_id": 17386277
-      },
-      {
-        "team_name": "ghostmaxxx",
-        "score": 122586,
-        "team_id": 17409261
       }
     ],
-    "best_score": 122535,
-    "second_score": 122536,
-    "third_score": 122586,
-    "best_team_name": "Smart Santa 🎅",
-    "second_team_name": "wata",
-    "third_team_name": "ghostmaxxx",
-    "verified_local_frontier": 125048,
-    "gap_to_verified_local": 2513,
+    "best_score": 122284,
+    "second_score": 122285,
+    "third_score": 122299,
+    "best_team_name": "Victor Mercklé",
+    "second_team_name": "Grinch's Ultimatum",
+    "third_team_name": "wata",
+    "verified_local_frontier": 124819,
+    "gap_to_verified_local": 2535,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
-    "raw_capture": "work/refresh-20261208-live/leaderboard-post-125048.txt"
+    "raw_capture": "work/refresh-20261208-live/leaderboard-post-124819.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": 59508646,
-    "file": "work/refresh-20261208-live/merged-125048.csv",
+    "ref": 59662862,
+    "file": "work/refresh-20261208-live/merged-124819.csv",
     "status": "COMPLETE",
-    "public_score": 125048,
-    "local_score": 125048,
+    "public_score": 124819,
+    "local_score": 124819,
     "exact_replay_matches": true,
-    "message": "Rudolph strict rows scored_0328 197->196 after 125049"
+    "message": "68 strict Rudolph rows from wave13 after the 124924 frontier"
   },
   "submissions": [
+    {
+      "ref": "59662862",
+      "file": "merged-124819.csv",
+      "status": "COMPLETE",
+      "public_score": 124819,
+      "local_score": 124819,
+      "exact_replay_matches": true,
+      "message": "68 strict Rudolph rows from wave13"
+    },
+    {
+      "ref": "59601859",
+      "file": "merged-124924.csv",
+      "status": "COMPLETE",
+      "public_score": 124924,
+      "local_score": 124924,
+      "exact_replay_matches": true,
+      "message": "25 strict rows from wave10"
+    },
     {
       "ref": "59508050",
       "file": "merged-125049.csv",
@@ -2839,8 +2866,8 @@
       "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 2513,
-  "latest_harvest_audit": "evals/live-refresh-20261208-final.json",
+  "local_gap_to_public_leader": 2535,
+  "latest_harvest_audit": "evals/live-refresh-20261210-wave13.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -2863,38 +2890,38 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-07T20:25:16Z",
+    "checked_at_utc": "2026-12-11T06:47:30Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
       {
-        "team_name": "Smart Santa 🎅",
-        "score": 122535,
-        "team_id": 17385452
+        "team_name": "Victor Mercklé",
+        "score": 122284,
+        "team_id": 17387552
+      },
+      {
+        "team_name": "Grinch's Ultimatum",
+        "score": 122285,
+        "team_id": 17392655
       },
       {
         "team_name": "wata",
-        "score": 122536,
+        "score": 122299,
         "team_id": 17386277
-      },
-      {
-        "team_name": "ghostmaxxx",
-        "score": 122586,
-        "team_id": 17409261
       }
     ],
-    "best_score": 122535,
-    "second_score": 122536,
-    "third_score": 122586,
-    "best_team_name": "Smart Santa 🎅",
-    "second_team_name": "wata",
-    "third_team_name": "ghostmaxxx",
-    "verified_local_frontier": 125048,
-    "gap_to_verified_local": 2513,
+    "best_score": 122284,
+    "second_score": 122285,
+    "third_score": 122299,
+    "best_team_name": "Victor Mercklé",
+    "second_team_name": "Grinch's Ultimatum",
+    "third_team_name": "wata",
+    "verified_local_frontier": 124819,
+    "gap_to_verified_local": 2535,
     "top1_reached": false,
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
-    "raw_capture": "work/refresh-20261208-live/leaderboard-post-125048.txt"
+    "raw_capture": "work/refresh-20261208-live/leaderboard-post-124819.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",

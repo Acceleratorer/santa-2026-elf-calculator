@@ -1,6 +1,12 @@
 # Research sources
 
-Last checked 2026-12-07 09:10 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-11 06:47 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-10 wave13 public refresh
+
+- [Alex Chilton — Rudolph programs](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs) was refreshed through 13:30 UTC and supplied all 68 selected strict rows in the 124,819 frontier.
+- The surrounding public wave included [Goodpjw — DAG-LNS programs](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs), [Ishan Karnick — Frontier Programs](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs), [Kindasomethin — Exact Portfolio Checkpoints](https://www.kaggle.com/datasets/kindasomethin/santa-2026-exact-portfolio-checkpoints), [Ozertuu — Verified Programs](https://www.kaggle.com/datasets/ozertuu/santa-2026-verified-programs), and updated public kernels from the frontier authors; all candidate bytes were audited locally before selection.
+- The exact-valid merge and leaderboard snapshot are pinned in [`evals/live-refresh-20261210-wave13.json`](../evals/live-refresh-20261210-wave13.json). Raw downloads remain outside Git under `work/`.
 
 ## 2026-12-07 09:10 UTC leaderboard refresh
 

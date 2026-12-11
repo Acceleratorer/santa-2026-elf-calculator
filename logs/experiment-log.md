@@ -1304,3 +1304,11 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Refreshed the public leaderboard with the Kaggle CLI after the 125,095 submission.
 - The top three are Smart Santa 🎅 at 122,577, wata at 122,578, and ghostmaxxx at 122,586. The verified gap from the local exact-valid frontier is 2,518 instructions; top 1 remains unreached.
 - No new portfolio was submitted in this refresh. Evidence: `evals/leaderboard-refresh-20261207T0910Z.json` and `evals/current-baseline.json`.
+## 2026-12-10 17:24 UTC — frontier 124,819 and submission 59662862
+
+- Refreshed 42 public kernels and 20 datasets published after the wave10 listing; 573 SHA-256-unique candidate files were audited.
+- Alex Chilton's refreshed Rudolph artifact supplied 68 strict exact-valid reductions over the 124,924 frontier. No invalid candidate rows were accepted.
+- Exact replay passed all 1,000 scored puzzles at **124,819**. Output SHA-256: `676F300074D96F6FD5EDB571138531D6BC5EB3E2907FB9EF2FD5AD70ED308CDB`.
+- Kaggle submission **59662862** returned **124,819**, matching local replay.
+- The live leaderboard snapshot reports `Victor Mercklé` **122,284**, `Grinch's Ultimatum` **122,285**, and `wata` **122,299`; verified gap **2,535**. Top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261210-wave13.json`; raw listings, downloads, and generated CSVs remain ignored under `work/refresh-20261208-live/`.

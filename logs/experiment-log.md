@@ -1335,3 +1335,17 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Kaggle submission **59716161** returned **124,784**, matching local replay.
 - The latest public top three are `Grinch's Ultimatum` **122,108**, `Victor Mercklé` **122,109**, and `wata` **122,215**. The verified gap is **2,676** instructions; top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261211-wave15.json`, `evals/leaderboard-refresh-20261211T1944Z.json`, and raw artifacts under ignored `work/refresh-20261208-live/`.
+
+## 2026-12-11 20:17 UTC — frontier 124,783 and submission 59716943
+
+- The wave16 listing refresh found 11 changed kernels and 8 changed datasets; 16 unique complete candidate files were audited.
+- Goodpjw's refreshed DAG-LNS dataset supplied `scored_0344` 150→149. No invalid candidate rows were accepted.
+- Exact replay passed all 1,000 rows at **124,783**. Output SHA-256: `6DAC7B60C8DC2177A1653DA78D823E14CCF21672616366727432FDD427931567`.
+- Kaggle submission **59716943** returned **124,783**, matching local replay.
+- The latest public top three are `Grinch's Ultimatum` **122,106**, `Victor Mercklé` **122,107**, and `wata` **122,215**. The verified gap is **2,677** instructions; top 1 remains unreached.
+- Bounded native `elfopt` over the 250 longest rows found 0 strict updates. Evidence: `evals/live-refresh-20261211-wave16.json`, `evals/native-elfopt-20261211T2017Z.json`, and `evals/leaderboard-refresh-20261211T2017Z.json`.
+
+## 2026-12-11 20:13 UTC — wave17 negative control
+
+- Replayed 7 changed kernels and 5 changed datasets against the 124,783 frontier; 6 unique complete candidate files were valid and supplied **0 strict updates**.
+- No duplicate submission was made. Evidence: `evals/live-refresh-20261211-wave17-negative.json` and raw artifacts under ignored `work/refresh-20261208-live/`.

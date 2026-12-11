@@ -1,0 +1,62 @@
+{
+  "checked_at_utc": "2026-12-11T20:17:19Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
+  "frontier_before": {
+    "score": 124784,
+    "path": "work/refresh-20261208-live/merged-wave15.csv"
+  },
+  "candidate_files_unique": 16,
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "verified_local_score": 124783,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/refresh-20261208-live/merged-wave16.csv",
+  "output_sha256": "6DAC7B60C8DC2177A1653DA78D823E14CCF21672616366727432FDD427931567",
+  "selected_sources": [
+    "goodpjw2008/santa-2026-dag-lns-programs"
+  ],
+  "changes": [
+    {
+      "puzzle_id": "scored_0344",
+      "previous_instructions": 150,
+      "instructions": 149,
+      "source": "work/refresh-20261208-live/datasets-new16/goodpjw2008__santa-2026-dag-lns-programs/our_programs.csv"
+    }
+  ],
+  "download_wave": {
+    "kernels_list": "work/refresh-20261208-live/kernels-live16.json",
+    "datasets_list": "work/refresh-20261208-live/datasets-live16.json",
+    "download_log": "work/refresh-20261208-live/download-log16.json",
+    "changed_kernel_count": 11,
+    "changed_dataset_count": 8,
+    "download_failures": 0
+  },
+  "submission": {
+    "ref": "59716943",
+    "status": "COMPLETE",
+    "public_score": 124783,
+    "local_score": 124783,
+    "exact_replay_matches": true,
+    "file": "work/refresh-20261208-live/merged-wave16.csv"
+  },
+  "leaderboard": {
+    "checked_at_utc": "2026-12-11T20:17:19Z",
+    "source": "Kaggle CLI",
+    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
+    "top3": [
+      {"team_name": "Grinch's Ultimatum", "score": 122106, "team_id": 17392655},
+      {"team_name": "Victor Mercklé", "score": 122107, "team_id": 17387552},
+      {"team_name": "wata", "score": 122215, "team_id": 17386277}
+    ],
+    "best_score": 122106,
+    "best_team_name": "Grinch's Ultimatum",
+    "gap_to_verified_local": 2677,
+    "top1_reached": false,
+    "raw_capture": "work/refresh-20261208-live/leaderboard-post-124783-latest.json"
+  },
+  "audit_command": "$env:PYTHONPATH='src'; py -3.12 tools/harvest_audit.py --puzzles data/raw/puzzles.csv --frontier work/refresh-20261208-live/merged-wave15.csv --root work/refresh-20261208-live/datasets-new16 --root work/refresh-20261208-live/kernels-new16 --output work/refresh-20261208-live/merged-wave16.csv --report work/refresh-20261208-live/audit-wave16.json",
+  "replay_command": "$env:PYTHONPATH='src'; py -3.12 -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261208-live/merged-wave16.csv"
+}

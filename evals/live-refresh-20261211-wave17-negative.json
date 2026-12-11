@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-11T20:13:31Z",
+  "competition": "santa-2026",
+  "frontier_path": "work/refresh-20261208-live/merged-wave16.csv",
+  "frontier_score": 124783,
+  "candidate_files_unique": 6,
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124783,
+  "valid": true,
+  "output_sha256": "6dac7b60c8dc2177a1653da78d823e14ccf21672616366727432fdd427931567",
+  "download_wave": {
+    "kernels_list": "work/refresh-20261208-live/kernels-live17.json",
+    "datasets_list": "work/refresh-20261208-live/datasets-live17.json",
+    "download_log": "work/refresh-20261208-live/download-log17.json",
+    "changed_kernel_count": 7,
+    "changed_dataset_count": 5,
+    "download_failures": 0
+  },
+  "decision": "No submission; no strict exact-valid improvement was found.",
+  "audit_report": "work/refresh-20261208-live/audit-wave17.json"
+}

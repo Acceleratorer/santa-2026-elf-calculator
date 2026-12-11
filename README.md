@@ -2,9 +2,16 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-11 19:44 UTC
+## Current checkpoint — 2026-12-11 20:17 UTC
 
-The latest verified local portfolio is **124,784 instructions** across all 1,000 scored puzzles. Wave15 supplied **2 exact-valid strict reductions** over the 124,787 frontier. Independent replay passed every row, and Kaggle submission `59716161` returned **124,784**, matching local replay. The latest Kaggle CLI snapshot shows `Grinch's Ultimatum` at **122,108**, `Victor Mercklé` at **122,109**, and `wata` at **122,215**; the verified gap is **2,676 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261211-wave15.json`, `evals/leaderboard-refresh-20261211T1944Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,783 instructions** across all 1,000 scored puzzles. Wave16 supplied **1 exact-valid strict reduction** over the 124,784 frontier. Independent replay passed every row, and Kaggle submission `59716943` returned **124,783**, matching local replay. The latest Kaggle CLI snapshot shows `Grinch's Ultimatum` at **122,106**, `Victor Mercklé` at **122,107**, and `wata` at **122,215**; the verified gap is **2,677 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261211-wave16.json`, `evals/leaderboard-refresh-20261211T2017Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-11 wave16 frontier
+
+- Fresh Kaggle listings supplied 11 changed kernels and 8 changed datasets; 16 unique complete candidate files were exact-audited.
+- Goodpjw's refreshed DAG-LNS dataset supplied `scored_0344` (150→149). No invalid candidate rows were accepted.
+- Exact replay passed all 1,000 rows at **124,783**. Output SHA-256: `6DAC7B60C8DC2177A1653DA78D823E14CCF21672616366727432FDD427931567`.
+- Kaggle submission **59716943** is COMPLETE at **124,783**, matching local replay. The latest public leaderboard top 1 is **122,106**; gap **2,677**. Evidence: `evals/live-refresh-20261211-wave16.json` and `evals/leaderboard-refresh-20261211T2017Z.json`.
 
 ## 2026-12-11 wave15 frontier
 

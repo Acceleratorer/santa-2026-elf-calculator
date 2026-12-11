@@ -26,13 +26,21 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-11 19:44 UTC
+## Current status — 2026-12-11 20:17 UTC
 
-- Exact-valid frontier: **124,784** across 1,000 scored puzzles; submission `59716161` matched the local replay.
-- Public top 1 snapshot: **122,108** (`Grinch's Ultimatum`); verified gap: **2,676** instructions.
-- Wave15 supplied **2 strict Rudolph rows** from 36 unique candidate files; all accepted rows were exact-valid.
-- The next search should target genuinely new synthesis states or newly published lineage bytes; repeated 124,784 copies are already deduplicated.
-- Evidence: `evals/live-refresh-20261211-wave15.json`, `evals/leaderboard-refresh-20261211T1944Z.json`, and `evals/current-baseline.json`.
+- Exact-valid frontier: **124,783** across 1,000 scored puzzles; submission `59716943` matched the local replay.
+- Public top 1 snapshot: **122,106** (`Grinch's Ultimatum`); verified gap: **2,677** instructions.
+- Wave16 supplied **1 strict DAG-LNS row** from 16 unique candidate files; the accepted row was exact-valid.
+- The next search should target genuinely new synthesis states or newly published lineage bytes; repeated 124,783 copies are already deduplicated.
+- Evidence: `evals/live-refresh-20261211-wave16.json`, `evals/leaderboard-refresh-20261211T2017Z.json`, and `evals/current-baseline.json`.
+
+## M13 — Submit the 124,783 frontier · complete
+
+- Audited 11 changed public kernels and 8 changed datasets.
+- Accepted one strict exact-valid row; exact replay passed 1,000/1,000 rows.
+- Output hash: `6DAC7B60C8DC2177A1653DA78D823E14CCF21672616366727432FDD427931567`.
+- Submitted as Kaggle submission `59716943`; Kaggle returned **124,783**, matching exact replay.
+- A bounded native `elfopt` pass over the 250 longest rows found 0 strict updates. The latest CLI leader is **122,106**, leaving a **2,677-instruction** gap. Top 1 remains unreached.
 
 ## M12 — Submit the 124,784 frontier · complete
 

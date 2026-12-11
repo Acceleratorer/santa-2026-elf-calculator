@@ -1,6 +1,11 @@
 # Research sources
 
-Last checked 2026-12-11 19:44 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-11 20:17 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-11 wave16 public refresh
+
+- The refreshed [Goodpjw DAG-LNS programs](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs) supplied `scored_0344` at 149 instructions, lowering the exact-valid frontier to 124,783.
+- The native optimizer negative control and the full wave provenance are pinned in [`evals/live-refresh-20261211-wave16.json`](../evals/live-refresh-20261211-wave16.json) and [`evals/native-elfopt-20261211T2017Z.json`](../evals/native-elfopt-20261211T2017Z.json).
 
 ## 2026-12-11 wave15 public refresh
 

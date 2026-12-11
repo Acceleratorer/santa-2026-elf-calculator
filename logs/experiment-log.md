@@ -1312,3 +1312,17 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Kaggle submission **59662862** returned **124,819**, matching local replay.
 - The live leaderboard snapshot reports `Victor Mercklé` **122,284**, `Grinch's Ultimatum` **122,285**, and `wata` **122,299`; verified gap **2,535**. Top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261210-wave13.json`; raw listings, downloads, and generated CSVs remain ignored under `work/refresh-20261208-live/`.
+## 2026-12-11 12:43 UTC — frontier 124,787 and submission 59702655
+
+- Refreshed the wave14 public listings and retried 20 high-signal kernel outputs sequentially after concurrent download failures; 32 SHA-256-unique candidate files were audited.
+- Alex Chilton's refreshed Rudolph dataset supplied 22 strict exact-valid reductions and its retried kernel output supplied 2 more. No invalid candidate rows were accepted.
+- Exact replay passed all 1,000 scored puzzles at **124,787**. Output SHA-256: `FD3BDB49EB10FD35E3E11694943892E70404E524B53DF9F1E693467A611D82BE`.
+- Kaggle submission **59702655** returned **124,787**, matching local replay.
+- The live leaderboard snapshot reports `Grinch's Ultimatum` **122,136**, `Victor Mercklé` **122,141**, and `wata` **122,282`; verified gap **2,651**. Top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261211-wave14.json`; raw listings, downloads, and generated CSVs remain ignored under `work/refresh-20261208-live/`.
+
+## 2026-12-11 16:49 UTC — leaderboard refresh after submission
+
+- Kaggle submission **59702655** remains **COMPLETE** at **124,787**; no duplicate submission was made.
+- The public top three are `Grinch's Ultimatum` **122,120**, `Victor Mercklé` **122,125**, and `wata` **122,215**. The verified gap is **2,667** instructions; top 1 remains unreached.
+- Evidence: `evals/leaderboard-refresh-20261211T1649Z.json`; raw CLI output remains ignored under `work/refresh-20261208-live/`.

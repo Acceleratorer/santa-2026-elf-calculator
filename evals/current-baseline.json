@@ -1,26 +1,33 @@
 {
-  "checked_at_utc": "2026-12-11T06:47:30Z",
+  "checked_at_utc": "2026-12-11T16:49:10Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124819,
+  "verified_local_score": 124787,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261210-wave13.json",
+  "latest_refresh": "evals/live-refresh-20261211-wave14.json",
   "current_frontier": {
-    "score": 124819,
-    "output_path": "work/refresh-20261208-live/merged-124819.csv",
-    "output_sha256": "676f300074d96f6fd5edb571138531d6bc5eb3e2907fb9ef2fd5ad70ed308cdb",
-    "strict_improvements": 68,
-    "changed_puzzles_count": 68,
-    "source_artifact_sha256": "4e8f00463ab2b854009aa218ba0babaadc45cdfcf8a5231a451a7b102cb43ee2",
+    "score": 124787,
+    "output_path": "work/refresh-20261208-live/merged-124787.csv",
+    "output_sha256": "fd3bdb49eb10fd35e3e11694943892e70404e524b53df9f1e693467a611d82be",
+    "strict_improvements": 24,
+    "changed_puzzles_count": 24,
+    "source_artifact_sha256": "c9f51ab60624edf114bdcaec009f25bd7542f8337e69b875a16cba8922137544",
     "source_ref": "alexchilton/santa-2026-rudolph-programs",
-    "source_version": "2026-12-09 Rudolph refresh through 13:30 UTC",
+    "source_version": "2026-12-11 Rudolph refresh through 07:31 UTC plus sequential kernel retry",
     "source_refs": [
       "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-790",
+      "ozertuu/santa-2026-sota-portfolio-lb-124-790",
+      "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-790",
+      "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-790",
+      "kindasomethin/santa-2026-exact-portfolio-frontier-124906",
+      "jinusun/santa-2026-lb-124-833-register-wall-atlas",
+      "viktorbarbarich/search-animated-in-3blue1brown-style-124-790",
       "romanrozen/santa-2026-polaris-frontier-merge",
       "evgendvorkin/santa-2026-inside-the-elf-s-calculator",
       "ozertuu/santa-2026-sota-portfolio-lb-124-917",
@@ -2425,52 +2432,70 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-11T06:47:30Z",
+    "checked_at_utc": "2026-12-11T16:49:10Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
       {
-        "team_name": "Victor Mercklé",
-        "score": 122284,
-        "team_id": 17387552
-      },
-      {
         "team_name": "Grinch's Ultimatum",
-        "score": 122285,
+        "score": 122120,
         "team_id": 17392655
       },
       {
+        "team_name": "Victor Mercklé",
+        "score": 122125,
+        "team_id": 17387552
+      },
+      {
         "team_name": "wata",
-        "score": 122299,
+        "score": 122215,
         "team_id": 17386277
       }
     ],
-    "best_score": 122284,
-    "second_score": 122285,
-    "third_score": 122299,
-    "best_team_name": "Victor Mercklé",
-    "second_team_name": "Grinch's Ultimatum",
+    "best_score": 122120,
+    "second_score": 122125,
+    "third_score": 122215,
+    "best_team_name": "Grinch's Ultimatum",
+    "second_team_name": "Victor Mercklé",
     "third_team_name": "wata",
-    "verified_local_frontier": 124819,
-    "gap_to_verified_local": 2535,
+    "verified_local_frontier": 124787,
+    "gap_to_verified_local": 2667,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
-    "raw_capture": "work/refresh-20261208-live/leaderboard-post-124819.json"
+    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
+    "raw_capture": "work/refresh-20261208-live/leaderboard-post-124787-latest.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": 59662862,
-    "file": "work/refresh-20261208-live/merged-124819.csv",
+    "ref": 59702655,
+    "file": "work/refresh-20261208-live/merged-124787.csv",
     "status": "COMPLETE",
-    "public_score": 124819,
-    "local_score": 124819,
+    "public_score": 124787,
+    "local_score": 124787,
     "exact_replay_matches": true,
-    "message": "68 strict Rudolph rows from wave13 after the 124924 frontier"
+    "message": "24 strict Rudolph rows from wave14 after the 124819 frontier"
   },
   "submissions": [
+    {
+      "ref": "59702655",
+      "file": "merged-124787.csv",
+      "status": "COMPLETE",
+      "public_score": 124787,
+      "local_score": 124787,
+      "exact_replay_matches": true,
+      "message": "24 strict Rudolph rows from wave14 retry"
+    },
+    {
+      "ref": "59701259",
+      "file": "merged-124790.csv",
+      "status": "COMPLETE",
+      "public_score": 124790,
+      "local_score": 124790,
+      "exact_replay_matches": true,
+      "message": "22 strict Rudolph rows from wave14"
+    },
     {
       "ref": "59662862",
       "file": "merged-124819.csv",
@@ -2866,8 +2891,8 @@
       "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 2535,
-  "latest_harvest_audit": "evals/live-refresh-20261210-wave13.json",
+  "local_gap_to_public_leader": 2667,
+  "latest_harvest_audit": "evals/live-refresh-20261211-wave14.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -2890,42 +2915,42 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-11T06:47:30Z",
+    "checked_at_utc": "2026-12-11T16:49:10Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
       {
-        "team_name": "Victor Mercklé",
-        "score": 122284,
-        "team_id": 17387552
-      },
-      {
         "team_name": "Grinch's Ultimatum",
-        "score": 122285,
+        "score": 122120,
         "team_id": 17392655
       },
       {
+        "team_name": "Victor Mercklé",
+        "score": 122125,
+        "team_id": 17387552
+      },
+      {
         "team_name": "wata",
-        "score": 122299,
+        "score": 122215,
         "team_id": 17386277
       }
     ],
-    "best_score": 122284,
-    "second_score": 122285,
-    "third_score": 122299,
-    "best_team_name": "Victor Mercklé",
-    "second_team_name": "Grinch's Ultimatum",
+    "best_score": 122120,
+    "second_score": 122125,
+    "third_score": 122215,
+    "best_team_name": "Grinch's Ultimatum",
+    "second_team_name": "Victor Mercklé",
     "third_team_name": "wata",
-    "verified_local_frontier": 124819,
-    "gap_to_verified_local": 2535,
+    "verified_local_frontier": 124787,
+    "gap_to_verified_local": 2667,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
-    "raw_capture": "work/refresh-20261208-live/leaderboard-post-124819.json"
+    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
+    "raw_capture": "work/refresh-20261208-live/leaderboard-post-124787-latest.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261207T0910Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261211T1649Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -3013,6 +3038,17 @@
     "output_sha256": "74a4f32c2e187a727b01b5bb8bda458249e320ab0cf3f39090253a013d9ca121",
     "submission_ref": "59458570",
     "checked_at_utc": "2026-12-06T20:55:46Z"
+  },
+  "latest_wave14": {
+    "record": "evals/live-refresh-20261211-wave14.json",
+    "candidate_files_unique": 32,
+    "skipped_file_count": 2,
+    "strict_row_updates": 24,
+    "score": 124787,
+    "valid": true,
+    "output_sha256": "fd3bdb49eb10fd35e3e11694943892e70404e524b53df9f1e693467a611d82be",
+    "submission_ref": "59702655",
+    "checked_at_utc": "2026-12-11T12:43:56Z"
   },
   "latest_engine_smoke": "evals/live-refresh-20261207-engine-smoke.json"
 }

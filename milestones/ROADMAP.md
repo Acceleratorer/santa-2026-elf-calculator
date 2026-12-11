@@ -26,13 +26,21 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-10 17:24 UTC
+## Current status — 2026-12-11 16:49 UTC
 
-- Exact-valid frontier: **124,819** across 1,000 scored puzzles; submission `59662862` matched the local replay.
-- Public top 1 snapshot: **122,284** (`Victor Mercklé`); verified gap: **2,535** instructions.
-- Wave13 supplied **68 strict Rudolph rows** from 573 unique candidate files; all accepted rows were exact-valid.
-- The next search should target genuinely new synthesis states or newly published lineage bytes; repeated 124,819 copies are already deduplicated.
-- Evidence: `evals/live-refresh-20261210-wave13.json` and `evals/current-baseline.json`.
+- Exact-valid frontier: **124,787** across 1,000 scored puzzles; submission `59702655` matched the local replay.
+- Public top 1 snapshot: **122,120** (`Grinch's Ultimatum`); verified gap: **2,667** instructions.
+- Wave14 supplied **24 strict Rudolph rows** from 32 unique candidate files; all accepted rows were exact-valid.
+- The next search should target genuinely new synthesis states or newly published lineage bytes; repeated 124,787 copies are already deduplicated.
+- Evidence: `evals/live-refresh-20261211-wave14.json` and `evals/current-baseline.json`.
+
+## M11 — Submit the 124,787 frontier · complete
+
+- Audited the wave14 datasets and retried 20 high-signal updated kernels sequentially.
+- Accepted 24 strict exact-valid row reductions; exact replay passed 1,000/1,000 rows.
+- Output hash: `FD3BDB49EB10FD35E3E11694943892E70404E524B53DF9F1E693467A611D82BE`.
+- Submitted as Kaggle submission `59702655`; Kaggle returned **124,787**, matching exact replay.
+- The submission-time leader was **122,136**; the latest CLI refresh is **122,120**, leaving a **2,667-instruction** gap. Top 1 remains unreached.
 
 ## M10 — Submit the 124,819 frontier · complete
 

@@ -1,6 +1,11 @@
 # Research sources
 
-Last checked 2026-12-11 20:17 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-11 21:40 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-11 wave19 public refresh
+
+- The refreshed [Alex Chilton Rudolph programs](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs) supplied `scored_0540` at 154 instructions, lowering the exact-valid frontier to 124,782.
+- The surrounding changed kernel and dataset wave was exact-audited before selection; full hashes, replay, submission, and leaderboard evidence are pinned in [`evals/live-refresh-20261211-wave19.json`](../evals/live-refresh-20261211-wave19.json).
 
 ## 2026-12-11 wave16 public refresh
 

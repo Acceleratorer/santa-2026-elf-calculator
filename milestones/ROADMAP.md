@@ -26,13 +26,21 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-11 20:17 UTC
+## Current status — 2026-12-11 21:40 UTC
 
-- Exact-valid frontier: **124,783** across 1,000 scored puzzles; submission `59716943` matched the local replay.
-- Public top 1 snapshot: **122,106** (`Grinch's Ultimatum`); verified gap: **2,677** instructions.
-- Wave16 supplied **1 strict DAG-LNS row** from 16 unique candidate files; the accepted row was exact-valid.
-- The next search should target genuinely new synthesis states or newly published lineage bytes; repeated 124,783 copies are already deduplicated.
-- Evidence: `evals/live-refresh-20261211-wave16.json`, `evals/leaderboard-refresh-20261211T2017Z.json`, and `evals/current-baseline.json`.
+- Exact-valid frontier: **124,782** across 1,000 scored puzzles; submission `59719192` matched the local replay.
+- Public top 1 snapshot: **122,098** (`Grinch's Ultimatum`); verified gap: **2,684** instructions.
+- Wave19 supplied **1 strict Rudolph row** from 14 unique candidate files; the accepted row was exact-valid.
+- The next search should target genuinely new synthesis states or newly published lineage bytes; repeated 124,782 copies are already deduplicated.
+- Evidence: `evals/live-refresh-20261211-wave19.json`, `evals/leaderboard-refresh-20261211T2140Z.json`, and `evals/current-baseline.json`.
+
+## M14 — Submit the 124,782 frontier · complete
+
+- Audited 9 changed public kernels and 7 changed datasets.
+- Accepted one strict exact-valid Rudolph row; exact replay passed 1,000/1,000 rows.
+- Output hash: `E4FD285DEB400E65AC0DD7C103B7438CE0C6433461BC04EDD058E4438716CA3B`.
+- Submitted as Kaggle submission `59719192`; Kaggle returned **124,782**, matching exact replay.
+- The latest CLI leader is **122,098**, leaving a **2,684-instruction** gap. Top 1 remains unreached.
 
 ## M13 — Submit the 124,783 frontier · complete
 

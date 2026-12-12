@@ -1,0 +1,67 @@
+{
+  "checked_at_utc": "2026-12-12T08:00:42Z",
+  "audit_checked_at_utc": "2026-12-12T07:17:18Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
+  "frontier_before": {
+    "score": 124782,
+    "path": "work/refresh-20261208-live/merged-wave20.csv"
+  },
+  "candidate_files_unique": 77,
+  "skipped_file_count": 6,
+  "invalid_candidate_rows": 1,
+  "strict_row_updates": 9,
+  "verified_local_score": 124773,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/refresh-20261208-live/merged-wave21.csv",
+  "output_sha256": "8274C663EF115600DC1FAEF5FA05CDCB451AAF0E62F68F2A9DEE362DC7507FF4",
+  "selected_sources": [
+    "alexchilton/santa-2026-rudolph-programs"
+  ],
+  "changes": [
+    {"puzzle_id": "scored_0034", "previous_instructions": 161, "instructions": 160},
+    {"puzzle_id": "scored_0076", "previous_instructions": 135, "instructions": 134},
+    {"puzzle_id": "scored_0080", "previous_instructions": 138, "instructions": 137},
+    {"puzzle_id": "scored_0172", "previous_instructions": 147, "instructions": 146},
+    {"puzzle_id": "scored_0261", "previous_instructions": 159, "instructions": 158},
+    {"puzzle_id": "scored_0513", "previous_instructions": 134, "instructions": 133},
+    {"puzzle_id": "scored_0621", "previous_instructions": 159, "instructions": 158},
+    {"puzzle_id": "scored_0968", "previous_instructions": 149, "instructions": 148},
+    {"puzzle_id": "scored_0972", "previous_instructions": 108, "instructions": 107}
+  ],
+  "download_wave": {
+    "kernels_list": "work/refresh-20261208-live/kernels-live21.json",
+    "datasets_list": "work/refresh-20261208-live/datasets-live21.json",
+    "download_log": "work/refresh-20261208-live/download-log21.json",
+    "changed_kernel_count": 64,
+    "changed_dataset_count": 18,
+    "download_failures": 0
+  },
+  "submission": {
+    "ref": "59739228",
+    "status": "COMPLETE",
+    "public_score": 124773,
+    "local_score": 124773,
+    "exact_replay_matches": true,
+    "file": "work/refresh-20261208-live/merged-wave21.csv",
+    "message": "9 strict rows from wave21"
+  },
+  "leaderboard": {
+    "checked_at_utc": "2026-12-12T08:00:42Z",
+    "source": "Kaggle CLI",
+    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
+    "top3": [
+      {"team_name": "Grinch's Ultimatum", "score": 122054, "team_id": 17392655},
+      {"team_name": "Victor Mercklé", "score": 122059, "team_id": 17387552},
+      {"team_name": "wata", "score": 122179, "team_id": 17386277}
+    ],
+    "best_score": 122054,
+    "best_team_name": "Grinch's Ultimatum",
+    "gap_to_verified_local": 2719,
+    "top1_reached": false,
+    "raw_capture": "work/refresh-20261208-live/leaderboard-wave21-cli.txt"
+  },
+  "audit_command": "$env:PYTHONPATH='src'; py -3.12 tools/harvest_audit.py --puzzles data/raw/puzzles.csv --frontier work/refresh-20261208-live/merged-wave20.csv --root work/refresh-20261208-live/datasets-new21 --root work/refresh-20261208-live/kernels-new21 --output work/refresh-20261208-live/merged-wave21.csv --report work/refresh-20261208-live/audit-wave21.json",
+  "replay_command": "$env:PYTHONPATH='src'; py -3.12 -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261208-live/merged-wave21.csv"
+}

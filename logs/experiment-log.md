@@ -1360,3 +1360,19 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Kaggle submission **59719192** returned **124,782**, matching local replay.
 - The latest public top three are `Grinch's Ultimatum` **122,098**, `Victor Mercklé` **122,103**, and `wata` **122,215**. The verified gap is **2,684** instructions; top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261211-wave19.json`, `evals/leaderboard-refresh-20261211T2140Z.json`, and raw artifacts under ignored `work/refresh-20261208-live/`.
+
+## 2026-12-12 06:20 UTC — wave20 negative control
+
+- The wave20 listing refresh found 4 changed kernels and 3 changed datasets; 6 unique complete candidate files were audited.
+- Every candidate row was valid, but no strict row update beat the 124,782 frontier. The merged output stayed byte-identical with SHA-256 `E4FD285DEB400E65AC0DD7C103B7438CE0C6433461BC04EDD058E4438716CA3B`.
+- Independent replay passed all 1,000 rows. Submission `59719192` already contains this exact best hash, so no duplicate Kaggle submission was made.
+- The fresh CLI top three are `Grinch's Ultimatum` **122,062**, `Victor Mercklé` **122,067**, and `wata` **122,179**; the verified gap is **2,720** instructions and top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261212-wave20.json`, `evals/leaderboard-refresh-20261212T0620Z.json`, and raw artifacts under ignored `work/refresh-20261208-live/`.
+
+## 2026-12-12 08:00 UTC — frontier 124,773 and submission 59739228
+
+- The wave21 listing refresh found 64 changed kernels and 18 changed datasets; 77 unique complete candidate files were audited. Six malformed or partial files were skipped and one invalid candidate row was rejected.
+- Alex Chilton's refreshed Rudolph dataset supplied 9 strict exact-valid reductions: `scored_0034`, `scored_0076`, `scored_0080`, `scored_0172`, `scored_0261`, `scored_0513`, `scored_0621`, `scored_0968`, and `scored_0972`.
+- Exact replay passed all 1,000 rows at **124,773**. Output SHA-256: `8274C663EF115600DC1FAEF5FA05CDCB451AAF0E62F68F2A9DEE362DC7507FF4`.
+- Kaggle submission **59739228** returned **124,773**, matching local replay. The fresh CLI top three are `Grinch's Ultimatum` **122,054**, `Victor Mercklé` **122,059**, and `wata` **122,179**; the verified gap is **2,719** instructions and top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261212-wave21.json`, `evals/leaderboard-refresh-20261212T0800Z.json`, and raw artifacts under ignored `work/refresh-20261208-live/`.

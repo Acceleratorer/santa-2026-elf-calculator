@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-12T06:20:19Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI",
+  "visibility": "public leaderboard",
+  "top3": [
+    {
+      "team_name": "Grinch's Ultimatum",
+      "score": 122062,
+      "submission_date": "2026-12-12T05:25:31.233000",
+      "team_id": 17392655
+    },
+    {
+      "team_name": "Victor Mercklé",
+      "score": 122067,
+      "submission_date": "2026-12-12T05:25:07.820000",
+      "team_id": 17387552
+    },
+    {
+      "team_name": "wata",
+      "score": 122179,
+      "submission_date": "2026-12-12T03:01:18.820000",
+      "team_id": 17386277
+    }
+  ],
+  "best_score": 122062,
+  "second_score": 122067,
+  "third_score": 122179,
+  "best_team_name": "Grinch's Ultimatum",
+  "second_team_name": "Victor Mercklé",
+  "third_team_name": "wata",
+  "verified_local_frontier": 124782,
+  "gap_to_verified_local": 2720,
+  "top1_reached": false,
+  "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
+  "raw_capture": "work/refresh-20261208-live/leaderboard-wave20-cli.txt"
+}

@@ -1,3 +1,11 @@
+## 2026-12-12 08:00 UTC — frontier 124,773
+
+The wave21 Kaggle refresh supplied 64 changed kernels and 18 changed datasets. Seventy-seven SHA-256-unique complete portfolios were exact-audited; six malformed or partial files were skipped and one invalid candidate row was rejected. Alex Chilton's refreshed Rudolph dataset supplied **9 strict exact-valid row reductions**, lowering the frontier from 124,782 to **124,773**. Independent replay passed all 1,000 rows; output SHA-256 is `8274c663ef115600dc1faef5fa05cdcb451aaf0e62f68f2a9dee362dc7507ff4`. Kaggle submission **59739228** returned **124,773**, matching replay. The fresh CLI leader is `Grinch's Ultimatum` at **122,054**, leaving a verified gap of **2,719 instructions**. Evidence: [`live-refresh-20261212-wave21.json`](live-refresh-20261212-wave21.json), [`leaderboard-refresh-20261212T0800Z.json`](leaderboard-refresh-20261212T0800Z.json), and [`current-baseline.json`](current-baseline.json).
+
+## 2026-12-12 06:20 UTC — wave20 negative control
+
+The wave20 Kaggle refresh supplied 4 changed kernels and 3 changed datasets. Six SHA-256-unique complete portfolios were exact-audited; every selected row was valid and **0 strict row updates** beat the 124,782 frontier. The rebuilt output stayed byte-identical at SHA-256 `e4fd285deb400e65ac0dd7c103b7438ce0c6433461bc04edd058e4438716ca3b`. Independent replay passed all 1,000 rows. The existing Kaggle submission **59719192** already has this hash and score, so no duplicate submission was made. The fresh CLI leader is `Grinch's Ultimatum` at **122,062**, leaving a verified gap of **2,720 instructions**. Evidence: [`live-refresh-20261212-wave20.json`](live-refresh-20261212-wave20.json), [`leaderboard-refresh-20261212T0620Z.json`](leaderboard-refresh-20261212T0620Z.json), and [`current-baseline.json`](current-baseline.json).
+
 ## 2026-12-03 register-aware `scored_0129` negative control
 
 A bounded register-aware scheduling probe tested the 255-value DAG for `scored_0129`. The published order reached a 49-register wall (48 registers available); 20,000 randomized exact list-scheduler attempts produced **0 valid 48-register candidates** and **0 strict row updates**. No submission was made. Evidence: [`register-aware-0129-negative-20261203.json`](register-aware-0129-negative-20261203.json).

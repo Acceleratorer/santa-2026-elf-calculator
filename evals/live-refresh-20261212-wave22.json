@@ -1,0 +1,998 @@
+{
+  "checked_at_utc": "2026-12-12T16:14:44Z",
+  "audit_checked_at_utc": "2026-12-12T15:25:06Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
+  "frontier_before": {
+    "score": 124773,
+    "path": "work/refresh-20261208-live/merged-wave21.csv",
+    "sha256": "8274c663ef115600dc1faef5fa05cdcb451aaf0e62f68f2a9dee362dc7507ff4"
+  },
+  "candidate_files_unique": 29,
+  "skipped_file_count": 2,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 154,
+  "verified_local_score": 124542,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/refresh-20261208-live/merged-wave22.csv",
+  "output_sha256": "08BCE3F75048A14605D2EA7A88A6D81741B924411E26BFB2536F8C7A4E14DA04",
+  "selected_sources": [
+    "alexchilton/santa-2026-rudolph-programs"
+  ],
+  "changes": [
+    {
+      "puzzle_id": "scored_0001",
+      "previous_instructions": 216,
+      "instructions": 214,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0004",
+      "previous_instructions": 200,
+      "instructions": 199,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0010",
+      "previous_instructions": 169,
+      "instructions": 167,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0020",
+      "previous_instructions": 229,
+      "instructions": 228,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0030",
+      "previous_instructions": 174,
+      "instructions": 173,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0033",
+      "previous_instructions": 201,
+      "instructions": 199,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0037",
+      "previous_instructions": 187,
+      "instructions": 183,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0043",
+      "previous_instructions": 201,
+      "instructions": 200,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0054",
+      "previous_instructions": 173,
+      "instructions": 170,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0057",
+      "previous_instructions": 202,
+      "instructions": 200,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0060",
+      "previous_instructions": 240,
+      "instructions": 239,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0067",
+      "previous_instructions": 248,
+      "instructions": 247,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0074",
+      "previous_instructions": 198,
+      "instructions": 196,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0090",
+      "previous_instructions": 165,
+      "instructions": 163,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0094",
+      "previous_instructions": 236,
+      "instructions": 235,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0110",
+      "previous_instructions": 152,
+      "instructions": 151,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0112",
+      "previous_instructions": 201,
+      "instructions": 200,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0117",
+      "previous_instructions": 183,
+      "instructions": 181,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0120",
+      "previous_instructions": 175,
+      "instructions": 174,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0123",
+      "previous_instructions": 203,
+      "instructions": 202,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0140",
+      "previous_instructions": 148,
+      "instructions": 147,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0155",
+      "previous_instructions": 211,
+      "instructions": 210,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0160",
+      "previous_instructions": 168,
+      "instructions": 166,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0165",
+      "previous_instructions": 229,
+      "instructions": 228,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0167",
+      "previous_instructions": 231,
+      "instructions": 230,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0179",
+      "previous_instructions": 191,
+      "instructions": 189,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0194",
+      "previous_instructions": 147,
+      "instructions": 146,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0204",
+      "previous_instructions": 193,
+      "instructions": 191,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0209",
+      "previous_instructions": 210,
+      "instructions": 209,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0218",
+      "previous_instructions": 263,
+      "instructions": 262,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0223",
+      "previous_instructions": 185,
+      "instructions": 184,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0242",
+      "previous_instructions": 150,
+      "instructions": 149,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0244",
+      "previous_instructions": 170,
+      "instructions": 169,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0249",
+      "previous_instructions": 240,
+      "instructions": 239,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0254",
+      "previous_instructions": 196,
+      "instructions": 195,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0255",
+      "previous_instructions": 257,
+      "instructions": 256,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0264",
+      "previous_instructions": 191,
+      "instructions": 190,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0268",
+      "previous_instructions": 183,
+      "instructions": 182,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0285",
+      "previous_instructions": 198,
+      "instructions": 197,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0287",
+      "previous_instructions": 175,
+      "instructions": 174,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0291",
+      "previous_instructions": 154,
+      "instructions": 153,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0306",
+      "previous_instructions": 245,
+      "instructions": 244,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0312",
+      "previous_instructions": 234,
+      "instructions": 233,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0315",
+      "previous_instructions": 209,
+      "instructions": 208,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0319",
+      "previous_instructions": 200,
+      "instructions": 199,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0331",
+      "previous_instructions": 233,
+      "instructions": 231,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0349",
+      "previous_instructions": 163,
+      "instructions": 161,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0352",
+      "previous_instructions": 210,
+      "instructions": 208,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0369",
+      "previous_instructions": 199,
+      "instructions": 197,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0370",
+      "previous_instructions": 249,
+      "instructions": 248,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0374",
+      "previous_instructions": 193,
+      "instructions": 192,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0375",
+      "previous_instructions": 190,
+      "instructions": 189,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0381",
+      "previous_instructions": 190,
+      "instructions": 189,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0384",
+      "previous_instructions": 136,
+      "instructions": 135,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0386",
+      "previous_instructions": 170,
+      "instructions": 169,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0391",
+      "previous_instructions": 183,
+      "instructions": 180,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0397",
+      "previous_instructions": 172,
+      "instructions": 168,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0405",
+      "previous_instructions": 259,
+      "instructions": 257,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0407",
+      "previous_instructions": 149,
+      "instructions": 148,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0408",
+      "previous_instructions": 146,
+      "instructions": 144,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0415",
+      "previous_instructions": 144,
+      "instructions": 143,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0426",
+      "previous_instructions": 133,
+      "instructions": 131,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0438",
+      "previous_instructions": 174,
+      "instructions": 173,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0440",
+      "previous_instructions": 171,
+      "instructions": 166,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0441",
+      "previous_instructions": 158,
+      "instructions": 157,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0442",
+      "previous_instructions": 161,
+      "instructions": 158,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0445",
+      "previous_instructions": 217,
+      "instructions": 215,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0446",
+      "previous_instructions": 233,
+      "instructions": 231,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0447",
+      "previous_instructions": 209,
+      "instructions": 207,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0448",
+      "previous_instructions": 194,
+      "instructions": 193,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0450",
+      "previous_instructions": 258,
+      "instructions": 257,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0466",
+      "previous_instructions": 169,
+      "instructions": 168,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0478",
+      "previous_instructions": 75,
+      "instructions": 74,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0480",
+      "previous_instructions": 134,
+      "instructions": 131,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0482",
+      "previous_instructions": 168,
+      "instructions": 167,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0491",
+      "previous_instructions": 171,
+      "instructions": 170,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0493",
+      "previous_instructions": 211,
+      "instructions": 209,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0497",
+      "previous_instructions": 159,
+      "instructions": 158,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0504",
+      "previous_instructions": 165,
+      "instructions": 163,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0508",
+      "previous_instructions": 182,
+      "instructions": 178,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0513",
+      "previous_instructions": 133,
+      "instructions": 130,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0518",
+      "previous_instructions": 176,
+      "instructions": 173,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0530",
+      "previous_instructions": 147,
+      "instructions": 146,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0544",
+      "previous_instructions": 162,
+      "instructions": 161,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0546",
+      "previous_instructions": 137,
+      "instructions": 136,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0551",
+      "previous_instructions": 165,
+      "instructions": 164,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0552",
+      "previous_instructions": 207,
+      "instructions": 206,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0565",
+      "previous_instructions": 200,
+      "instructions": 199,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0571",
+      "previous_instructions": 173,
+      "instructions": 171,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0572",
+      "previous_instructions": 213,
+      "instructions": 210,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0573",
+      "previous_instructions": 171,
+      "instructions": 170,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0580",
+      "previous_instructions": 205,
+      "instructions": 204,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0581",
+      "previous_instructions": 239,
+      "instructions": 238,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0588",
+      "previous_instructions": 126,
+      "instructions": 125,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0592",
+      "previous_instructions": 185,
+      "instructions": 183,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0593",
+      "previous_instructions": 217,
+      "instructions": 216,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0605",
+      "previous_instructions": 149,
+      "instructions": 148,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0610",
+      "previous_instructions": 251,
+      "instructions": 249,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0612",
+      "previous_instructions": 244,
+      "instructions": 243,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0636",
+      "previous_instructions": 235,
+      "instructions": 234,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0661",
+      "previous_instructions": 210,
+      "instructions": 209,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0663",
+      "previous_instructions": 163,
+      "instructions": 162,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0680",
+      "previous_instructions": 178,
+      "instructions": 177,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0690",
+      "previous_instructions": 247,
+      "instructions": 246,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0700",
+      "previous_instructions": 156,
+      "instructions": 155,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0706",
+      "previous_instructions": 166,
+      "instructions": 163,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0712",
+      "previous_instructions": 167,
+      "instructions": 165,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0719",
+      "previous_instructions": 237,
+      "instructions": 236,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0725",
+      "previous_instructions": 196,
+      "instructions": 194,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0729",
+      "previous_instructions": 261,
+      "instructions": 260,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0742",
+      "previous_instructions": 167,
+      "instructions": 166,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0762",
+      "previous_instructions": 252,
+      "instructions": 250,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0763",
+      "previous_instructions": 87,
+      "instructions": 86,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0764",
+      "previous_instructions": 183,
+      "instructions": 182,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0766",
+      "previous_instructions": 198,
+      "instructions": 195,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0771",
+      "previous_instructions": 242,
+      "instructions": 241,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0776",
+      "previous_instructions": 206,
+      "instructions": 205,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0786",
+      "previous_instructions": 229,
+      "instructions": 228,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0790",
+      "previous_instructions": 194,
+      "instructions": 193,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0793",
+      "previous_instructions": 188,
+      "instructions": 187,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0795",
+      "previous_instructions": 171,
+      "instructions": 167,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0796",
+      "previous_instructions": 207,
+      "instructions": 205,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0797",
+      "previous_instructions": 70,
+      "instructions": 69,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0802",
+      "previous_instructions": 159,
+      "instructions": 158,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0813",
+      "previous_instructions": 206,
+      "instructions": 205,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0815",
+      "previous_instructions": 186,
+      "instructions": 185,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0817",
+      "previous_instructions": 151,
+      "instructions": 148,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0827",
+      "previous_instructions": 167,
+      "instructions": 166,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0832",
+      "previous_instructions": 168,
+      "instructions": 167,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0844",
+      "previous_instructions": 242,
+      "instructions": 241,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0845",
+      "previous_instructions": 203,
+      "instructions": 202,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0848",
+      "previous_instructions": 236,
+      "instructions": 235,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0859",
+      "previous_instructions": 207,
+      "instructions": 206,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0865",
+      "previous_instructions": 219,
+      "instructions": 218,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0867",
+      "previous_instructions": 83,
+      "instructions": 82,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0899",
+      "previous_instructions": 196,
+      "instructions": 195,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0902",
+      "previous_instructions": 201,
+      "instructions": 200,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0905",
+      "previous_instructions": 217,
+      "instructions": 216,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0906",
+      "previous_instructions": 195,
+      "instructions": 193,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0912",
+      "previous_instructions": 197,
+      "instructions": 196,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0915",
+      "previous_instructions": 174,
+      "instructions": 170,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0916",
+      "previous_instructions": 209,
+      "instructions": 208,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0917",
+      "previous_instructions": 194,
+      "instructions": 193,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0918",
+      "previous_instructions": 200,
+      "instructions": 198,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0934",
+      "previous_instructions": 135,
+      "instructions": 134,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0939",
+      "previous_instructions": 207,
+      "instructions": 206,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0946",
+      "previous_instructions": 201,
+      "instructions": 200,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0953",
+      "previous_instructions": 167,
+      "instructions": 165,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0959",
+      "previous_instructions": 216,
+      "instructions": 215,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0969",
+      "previous_instructions": 137,
+      "instructions": 136,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0974",
+      "previous_instructions": 216,
+      "instructions": 214,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0979",
+      "previous_instructions": 160,
+      "instructions": 155,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0992",
+      "previous_instructions": 244,
+      "instructions": 243,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0998",
+      "previous_instructions": 177,
+      "instructions": 175,
+      "source": "work/refresh-20261208-live/datasets-new22/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    }
+  ],
+  "download_wave": {
+    "kernels_list": "work/refresh-20261208-live/kernels-live22.json",
+    "datasets_list": "work/refresh-20261208-live/datasets-live22.json",
+    "download_log": "work/refresh-20261208-live/download-log22.json",
+    "changed_kernel_count": 22,
+    "changed_dataset_count": 8,
+    "download_failures": 0
+  },
+  "submission": {
+    "ref": "59761599",
+    "status": "COMPLETE",
+    "public_score": 124542,
+    "local_score": 124542,
+    "exact_replay_matches": true,
+    "file": "work/refresh-20261208-live/merged-wave22.csv",
+    "message": "154 strict rows from wave22"
+  },
+  "leaderboard": {
+    "checked_at_utc": "2026-12-12T16:14:44Z",
+    "source": "Kaggle CLI",
+    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
+    "top3": [
+      {
+        "team_name": "Grinch's Ultimatum",
+        "score": 122044,
+        "team_id": 17392655,
+        "submission_date": "2026-12-12T12:23:32.123000"
+      },
+      {
+        "team_name": "Victor Mercklé",
+        "score": 122049,
+        "team_id": 17387552,
+        "submission_date": "2026-12-12T12:23:10.416000"
+      },
+      {
+        "team_name": "wata",
+        "score": 122139,
+        "team_id": 17386277,
+        "submission_date": "2026-12-12T15:04:33.393000"
+      }
+    ],
+    "best_score": 122044,
+    "best_team_name": "Grinch's Ultimatum",
+    "gap_to_verified_local": 2698,
+    "top1_reached": false,
+    "raw_capture": "work/refresh-20261208-live/leaderboard-wave22-cli.txt"
+  },
+  "audit_command": "$env:PYTHONPATH='src'; py -3.12 tools/harvest_audit.py --puzzles data/raw/puzzles.csv --frontier work/refresh-20261208-live/merged-wave21.csv --root work/refresh-20261208-live/datasets-new22 --root work/refresh-20261208-live/kernels-new22 --output work/refresh-20261208-live/merged-wave22.csv --report work/refresh-20261208-live/audit-wave22.json",
+  "replay_command": "$env:PYTHONPATH='src'; py -3.12 -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261208-live/merged-wave22.csv"
+}

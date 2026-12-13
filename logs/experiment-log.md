@@ -1376,3 +1376,11 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Exact replay passed all 1,000 rows at **124,773**. Output SHA-256: `8274C663EF115600DC1FAEF5FA05CDCB451AAF0E62F68F2A9DEE362DC7507FF4`.
 - Kaggle submission **59739228** returned **124,773**, matching local replay. The fresh CLI top three are `Grinch's Ultimatum` **122,054**, `Victor Mercklé` **122,059**, and `wata` **122,179**; the verified gap is **2,719** instructions and top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261212-wave21.json`, `evals/leaderboard-refresh-20261212T0800Z.json`, and raw artifacts under ignored `work/refresh-20261208-live/`.
+
+## 2026-12-12 16:14 UTC — frontier 124,542 and submission 59761599
+
+- The wave22 listing refresh found 22 changed kernels and 8 changed datasets; 29 unique complete candidate files were audited. Two malformed or partial files were skipped and no invalid candidate rows were accepted.
+- Alex Chilton's refreshed Rudolph dataset supplied 154 strict exact-valid reductions over 124,773.
+- Exact replay passed all 1,000 rows at **124,542**. Output SHA-256: `08BCE3F75048A14605D2EA7A88A6D81741B924411E26BFB2536F8C7A4E14DA04`.
+- Kaggle submission **59761599** returned **124,542**, matching local replay. The fresh CLI top three are `Grinch's Ultimatum` **122,044**, `Victor Mercklé` **122,049**, and `wata` **122,139**; the verified gap is **2,698** instructions and top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261212-wave22.json`, `evals/leaderboard-refresh-20261212T1614Z.json`, and raw artifacts under ignored `work/refresh-20261208-live/`.

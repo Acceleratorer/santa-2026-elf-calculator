@@ -2,9 +2,16 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-12 16:14 UTC
+## Current checkpoint — 2026-12-13 08:18 UTC
 
-The latest verified local portfolio is **124,542 instructions** across all 1,000 scored puzzles. Wave22 supplied **154 exact-valid strict reductions** over the 124,773 frontier. Independent replay passed every row, and Kaggle submission `59761599` returned **124,542**, matching local replay. The latest Kaggle CLI snapshot shows `Grinch's Ultimatum` at **122,044**, `Victor Mercklé` at **122,049**, and `wata` at **122,139**; the verified gap is **2,698 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261212-wave22.json`, `evals/leaderboard-refresh-20261212T1614Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,502 instructions** across all 1,000 scored puzzles. Wave23 supplied **35 exact-valid strict reductions** over the 124,542 frontier. Independent replay passed every row, and Kaggle submission `59797237` returned **124,502**, matching local replay. The latest Kaggle CLI snapshot shows `67` at **121,200**, `灭建国` at **121,778**, and `wata` at **121,897**; the verified gap is **3,302 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261213-wave23.json`, `evals/leaderboard-refresh-20261213T0818Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-13 wave23 frontier
+
+- Fresh Kaggle listings supplied 26 changed kernels and 7 changed datasets; 27 unique complete candidate files were exact-audited. Two malformed or partial files were skipped and no invalid candidate rows were accepted.
+- Alex Chilton's refreshed Rudolph dataset supplied 35 strict exact-valid rows, including `scored_0094`, `scored_0129`, `scored_0165`, `scored_0480`, `scored_0795`, and `scored_0915`; the full row list is in the eval JSON.
+- Exact replay passed all 1,000 rows at **124,502**. Output SHA-256: `00B2DD1F659C14580D25AA3C89CB775C073042BFC0B6966C116BD3B712DFE08`.
+- Kaggle submission **59797237** is COMPLETE at **124,502**, matching local replay. The latest public leaderboard top 1 is **121,200**; the verified gap is **3,302**. Evidence: `evals/live-refresh-20261213-wave23.json` and `evals/leaderboard-refresh-20261213T0818Z.json`.
 
 ## 2026-12-12 wave22 frontier
 

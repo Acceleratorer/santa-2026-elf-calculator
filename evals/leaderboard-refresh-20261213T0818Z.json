@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-13T08:18:28Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI",
+  "visibility": "public leaderboard",
+  "top3": [
+    {
+      "team_name": "67",
+      "score": 121200,
+      "team_id": 17432876,
+      "submission_date": null
+    },
+    {
+      "team_name": "灭建国",
+      "score": 121778,
+      "team_id": 17392655,
+      "submission_date": null
+    },
+    {
+      "team_name": "wata",
+      "score": 121897,
+      "team_id": 17386277,
+      "submission_date": null
+    }
+  ],
+  "best_score": 121200,
+  "second_score": 121778,
+  "third_score": 121897,
+  "best_team_name": "67",
+  "second_team_name": "灭建国",
+  "third_team_name": "wata",
+  "verified_local_frontier": 124502,
+  "gap_to_verified_local": 3302,
+  "top1_reached": false,
+  "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
+  "raw_capture": "work/refresh-20261208-live/leaderboard-wave23-cli.txt"
+}

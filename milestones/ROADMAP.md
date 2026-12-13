@@ -26,13 +26,21 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-12 08:00 UTC
+## Current status — 2026-12-12 16:14 UTC
 
-- Exact-valid frontier: **124,773** across 1,000 scored puzzles; submission `59739228` matched the local replay.
-- Public top 1 snapshot: **122,054** (`Grinch's Ultimatum`); verified gap: **2,719** instructions.
-- Wave21 audited 77 unique candidate files, accepted 9 strict Rudolph rows, and replayed valid across all 1,000 puzzles.
+- Exact-valid frontier: **124,542** across 1,000 scored puzzles; submission `59761599` matched the local replay.
+- Public top 1 snapshot: **122,044** (`Grinch's Ultimatum`); verified gap: **2,698** instructions.
+- Wave22 audited 29 unique candidate files, accepted 154 strict Rudolph rows, and replayed valid across all 1,000 puzzles.
 - The next search should target genuinely new synthesis states or newly published lineage bytes; repeated 124,782 copies are already deduplicated.
-- Evidence: `evals/live-refresh-20261212-wave21.json`, `evals/leaderboard-refresh-20261212T0800Z.json`, and `evals/current-baseline.json`.
+- Evidence: `evals/live-refresh-20261212-wave22.json`, `evals/leaderboard-refresh-20261212T1614Z.json`, and `evals/current-baseline.json`.
+
+## M17 — Submit the 124,542 frontier · complete
+
+- Audited 22 changed public kernels and 8 changed datasets; 29 unique complete candidate files were checked.
+- Accepted 154 strict exact-valid Rudolph row reductions; exact replay passed 1,000/1,000 rows.
+- Output hash: `08BCE3F75048A14605D2EA7A88A6D81741B924411E26BFB2536F8C7A4E14DA04`.
+- Submitted as Kaggle submission `59761599`; Kaggle returned **124,542**, matching exact replay.
+- The latest CLI leader is **122,044**, leaving a **2,698-instruction** gap. Top 1 remains unreached.
 
 ## M16 — Submit the 124,773 frontier · complete
 

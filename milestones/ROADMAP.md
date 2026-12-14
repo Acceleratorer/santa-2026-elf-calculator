@@ -26,20 +26,20 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-14 08:43 UTC
+## Current status — 2026-12-14 12:02 UTC
 
-- Exact-valid frontier: **124,502** across 1,000 scored puzzles; resubmission `59856746` matched the local replay.
-- Public top 1 snapshot: **120,300** (`67`); verified gap: **4,202** instructions.
-- Wave24 audited 7 unique candidate files and found 24 strict updates relative to wave23, but its merged output regressed to 124,468; the 124,502 frontier was retained.
+- Exact-valid frontier: **124,468** across 1,000 scored puzzles; submission `59865499` matched the local replay.
+- Public top 1 snapshot: **120,300** (`67`); verified gap: **4,168** instructions.
+- Wave24 audited 7 unique candidate files and accepted 24 strict exact-valid reductions, lowering the frontier from 124,502 to 124,468.
 - The next search should target genuinely new synthesis states or newly published lineage bytes; repeated copies are already deduplicated.
 - Evidence: `evals/live-refresh-20261214-wave24.json`, `evals/leaderboard-refresh-20261214T0843Z.json`, and `evals/current-baseline.json`.
 
-## M19 — Re-submit and verify the retained 124,502 frontier · complete
+## M19 — Submit the 124,468 wave24 frontier · complete
 
-- Wave24 was exact-valid but negative: 7 complete candidates yielded 124,468, so no frontier replacement was made.
-- Exact replay passed 1,000/1,000 rows for `merged-wave23.csv`.
-- Submitted `59856746`; Kaggle returned **124,502** with status COMPLETE.
-- The latest downloaded leaderboard top 1 is **120,300**, leaving a **4,202-instruction** gap.
+- Wave24 supplied 24 strict exact-valid reductions from 124,502; the merged portfolio replayed valid across all 1,000 puzzles.
+- Exact replay passed 1,000/1,000 rows for `merged-wave24.csv`.
+- Submitted `59865499`; Kaggle returned **124,468** with status COMPLETE.
+- The latest downloaded leaderboard top 1 is **120,300**, leaving a **4,168-instruction** gap.
 
 ## M18 — Submit the 124,502 frontier · complete
 

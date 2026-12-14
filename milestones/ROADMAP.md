@@ -26,13 +26,20 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-13 08:18 UTC
+## Current status — 2026-12-14 08:43 UTC
 
-- Exact-valid frontier: **124,502** across 1,000 scored puzzles; submission `59797237` matched the local replay.
-- Public top 1 snapshot: **121,200** (`67`); verified gap: **3,302** instructions.
-- Wave23 audited 27 unique candidate files, accepted 35 strict Rudolph rows, and replayed valid across all 1,000 puzzles.
-- The next search should target genuinely new synthesis states or newly published lineage bytes; repeated 124,782 copies are already deduplicated.
-- Evidence: `evals/live-refresh-20261213-wave23.json`, `evals/leaderboard-refresh-20261213T0818Z.json`, and `evals/current-baseline.json`.
+- Exact-valid frontier: **124,502** across 1,000 scored puzzles; resubmission `59856746` matched the local replay.
+- Public top 1 snapshot: **120,300** (`67`); verified gap: **4,202** instructions.
+- Wave24 audited 7 unique candidate files and found 24 strict updates relative to wave23, but its merged output regressed to 124,468; the 124,502 frontier was retained.
+- The next search should target genuinely new synthesis states or newly published lineage bytes; repeated copies are already deduplicated.
+- Evidence: `evals/live-refresh-20261214-wave24.json`, `evals/leaderboard-refresh-20261214T0843Z.json`, and `evals/current-baseline.json`.
+
+## M19 — Re-submit and verify the retained 124,502 frontier · complete
+
+- Wave24 was exact-valid but negative: 7 complete candidates yielded 124,468, so no frontier replacement was made.
+- Exact replay passed 1,000/1,000 rows for `merged-wave23.csv`.
+- Submitted `59856746`; Kaggle returned **124,502** with status COMPLETE.
+- The latest downloaded leaderboard top 1 is **120,300**, leaving a **4,202-instruction** gap.
 
 ## M18 — Submit the 124,502 frontier · complete
 

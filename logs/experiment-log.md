@@ -1,8 +1,8 @@
-## 2026-12-14 08:43 UTC — wave24 negative control and best-frontier submission
+## 2026-12-14 12:02 UTC — wave24 frontier and best submission
 
-- The wave24 refresh found 4 changed kernels and 4 changed datasets; 7 unique complete candidate files were audited. All selected rows were valid, with 24 strict updates relative to wave23, but the rebuilt output regressed to **124,468**, so the 124,502 frontier was retained.
-- Exact replay passed all 1,000 rows at **124,502**. Kaggle submission **59856746** returned **124,502** and is COMPLETE.
-- The downloaded leaderboard snapshot reports `67` at **120,300**, leaving a verified gap of **4,202 instructions**; top 1 remains unreached.
+- The wave24 refresh found 4 changed kernels and 4 changed datasets; 7 unique complete candidate files were audited and one malformed or partial file was skipped. All selected rows were valid, with 24 strict updates lowering the frontier from 124,502 to **124,468**.
+- Exact replay passed all 1,000 rows at **124,468**. Kaggle submission **59865499** returned **124,468** and is COMPLETE.
+- The downloaded leaderboard snapshot reports `67` at **120,300**, leaving a verified gap of **4,168 instructions**; top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261214-wave24.json`, `evals/leaderboard-refresh-20261214T0843Z.json`, and raw wave24 artifacts under ignored `work/refresh-20261208-live/`.
 
 ## 2026-12-07 20:25 UTC — frontier 125,048

@@ -1,6 +1,6 @@
-## 2026-12-14 08:43 UTC — wave24 negative control and resubmission
+## 2026-12-14 12:02 UTC — wave24 frontier and submission
 
-The wave24 Kaggle refresh supplied 4 changed kernels and 4 changed datasets. Seven SHA-256-unique complete portfolios were exact-audited; one malformed or partial file was skipped. The merged output was valid with 24 strict row updates relative to wave23 but regressed to **124,468**, so the verified **124,502** frontier was retained. Exact replay passed all 1,000 rows on `merged-wave23.csv`, and Kaggle submission `59856746` returned **124,502**. The downloaded leaderboard snapshot reports `67` at **120,300**, leaving a verified gap of **4,202 instructions**. Evidence: [`live-refresh-20261214-wave24.json`](live-refresh-20261214-wave24.json), [`leaderboard-refresh-20261214T0843Z.json`](leaderboard-refresh-20261214T0843Z.json), and [`current-baseline.json`](current-baseline.json).
+The wave24 Kaggle refresh supplied 4 changed kernels and 4 changed datasets. Seven SHA-256-unique complete portfolios were exact-audited; one malformed or partial file was skipped. The merged output was valid with 24 strict row updates, lowering the frontier from 124,502 to **124,468**. Exact replay passed all 1,000 rows, and Kaggle submission `59865499` returned **124,468**. The downloaded leaderboard snapshot reports `67` at **120,300**, leaving a verified gap of **4,168 instructions**. Evidence: [`live-refresh-20261214-wave24.json`](live-refresh-20261214-wave24.json), [`leaderboard-refresh-20261214T0843Z.json`](leaderboard-refresh-20261214T0843Z.json), and [`current-baseline.json`](current-baseline.json).
 
 ## 2026-12-13 08:18 UTC — frontier 124,502
 

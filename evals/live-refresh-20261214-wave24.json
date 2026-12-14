@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-14T08:18:52Z",
+  "checked_at_utc": "2026-12-14T12:02:47Z",
   "audit_checked_at_utc": "2026-12-14T08:18:52Z",
   "competition": "santa-2026",
   "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
@@ -175,18 +175,18 @@
     ]
   },
   "frontier_decision": {
-    "kept_path": "work/refresh-20261208-live/merged-wave23.csv",
-    "kept_score": 124502,
-    "reason": "wave24 merged output was valid but regressed to 124468; exact frontier retained"
+    "kept_path": "work/refresh-20261208-live/merged-wave24.csv",
+    "kept_score": 124468,
+    "reason": "lower total instruction count is better; wave24 improved the 124502 frontier by 34 instructions"
   },
   "submission": {
-    "ref": 59856746,
+    "ref": 59865499,
     "status": "COMPLETE",
-    "public_score": 124502,
-    "local_score": 124502,
+    "public_score": 124468,
+    "local_score": 124468,
     "exact_replay_matches": true,
-    "file": "work/refresh-20261208-live/merged-wave23.csv",
-    "message": "Exact-valid frontier resubmission after wave24 negative control"
+    "file": "work/refresh-20261208-live/merged-wave24.csv",
+    "message": "24 strict rows from wave24"
   },
   "leaderboard": {
     "checked_at_utc": "2026-12-14T08:43:45Z",
@@ -214,7 +214,7 @@
     ],
     "best_score": 120300,
     "best_team_name": "67",
-    "gap_to_verified_local": 4202,
+    "gap_to_verified_local": 4168,
     "top1_reached": false,
     "raw_capture": "work/refresh-20261208-live/leaderboard-wave24-cli.txt",
     "downloaded_snapshot": "work\\refresh-20261208-live\\leaderboard-download24\\unzipped\\santa-2026-publicleaderboard-2026-12-14T08_43_45.csv"

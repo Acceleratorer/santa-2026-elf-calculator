@@ -26,13 +26,19 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-14 13:35 UTC
+## Current status — 2026-12-14 14:50 UTC
 
-- Exact-valid frontier: **124,467** across 1,000 scored puzzles; submission `59869457` matched the local replay.
+- Exact-valid frontier: **124,467** across 1,000 scored puzzles; submission `59869457` remains the matching COMPLETE submission.
 - Public top 1 snapshot: **120,300** (`67`); verified gap: **4,167** instructions.
-- Wave25 audited 43 unique candidate files, accepted one strict exact-valid reduction (`scored_0744`), and replayed valid across all 1,000 puzzles.
+- Wave26 audited 14 unique candidate files and found 0 strict updates; its valid output was byte-identical to the wave25 frontier.
 - The next search should target genuinely new synthesis states or newly published lineage bytes; repeated copies are already deduplicated.
-- Evidence: `evals/live-refresh-20261214-wave25.json`, `evals/leaderboard-refresh-20261214T1335Z.json`, and `evals/current-baseline.json`.
+- Evidence: `evals/live-refresh-20261214-wave26-negative.json`, `evals/live-refresh-20261214-wave25.json`, and `evals/current-baseline.json`.
+
+## M21 — Record wave26 negative control · complete
+
+- Wave26 supplied 14 complete candidate portfolios, 0 invalid rows, and 0 strict updates over 124,467.
+- Exact replay stayed valid and byte-identical; no duplicate Kaggle submission was made.
+- The latest verified gap remains **4,167 instructions**.
 
 ## M20 — Submit the 124,467 wave25 frontier · complete
 

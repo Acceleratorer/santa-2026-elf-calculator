@@ -1,3 +1,7 @@
+## 2026-12-14 17:24 UTC — wave28 frontier and submission
+
+The wave28 Kaggle refresh supplied 13 changed kernels and 9 changed datasets. Eighteen SHA-256-unique complete portfolios were exact-audited; all selected rows were valid. Alex Chilton's refreshed Rudolph dataset supplied `scored_0096` (161→160), lowering the frontier from 124,467 to **124,466**. Exact replay passed all 1,000 rows, and Kaggle submission `59879492` returned **124,466**. The downloaded leaderboard snapshot reports `67` at **120,200**, leaving a verified gap of **4,266 instructions**. Evidence: [`live-refresh-20261214-wave28.json`](live-refresh-20261214-wave28.json), [`leaderboard-refresh-20261214T1724Z.json`](leaderboard-refresh-20261214T1724Z.json), and [`current-baseline.json`](current-baseline.json).
+
 ## 2026-12-14 15:21 UTC — wave27 negative control
 
 The wave27 refresh supplied 2 changed kernels and 2 changed datasets. Two SHA-256-unique complete portfolios were exact-audited; all selected rows were valid and **0 strict updates** beat the 124,467 frontier. The rebuilt output was byte-identical, so the existing Kaggle submission `59869457` was retained and no duplicate submission was made. Evidence: [`live-refresh-20261214-wave27-negative.json`](live-refresh-20261214-wave27-negative.json), [`live-refresh-20261214-wave26-negative.json`](live-refresh-20261214-wave26-negative.json), and [`current-baseline.json`](current-baseline.json).

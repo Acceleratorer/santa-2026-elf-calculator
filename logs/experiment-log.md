@@ -1,3 +1,9 @@
+## 2026-12-14 14:50 UTC — wave26 negative control
+
+- The wave26 refresh found 15 changed kernels and 8 changed datasets; 14 unique complete candidate files were audited. One malformed or partial file was skipped, no invalid candidate rows were accepted, and 0 strict updates beat the 124,467 frontier.
+- The rebuilt output was valid and byte-identical to wave25 at SHA-256 `16D32CF1C8DC1EA07FDEED23A559122B18B6BA5FA1FFB25B532F609477A38D92`. Existing submission `59869457` already matches, so no duplicate submission was made.
+- Evidence: `evals/live-refresh-20261214-wave26-negative.json` and raw wave26 artifacts under ignored `work/refresh-20261208-live/`.
+
 ## 2026-12-14 13:35 UTC — wave25 frontier and submission
 
 - The wave25 refresh found 33 changed kernels and 20 changed datasets; 43 unique complete candidate files were audited. One malformed or partial file was skipped and no invalid candidate rows were accepted. Alex Chilton's refreshed Rudolph output supplied `scored_0744` (261→260), lowering the frontier from 124,468 to **124,467**.

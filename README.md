@@ -2,9 +2,15 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-14 15:21 UTC
+## Current checkpoint — 2026-12-14 17:24 UTC
 
-The latest verified local portfolio remains **124,467 instructions** across all 1,000 scored puzzles. Wave27 was an exact-valid negative control with 0 strict updates and a byte-identical output, so the wave25 frontier remains current. Kaggle submission `59869457` is COMPLETE at **124,467**. The latest Kaggle CLI snapshot shows `67` at **120,300**, `KaizaburoChubachi` at **121,100**, and `灭建国` at **121,778**; the verified gap is **4,167 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261214-wave27-negative.json`, `evals/live-refresh-20261214-wave25.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,466 instructions** across all 1,000 scored puzzles. Wave28 supplied **1 exact-valid strict reduction**, lowering the 124,467 frontier by 1 instruction. Independent replay passed every row, and Kaggle submission `59879492` returned **124,466**, matching local replay. The latest Kaggle CLI snapshot shows `67` at **120,200**, `KaizaburoChubachi` at **121,100**, and `灭建国` at **121,778**; the verified gap is **4,266 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261214-wave28.json`, `evals/leaderboard-refresh-20261214T1724Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-14 wave28 frontier
+
+- Thirteen changed kernels and nine changed datasets produced 18 unique complete candidate files. All selected rows were valid; Alex Chilton's refreshed Rudolph dataset supplied `scored_0096` (161→160), lowering the frontier from 124,467 to **124,466**.
+- Exact replay passed all 1,000 rows at **124,466**. Output SHA-256: `15B1D30F4EA693D10DD4453454794ADB6986B17F8AEF444A71E5079B938A1686`.
+- Kaggle submission **59879492** is COMPLETE at **124,466**. The fresh downloaded leaderboard snapshot has top 1 `67` at **120,200**, leaving a **4,266-instruction** gap. Evidence: `evals/live-refresh-20261214-wave28.json` and `evals/leaderboard-refresh-20261214T1724Z.json`.
 
 ## 2026-12-14 wave27 negative control
 

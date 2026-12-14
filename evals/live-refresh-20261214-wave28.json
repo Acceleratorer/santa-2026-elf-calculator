@@ -1,0 +1,78 @@
+{
+  "checked_at_utc": "2026-12-14T17:24:16Z",
+  "audit_checked_at_utc": "2026-12-14T17:11:17Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_before": {
+    "score": 124467,
+    "path": "work/refresh-20261208-live/merged-wave25.csv",
+    "sha256": "16d32cf1c8dc1ea07fdeed23a559122b18b6ba5fa1ffb25b532f609477a38d92"
+  },
+  "candidate_files_unique": 18,
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "verified_local_score": 124466,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/refresh-20261208-live/merged-wave28.csv",
+  "output_sha256": "15B1D30F4EA693D10DD4453454794ADB6986B17F8AEF444A71E5079B938A1686",
+  "changes": [
+    {
+      "puzzle_id": "scored_0096",
+      "previous_instructions": 161,
+      "instructions": 160,
+      "source": "work/refresh-20261208-live/datasets-new28/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    }
+  ],
+  "download_wave": {
+    "kernels_list": "work/refresh-20261208-live/kernels-live28.json",
+    "datasets_list": "work/refresh-20261208-live/datasets-live28.json",
+    "download_log": "work/refresh-20261208-live/download-log28.json",
+    "changed_kernel_count": 13,
+    "changed_dataset_count": 9,
+    "download_failures": 0
+  },
+  "submission": {
+    "ref": 59879492,
+    "status": "COMPLETE",
+    "public_score": 124466,
+    "local_score": 124466,
+    "exact_replay_matches": true,
+    "file": "work/refresh-20261208-live/merged-wave28.csv",
+    "message": "1 strict row from wave28"
+  },
+  "leaderboard": {
+    "checked_at_utc": "2026-12-14T17:24:16Z",
+    "source": "Kaggle CLI",
+    "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download28",
+    "top3": [
+      {
+        "team_name": "67",
+        "score": 120200,
+        "team_id": 17432876,
+        "submission_date": "2026-12-14 15:44:02"
+      },
+      {
+        "team_name": "KaizaburoChubachi",
+        "score": 121100,
+        "team_id": 17386520,
+        "submission_date": "2026-12-13 23:05:16"
+      },
+      {
+        "team_name": "灭建国",
+        "score": 121778,
+        "team_id": 17392655,
+        "submission_date": "2026-12-13 03:58:05"
+      }
+    ],
+    "best_score": 120200,
+    "best_team_name": "67",
+    "gap_to_verified_local": 4266,
+    "top1_reached": false,
+    "raw_capture": "work/refresh-20261208-live/leaderboard-wave28-cli.txt",
+    "downloaded_snapshot": "work\\refresh-20261208-live\\leaderboard-download28\\unzipped\\santa-2026-publicleaderboard-2026-12-14T17_24_16.csv"
+  },
+  "audit_command": "$env:PYTHONPATH='src'; py -3.12 tools/harvest_audit.py --puzzles data/raw/puzzles.csv --frontier work/refresh-20261208-live/merged-wave25.csv --root work/refresh-20261208-live/datasets-new28 --root work/refresh-20261208-live/kernels-new28 --output work/refresh-20261208-live/merged-wave28.csv --report work/refresh-20261208-live/audit-wave28.json",
+  "replay_command": "$env:PYTHONPATH='src'; py -3.12 -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261208-live/merged-wave28.csv"
+}

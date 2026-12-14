@@ -26,13 +26,20 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 - Kaggle CLI at 12:01 UTC still reports `Smart Santa 🎅` at 122,651; the verified gap is 2,580 and top 1 remains unreached.
 - Evidence: `evals/harvest-20261204-postmerge-current.json` and `evals/leaderboard-refresh-20261203T1201Z.json`.
 
-## Current status — 2026-12-14 15:21 UTC
+## Current status — 2026-12-14 17:24 UTC
 
-- Exact-valid frontier: **124,467** across 1,000 scored puzzles; submission `59869457` remains the matching COMPLETE submission.
-- Public top 1 snapshot: **120,300** (`67`); verified gap: **4,167** instructions.
-- Wave27 audited 2 unique candidate files and found 0 strict updates; its valid output was byte-identical to the wave25 frontier.
+- Exact-valid frontier: **124,466** across 1,000 scored puzzles; submission `59879492` matched the local replay.
+- Public top 1 snapshot: **120,200** (`67`); verified gap: **4,266** instructions.
+- Wave28 audited 18 unique candidate files and accepted one strict exact-valid reduction (`scored_0096`), lowering the frontier from 124,467 to 124,466.
 - The next search should target genuinely new synthesis states or newly published lineage bytes; repeated copies are already deduplicated.
-- Evidence: `evals/live-refresh-20261214-wave27-negative.json`, `evals/live-refresh-20261214-wave26-negative.json`, and `evals/current-baseline.json`.
+- Evidence: `evals/live-refresh-20261214-wave28.json`, `evals/leaderboard-refresh-20261214T1724Z.json`, and `evals/current-baseline.json`.
+
+## M23 — Submit the 124,466 wave28 frontier · complete
+
+- Wave28 supplied one strict exact-valid reduction from 124,467; the merged portfolio replayed valid across all 1,000 puzzles.
+- Exact replay passed 1,000/1,000 rows for `merged-wave28.csv`.
+- Submitted `59879492`; Kaggle returned **124,466** with status COMPLETE.
+- The latest downloaded leaderboard top 1 is **120,200**, leaving a **4,266-instruction** gap.
 
 ## M22 — Record wave27 negative control · complete
 

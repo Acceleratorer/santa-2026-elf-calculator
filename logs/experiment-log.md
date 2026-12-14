@@ -1,3 +1,10 @@
+## 2026-12-14 13:35 UTC — wave25 frontier and submission
+
+- The wave25 refresh found 33 changed kernels and 20 changed datasets; 43 unique complete candidate files were audited. One malformed or partial file was skipped and no invalid candidate rows were accepted. Alex Chilton's refreshed Rudolph output supplied `scored_0744` (261→260), lowering the frontier from 124,468 to **124,467**.
+- Exact replay passed all 1,000 rows at **124,467**. Kaggle submission **59869457** returned **124,467** and is COMPLETE.
+- The downloaded leaderboard snapshot reports `67` at **120,300**, leaving a verified gap of **4,167 instructions**; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261214-wave25.json`, `evals/leaderboard-refresh-20261214T1335Z.json`, and raw wave25 artifacts under ignored `work/refresh-20261208-live/`.
+
 ## 2026-12-14 12:02 UTC — wave24 frontier and best submission
 
 - The wave24 refresh found 4 changed kernels and 4 changed datasets; 7 unique complete candidate files were audited and one malformed or partial file was skipped. All selected rows were valid, with 24 strict updates lowering the frontier from 124,502 to **124,468**.

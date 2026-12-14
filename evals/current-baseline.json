@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-14T14:50:46Z",
+  "checked_at_utc": "2026-12-14T15:21:41Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 124467,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261214-wave26-negative.json",
+  "latest_refresh": "evals/live-refresh-20261214-wave27-negative.json",
   "current_frontier": {
     "score": 124467,
     "output_path": "work/refresh-20261208-live/merged-wave25.csv",
@@ -3193,5 +3193,19 @@
     "submission_ref": "59869457",
     "duplicate_submission_skipped": true,
     "checked_at_utc": "2026-12-14T14:50:46Z"
+  },
+  "latest_wave27": {
+    "record": "evals/live-refresh-20261214-wave27-negative.json",
+    "candidate_files_unique": 2,
+    "skipped_file_count": 0,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "score": 124467,
+    "valid": true,
+    "output_sha256": "16d32cf1c8dc1ea07fdeed23a559122b18b6ba5fa1ffb25b532f609477a38d92",
+    "byte_identical_to_frontier": true,
+    "submission_ref": "59869457",
+    "duplicate_submission_skipped": true,
+    "checked_at_utc": "2026-12-14T15:21:41Z"
   }
 }

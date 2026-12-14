@@ -1,3 +1,7 @@
+## 2026-12-14 15:21 UTC — wave27 negative control
+
+The wave27 refresh supplied 2 changed kernels and 2 changed datasets. Two SHA-256-unique complete portfolios were exact-audited; all selected rows were valid and **0 strict updates** beat the 124,467 frontier. The rebuilt output was byte-identical, so the existing Kaggle submission `59869457` was retained and no duplicate submission was made. Evidence: [`live-refresh-20261214-wave27-negative.json`](live-refresh-20261214-wave27-negative.json), [`live-refresh-20261214-wave26-negative.json`](live-refresh-20261214-wave26-negative.json), and [`current-baseline.json`](current-baseline.json).
+
 ## 2026-12-14 14:50 UTC — wave26 negative control
 
 The wave26 refresh supplied 15 changed kernels and 8 changed datasets. Fourteen SHA-256-unique complete portfolios were exact-audited; one malformed or partial file was skipped, no invalid candidate rows were accepted, and **0 strict updates** beat the 124,467 frontier. The rebuilt output was byte-identical, so the existing Kaggle submission `59869457` was retained and no duplicate submission was made. Evidence: [`live-refresh-20261214-wave26-negative.json`](live-refresh-20261214-wave26-negative.json), [`live-refresh-20261214-wave25.json`](live-refresh-20261214-wave25.json), and [`current-baseline.json`](current-baseline.json).

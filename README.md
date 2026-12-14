@@ -2,9 +2,15 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-13 08:18 UTC
+## Current checkpoint — 2026-12-14 08:43 UTC
 
-The latest verified local portfolio is **124,502 instructions** across all 1,000 scored puzzles. Wave23 supplied **35 exact-valid strict reductions** over the 124,542 frontier. Independent replay passed every row, and Kaggle submission `59797237` returned **124,502**, matching local replay. The latest Kaggle CLI snapshot shows `67` at **121,200**, `灭建国` at **121,778**, and `wata` at **121,897**; the verified gap is **3,302 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261213-wave23.json`, `evals/leaderboard-refresh-20261213T0818Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio remains **124,502 instructions** across all 1,000 scored puzzles. The wave24 refresh was a valid negative control at **124,468**, so the 124,502 wave23 frontier was retained. Exact replay passed every row, and Kaggle submission `59856746` returned **124,502**, matching local replay. The latest Kaggle CLI snapshot shows `67` at **120,300**, `KaizaburoChubachi` at **121,100**, and `灭建国` at **121,778**; the verified gap is **4,202 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261214-wave24.json`, `evals/leaderboard-refresh-20261214T0843Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-14 wave24 negative control
+
+- Four changed kernels and four changed datasets produced 7 unique complete candidate files. All selected rows were valid; the merged wave24 output supplied 24 strict updates relative to the wave23 frontier but regressed to **124,468** because its candidate mix displaced shorter rows.
+- Exact replay of the retained `merged-wave23.csv` passed all 1,000 rows at **124,502**. Output SHA-256: `00B2DD1F659C14580D25AA3C89CB775C073042BFC0B6966C116BD3B712DFE08`.
+- Kaggle submission **59856746** is COMPLETE at **124,502**. The fresh downloaded leaderboard snapshot has top 1 `67` at **120,300**, leaving a **4,202-instruction** gap. Evidence: `evals/live-refresh-20261214-wave24.json` and `evals/leaderboard-refresh-20261214T0843Z.json`.
 
 ## 2026-12-13 wave23 frontier
 

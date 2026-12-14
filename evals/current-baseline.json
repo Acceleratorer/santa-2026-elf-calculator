@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-13T08:18:28Z",
+  "checked_at_utc": "2026-12-14T08:43:45Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 124502,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261213-wave23.json",
+  "latest_refresh": "evals/live-refresh-20261214-wave24.json",
   "current_frontier": {
     "score": 124502,
     "output_path": "work/refresh-20261208-live/merged-wave23.csv",
@@ -3183,7 +3183,23 @@
     "score": 124502,
     "valid": true,
     "output_sha256": "00b2dd1f659c14580d25aa3c89cb775c073042bfc0b6966c116bd3b712dfe08",
-    "submission_ref": "59797237",
-    "checked_at_utc": "2026-12-13T08:18:28Z"
+    "submission_ref": "59856746",
+    "checked_at_utc": "2026-12-13T08:18:28Z",
+    "resubmission_ref": "59797237",
+    "resubmitted_at_utc": "2026-12-14T08:35:28Z"
+  },
+  "latest_wave24": {
+    "record": "evals/live-refresh-20261214-wave24.json",
+    "candidate_files_unique": 7,
+    "skipped_file_count": 1,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 24,
+    "score": 124468,
+    "valid": true,
+    "output_sha256": "d2de4f0f2c81fc391fe14956776141b53cc8d729e0a34b46f22ae05ba6769378",
+    "frontier_retained_score": 124502,
+    "submission_ref": "59856746",
+    "checked_at_utc": "2026-12-14T07:54:50Z",
+    "note": "Wave24 was a valid negative control; the submitted frontier remains merged-wave23.csv at 124502."
   }
 }

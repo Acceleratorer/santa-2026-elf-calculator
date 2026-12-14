@@ -1,0 +1,224 @@
+{
+  "checked_at_utc": "2026-12-14T08:18:52Z",
+  "audit_checked_at_utc": "2026-12-14T08:18:52Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_before": {
+    "score": 124502,
+    "path": "work/refresh-20261208-live/merged-wave23.csv",
+    "sha256": "00b2dd1f659c14580d25aa3c89cb775c073042bfc0b6966c116bd3b712dfe08d"
+  },
+  "candidate_files_unique": 7,
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 24,
+  "verified_local_score": 124468,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/refresh-20261208-live/merged-wave24.csv",
+  "output_sha256": "D2DE4F0F2C81FC391FE14956776141B53CC8D729E0A34B46F22AE05BA6769378",
+  "changes": [
+    {
+      "puzzle_id": "scored_0139",
+      "previous_instructions": 166,
+      "instructions": 164,
+      "source": "work/refresh-20261208-live/datasets-new24/georgymamarin__santa-2026-two-program-lineages/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0295",
+      "previous_instructions": 106,
+      "instructions": 105,
+      "source": "work/refresh-20261208-live/datasets-new24/georgymamarin__santa-2026-two-program-lineages/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0410",
+      "previous_instructions": 170,
+      "instructions": 168,
+      "source": "work/refresh-20261208-live/datasets-new24/georgymamarin__santa-2026-two-program-lineages/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0633",
+      "previous_instructions": 155,
+      "instructions": 153,
+      "source": "work/refresh-20261208-live/datasets-new24/georgymamarin__santa-2026-two-program-lineages/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0724",
+      "previous_instructions": 154,
+      "instructions": 151,
+      "source": "work/refresh-20261208-live/datasets-new24/georgymamarin__santa-2026-two-program-lineages/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0754",
+      "previous_instructions": 158,
+      "instructions": 156,
+      "source": "work/refresh-20261208-live/datasets-new24/georgymamarin__santa-2026-two-program-lineages/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0781",
+      "previous_instructions": 228,
+      "instructions": 227,
+      "source": "work/refresh-20261208-live/datasets-new24/georgymamarin__santa-2026-two-program-lineages/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0848",
+      "previous_instructions": 235,
+      "instructions": 234,
+      "source": "work/refresh-20261208-live/datasets-new24/georgymamarin__santa-2026-two-program-lineages/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0915",
+      "previous_instructions": 170,
+      "instructions": 169,
+      "source": "work/refresh-20261208-live/datasets-new24/georgymamarin__santa-2026-two-program-lineages/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0932",
+      "previous_instructions": 201,
+      "instructions": 199,
+      "source": "work/refresh-20261208-live/datasets-new24/georgymamarin__santa-2026-two-program-lineages/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0120",
+      "previous_instructions": 174,
+      "instructions": 173,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0139",
+      "previous_instructions": 164,
+      "instructions": 163,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0268",
+      "previous_instructions": 182,
+      "instructions": 181,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0294",
+      "previous_instructions": 139,
+      "instructions": 138,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0319",
+      "previous_instructions": 199,
+      "instructions": 196,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0415",
+      "previous_instructions": 143,
+      "instructions": 141,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0606",
+      "previous_instructions": 147,
+      "instructions": 146,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0633",
+      "previous_instructions": 153,
+      "instructions": 152,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0638",
+      "previous_instructions": 249,
+      "instructions": 248,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0689",
+      "previous_instructions": 169,
+      "instructions": 168,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0747",
+      "previous_instructions": 137,
+      "instructions": 136,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0774",
+      "previous_instructions": 258,
+      "instructions": 257,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0857",
+      "previous_instructions": 194,
+      "instructions": 193,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0864",
+      "previous_instructions": 167,
+      "instructions": 166,
+      "source": "work/refresh-20261208-live/datasets-new24/ishankarnick__santa-2026-frontier-programs/submission.csv"
+    }
+  ],
+  "download_wave": {
+    "kernels_list": "work/refresh-20261208-live/kernels-live24.json",
+    "datasets_list": "work/refresh-20261208-live/datasets-live24.json",
+    "download_log": "work/refresh-20261208-live/download-log24.json",
+    "changed_kernel_count": 4,
+    "changed_dataset_count": 4,
+    "download_failures": 1,
+    "failed_refs": [
+      "ishankarnick/santa-2026-frontier-programs"
+    ]
+  },
+  "frontier_decision": {
+    "kept_path": "work/refresh-20261208-live/merged-wave23.csv",
+    "kept_score": 124502,
+    "reason": "wave24 merged output was valid but regressed to 124468; exact frontier retained"
+  },
+  "submission": {
+    "ref": 59856746,
+    "status": "COMPLETE",
+    "public_score": 124502,
+    "local_score": 124502,
+    "exact_replay_matches": true,
+    "file": "work/refresh-20261208-live/merged-wave23.csv",
+    "message": "Exact-valid frontier resubmission after wave24 negative control"
+  },
+  "leaderboard": {
+    "checked_at_utc": "2026-12-14T08:43:45Z",
+    "source": "Kaggle CLI",
+    "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download24",
+    "top3": [
+      {
+        "team_name": "67",
+        "score": 120300,
+        "team_id": 17432876,
+        "submission_date": "2026-12-13 21:09:45"
+      },
+      {
+        "team_name": "KaizaburoChubachi",
+        "score": 121100,
+        "team_id": 17386520,
+        "submission_date": "2026-12-13 23:05:16"
+      },
+      {
+        "team_name": "灭建国",
+        "score": 121778,
+        "team_id": 17392655,
+        "submission_date": "2026-12-13 03:58:05"
+      }
+    ],
+    "best_score": 120300,
+    "best_team_name": "67",
+    "gap_to_verified_local": 4202,
+    "top1_reached": false,
+    "raw_capture": "work/refresh-20261208-live/leaderboard-wave24-cli.txt",
+    "downloaded_snapshot": "work\\refresh-20261208-live\\leaderboard-download24\\unzipped\\santa-2026-publicleaderboard-2026-12-14T08_43_45.csv"
+  },
+  "audit_command": "$env:PYTHONPATH='src'; py -3.12 tools/harvest_audit.py --puzzles data/raw/puzzles.csv --frontier work/refresh-20261208-live/merged-wave23.csv --root work/refresh-20261208-live/datasets-new24 --root work/refresh-20261208-live/kernels-new24 --output work/refresh-20261208-live/merged-wave24.csv --report work/refresh-20261208-live/audit-wave24.json",
+  "replay_command": "$env:PYTHONPATH='src'; py -3.12 -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261208-live/merged-wave23.csv"
+}

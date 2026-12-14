@@ -1,3 +1,9 @@
+## 2026-12-14 15:21 UTC — wave27 negative control
+
+- The wave27 refresh found 2 changed kernels and 2 changed datasets; 2 unique complete candidate files were audited. All selected rows were valid and 0 strict updates beat the 124,467 frontier.
+- The rebuilt output was valid and byte-identical to wave25 at SHA-256 `16D32CF1C8DC1EA07FDEED23A559122B18B6BA5FA1FFB25B532F609477A38D92`. Existing submission `59869457` already matches, so no duplicate submission was made.
+- Evidence: `evals/live-refresh-20261214-wave27-negative.json` and raw wave27 artifacts under ignored `work/refresh-20261208-live/`.
+
 ## 2026-12-14 14:50 UTC — wave26 negative control
 
 - The wave26 refresh found 15 changed kernels and 8 changed datasets; 14 unique complete candidate files were audited. One malformed or partial file was skipped, no invalid candidate rows were accepted, and 0 strict updates beat the 124,467 frontier.
@@ -346,7 +352,7 @@ artifacts and also found zero strict updates; its compact provenance is kept in
 - Compiled Atakan Aldemir's Apache-2.0 `elf_block_rebuild` source from the Goodpjw dataset and ran it for one second each on the 20 practice puzzles with the largest measured headroom. Every returned program replayed; none was strictly shorter than the 32,649-instruction practice baseline.
 - The source hashes, parameters, sample IDs, input hash, and runtime are in `evals/block-rebuild-practice-pilot-2026-11-27T1520Z.json`. The trial output matched the baseline byte-for-byte and was discarded.
 
-## 2026-11-27 15:30 UTC — test shared synthesis on practice
+## 2026-11-27 15:21 UTC — test shared synthesis on practice
 
 - Ran the Apache-2.0 from-scratch shared-synthesis stage on the three practice puzzles with the largest measured headroom. It generated longer programs and no strict savings; the 32,649-instruction practice portfolio stayed unchanged.
 - Parameters, source hashes, generated lengths, and replay result are in `evals/shared-synthesis-practice-pilot-2026-11-27T1530Z.json`. The duplicate output was discarded.

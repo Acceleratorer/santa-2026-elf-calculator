@@ -2,9 +2,15 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-14 14:50 UTC
+## Current checkpoint — 2026-12-14 15:21 UTC
 
-The latest verified local portfolio remains **124,467 instructions** across all 1,000 scored puzzles. Wave26 was an exact-valid negative control with 0 strict updates and a byte-identical output, so the wave25 frontier remains current. Kaggle submission `59869457` is COMPLETE at **124,467**. The latest Kaggle CLI snapshot shows `67` at **120,300**, `KaizaburoChubachi` at **121,100**, and `灭建国` at **121,778**; the verified gap is **4,167 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261214-wave26-negative.json`, `evals/live-refresh-20261214-wave25.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio remains **124,467 instructions** across all 1,000 scored puzzles. Wave27 was an exact-valid negative control with 0 strict updates and a byte-identical output, so the wave25 frontier remains current. Kaggle submission `59869457` is COMPLETE at **124,467**. The latest Kaggle CLI snapshot shows `67` at **120,300**, `KaizaburoChubachi` at **121,100**, and `灭建国` at **121,778**; the verified gap is **4,167 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261214-wave27-negative.json`, `evals/live-refresh-20261214-wave25.json`, and `evals/current-baseline.json`.
+
+## 2026-12-14 wave27 negative control
+
+- Two changed kernels and two changed datasets produced 2 unique complete candidate files. All selected rows were valid and no strict row update beat the 124,467 frontier.
+- The rebuilt wave27 output was valid across all 1,000 rows and byte-identical to wave25 (SHA-256 `16D32CF1C8DC1EA07FDEED23A559122B18B6BA5FA1FFB25B532F609477A38D92`). The existing submission `59869457` already contains this exact score, so no duplicate submission was made.
+- Evidence: `evals/live-refresh-20261214-wave27-negative.json` and raw wave27 artifacts under ignored `work/refresh-20261208-live/`.
 
 ## 2026-12-14 wave26 negative control
 

@@ -1,24 +1,24 @@
 {
-  "checked_at_utc": "2026-12-14T17:24:16Z",
+  "checked_at_utc": "2026-12-15T12:43:01Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124466,
+  "verified_local_score": 124461,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261214-wave28.json",
+  "latest_refresh": "evals/live-refresh-20261215-wave29.json",
   "current_frontier": {
-    "score": 124466,
-    "output_path": "work/refresh-20261208-live/merged-wave28.csv",
-    "output_sha256": "15b1d30f4ea693d10dd4453454794adb6986b17f8aef444a71e5079b938a1686",
-    "strict_improvements": 1,
-    "changed_puzzles_count": 1,
-    "source_artifact_sha256": "68acd4b8d105c889e13ed57a630e75c143c548f93c674bd0eb30e0f61db2e277",
+    "score": 124461,
+    "output_path": "work/refresh-20261208-live/merged-wave29.csv",
+    "output_sha256": "9355020f0a40e66d9db8943c78b295ed8eca25e614451d2f687af12c7cf359cd",
+    "strict_improvements": 5,
+    "changed_puzzles_count": 5,
+    "source_artifact_sha256": "34748d825c63b71eebc81c6621309aa2c518f982bcf1993c4a2708a2701d2473",
     "source_ref": "alexchilton/santa-2026-rudolph-programs",
-    "source_version": "2026-12-14 Rudolph refresh plus 13-kernel/9-dataset wave",
+    "source_version": "2026-12-15 Rudolph refresh plus 16-kernel/14-dataset wave",
     "source_refs": [
       "alexchilton/santa-2026-rudolph-programs"
     ]
@@ -2400,52 +2400,64 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-13T08:18:28Z",
+    "checked_at_utc": "2026-12-15T12:43:01Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
       {
         "team_name": "67",
-        "score": 121200,
-        "team_id": 17432876
+        "score": 119800,
+        "team_id": 17432876,
+        "submission_date": "2026-12-15 10:32:22"
+      },
+      {
+        "team_name": "KaizaburoChubachi",
+        "score": 120300,
+        "team_id": 17386520,
+        "submission_date": "2026-12-14 23:03:01"
       },
       {
         "team_name": "灭建国",
         "score": 121778,
-        "team_id": 17392655
-      },
-      {
-        "team_name": "wata",
-        "score": 121897,
-        "team_id": 17386277
+        "team_id": 17392655,
+        "submission_date": "2026-12-13 03:58:05"
       }
     ],
-    "best_score": 121200,
-    "second_score": 121778,
-    "third_score": 121897,
+    "best_score": 119800,
+    "second_score": 120300,
+    "third_score": 121778,
     "best_team_name": "67",
-    "second_team_name": "灭建国",
-    "third_team_name": "wata",
-    "verified_local_frontier": 124502,
-    "gap_to_verified_local": 3302,
+    "second_team_name": "KaizaburoChubachi",
+    "third_team_name": "灭建国",
+    "verified_local_frontier": 124461,
+    "gap_to_verified_local": 4661,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "raw_capture": "work/refresh-20261208-live/leaderboard-wave23-cli.txt"
+    "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download29",
+    "raw_capture": "work/refresh-20261208-live/leaderboard-wave29-cli.txt"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": 59797237,
-    "file": "work/refresh-20261208-live/merged-wave23.csv",
+    "ref": 59912960,
+    "file": "work/refresh-20261208-live/merged-wave29.csv",
     "status": "COMPLETE",
-    "public_score": 124502,
-    "local_score": 124502,
+    "public_score": 124461,
+    "local_score": 124461,
     "exact_replay_matches": true,
-    "message": "35 strict rows from wave23"
+    "message": "5 strict rows from wave29"
   },
   "submissions": [
+    {
+      "ref": "59912960",
+      "file": "merged-wave29.csv",
+      "status": "COMPLETE",
+      "public_score": 124461,
+      "local_score": 124461,
+      "exact_replay_matches": true,
+      "message": "5 strict rows from wave29"
+    },
     {
       "ref": "59797237",
       "file": "merged-wave23.csv",
@@ -2913,8 +2925,8 @@
       "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 3302,
-  "latest_harvest_audit": "evals/live-refresh-20261213-wave23.json",
+  "local_gap_to_public_leader": 4661,
+  "latest_harvest_audit": "evals/live-refresh-20261215-wave29.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -2937,42 +2949,45 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-13T08:18:28Z",
+    "checked_at_utc": "2026-12-15T12:43:01Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
       {
         "team_name": "67",
-        "score": 121200,
-        "team_id": 17432876
+        "score": 119800,
+        "team_id": 17432876,
+        "submission_date": "2026-12-15 10:32:22"
+      },
+      {
+        "team_name": "KaizaburoChubachi",
+        "score": 120300,
+        "team_id": 17386520,
+        "submission_date": "2026-12-14 23:03:01"
       },
       {
         "team_name": "灭建国",
         "score": 121778,
-        "team_id": 17392655
-      },
-      {
-        "team_name": "wata",
-        "score": 121897,
-        "team_id": 17386277
+        "team_id": 17392655,
+        "submission_date": "2026-12-13 03:58:05"
       }
     ],
-    "best_score": 121200,
-    "second_score": 121778,
-    "third_score": 121897,
+    "best_score": 119800,
+    "second_score": 120300,
+    "third_score": 121778,
     "best_team_name": "67",
-    "second_team_name": "灭建国",
-    "third_team_name": "wata",
-    "verified_local_frontier": 124502,
-    "gap_to_verified_local": 3302,
+    "second_team_name": "KaizaburoChubachi",
+    "third_team_name": "灭建国",
+    "verified_local_frontier": 124461,
+    "gap_to_verified_local": 4661,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
-    "raw_capture": "work/refresh-20261208-live/leaderboard-wave23-cli.txt"
+    "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download29",
+    "raw_capture": "work/refresh-20261208-live/leaderboard-wave29-cli.txt"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261213T0818Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261215T1243Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -2993,7 +3008,7 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/live-refresh-20261213-wave23.json",
+  "latest_frontier_refresh": "evals/live-refresh-20261215-wave29.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
   "latest_dataset_negative_control": "evals/live-refresh-20261208-final.json",
   "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json",
@@ -3219,5 +3234,17 @@
     "output_sha256": "15b1d30f4ea693d10dd4453454794adb6986b17f8aef444a71e5079b938a1686",
     "submission_ref": "59879492",
     "checked_at_utc": "2026-12-14T17:24:16Z"
+  },
+  "latest_wave29": {
+    "record": "evals/live-refresh-20261215-wave29.json",
+    "candidate_files_unique": 40,
+    "skipped_file_count": 31,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 5,
+    "score": 124461,
+    "valid": true,
+    "output_sha256": "9355020f0a40e66d9db8943c78b295ed8eca25e614451d2f687af12c7cf359cd",
+    "submission_ref": "59912960",
+    "checked_at_utc": "2026-12-15T12:43:01Z"
   }
 }

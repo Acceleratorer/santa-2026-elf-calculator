@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-12-15T12:43:01Z",
+  "source": "Kaggle CLI",
+  "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download29",
+  "top3": [
+    {
+      "team_name": "67",
+      "score": 119800,
+      "team_id": 17432876,
+      "submission_date": "2026-12-15 10:32:22"
+    },
+    {
+      "team_name": "KaizaburoChubachi",
+      "score": 120300,
+      "team_id": 17386520,
+      "submission_date": "2026-12-14 23:03:01"
+    },
+    {
+      "team_name": "灭建国",
+      "score": 121778,
+      "team_id": 17392655,
+      "submission_date": "2026-12-13 03:58:05"
+    }
+  ],
+  "best_score": 119800,
+  "best_team_name": "67",
+  "gap_to_verified_local": 4661,
+  "top1_reached": false,
+  "raw_capture": "work/refresh-20261208-live/leaderboard-wave29-cli.txt",
+  "downloaded_snapshot": "work/refresh-20261208-live/leaderboard-download29/unzipped/leaderboard-wave29.csv"
+}

@@ -2,9 +2,15 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-14 17:24 UTC
+## Current checkpoint — 2026-12-15 12:43 UTC
 
-The latest verified local portfolio is **124,466 instructions** across all 1,000 scored puzzles. Wave28 supplied **1 exact-valid strict reduction**, lowering the 124,467 frontier by 1 instruction. Independent replay passed every row, and Kaggle submission `59879492` returned **124,466**, matching local replay. The latest Kaggle CLI snapshot shows `67` at **120,200**, `KaizaburoChubachi` at **121,100**, and `灭建国` at **121,778**; the verified gap is **4,266 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261214-wave28.json`, `evals/leaderboard-refresh-20261214T1724Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,461 instructions** across all 1,000 scored puzzles. Wave29 supplied **5 exact-valid strict reductions**, lowering the 124,466 frontier by 5 instructions. Independent replay passed every row, and Kaggle submission `59912960` returned **124,461**, matching local replay. The latest Kaggle CLI snapshot shows `67` at **119,800**, `KaizaburoChubachi` at **120,300**, and `灭建国` at **121,778**; the verified gap is **4,661 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261215-wave29.json`, `evals/leaderboard-refresh-20261215T1243Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-15 wave29 frontier
+
+- The wave29 audit scanned 40 SHA-256-unique complete candidate files in the new staging roots; refreshed packages can include historical CSVs. All selected rows were valid. Alex Chilton's refreshed Rudolph dataset supplied `scored_0344` (149→148), `scored_0408` (144→143), `scored_0460` (152→151), `scored_0502` (151→150), and `scored_0977` (153→152), lowering the frontier from 124,466 to **124,461**.
+- Exact replay passed all 1,000 rows at **124,461**. Output SHA-256: `9355020F0A40E66D9DB8943C78B295ED8ECA25E614451D2F687AF12C7CF359CD`.
+- Kaggle submission **59912960** is COMPLETE at **124,461**. The fresh downloaded leaderboard snapshot has top 1 `67` at **119,800**, leaving a **4,661-instruction** gap. Evidence: `evals/live-refresh-20261215-wave29.json` and `evals/leaderboard-refresh-20261215T1243Z.json`.
 
 ## 2026-12-14 wave28 frontier
 

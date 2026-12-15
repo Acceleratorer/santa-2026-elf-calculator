@@ -18,6 +18,21 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 
 # Milestones
 
+## Current status — 2026-12-15 12:43 UTC
+
+- Exact-valid frontier: **124,461** across 1,000 scored puzzles; submission `59912960` matched the local replay and is COMPLETE.
+- Public top 1 snapshot: **119,800** (`67`); verified gap: **4,661** instructions.
+- Wave29 audited 40 unique candidate files and accepted five strict exact-valid reductions from Alex Chilton's Rudolph refresh.
+- The next search should target genuinely new synthesis states or newly published lineage bytes; repeated copies are already deduplicated.
+- Evidence: `evals/live-refresh-20261215-wave29.json`, `evals/leaderboard-refresh-20261215T1243Z.json`, and `evals/current-baseline.json`.
+
+## M24 — Submit the 124,461 wave29 frontier · complete
+
+- Wave29 supplied five strict exact-valid reductions from 124,466; the merged portfolio replayed valid across all 1,000 puzzles.
+- Exact replay passed 1,000/1,000 rows for `merged-wave29.csv`.
+- Submitted `59912960`; Kaggle returned **124,461** with status COMPLETE.
+- The latest downloaded leaderboard top 1 is **119,800**, leaving a **4,661-instruction** gap.
+
 ## 2026-12-03 12:01 UTC — post-merge pool negative control
 
 - Replayed the post-merge Kaggle pool against the **125,231** exact-valid frontier.

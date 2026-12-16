@@ -18,6 +18,21 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 
 # Milestones
 
+## Current status — 2026-12-16 02:46 UTC
+
+- Exact-valid frontier: **124,448** across 1,000 scored puzzles; submission `59945483` matched the local replay and is COMPLETE.
+- Public top 1 snapshot: **119,800** (`67`); verified gap: **4,648** instructions.
+- Wave30 audited 45 unique candidate files and accepted nine strict exact-valid reductions from Alex Chilton and Ozertuu.
+- The next search should target the timed-out high-value sources and genuinely new synthesis states or lineage bytes.
+- Evidence: `evals/live-refresh-20261216-wave30.json`, `evals/leaderboard-refresh-20261216T0246Z.json`, and `evals/current-baseline.json`.
+
+## M25 — Submit the 124,448 wave30 frontier · complete
+
+- Wave30 supplied nine strict exact-valid reductions from 124,461, totaling 13 instructions; the merged portfolio replayed valid across all 1,000 puzzles.
+- Exact replay passed 1,000/1,000 rows for `merged-wave30.csv`.
+- Submitted `59945483`; Kaggle returned **124,448** with status COMPLETE.
+- The latest downloaded leaderboard top 1 is **119,800**, leaving a **4,648-instruction** gap.
+
 ## Current status — 2026-12-15 12:43 UTC
 
 - Exact-valid frontier: **124,461** across 1,000 scored puzzles; submission `59912960` matched the local replay and is COMPLETE.

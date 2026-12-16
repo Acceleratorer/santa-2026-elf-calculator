@@ -1437,3 +1437,11 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Exact replay passed all 1,000 rows at **124,502**. Output SHA-256: `00B2DD1F659C14580D25AA3C89CB775C073042BFC0B6966C116BD3B712DFE08`.
 - Kaggle submission **59797237** returned **124,502**, matching local replay. The fresh CLI top three are `67` **121,200**, `灭建国` **121,778**, and `wata` **121,897**; the verified gap is **3,302** instructions and top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261213-wave23.json`, `evals/leaderboard-refresh-20261213T0818Z.json`, and raw artifacts under ignored `work/refresh-20261208-live/`.
+## 2026-12-16 15:34 UTC — frontier 124,434 and submission 59971422
+
+- Retried 15 selected public kernels; all 15 downloads completed and the audit found 15 unique complete candidate files.
+- Dennis's portfolio supplied 9 strict exact-valid reductions over the 124,444 frontier. No invalid candidate rows were accepted.
+- Exact replay passed all 1,000 rows at **124,434**. Output SHA-256: `E64804251D5D54C31AA797858B90A76274A9FF8567A74E8A1D59BB3520AA121A`.
+- Kaggle submission **59971422** returned **124,434**, matching local replay.
+- The current public top three are `67` **119,700**, `wata` **119,740**, and `KaizaburoChubachi` **120,300**. The verified gap is **4,734 instructions**; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261216-wave32.json`, `evals/leaderboard-refresh-20261216T1534Z.json`, and raw artifacts under ignored `work/refresh-20261208-live/`.

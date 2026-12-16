@@ -846,3 +846,9 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 - **Live target:** Smart Santa 122,585; gap 2,510; top 1 is not reached.
 - **Closed experiments:** refreshed late kernels and three datasets; GPU-IO row-wise audit (4,167 rows); CPU bilinear smoke; 13-engine C++ bounded wave. All were exact-valid and yielded no further strict rows.
 - **Next frontier:** refresh newly run Kaggle kernels/datasets, then focus on new search families or hidden top-1 lineage. Do not resubmit byte-identical portfolios.
+## Milestone — 2026-12-16 15:34 UTC
+
+- **Reached:** exact-valid frontier **124,434**; public Kaggle submission **59971422** matches replay.
+- **Evidence:** nine Dennis strict rows from the wave32 retry; output hash `E64804251D5D54C31AA797858B90A76274A9FF8567A74E8A1D59BB3520AA121A`.
+- **Live target:** `67` at **119,700**; verified gap **4,734**; top 1 is not reached.
+- **Next frontier:** refresh newly run Kaggle kernels and search for genuinely new lineage or synthesis states; keep exact row validation and submit only a verified lower total.

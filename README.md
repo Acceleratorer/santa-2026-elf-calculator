@@ -2,9 +2,15 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-16 02:46 UTC
+## Current checkpoint — 2026-12-16 12:03 UTC
 
-The latest verified local portfolio is **124,448 instructions** across all 1,000 scored puzzles. Wave30 supplied **9 exact-valid strict reductions**, lowering the 124,461 frontier by 13 instructions. Independent replay passed every row, and Kaggle submission `59945483` returned **124,448**, matching local replay. The latest Kaggle CLI snapshot shows `67` at **119,800**, `KaizaburoChubachi` at **120,300**, and `灭建国` at **121,778**; the verified gap is **4,648 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261216-wave30.json`, `evals/leaderboard-refresh-20261216T0246Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,444 instructions** across all 1,000 scored puzzles. Wave31 retry supplied **2 exact-valid strict reductions**, lowering the 124,448 frontier by 4 instructions. Independent replay passed every row, and Kaggle submission `59959563` returned **124,444**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,786**, `67` at **119,800**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,658 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261216-wave31.json`, `evals/leaderboard-refresh-20261216T1203Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-16 wave31 retry frontier
+
+- Ten previously timed-out Kaggle sources were retried; the audit scanned 12 SHA-256-unique complete candidate files in the retry staging roots. Leoprovorov supplied `scored_0248` (161→160) and `scored_0413` (142→139), lowering the frontier from 124,448 to **124,444**; all selected rows were valid.
+- Exact replay passed all 1,000 rows at **124,444**. Output SHA-256: `3E29427EADF1EBB57F71979748A965F4C1F9610F32708778B36D5918A291F238`.
+- Kaggle submission **59959563** is COMPLETE at **124,444**. The fresh downloaded leaderboard snapshot has `wata` at **119,786**, leaving a **4,658-instruction** gap. Evidence: `evals/live-refresh-20261216-wave31.json` and `evals/leaderboard-refresh-20261216T1203Z.json`.
 
 ## 2026-12-16 wave30 frontier
 

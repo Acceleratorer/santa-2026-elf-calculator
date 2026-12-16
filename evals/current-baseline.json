@@ -1,27 +1,26 @@
 {
-  "checked_at_utc": "2026-12-16T02:46:01Z",
+  "checked_at_utc": "2026-12-16T12:03:19Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124448,
+  "verified_local_score": 124444,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261216-wave30.json",
+  "latest_refresh": "evals/live-refresh-20261216-wave31.json",
   "current_frontier": {
-    "score": 124448,
-    "output_path": "work/refresh-20261208-live/merged-wave30.csv",
-    "output_sha256": "6a0c0c5f1ff5a90af126b164903bd029bbdc870adc79076179a4bb4e1b75259e",
-    "strict_improvements": 9,
-    "changed_puzzles_count": 9,
-    "source_artifact_sha256": "39333ca63d971f7ca279e00615fdd1edc0b25196a447fc2e1d38a29bb4865d81",
-    "source_ref": "alexchilton/santa-2026-rudolph-programs",
-    "source_version": "2026-12-16 wave30 refresh",
+    "score": 124444,
+    "output_path": "work/refresh-20261208-live/merged-wave31.csv",
+    "output_sha256": "3e29427eadf1ebb57f71979748a965f4c1f9610f32708778b36d5918a291f238",
+    "strict_improvements": 2,
+    "changed_puzzles_count": 2,
+    "source_artifact_sha256": "7e03a9a118e2acf985874f9f5a772d070287c0d91f9274cb592c2ded182c1846",
+    "source_ref": "leoprovorov/cut-regrow-value-set-search-santa-2026",
+    "source_version": "2026-12-16 wave31 refresh",
     "source_refs": [
-      "alexchilton/santa-2026-rudolph-programs",
-      "ozertuu/santa-2026-sota-portfolio-programs"
+      "leoprovorov/cut-regrow-value-set-search-santa-2026"
     ]
   },
   "public_candidate_replays": [
@@ -2401,11 +2400,17 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-16T02:46:01Z",
+    "checked_at_utc": "2026-12-16T12:03:19Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
+      {
+        "team_name": "wata",
+        "score": 119786,
+        "team_id": 17386277,
+        "submission_date": "2026-12-16 10:18:14"
+      },
       {
         "team_name": "67",
         "score": 119800,
@@ -2417,39 +2422,42 @@
         "score": 120300,
         "team_id": 17386520,
         "submission_date": "2026-12-14 23:03:01"
-      },
-      {
-        "team_name": "灭建国",
-        "score": 121778,
-        "team_id": 17392655,
-        "submission_date": "2026-12-13 03:58:05"
       }
     ],
-    "best_score": 119800,
-    "second_score": 120300,
-    "third_score": 121778,
-    "best_team_name": "67",
-    "second_team_name": "KaizaburoChubachi",
-    "third_team_name": "灭建国",
-    "verified_local_frontier": 124448,
-    "gap_to_verified_local": 4648,
+    "best_score": 119786,
+    "second_score": 119800,
+    "third_score": 120300,
+    "best_team_name": "wata",
+    "second_team_name": "67",
+    "third_team_name": "KaizaburoChubachi",
+    "verified_local_frontier": 124444,
+    "gap_to_verified_local": 4658,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download30",
-    "raw_capture": "work/refresh-20261208-live/leaderboard-wave30-cli.txt"
+    "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download31",
+    "raw_capture": "work/refresh-20261208-live/leaderboard-wave31-cli.txt"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": 59945483,
-    "file": "work/refresh-20261208-live/merged-wave30.csv",
+    "ref": 59959563,
+    "file": "work/refresh-20261208-live/merged-wave31.csv",
     "status": "COMPLETE",
-    "public_score": 124448,
-    "local_score": 124448,
+    "public_score": 124444,
+    "local_score": 124444,
     "exact_replay_matches": true,
-    "message": "9 strict rows from wave30"
+    "message": "2 strict rows from wave30 timeout retry"
   },
   "submissions": [
+    {
+      "ref": "59959563",
+      "file": "merged-wave31.csv",
+      "status": "COMPLETE",
+      "public_score": 124444,
+      "local_score": 124444,
+      "exact_replay_matches": true,
+      "message": "2 strict rows from wave30 timeout retry"
+    },
     {
       "ref": "59945483",
       "file": "merged-wave30.csv",
@@ -2935,8 +2943,8 @@
       "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 4648,
-  "latest_harvest_audit": "evals/live-refresh-20261216-wave30.json",
+  "local_gap_to_public_leader": 4658,
+  "latest_harvest_audit": "evals/live-refresh-20261216-wave31.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -2959,11 +2967,17 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-16T02:46:01Z",
+    "checked_at_utc": "2026-12-16T12:03:19Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "visibility": "public leaderboard",
     "top3": [
+      {
+        "team_name": "wata",
+        "score": 119786,
+        "team_id": 17386277,
+        "submission_date": "2026-12-16 10:18:14"
+      },
       {
         "team_name": "67",
         "score": 119800,
@@ -2975,29 +2989,23 @@
         "score": 120300,
         "team_id": 17386520,
         "submission_date": "2026-12-14 23:03:01"
-      },
-      {
-        "team_name": "灭建国",
-        "score": 121778,
-        "team_id": 17392655,
-        "submission_date": "2026-12-13 03:58:05"
       }
     ],
-    "best_score": 119800,
-    "second_score": 120300,
-    "third_score": 121778,
-    "best_team_name": "67",
-    "second_team_name": "KaizaburoChubachi",
-    "third_team_name": "灭建国",
-    "verified_local_frontier": 124448,
-    "gap_to_verified_local": 4648,
+    "best_score": 119786,
+    "second_score": 119800,
+    "third_score": 120300,
+    "best_team_name": "wata",
+    "second_team_name": "67",
+    "third_team_name": "KaizaburoChubachi",
+    "verified_local_frontier": 124444,
+    "gap_to_verified_local": 4658,
     "top1_reached": false,
-    "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download30",
-    "raw_capture": "work/refresh-20261208-live/leaderboard-wave30-cli.txt"
+    "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download31",
+    "raw_capture": "work/refresh-20261208-live/leaderboard-wave31-cli.txt"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261216T0246Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261216T1203Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -3018,7 +3026,7 @@
     "corroboration": "Kaggle CLI refresh at approximately 2026-12-02T06:05Z reported the same top three scores."
   },
   "latest_alex_audit": "evals/alex-rudolph-refresh-20261202T0758Z.json",
-  "latest_frontier_refresh": "evals/live-refresh-20261216-wave30.json",
+  "latest_frontier_refresh": "evals/live-refresh-20261216-wave31.json",
   "latest_final_wave_audit": "evals/harvest-20261203-final-wave.json",
   "latest_dataset_negative_control": "evals/live-refresh-20261208-final.json",
   "latest_rerun_negative_control": "evals/harvest-20261203-rerun-wave.json",
@@ -3268,5 +3276,17 @@
     "output_sha256": "6a0c0c5f1ff5a90af126b164903bd029bbdc870adc79076179a4bb4e1b75259e",
     "submission_ref": "59945483",
     "checked_at_utc": "2026-12-16T02:46:01Z"
+  },
+  "latest_wave31": {
+    "record": "evals/live-refresh-20261216-wave31.json",
+    "candidate_files_unique": 12,
+    "skipped_file_count": 2,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 2,
+    "score": 124444,
+    "valid": true,
+    "output_sha256": "3e29427eadf1ebb57f71979748a965f4c1f9610f32708778b36d5918a291f238",
+    "submission_ref": "59959563",
+    "checked_at_utc": "2026-12-16T12:03:19Z"
   }
 }

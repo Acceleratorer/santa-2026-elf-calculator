@@ -18,6 +18,21 @@ The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: 
 
 # Milestones
 
+## Current status — 2026-12-16 12:03 UTC
+
+- Exact-valid frontier: **124,444** across 1,000 scored puzzles; submission `59959563` matched the local replay and is COMPLETE.
+- Public top 1 snapshot: **119,786** (`wata`); verified gap: **4,658** instructions.
+- Wave31 retried 10 timed-out sources, audited 12 unique candidate files, and accepted two strict exact-valid reductions from Leoprovorov.
+- The next search should target remaining public sources and new synthesis states; native triwalk and elfopt controls were valid but produced no strict rows.
+- Evidence: `evals/live-refresh-20261216-wave31.json`, `evals/leaderboard-refresh-20261216T1203Z.json`, and `evals/current-baseline.json`.
+
+## M26 — Submit the 124,444 wave31 frontier · complete
+
+- Wave31 supplied two strict exact-valid reductions from 124,448, totaling 4 instructions; the merged portfolio replayed valid across all 1,000 puzzles.
+- Exact replay passed 1,000/1,000 rows for `merged-wave31.csv`.
+- Submitted `59959563`; Kaggle returned **124,444** with status COMPLETE.
+- The latest downloaded leaderboard top 1 is **119,786**, leaving a **4,658-instruction** gap.
+
 ## Current status — 2026-12-16 02:46 UTC
 
 - Exact-valid frontier: **124,448** across 1,000 scored puzzles; submission `59945483` matched the local replay and is COMPLETE.

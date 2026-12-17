@@ -1,0 +1,151 @@
+{
+  "checked_at_utc": "2026-12-17T06:16:57Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_before": {
+    "score": 124434,
+    "path": "work/refresh-20261208-live/merged-wave32.csv",
+    "sha256": "e64804251d5d54c31aa797858b90a76274a9ff8567a74e8a1d59bb3520aa121a"
+  },
+  "candidate_files_unique_initial": 20,
+  "candidate_files_unique_final": 66,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 6,
+  "changes": [
+    {
+      "puzzle_id": "scored_0744",
+      "previous_instructions": 260,
+      "instructions": 259,
+      "source": "work/refresh-20261208-live/wave34/datasets/evgen/submission_V100_124430.csv"
+    },
+    {
+      "puzzle_id": "scored_0745",
+      "previous_instructions": 164,
+      "instructions": 163,
+      "source": "work/refresh-20261208-live/wave34/datasets/evgen/submission_V100_124430.csv"
+    },
+    {
+      "puzzle_id": "scored_0803",
+      "previous_instructions": 112,
+      "instructions": 111,
+      "source": "work/refresh-20261208-live/wave34/datasets/evgen/submission_V100_124430.csv"
+    },
+    {
+      "puzzle_id": "scored_0936",
+      "previous_instructions": 136,
+      "instructions": 135,
+      "source": "work/refresh-20261208-live/wave34/datasets/evgen/submission_V100_124430.csv"
+    },
+    {
+      "puzzle_id": "scored_0234",
+      "previous_instructions": 169,
+      "instructions": 168,
+      "source": "work/refresh-20261208-live/wave34/datasets/goodpjw/our_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0606",
+      "previous_instructions": 145,
+      "instructions": 144,
+      "source": "work/refresh-20261208-live/wave34/datasets/goodpjw/our_programs.csv"
+    }
+  ],
+  "verified_local_score": 124428,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/refresh-20261208-live/wave34/merged-wave34-initial.csv",
+  "output_sha256": "10c73d6b535b0e3a3eb34d5efd9b5b97e41c5cc9983dfde4ac33e8f0eaae472c",
+  "submission": {
+    "ref": 59997096,
+    "status": "COMPLETE",
+    "public_score": 124428,
+    "local_score": 124428,
+    "exact_replay_matches": true,
+    "file": "work/refresh-20261208-live/wave34/merged-wave34-initial.csv",
+    "sha256": "10c73d6b535b0e3a3eb34d5efd9b5b97e41c5cc9983dfde4ac33e8f0eaae472c",
+    "message": "six strict rows from refreshed public datasets; exact-valid 1000 puzzles"
+  },
+  "leaderboard": {
+    "checked_at_utc": "2026-12-17T06:16:57Z",
+    "source": "Kaggle CLI",
+    "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download34",
+    "top3": [
+      {
+        "team_name": "wata",
+        "score": 119639,
+        "team_id": 17386277,
+        "submission_date": "2026-12-16 22:28:40"
+      },
+      {
+        "team_name": "67",
+        "score": 119669,
+        "team_id": 17432876,
+        "submission_date": "2026-12-16 22:27:40"
+      },
+      {
+        "team_name": "KaizaburoChubachi",
+        "score": 120300,
+        "team_id": 17386520,
+        "submission_date": "2026-12-14 23:03:01"
+      }
+    ],
+    "best_score": 119639,
+    "second_score": 119669,
+    "third_score": 120300,
+    "best_team_name": "wata",
+    "second_team_name": "67",
+    "third_team_name": "KaizaburoChubachi",
+    "verified_local_frontier": 124428,
+    "gap_to_verified_local": 4789,
+    "top1_reached": false,
+    "raw_download": "work/refresh-20261208-live/leaderboard-download34/santa-2026.zip",
+    "downloaded_snapshot": "work/refresh-20261208-live/leaderboard-download34/santa-2026-publicleaderboard-2026-12-17T06:16:57.csv"
+  },
+  "rowwise_bank_audit": {
+    "record": "work/refresh-20261208-live/wave34/audit-rowwise.json",
+    "candidate_files_unique": 65,
+    "candidate_rows_scanned": 66853,
+    "invalid_shorter_rows": 0,
+    "strict_row_updates": 0,
+    "score": 124428,
+    "valid": true
+  },
+  "native_negative_controls": [
+    {
+      "engine": "HYPERWALK",
+      "command": "$env:PYTHONPATH=src; py -3.12 tools/native_optimize.py --puzzles data/raw/puzzles.csv --input work/refresh-20261208-live/wave34/merged-wave34-round2.csv --output work/refresh-20261208-live/wave34/native-wave34-hyperwalk-250-30s.csv --binary work/refresh-20261208-live/wave34/hyperwalk-wave34.exe --count 250 --seconds 30 --jobs 8",
+      "optimized_puzzles": 250,
+      "strict_improvements": 0,
+      "score": 124428,
+      "valid": true,
+      "output_sha256": "10c73d6b535b0e3a3eb34d5efd9b5b97e41c5cc9983dfde4ac33e8f0eaae472c"
+    },
+    {
+      "engine": "Triwalk",
+      "optimized_puzzles": 250,
+      "strict_improvements": 0,
+      "score": 124434,
+      "valid": true,
+      "output_sha256": "e64804251d5d54c31aa797858b90a76274a9ff8567a74e8a1d59bb3520aa121a"
+    },
+    {
+      "engine": "RB-WRS",
+      "command": "$env:PYTHONPATH=src; py -3.12 tools/native_optimize.py --puzzles data/raw/puzzles.csv --input work/refresh-20261208-live/wave34/merged-wave34-round4.csv --output work/refresh-20261208-live/wave34/native-wave34-rb-wrs-1000-8s.csv --binary work/refresh-20261208-live/wave34/rb-wrs-wave34.exe --count 1000 --seconds 8 --jobs 8 --extra \"--maxk 9 --beam 32\"",
+      "status": "no output file; process terminated before completion"
+    }
+  ],
+  "audit_commands": [
+    "$env:PYTHONPATH=src; py -3.12 tools/harvest_audit.py --frontier work/refresh-20261208-live/merged-wave32.csv --root work/refresh-20261208-live/wave34/datasets --root work/refresh-20261208-live/wave34/kernels --output work/refresh-20261208-live/wave34/merged-wave34-initial.csv --report work/refresh-20261208-live/wave34/audit-initial.json",
+    "$env:PYTHONPATH=src; py -3.12 work/refresh-20261208-live/audit-row-bank-wave34.py"
+  ],
+  "source_refs": [
+    "sefacicek46/santa-2026-hyperwalk-programs-127988",
+    "ozertuu/santa-2026-sota-portfolio-programs",
+    "goodpjw2008/santa-2026-dag-lns-programs",
+    "evgendvorkin/santa-2026-arithmetic-program-atlas",
+    "ishankarnick/santa-2026-frontier-programs",
+    "georgymamarin/santa-2026-two-program-lineages",
+    "ghazarosbarseghyan91/santa-2026-program-pool",
+    "coltondowning/santa-2026-public-frontier-bank",
+    "raunakdey07/santa-2026-solver"
+  ]
+}

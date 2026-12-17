@@ -852,3 +852,11 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 - **Evidence:** nine Dennis strict rows from the wave32 retry; output hash `E64804251D5D54C31AA797858B90A76274A9FF8567A74E8A1D59BB3520AA121A`.
 - **Live target:** `67` at **119,700**; verified gap **4,734**; top 1 is not reached.
 - **Next frontier:** refresh newly run Kaggle kernels and search for genuinely new lineage or synthesis states; keep exact row validation and submit only a verified lower total.
+
+## Milestone — 2026-12-17 06:16 UTC
+
+- **Reached:** exact-valid frontier **124,428**; public Kaggle submission **59997096** matches replay.
+- **Evidence:** six strict rows from the refreshed public wave; output hash `10C73D6B535B0E3A3EB34D5EFD9B5B97E41C5CC9983DFDE4AC33E8F0EAAE472C`.
+- **Live target:** `wata` at **119,639**; verified gap **4,789**; top 1 is not reached.
+- **Closed experiments:** expanded 66-portfolio and 66,853-row bank audits, HYPERWALK 250-puzzle run, and Triwalk 250-puzzle run. All were exact-valid; only the public merge supplied strict rows.
+- **Next frontier:** refresh genuinely new Kaggle lineage or change the synthesis basin; keep exact row validation and submit only a verified lower total.

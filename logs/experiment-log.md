@@ -1445,3 +1445,11 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Kaggle submission **59971422** returned **124,434**, matching local replay.
 - The current public top three are `67` **119,700**, `wata` **119,740**, and `KaizaburoChubachi` **120,300**. The verified gap is **4,734 instructions**; top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261216-wave32.json`, `evals/leaderboard-refresh-20261216T1534Z.json`, and raw artifacts under ignored `work/refresh-20261208-live/`.
+## 2026-12-17 06:16 UTC — frontier 124,428 and submission 59997096
+
+- Refreshed Sefa, Ozertuu, Goodpjw, Evgen, Ishan, Georgy, Ghazaros, Colton, and Raunak artifacts. The first conservative audit checked 20 unique complete portfolios and found six strict exact-valid reductions over 124,434: `scored_0744` (260→259), `scored_0745` (164→163), `scored_0803` (112→111), `scored_0936` (136→135), `scored_0234` (169→168), and `scored_0606` (145→144).
+- The expanded audit checked 66 unique complete portfolios. A separate row-wise bank sweep scanned 66,853 rows; it found zero additional strict updates, zero invalid shorter rows, and retained the same output.
+- Exact replay passed all 1,000 rows at **124,428**. Output SHA-256: `10C73D6B535B0E3A3EB34D5EFD9B5B97E41C5CC9983DFDE4AC33E8F0EAAE472C`.
+- HYPERWALK's 250-puzzle, 30-second-per-puzzle run was valid but supplied zero strict updates. The prior Triwalk run also supplied zero updates. No duplicate submission was made for either negative control.
+- Kaggle submission **59997096** returned **124,428**, matching local replay. The latest CLI leaderboard has `wata` **119,639**, `67` **119,669**, and `KaizaburoChubachi` **120,300**; the verified gap is **4,789 instructions** and top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261217-wave34.json`, `evals/leaderboard-refresh-20261217T0616Z.json`, `evals/current-baseline.json`, and raw artifacts under ignored `work/refresh-20261208-live/wave34/`.

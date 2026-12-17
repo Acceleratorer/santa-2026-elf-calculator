@@ -2,9 +2,15 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-17 06:16 UTC
+## Current checkpoint — 2026-12-17 15:46 UTC
 
-The latest verified local portfolio is **124,428 instructions** across all 1,000 scored puzzles. Wave34 supplied **6 exact-valid strict reductions**, lowering the 124,434 frontier by 6 instructions. Independent replay passed every row, and Kaggle submission `59997096` returned **124,428**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,639**, `67` at **119,669**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,789 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261217-wave34.json`, `evals/leaderboard-refresh-20261217T0616Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,423 instructions** across all 1,000 scored puzzles. Wave35 supplied **4 exact-valid strict reductions**, lowering the 124,427 frontier by 4 instructions. Independent replay passed every row, and Kaggle submission `60017898` returned **124,423**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,579**, `67` at **119,638**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,844 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261217-wave35.json`, `evals/leaderboard-refresh-20261217T1546Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-17 wave35 refreshed frontier
+
+- The refreshed Ghazaros pool first supplied one strict exact-valid reduction (`scored_0680`, 177→176), lowering 124,428 to 124,427. The later Ghazaros state and Ozertuu refresh supplied `scored_0040` (164→163), `scored_0206` (145→143), and `scored_0773` (39→38), lowering the frontier to **124,423**.
+- The expanded kernel audit checked 23 unique complete portfolios and found no additional strict row or invalid candidate. Exact replay passed all 1,000 rows at **124,423**. Output SHA-256: `25A66C73592DAE11E280CD1D6A40443EE2CAD75F2F54C8930A3DAAFD2D444B1D`.
+- Kaggle submission **60017898** is COMPLETE at **124,423**. The downloaded leaderboard snapshot has `wata` at **119,579**, leaving a **4,844-instruction** gap. Evidence: `evals/live-refresh-20261217-wave35.json` and `evals/leaderboard-refresh-20261217T1546Z.json`.
 
 ## 2026-12-17 wave34 refreshed frontier
 

@@ -860,3 +860,11 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 - **Live target:** `wata` at **119,639**; verified gap **4,789**; top 1 is not reached.
 - **Closed experiments:** expanded 66-portfolio and 66,853-row bank audits, HYPERWALK 250-puzzle run, and Triwalk 250-puzzle run. All were exact-valid; only the public merge supplied strict rows.
 - **Next frontier:** refresh genuinely new Kaggle lineage or change the synthesis basin; keep exact row validation and submit only a verified lower total.
+
+## Milestone — 2026-12-17 15:46 UTC
+
+- **Reached:** exact-valid frontier **124,423**; public Kaggle submission **60017898** matches replay.
+- **Evidence:** four strict rows from refreshed Ghazaros and Ozertuu artifacts; output hash `25A66C73592DAE11E280CD1D6A40443EE2CAD75F2F54C8930A3DAAFD2D444B1D`.
+- **Live target:** `wata` at **119,579**; verified gap **4,844**; top 1 is not reached.
+- **Closed experiments:** 23-portfolio kernel audit found no further strict rows after the dataset merge.
+- **Next frontier:** target newly published lineage or a different synthesis basin; retain exact validation and submit only a verified lower total.

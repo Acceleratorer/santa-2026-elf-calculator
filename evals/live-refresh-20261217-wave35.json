@@ -1,0 +1,126 @@
+{
+  "checked_at_utc": "2026-12-17T15:46:03Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_before": {
+    "score": 124428,
+    "path": "work/refresh-20261208-live/wave34/merged-wave34-initial.csv",
+    "sha256": "10c73d6b535b0e3a3eb34d5efd9b5b97e41c5cc9983dfde4ac33e8f0eaae472c"
+  },
+  "audit_initial": {
+    "record": "work/refresh-20261208-live/wave35/audit-initial.json",
+    "candidate_files_unique": 10,
+    "strict_row_updates": 1,
+    "score": 124427,
+    "valid": true,
+    "changes": [
+      {
+        "puzzle_id": "scored_0680",
+        "previous_instructions": 177,
+        "instructions": 176,
+        "source": "work/refresh-20261208-live/wave35/datasets/ghazaros-pool/best.csv"
+      }
+    ]
+  },
+  "audit_dataset_refresh": {
+    "record": "work/refresh-20261208-live/wave35/audit-round2.json",
+    "candidate_files_unique": 16,
+    "strict_row_updates": 3,
+    "score": 124423,
+    "valid": true,
+    "changes": [
+      {
+        "puzzle_id": "scored_0040",
+        "previous_instructions": 164,
+        "instructions": 163,
+        "source": "work/refresh-20261208-live/wave35/datasets/ghazaros-state/best.csv"
+      },
+      {
+        "puzzle_id": "scored_0206",
+        "previous_instructions": 145,
+        "instructions": 143,
+        "source": "work/refresh-20261208-live/wave35/datasets/ghazaros-state/best.csv"
+      },
+      {
+        "puzzle_id": "scored_0773",
+        "previous_instructions": 39,
+        "instructions": 38,
+        "source": "work/refresh-20261208-live/wave35/datasets/ozertuu/best_programs.csv"
+      }
+    ]
+  },
+  "audit_kernel_refresh": {
+    "record": "work/refresh-20261208-live/wave35/audit-round3.json",
+    "candidate_files_unique": 23,
+    "strict_row_updates": 0,
+    "score": 124423,
+    "valid": true
+  },
+  "verified_local_score": 124423,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/refresh-20261208-live/wave35/merged-wave35-round2.csv",
+  "output_sha256": "25a66c73592dae11e280cd1d6a40443ee2cad75f2f54c8930a3daafd2d444b1d",
+  "submission": {
+    "ref": 60017898,
+    "status": "COMPLETE",
+    "public_score": 124423,
+    "local_score": 124423,
+    "exact_replay_matches": true,
+    "file": "work/refresh-20261208-live/wave35/merged-wave35-round2.csv",
+    "sha256": "25a66c73592dae11e280cd1d6a40443ee2cad75f2f54c8930a3daafd2d444b1d",
+    "message": "four strict rows from refreshed Ghazaros and Ozertuu artifacts; exact-valid 1000 puzzles"
+  },
+  "leaderboard": {
+    "checked_at_utc": "2026-12-17T15:46:03Z",
+    "source": "Kaggle CLI",
+    "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download35",
+    "top3": [
+      {
+        "team_name": "wata",
+        "score": 119579,
+        "team_id": 17386277,
+        "submission_date": "2026-12-17 11:57:33"
+      },
+      {
+        "team_name": "67",
+        "score": 119638,
+        "team_id": 17432876,
+        "submission_date": "2026-12-17 11:55:21"
+      },
+      {
+        "team_name": "KaizaburoChubachi",
+        "score": 120300,
+        "team_id": 17386520,
+        "submission_date": "2026-12-14 23:03:01"
+      }
+    ],
+    "best_score": 119579,
+    "second_score": 119638,
+    "third_score": 120300,
+    "best_team_name": "wata",
+    "second_team_name": "67",
+    "third_team_name": "KaizaburoChubachi",
+    "verified_local_frontier": 124423,
+    "gap_to_verified_local": 4844,
+    "top1_reached": false,
+    "raw_download": "work/refresh-20261208-live/leaderboard-download35/santa-2026.zip",
+    "downloaded_snapshot": "work/refresh-20261208-live/leaderboard-download35/santa-2026-publicleaderboard-2026-12-17T15:46:03.csv"
+  },
+  "source_refs": [
+    "ghazarosbarseghyan91/santa-2026-program-pool",
+    "ghazarosbarseghyan91/santa-2026-kg-state",
+    "ozertuu/santa-2026-sota-portfolio-programs",
+    "sefacicek46/santa-2026-hyperwalk-programs-127988",
+    "goodpjw2008/santa-2026-dag-lns-programs",
+    "ishankarnick/santa-2026-frontier-programs",
+    "leoprovorov/santa-2026-ice-and-fire-programs",
+    "viktorbarbarich/santa-2026-best-programs-explained",
+    "viktorbarbarich/santa-2026-value-graph-lns-programs"
+  ],
+  "audit_commands": [
+    "$env:PYTHONPATH=src; py -3.12 tools/harvest_audit.py --frontier work/refresh-20261208-live/wave34/merged-wave34-initial.csv --root work/refresh-20261208-live/wave35/datasets --output work/refresh-20261208-live/wave35/merged-wave35-initial.csv --report work/refresh-20261208-live/wave35/audit-initial.json",
+    "$env:PYTHONPATH=src; py -3.12 tools/harvest_audit.py --frontier work/refresh-20261208-live/wave35/merged-wave35-initial.csv --root work/refresh-20261208-live/wave35/datasets --output work/refresh-20261208-live/wave35/merged-wave35-round2.csv --report work/refresh-20261208-live/wave35/audit-round2.json",
+    "$env:PYTHONPATH=src; py -3.12 tools/harvest_audit.py --frontier work/refresh-20261208-live/wave35/merged-wave35-round2.csv --root work/refresh-20261208-live/wave35/datasets --root work/refresh-20261208-live/wave35/kernels --output work/refresh-20261208-live/wave35/merged-wave35-round3.csv --report work/refresh-20261208-live/wave35/audit-round3.json"
+  ]
+}

@@ -20,7 +20,9 @@
         "instructions": 176,
         "source": "work/refresh-20261208-live/wave35/datasets/ghazaros-pool/best.csv"
       }
-    ]
+    ],
+    "invalid_candidate_rows": 0,
+    "skipped_file_count": 0
   },
   "audit_dataset_refresh": {
     "record": "work/refresh-20261208-live/wave35/audit-round2.json",
@@ -47,14 +49,18 @@
         "instructions": 38,
         "source": "work/refresh-20261208-live/wave35/datasets/ozertuu/best_programs.csv"
       }
-    ]
+    ],
+    "invalid_candidate_rows": 0,
+    "skipped_file_count": 0
   },
   "audit_kernel_refresh": {
     "record": "work/refresh-20261208-live/wave35/audit-round3.json",
     "candidate_files_unique": 23,
     "strict_row_updates": 0,
     "score": 124423,
-    "valid": true
+    "valid": true,
+    "invalid_candidate_rows": 0,
+    "skipped_file_count": 0
   },
   "verified_local_score": 124423,
   "valid": true,

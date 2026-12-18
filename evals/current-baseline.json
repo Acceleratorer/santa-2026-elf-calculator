@@ -1,24 +1,24 @@
 {
-  "checked_at_utc": "2026-12-18T04:20:14Z",
+  "checked_at_utc": "2026-12-18T04:55:07Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124323,
+  "verified_local_score": 124322,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261218-wave38.json",
+  "latest_refresh": "evals/live-refresh-20261218-wave44.json",
   "current_frontier": {
-    "score": 124323,
-    "output_path": "work/refresh-20261218-live/wave38/merged-wave38.csv",
-    "output_sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
+    "score": 124322,
+    "output_path": "work/refresh-20261218-live/wave44/merged-wave44.csv",
+    "output_sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
     "strict_improvements": 1,
     "changed_puzzles_count": 1,
-    "source_version": "2026-12-18 wave38 public-kernel refresh",
+    "source_version": "2026-12-18 wave44 Ozertuu refresh",
     "source_refs": [
-      "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-323"
+      "ozertuu/santa-2026-open-frontier-lb-124-322"
     ]
   },
   "public_candidate_replays": [
@@ -2398,7 +2398,7 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T02:46:07Z",
+    "checked_at_utc": "2026-12-18T04:55:07Z",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
     "top3": [
@@ -2427,25 +2427,35 @@
     "best_team_name": "wata",
     "second_team_name": "67",
     "third_team_name": "KaizaburoChubachi",
-    "verified_local_frontier": 124323,
-    "gap_to_verified_local": 4790,
+    "verified_local_frontier": 124322,
+    "gap_to_verified_local": 4789,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261218-live/wave38/leaderboard-cli.txt"
+    "raw_capture": "work/refresh-20261218-live/wave44/leaderboard-cli.txt"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "60042238",
+    "ref": "60043374",
     "status": "COMPLETE",
-    "public_score": 124323,
-    "local_score": 124323,
+    "public_score": 124322,
+    "local_score": 124322,
     "exact_replay_matches": true,
-    "file": "work/refresh-20261218-live/wave38/merged-wave38.csv",
-    "sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
-    "message": "Resubmitted verified exact-valid frontier after wave43 negative audit"
+    "file": "work/refresh-20261218-live/wave44/merged-wave44.csv",
+    "sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
+    "message": "Wave44 Ozertuu strict exact-valid improvement scored_0215 151->150"
   },
   "submissions": [
+    {
+      "ref": "60043374",
+      "status": "COMPLETE",
+      "public_score": 124322,
+      "local_score": 124322,
+      "exact_replay_matches": true,
+      "file": "work/refresh-20261218-live/wave44/merged-wave44.csv",
+      "sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
+      "message": "Wave44 Ozertuu strict exact-valid improvement scored_0215 151->150"
+    },
     {
       "ref": "60042238",
       "status": "COMPLETE",
@@ -3004,8 +3014,8 @@
       "status": "COMPLETE"
     }
   ],
-  "local_gap_to_public_leader": 4790,
-  "latest_harvest_audit": "evals/live-refresh-20261218-wave43.json",
+  "local_gap_to_public_leader": 4789,
+  "latest_harvest_audit": "evals/live-refresh-20261218-wave44.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -3028,7 +3038,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T04:20:14Z",
+    "checked_at_utc": "2026-12-18T04:55:07Z",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
     "top3": [
@@ -3057,16 +3067,16 @@
     "best_team_name": "wata",
     "second_team_name": "67",
     "third_team_name": "KaizaburoChubachi",
-    "verified_local_frontier": 124323,
-    "gap_to_verified_local": 4790,
+    "verified_local_frontier": 124322,
+    "gap_to_verified_local": 4789,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261218-live/wave43/leaderboard-cli.txt",
-    "raw_download": "work/refresh-20261218-live/wave43/leaderboard-cli.txt",
+    "raw_capture": "work/refresh-20261218-live/wave44/leaderboard-cli.txt",
+    "raw_download": "work/refresh-20261218-live/wave44/leaderboard-cli.txt",
     "downloaded_snapshot": null
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T0420Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T0455Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -3437,5 +3447,22 @@
     "output_sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
     "submission_made": false,
     "checked_at_utc": "2026-12-18T03:59:10Z"
+  },
+  "latest_wave44": {
+    "record": "evals/live-refresh-20261218-wave44.json",
+    "candidate_files_unique": 2,
+    "skipped_file_count": 0,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 1,
+    "score": 124322,
+    "valid": true,
+    "output_sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
+    "submission_ref": "60043374",
+    "submission_status": "COMPLETE",
+    "checked_at_utc": "2026-12-18T04:51:04Z",
+    "changes": [
+      "scored_0215 151->150"
+    ],
+    "source_ref": "ozertuu/santa-2026-open-frontier-lb-124-322"
   }
 }

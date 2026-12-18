@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-12-18T04:55:07Z",
+  "source": "Kaggle CLI",
+  "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
+  "top3": [
+    {
+      "team_name": "wata",
+      "score": 119533,
+      "team_id": 17386277,
+      "submission_date": "2026-12-17 22:35:39"
+    },
+    {
+      "team_name": "67",
+      "score": 119578,
+      "team_id": 17432876,
+      "submission_date": "2026-12-17 22:31:38"
+    },
+    {
+      "team_name": "KaizaburoChubachi",
+      "score": 120300,
+      "team_id": 17386520,
+      "submission_date": "2026-12-14 23:03:01"
+    }
+  ],
+  "best_score": 119533,
+  "second_score": 119578,
+  "third_score": 120300,
+  "best_team_name": "wata",
+  "second_team_name": "67",
+  "third_team_name": "KaizaburoChubachi",
+  "verified_local_frontier": 124322,
+  "gap_to_verified_local": 4789,
+  "top1_reached": false,
+  "raw_capture": "work/refresh-20261218-live/wave44/leaderboard-cli.txt"
+}

@@ -1,3 +1,9 @@
+## 2026-12-18 19:04 UTC — wave62 negative control
+
+- Eight fresh public candidate outputs were exact-audited against the **124,312** wave60 frontier; all accepted rows were valid and supplied **0 strict updates**.
+- A native `elfopt-goodpjw16.exe` run over the 250 longest rows at 15 seconds per puzzle with eight workers also supplied **0 strict updates**.
+- The output stayed byte-identical at 124,312; no duplicate Kaggle submission was made. Evidence: `evals/live-refresh-20261219-wave62.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 18:33 UTC — wave61 negative control
 
 - Twenty fresh candidate files were exact-audited against the **124,312** wave60 frontier.

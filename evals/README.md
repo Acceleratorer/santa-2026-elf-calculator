@@ -1,3 +1,12 @@
+## 2026-12-18 19:04 UTC — wave62 negative control
+
+Eight fresh public candidate outputs and a native `elfopt-goodpjw16.exe` probe
+over the 250 longest rows were exact-audited against the **124,312** frontier.
+All accepted rows were valid; both paths supplied **0 strict row updates** and
+preserved the frontier output byte-for-byte. No duplicate submission was made.
+
+Evidence: `live-refresh-20261219-wave62.json` and `current-baseline.json`.
+
 ## 2026-12-18 18:33 UTC — wave61 negative control
 
 Twenty fresh candidate files from the completed kernel refresh were exact-

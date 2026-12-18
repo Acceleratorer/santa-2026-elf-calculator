@@ -2,6 +2,10 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
+## 2026-12-18 wave62 negative control
+
+Eight fresh public candidate outputs and a native `elfopt-goodpjw16.exe` probe over the 250 longest rows were exact-audited against the **124,312** frontier. All accepted rows were valid; both paths supplied **0 strict updates**, so the output stayed byte-identical and no duplicate submission was made. Evidence: `evals/live-refresh-20261219-wave62.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 wave61 negative control
 
 Twenty fresh candidate files from the completed kernel refresh were exact-audited against the **124,312** wave60 frontier. All accepted rows were valid; there were **0 strict updates**, so the rebuilt output stayed byte-identical at **124,312** and no duplicate submission was made. Evidence: `evals/live-refresh-20261219-wave61.json` and `evals/current-baseline.json`.
@@ -74,7 +78,7 @@ The fresh Kaggle CLI snapshot still places `wata` first at **119,533**; the veri
 
 ## Current checkpoint — 2026-12-18 18:19 UTC
 
-The latest verified local portfolio is **124,312 instructions** across all 1,000 scored puzzles. Wave60 supplied two exact-valid strict reductions over wave59; wave61 was a negative control, along with waves52–54, wave57, and wave58. Kaggle submission `60074289` is COMPLETE at **124,312**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,490**, `67` at **119,500**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,822 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261219-wave60.json`, `evals/live-refresh-20261219-wave61.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,312 instructions** across all 1,000 scored puzzles. Wave60 supplied two exact-valid strict reductions over wave59; waves61 and wave62 were negative controls, along with waves52–54, wave57, and wave58. Kaggle submission `60074289` is COMPLETE at **124,312**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,490**, `67` at **119,500**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,822 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261219-wave60.json`, `evals/live-refresh-20261219-wave61.json`, `evals/live-refresh-20261219-wave62.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, and `evals/current-baseline.json`.
 
 ## 2026-12-18 wave38 public-kernel frontier
 

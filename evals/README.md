@@ -1,3 +1,19 @@
+## 2026-12-18 17:25 UTC — wave59 frontier and submission 60072352
+
+Dennis's public program portfolio supplied one strict exact-valid reduction,
+`scored_0105` (139→138), lowering the frontier from **124,315** to
+**124,314**. Exact replay passed all 1,000 rows. Kaggle submission
+**60072352** completed with public score **124,314**, matching local replay.
+The merged output SHA-256 is
+`810959d5b769e50ccfd517aeea314de30990e8b878341e43fbceff079adfdfb7`.
+
+The 17:25 UTC leaderboard snapshot puts `wata` first at **119,490** and `67`
+second at **119,500**, leaving a verified gap of **4,824** instructions. Top 1
+remains unreached.
+
+Evidence: `live-refresh-20261218-wave59.json`,
+`leaderboard-refresh-20261218T1725Z.json`, and `current-baseline.json`.
+
 ## 2026-12-18 15:16 UTC — wave57 negative control
 
 Five complete outputs from Boruikang, Ghazaros, Prvsiyan, and Dennis were

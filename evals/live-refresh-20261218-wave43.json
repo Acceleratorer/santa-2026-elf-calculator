@@ -19,5 +19,19 @@
   "valid": true,
   "output_path": "work/refresh-20261218-live/wave43/merged-wave43.csv",
   "output_sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
-  "changes": []
+  "changes": [],
+  "candidate_replays": [
+    {
+      "source_ref": "cosmorin/how-to-hit-124-319-public-exact-lab-x-carbon",
+      "source_notebook": "work/refresh-20261218-live/wave43/cosmorin-source/how-to-hit-124-319-public-exact-lab-x-carbon.ipynb",
+      "path": "work/refresh-20261218-live/wave43/cosmorin/submission.csv",
+      "sha256": "62f581d0f1aaadcd0c5db91ab6879971bc019821281a391c27375afc70fd583a",
+      "score": 124424,
+      "valid": true,
+      "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428"
+    }
+  ],
+  "candidate_score": 124424,
+  "candidate_valid": true,
+  "candidate_conclusion": "Cosmorin embedded portfolio replayed exact-valid at 124424; no row was shorter than the 124323 frontier."
 }

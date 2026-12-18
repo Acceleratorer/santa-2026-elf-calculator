@@ -3017,7 +3017,7 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/live-refresh-20261218-wave37.json",
+  "latest_negative_control": "evals/live-refresh-20261218-wave43.json",
   "latest_optimizer_audit": "evals/native-elfopt-20261206T2217Z.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
@@ -3424,7 +3424,9 @@
     "submission_ref": "60042238",
     "submission_status": "COMPLETE",
     "checked_at_utc": "2026-12-18T04:15:16Z",
-    "note": "Cosmorin notebook decoded and replayed at 124424; no strict update over wave38."
+    "note": "Cosmorin notebook decoded and replayed at 124424; no strict update over wave38.",
+    "candidate_score": 124424,
+    "candidate_valid": true
   },
   "latest_wave42": {
     "record": "evals/live-refresh-20261218-wave42.json",

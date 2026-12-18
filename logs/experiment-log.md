@@ -1480,7 +1480,8 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Evidence: `evals/live-refresh-20261218-wave38.json`, `evals/leaderboard-refresh-20261218T0246Z.json`, `evals/current-baseline.json`, and raw artifacts under ignored `work/refresh-20261218-live/wave38/`.
 ## 2026-12-18 04:20 UTC — wave43 Cosmorin audit and resubmission
 
+- Wave42's Jtheyogi HyperWalk 100×60-second control replayed valid at **124,323** and supplied zero strict updates; evidence is `evals/live-refresh-20261218-wave42.json`.
 - Decoded Cosmorin's embedded portfolio from the pulled Kaggle notebook and exact-replayed it against the official 1,000-puzzle file. The candidate was valid at **124,424**, so it supplied zero strict updates over the 124,323 frontier.
 - The merged wave43 output was byte-identical to wave38 (`2FEFD542...B607BD`). Per the authorized policy, submitted the verified frontier as Kaggle **60042238**; status COMPLETE and public score **124,323**.
 - Fresh Kaggle CLI leaderboard: `wata` **119,533**, `67` **119,578**, `KaizaburoChubachi` **120,300**. Verified gap: **4,790**; top 1 remains unreached.
-- Evidence: `evals/live-refresh-20261218-wave43.json`, `evals/leaderboard-refresh-20261218T0420Z.json`, and `evals/current-baseline.json`.\n
+- Evidence: `evals/live-refresh-20261218-wave43.json`, `evals/leaderboard-refresh-20261218T0420Z.json`, and `evals/current-baseline.json`.

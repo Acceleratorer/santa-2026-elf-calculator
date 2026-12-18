@@ -3425,5 +3425,15 @@
     "submission_status": "COMPLETE",
     "checked_at_utc": "2026-12-18T04:15:16Z",
     "note": "Cosmorin notebook decoded and replayed at 124424; no strict update over wave38."
+  },
+  "latest_wave42": {
+    "record": "evals/live-refresh-20261218-wave42.json",
+    "candidate_files_unique": 1,
+    "strict_row_updates": 0,
+    "score": 124323,
+    "valid": true,
+    "output_sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
+    "submission_made": false,
+    "checked_at_utc": "2026-12-18T03:59:10Z"
   }
 }

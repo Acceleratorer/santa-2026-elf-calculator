@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-12-18T03:59:10Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
+  "frontier_path": "work/refresh-20261218-live/wave38/merged-wave38.csv",
+  "frontier_score": 124323,
+  "optimizer": "jtheyogi HyperWalk native optimizer",
+  "command": "py -3.12 tools/native_optimize.py --puzzles data/raw/puzzles.csv --input work/refresh-20261218-live/wave38/merged-wave38.csv --output work/refresh-20261218-live/wave42/hyperwalk-jtheyogi-100x60.csv --binary work/bin/hyperwalk-jtheyogi.exe --count 100 --seconds 60 --jobs 8",
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261218-live/wave42/hyperwalk-jtheyogi-100x60.csv",
+      "sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd"
+    }
+  ],
+  "strict_row_updates": 0,
+  "invalid_candidate_rows": 0,
+  "score": 124323,
+  "valid": true,
+  "output_path": "work/refresh-20261218-live/wave42/hyperwalk-jtheyogi-100x60.csv",
+  "output_sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
+  "submission_made": false,
+  "conclusion": "Valid 100-puzzle HyperWalk optimization control; no strict improvements over the frontier."
+}

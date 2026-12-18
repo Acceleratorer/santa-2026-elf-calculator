@@ -899,4 +899,4 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 - Waves45–46 checked six fresh portfolios with exact replay and found zero strict updates; no duplicate submission was made.
 - Public top 1 snapshot: **119,533** (`wata`); verified gap: **4,789** instructions.
 - Next search should prioritize newly published lineage bytes or synthesis states; repeated bounded controls remain negative.
-- Evidence: `evals/live-refresh-20261218-wave44.json`, `evals/leaderboard-refresh-20261218T0455Z.json`, and `evals/current-baseline.json`.
+- Evidence: `evals/live-refresh-20261218-wave44.json`, `evals/live-refresh-20261218-wave45.json`, `evals/live-refresh-20261218-wave46.json`, `evals/leaderboard-refresh-20261218T0455Z.json`, and `evals/current-baseline.json`.

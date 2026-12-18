@@ -1,3 +1,9 @@
+## 2026-12-18 18:33 UTC — wave61 negative control
+
+- Twenty fresh candidate files were exact-audited against the **124,312** wave60 frontier.
+- All accepted rows were valid; the audit supplied **0 strict updates** and kept the output byte-identical at 124,312.
+- No duplicate Kaggle submission was made. Evidence: `evals/live-refresh-20261219-wave61.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 18:19 UTC — wave60 frontier and submission 60074289
 
 - The refreshed public pool supplied two strict exact-valid reductions: `scored_0576` (152→151) and `scored_0760` (97→96), lowering the frontier from **124,314** to **124,312**.

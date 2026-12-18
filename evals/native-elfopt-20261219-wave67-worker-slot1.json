@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-12-18T20:55:00Z",
+  "frontier_path": "work/refresh-20261219-live/wave66/merged-wave66.csv",
+  "output_path": "work/refresh-20261219-live/wave67/native-elfopt-worker-slot1-300s.csv",
+  "frontier_score": 124309,
+  "score": 124309,
+  "valid": true,
+  "optimized_puzzles": 21,
+  "seconds_per_puzzle": 300,
+  "jobs": 8,
+  "strict_improvements": 0,
+  "frontier_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+  "output_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+  "byte_identical_to_frontier": true,
+  "binary": "work/native/elfopt-goodpjw16.exe",
+  "ids_file": "work/refresh-20261219-live/wave67/worker-slot1-ids.txt",
+  "note": "Local long pass on the same 21 IDs assigned to the pending Ghazaros tw_cycles worker shard."
+}

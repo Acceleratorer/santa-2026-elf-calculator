@@ -3141,7 +3141,7 @@
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
   "latest_negative_control": "evals/live-refresh-20261219-wave67.json",
-  "latest_optimizer_audit": "evals/live-refresh-20261219-wave62.json",
+  "latest_optimizer_audit": "evals/native-elfopt-20261219-wave67-worker-slot1.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
     "duplicate_bank": "evals/duplicate-bank-audit-20261202.json",
@@ -3877,5 +3877,17 @@
       "ghazarosbarseghyan91/santa-2026-worker-1"
     ],
     "checked_at_utc": "2026-12-18T20:35:00Z"
+  },
+  "latest_native_worker_shard": {
+    "record": "evals/native-elfopt-20261219-wave67-worker-slot1.json",
+    "score": 124309,
+    "valid": true,
+    "strict_improvements": 0,
+    "byte_identical_to_frontier": true,
+    "optimized_puzzles": 21,
+    "seconds_per_puzzle": 300,
+    "jobs": 8,
+    "pending_kaggle_worker": "ghazarosbarseghyan91/santa-2026-worker-1",
+    "checked_at_utc": "2026-12-18T20:55:00Z"
   }
 }

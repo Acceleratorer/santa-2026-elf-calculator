@@ -1,10 +1,17 @@
-## Current status — 2026-12-18 17:25 UTC
+## Current status — 2026-12-18 18:19 UTC
 
-- Exact-valid frontier: **124,314** across 1,000 scored puzzles; latest submission `60072352` is COMPLETE and matches local replay.
-- Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,824** instructions.
-- Wave59 supplied one strict exact-valid reduction on `scored_0105` from Dennis's public program portfolio.
-- Waves52–54, wave57, and wave58 were negative controls; wave59 is the current frontier audit.
-- Evidence: `evals/live-refresh-20261218-wave59.json`, `evals/leaderboard-refresh-20261218T1725Z.json`, and `evals/current-baseline.json`.
+- Exact-valid frontier: **124,312** across 1,000 scored puzzles; latest submission `60074289` is COMPLETE and matches local replay.
+- Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,822** instructions.
+- Wave60 supplied strict exact-valid reductions on `scored_0576` and `scored_0760`.
+- Waves52–54, wave57, and wave58 were negative controls; wave60 is the current frontier audit.
+- Evidence: `evals/live-refresh-20261219-wave60.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, and `evals/current-baseline.json`.
+
+## M37 — Submit the 124,312 wave60 frontier · complete
+
+- Wave60 supplied two strict exact-valid reductions from 124,314: `scored_0576` (152→151) and `scored_0760` (97→96).
+- Exact replay passed 1,000/1,000 rows for `merged-wave60-final.csv`.
+- Submitted `60074289`; Kaggle returned **124,312** with status COMPLETE.
+- The latest downloaded leaderboard top 1 is **119,490**, leaving a **4,822-instruction** gap.
 
 ## M36 — Submit the 124,314 wave59 frontier · complete
 

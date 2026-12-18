@@ -1506,5 +1506,5 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 ## 2026-12-18 05:37 UTC — authorized frontier resubmission 60044813
 
 - Submitted the verified best file `work/refresh-20261218-live/wave44/merged-wave44.csv` after the negative-control waves, as authorized by the user.
-- Kaggle accepted submission **60044813**. The first status read was **PENDING**; no public score was available yet.
+- Kaggle completed submission **60044813** with public score **124,322**, matching exact replay.
 - Exact local replay remains **124,322** with hash `a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c`.

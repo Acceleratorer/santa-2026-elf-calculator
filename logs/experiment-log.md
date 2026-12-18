@@ -1453,3 +1453,10 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - HYPERWALK's 250-puzzle, 30-second-per-puzzle run was valid but supplied zero strict updates. The prior Triwalk run also supplied zero updates. No duplicate submission was made for either negative control.
 - Kaggle submission **59997096** returned **124,428**, matching local replay. The latest CLI leaderboard has `wata` **119,639**, `67` **119,669**, and `KaizaburoChubachi` **120,300**; the verified gap is **4,789 instructions** and top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261217-wave34.json`, `evals/leaderboard-refresh-20261217T0616Z.json`, `evals/current-baseline.json`, and raw artifacts under ignored `work/refresh-20261208-live/wave34/`.
+## 2026-12-17 15:46 UTC — frontier 124,423 and submission 60017898
+
+- The wave35 Ghazaros pool refresh supplied `scored_0680` (177→176), lowering 124,428 to 124,427. After the state and SOTA refreshes completed, Ghazaros supplied `scored_0040` (164→163) and `scored_0206` (145→143), while Ozertuu supplied `scored_0773` (39→38). The exact-valid frontier is now **124,423**.
+- The expanded kernel audit checked 23 unique complete portfolios against 124,423 and found zero additional strict updates and zero invalid candidate rows.
+- Exact replay passed all 1,000 rows. Output SHA-256: `25A66C73592DAE11E280CD1D6A40443EE2CAD75F2F54C8930A3DAAFD2D444B1D`.
+- Kaggle submission **60017898** returned **124,423**, matching local replay. The latest CLI leaderboard has `wata` **119,579**, `67` **119,638**, and `KaizaburoChubachi` **120,300**; the verified gap is **4,844 instructions** and top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261217-wave35.json`, `evals/leaderboard-refresh-20261217T1546Z.json`, `evals/current-baseline.json`, and raw artifacts under ignored `work/refresh-20261208-live/wave35/`.

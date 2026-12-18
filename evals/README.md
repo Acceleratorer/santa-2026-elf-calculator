@@ -1,3 +1,14 @@
+## 2026-12-18 22:34 UTC — best-frontier resubmission 60081036
+
+Wave71 audited 17 unique complete portfolios and found **0 strict updates**.
+The exact-valid frontier stayed at **124,309** instructions, and the replayed
+file was resubmitted as Kaggle **60081036**. Kaggle returned **COMPLETE** with
+public score **124,309**, matching local replay; this is an authorized duplicate
+of **60080091**.
+
+Evidence: `submission-60081036.json`, `live-refresh-20261219-wave71-all.json`,
+`leaderboard-refresh-20261218T2234Z.json`, and `current-baseline.json`.
+
 ## 2026-12-18 21:48 UTC — final best-frontier resubmission 60080091
 
 After wave70 completed, the exact-valid **124,309** frontier was replayed

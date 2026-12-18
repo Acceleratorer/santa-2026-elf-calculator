@@ -15,11 +15,11 @@ A small Python toolkit for checking arithmetic programs, comparing public portfo
 ## Current verified frontier
 
 The best exact-valid portfolio is **124,309 instructions** across all 1,000
-scored puzzles. Kaggle submission **60080091** is COMPLETE with the same
-public score; waves69–70 found no strict updates. Evidence:
-`evals/current-baseline.json`, `evals/submission-60080091.json`,
-`evals/live-refresh-20261219-wave69.json`, and
-`evals/live-refresh-20261219-wave70.json`.
+scored puzzles. Kaggle submission **60081036** is COMPLETE with the same
+public score; wave71 found no strict updates. Evidence:
+`evals/current-baseline.json`, `evals/submission-60081036.json`,
+`evals/live-refresh-20261219-wave71-all.json`, and
+`evals/leaderboard-refresh-20261218T2234Z.json`.
 
 ## 2026-12-18 wave64 negative control
 

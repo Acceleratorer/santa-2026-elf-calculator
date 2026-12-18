@@ -1,3 +1,11 @@
+## 2026-12-18 22:34 UTC — best-frontier resubmission 60081036
+
+- Wave71 audited 17 unique complete portfolios; all accepted rows were valid and supplied 0 strict updates over the 124,309 frontier.
+- Exact replay passed all 1,000 rows; SHA-256 remained `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`.
+- Submitted Kaggle **60081036**; status is COMPLETE and public score is **124,309**, matching local replay. This is an authorized duplicate of **60080091**.
+- The 22:34 UTC CLI leaderboard keeps `wata` first at **119,490**, a verified gap of **4,819** instructions.
+- Evidence: `evals/submission-60081036.json`, `evals/live-refresh-20261219-wave71-all.json`, and `evals/leaderboard-refresh-20261218T2234Z.json`.
+
 ## 2026-12-18 21:48 UTC — final best-frontier resubmission 60080091
 
 - Replayed the exact-valid 124,309 frontier across all 1,000 scored puzzles after wave70; SHA-256 remained `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`.

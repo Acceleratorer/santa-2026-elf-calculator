@@ -1460,3 +1460,10 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Exact replay passed all 1,000 rows. Output SHA-256: `25A66C73592DAE11E280CD1D6A40443EE2CAD75F2F54C8930A3DAAFD2D444B1D`.
 - Kaggle submission **60017898** returned **124,423**, matching local replay. The latest CLI leaderboard has `wata` **119,579**, `67` **119,638**, and `KaizaburoChubachi` **120,300**; the verified gap is **4,844 instructions** and top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261217-wave35.json`, `evals/leaderboard-refresh-20261217T1546Z.json`, `evals/current-baseline.json`, and raw artifacts under ignored `work/refresh-20261208-live/wave35/`.
+## 2026-12-18 01:42 UTC — frontier 124,324 and submission 60036942
+
+- The refreshed Ishan frontier dataset supplied **63 strict exact-valid reductions** over 124,423, lowering the total to **124,324**. The strongest examples include `scored_0045` (151→145), `scored_0055` (73→71), `scored_0059` (127→124), and `scored_0069` (262→260).
+- The expanded kernel audit checked 14 unique complete portfolios against 124,324 and found zero additional strict updates or invalid candidate rows.
+- Exact replay passed all 1,000 rows. Output SHA-256: `D1149F3018C77509728C0E1FB601B3D42674BB0BE979FDDEAAC9CE793112DD0E`.
+- Kaggle submission **60036942** returned **124,324**, matching local replay. The latest CLI leaderboard has `wata` **119,533**, `67` **119,578**, and `KaizaburoChubachi` **120,300**; the verified gap is **4,791 instructions** and top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261218-wave36.json`, `evals/leaderboard-refresh-20261218T0142Z.json`, `evals/current-baseline.json`, and raw artifacts under ignored `work/refresh-20261208-live/wave36/`.

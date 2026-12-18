@@ -1472,3 +1472,9 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - The post-wave36 refresh checked four dataset portfolios, nine kernel portfolios, and a retried Ghazaros pool artifact against the exact-valid **124,324** frontier. All audits were valid, with zero strict updates and zero invalid candidate rows.
 - A targeted HYPERWALK run over the 100 longest rows at 45 seconds per puzzle was valid but supplied zero strict improvements. Its output hash matched the frontier: `D1149F3018C77509728C0E1FB601B3D42674BB0BE979FDDEAAC9CE793112DD0E`.
 - No Kaggle submission was made because the candidate portfolio was not better than submission **60036942**. Evidence: `evals/live-refresh-20261218-wave37.json` and raw artifacts under ignored `work/refresh-20261208-live/wave37/`.
+## 2026-12-18 02:42 UTC — wave38 frontier 124,323 and submission 60039181
+
+- The post-wave37 kernel refresh audited seven SHA-256-unique complete portfolios. Goodpjw's deep rebuild supplied one strict exact-valid reduction: `scored_0911` (75→74).
+- Zero invalid shorter rows were accepted. Exact replay passed all 1,000 rows at **124,323**. Output SHA-256: `2FEFD5424542CE68ECC219294C7BDB0FD3674DBE8BFDE4E0BBC1F64249B607BD`.
+- Kaggle submission **60039181** returned **124,323**, matching local replay. The latest CLI leaderboard has `wata` **119,533**, `67` **119,578**, and `KaizaburoChubachi` **120,300**; the verified gap is **4,790 instructions** and top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261218-wave38.json`, `evals/leaderboard-refresh-20261218T0246Z.json`, `evals/current-baseline.json`, and raw artifacts under ignored `work/refresh-20261218-live/wave38/`.

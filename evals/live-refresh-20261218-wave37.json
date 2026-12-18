@@ -1,0 +1,48 @@
+{
+  "checked_at_utc": "2026-12-18T02:12:17Z",
+  "competition": "santa-2026",
+  "frontier_score": 124324,
+  "frontier_path": "work/refresh-20261208-live/wave36/merged-wave36-initial.csv",
+  "frontier_sha256": "d1149f3018c77509728c0e1fb601b3d42674bb0be979fddeaac9ce793112dd0e",
+  "audits": [
+    {
+      "name": "dataset_audit",
+      "record": "work/refresh-20261208-live/wave37/audit-initial.json",
+      "candidate_files_unique": 4,
+      "strict_row_updates": 0,
+      "invalid_candidate_rows": 0,
+      "score": 124324,
+      "valid": true
+    },
+    {
+      "name": "kernel_audit",
+      "record": "work/refresh-20261208-live/wave37/audit-round2.json",
+      "candidate_files_unique": 9,
+      "strict_row_updates": 0,
+      "invalid_candidate_rows": 0,
+      "score": 124324,
+      "valid": true
+    },
+    {
+      "name": "pool_retry",
+      "record": "work/refresh-20261208-live/wave37/audit-pool-retry.json",
+      "candidate_files_unique": 1,
+      "strict_row_updates": 0,
+      "invalid_candidate_rows": 0,
+      "score": 124324,
+      "valid": true
+    }
+  ],
+  "native_negative_control": {
+    "engine": "HYPERWALK",
+    "optimized_puzzles": 100,
+    "seconds_per_puzzle": 45,
+    "strict_improvements": 0,
+    "score": 124324,
+    "valid": true,
+    "output_sha256": "d1149f3018c77509728c0e1fb601b3d42674bb0be979fddeaac9ce793112dd0e"
+  },
+  "submission_made": false,
+  "reason": "No candidate beat the verified 124,324 frontier; no duplicate submission made.",
+  "leaderboard_reference": "evals/leaderboard-refresh-20261218T0142Z.json"
+}

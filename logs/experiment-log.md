@@ -1,3 +1,9 @@
+## 2026-12-18 20:55 UTC — native worker-shard negative control
+
+- The local `elfopt-goodpjw16.exe` pass ran for 300 seconds per puzzle on the 21 IDs assigned to the pending Ghazaros `tw_cycles` shard, with eight workers.
+- Exact replay passed all 1,000 rows at **124,309** and supplied **0 strict updates**; the output hash matched the frontier byte-for-byte.
+- No duplicate Kaggle submission was made. Evidence: `evals/native-elfopt-20261219-wave67-worker-slot1.json`.
+
 ## 2026-12-18 20:35 UTC — wave67 negative control
 
 - Three newly updated public kernels and one newly updated dataset were exact-audited against the **124,309** frontier; four complete portfolios supplied **0 strict row updates**.

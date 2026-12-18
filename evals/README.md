@@ -1,3 +1,12 @@
+## 2026-12-18 20:55 UTC — native worker-shard negative control
+
+The local native `elfopt-goodpjw16.exe` pass ran for 300 seconds on each of
+the 21 IDs assigned to the pending Ghazaros `tw_cycles` worker shard, using
+eight workers. Exact replay stayed valid across all 1,000 rows and supplied
+**0 strict updates**; the output was byte-identical at 124,309.
+
+Evidence: `native-elfopt-20261219-wave67-worker-slot1.json`.
+
 ## 2026-12-18 20:35 UTC — wave67 negative control
 
 Three newly updated public kernels and one newly updated dataset were

@@ -1,3 +1,11 @@
+## 2026-12-18 17:25 UTC — wave59 frontier and submission 60072352
+
+- Dennis's public program portfolio supplied `scored_0105` (139→138), lowering the exact-valid frontier from **124,315** to **124,314**.
+- Exact replay passed all 1,000 rows. Output SHA-256: `810959d5b769e50ccfd517aeea314de30990e8b878341e43fbceff079adfdfb7`.
+- Kaggle submission **60072352** completed at public score **124,314**, matching local replay.
+- The fresh CLI leaderboard has `wata` at **119,490** and `67` at **119,500**, leaving a verified gap of **4,824** instructions; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261218-wave59.json`, `evals/leaderboard-refresh-20261218T1725Z.json`, and `evals/current-baseline.json`.
+
 ## 2026-12-16 12:03 UTC — wave31 retry frontier and submission
 
 Ten previously timed-out Kaggle sources were retried successfully. Twelve SHA-256-unique complete portfolios were exact-audited; two partial or incomplete files were skipped, no invalid candidate rows were accepted, and Leoprovorov's cut-regrow output supplied `scored_0248` (161→160) and `scored_0413` (142→139). The frontier fell from 124,448 to **124,444**. Exact replay passed all 1,000 rows, and Kaggle submission **59959563** returned **124,444** with status COMPLETE. The downloaded leaderboard snapshot reports `wata` at **119,786**, leaving a verified gap of **4,658 instructions**. The 500-puzzle native triwalk and elfopt controls were valid but found zero strict rows. Evidence: [`live-refresh-20261216-wave31.json`](../evals/live-refresh-20261216-wave31.json), [`leaderboard-refresh-20261216T1203Z.json`](../evals/leaderboard-refresh-20261216T1203Z.json), and [`current-baseline.json`](../evals/current-baseline.json).

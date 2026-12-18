@@ -1,10 +1,17 @@
-## Current status — 2026-12-18 15:51 UTC
+## Current status — 2026-12-18 17:25 UTC
 
-- Exact-valid frontier: **124,315** across 1,000 scored puzzles; latest submission `60068894` is COMPLETE and matches local replay.
-- Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,825** instructions.
-- Wave56 supplied one strict exact-valid reduction on `scored_0359` from Goodpjw's refreshed deep-rebuild output.
-- Waves52–54 and wave57 found no strict row; the resubmission is recorded separately from the frontier audit.
-- Evidence: `evals/live-refresh-20261218-wave56.json`, `evals/live-refresh-20261218-wave57.json`, `evals/submission-60068894.json`, `evals/leaderboard-refresh-20261218T1551Z.json`, and `evals/current-baseline.json`.
+- Exact-valid frontier: **124,314** across 1,000 scored puzzles; latest submission `60072352` is COMPLETE and matches local replay.
+- Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,824** instructions.
+- Wave59 supplied one strict exact-valid reduction on `scored_0105` from Dennis's public program portfolio.
+- Waves52–54, wave57, and wave58 were negative controls; wave59 is the current frontier audit.
+- Evidence: `evals/live-refresh-20261218-wave59.json`, `evals/leaderboard-refresh-20261218T1725Z.json`, and `evals/current-baseline.json`.
+
+## M36 — Submit the 124,314 wave59 frontier · complete
+
+- Wave59 supplied one strict exact-valid reduction from 124,315 on `scored_0105` (139→138).
+- Exact replay passed 1,000/1,000 rows for `merged-wave59-kernels.csv`.
+- Submitted `60072352`; Kaggle returned **124,314** with status COMPLETE.
+- The latest downloaded leaderboard top 1 is **119,490**, leaving a **4,824-instruction** gap.
 
 ## M35 — Audit the new X-Ray lineage · complete
 

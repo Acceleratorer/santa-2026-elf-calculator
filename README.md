@@ -2,6 +2,10 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
+## 2026-12-18 wave57 negative control
+
+Five fresh public outputs were exact-audited against the **124,315** frontier. All selected rows were valid and supplied **0 strict updates**; the rebuilt output stayed byte-identical to wave56. Evidence: `evals/live-refresh-20261218-wave57.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 wave56 frontier and submission
 
 Goodpjw's refreshed deep-rebuild portfolio supplied one strict exact-valid reduction: `scored_0359` (102→101), lowering the verified frontier from **124,316** to **124,315 instructions** across all 1,000 scored puzzles. Kaggle submission **60065840** is COMPLETE at **124,315**, matching exact replay. Output SHA-256: `79ea79dfb3de0ad9d2c00d00fdd945427fd2b208c30a1d962e132cf5aae4251d`.

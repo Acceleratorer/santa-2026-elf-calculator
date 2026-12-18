@@ -1508,3 +1508,11 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Submitted the verified best file `work/refresh-20261218-live/wave44/merged-wave44.csv` after the negative-control waves, as authorized by the user.
 - Kaggle completed submission **60044813** with public score **124,322**, matching exact replay.
 - Exact local replay remains **124,322** with hash `a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c`.
+
+## 2026-12-18 06:10 UTC — wave49 frontier and submission 60045878
+
+- Sefa's HYPERWALK Pollard-Rho portfolio supplied `scored_0476` (188→187), lowering the exact-valid frontier from **124,322** to **124,321**.
+- Exact replay passed all 1,000 rows. Output SHA-256: `ebfea193cd0a34186854c176b801e92c49a4bd6215abd3b007bece6bb2ae155e`.
+- Kaggle submission **60045878** completed at public score **124,321**, matching local replay.
+- The fresh CLI leaderboard has `wata` at **119,533**, leaving a verified gap of **4,788** instructions; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261218-wave49.json` and `evals/leaderboard-refresh-20261218T0610Z.json`.

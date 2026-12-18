@@ -12,6 +12,15 @@ Evidence: `evals/submission-60079412.json` and `evals/current-baseline.json`.
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
+## Current verified frontier
+
+The best exact-valid portfolio is **124,309 instructions** across all 1,000
+scored puzzles. Kaggle submission **60080091** is COMPLETE with the same
+public score; waves69–70 found no strict updates. Evidence:
+`evals/current-baseline.json`, `evals/submission-60080091.json`,
+`evals/live-refresh-20261219-wave69.json`, and
+`evals/live-refresh-20261219-wave70.json`.
+
 ## 2026-12-18 wave64 negative control
 
 The new Akib register-analysis output and the built-in `prune_redundant_target_branches` optimizer were exact-validated across the 1,000-puzzle frontier. Both supplied **0 strict updates**, so the valid output stayed byte-identical at **124,312**. One Ghazaros worker kernel remains pending. Evidence: `evals/live-refresh-20261219-wave64.json` and `evals/current-baseline.json`.

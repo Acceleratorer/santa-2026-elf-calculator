@@ -31,6 +31,24 @@
 - The 300-second, eight-worker native pass over the 21 IDs assigned to the pending Ghazaros shard supplied zero strict updates and preserved the exact-valid 124,309 frontier byte-for-byte.
 - Evidence: `evals/native-elfopt-20261219-wave67-worker-slot1.json`.
 
+## M50 — Submit final verified frontier · complete
+
+- Replayed and submitted the exact-valid 124,309 portfolio as Kaggle `60080091` after the final worker audit.
+- Kaggle returned COMPLETE at 124,309; the current top 1 snapshot is 119,490, so the verified gap is 4,819 instructions.
+- Evidence: `evals/submission-60080091.json` and `evals/leaderboard-refresh-20261218T2148Z.json`.
+
+## M49 — Record wave70 worker negative control · complete
+
+- The completed Ghazaros worker ran two 21-puzzle, 1,800-second shards and produced zero gains; exact audit preserved the byte-identical 124,309 frontier.
+- No duplicate submission was made.
+- Evidence: `evals/live-refresh-20261219-wave70.json` and the worker `results.jsonl`.
+
+## M48 — Record wave69 negative control · complete
+
+- Two refreshed public portfolios supplied zero strict updates against 124,309; all accepted rows were exact-valid and the output remained byte-identical.
+- No duplicate submission was made.
+- Evidence: `evals/live-refresh-20261219-wave69.json`.
+
 ## M47 — Record wave68 negative control · complete
 
 - Seven fresh kernels and five datasets supplied zero strict updates against 124,309; all accepted rows were exact-valid and no duplicate submission was made.

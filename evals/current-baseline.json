@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T21:17:19Z",
+  "checked_at_utc": "2026-12-18T21:48:50Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2438,17 +2438,17 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "60079412",
+    "ref": "60080091",
     "status": "COMPLETE",
     "public_score": 124309,
     "local_score": 124309,
     "exact_replay_matches": true,
     "file": "work/refresh-20261219-live/wave66/merged-wave66.csv",
     "sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
-    "message": "Verified best frontier resubmission 124309 after wave68 merge",
-    "submitted_at_utc": "2026-12-18T21:16:43.313Z",
-    "status_checked_at_utc": "2026-12-18T21:17:19Z",
-    "duplicate_of": "60077980"
+    "message": "Authorized final best-frontier resubmission after wave70 audit",
+    "submitted_at_utc": "2026-12-18T21:46:33.800Z",
+    "status_checked_at_utc": "2026-12-18T21:48:50Z",
+    "duplicate_of": "60079412"
   },
   "submissions": [
     {
@@ -3165,7 +3165,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T18:19:38Z",
+    "checked_at_utc": "2026-12-18T21:48:50Z",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 3",
     "top3": [
@@ -3194,10 +3194,10 @@
     "best_team_name": "wata",
     "second_team_name": "67",
     "third_team_name": "KaizaburoChubachi",
-    "verified_local_frontier": 124312,
-    "gap_to_verified_local": 4822,
+    "verified_local_frontier": 124309,
+    "gap_to_verified_local": 4819,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261219-live/wave60/leaderboard-cli.json"
+    "raw_capture": "evals/leaderboard-refresh-20261218T2148Z.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
@@ -3738,14 +3738,14 @@
     "checked_at_utc": "2026-12-18T14:20:10Z"
   },
   "latest_resubmission": {
-    "record": "evals/submission-60068894.json",
-    "submission_ref": "60068894",
+    "record": "evals/submission-60080091.json",
+    "submission_ref": "60080091",
     "status": "COMPLETE",
-    "public_score": 124315,
-    "local_score": 124315,
+    "public_score": 124309,
+    "local_score": 124309,
     "exact_replay_matches": true,
-    "duplicate_of": "60065840",
-    "checked_at_utc": "2026-12-18T15:51:30Z"
+    "duplicate_of": "60079412",
+    "checked_at_utc": "2026-12-18T21:48:50Z"
   },
   "latest_wave57": {
     "record": "evals/live-refresh-20261218-wave57.json",
@@ -3920,5 +3920,37 @@
       "ghazarosbarseghyan91/santa-2026-worker-1"
     ],
     "checked_at_utc": "2026-12-18T21:08:00Z"
+  },
+  "latest_wave69": {
+    "record": "evals/live-refresh-20261219-wave69.json",
+    "candidate_files_unique": 2,
+    "skipped_file_count": 0,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "frontier_score": 124309,
+    "score": 124309,
+    "valid": true,
+    "output_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+    "byte_identical_to_frontier": true,
+    "submission_made": false,
+    "pending_kernels": [
+      "ghazarosbarseghyan91/santa-2026-worker-1"
+    ],
+    "checked_at_utc": "2026-12-18T21:26:36Z"
+  },
+  "latest_wave70": {
+    "record": "evals/live-refresh-20261219-wave70.json",
+    "candidate_files_unique": 0,
+    "skipped_file_count": 1,
+    "invalid_candidate_rows": 0,
+    "frontier_score": 124309,
+    "score": 124309,
+    "valid": true,
+    "output_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+    "byte_identical_to_frontier": true,
+    "submission_made": false,
+    "pending_kernels": [],
+    "worker_results": "work/refresh-20261219-live/wave70/kernels/ghazarosbarseghyan91__santa-2026-worker-1/out/results.jsonl",
+    "checked_at_utc": "2026-12-18T21:44:54Z"
   }
 }

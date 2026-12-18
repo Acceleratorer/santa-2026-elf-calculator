@@ -1,3 +1,35 @@
+## 2026-12-18 21:48 UTC — final best-frontier resubmission 60080091
+
+After wave70 completed, the exact-valid **124,309** frontier was replayed
+again across all 1,000 scored puzzles and submitted as Kaggle **60080091**.
+Kaggle returned **COMPLETE** with public score **124,309**, matching the local
+replay. This is an authorized duplicate of **60079412**.
+
+The current CLI leaderboard still has `wata` first at **119,490**, leaving a
+verified gap of **4,819** instructions; top 1 remains unreached.
+
+Evidence: `submission-60080091.json`,
+`leaderboard-refresh-20261218T2148Z.json`, and `current-baseline.json`.
+
+## 2026-12-18 21:44 UTC — wave70 worker negative control
+
+The completed Ghazaros worker ran two 21-puzzle search shards for 1,800
+seconds per puzzle. It produced no improved programs; the empty output was
+exact-audited as a valid, byte-identical **124,309** frontier. No duplicate
+submission was made.
+
+Evidence: `live-refresh-20261219-wave70.json` and the downloaded worker
+`results.jsonl`.
+
+## 2026-12-18 21:26 UTC — wave69 negative control
+
+Two newly refreshed public portfolios were exact-audited against the
+**124,309** frontier. Both candidate files were valid; they supplied **0
+strict row updates**, so the merged output stayed byte-identical and no
+duplicate submission was made.
+
+Evidence: `live-refresh-20261219-wave69.json` and `current-baseline.json`.
+
 ## 2026-12-18 21:17 UTC — verified best resubmission 60079412
 
 The exact-valid 124,309 frontier was replayed again across all 1,000 scored

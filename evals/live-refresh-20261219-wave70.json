@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-18T21:44:54Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+  "frontier_path": "work/refresh-20261219-live/wave66/merged-wave66.csv",
+  "frontier_score": 124309,
+  "candidate_files_unique": 0,
+  "candidate_artifacts": [],
+  "skipped_files": [
+    {
+      "path": "work/refresh-20261219-live/wave70/kernels/ghazarosbarseghyan91__santa-2026-worker-1/out/improved.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    }
+  ],
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124309,
+  "valid": true,
+  "output_path": "work/refresh-20261219-live/wave70/merged-wave70.csv",
+  "output_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+  "changes": []
+}

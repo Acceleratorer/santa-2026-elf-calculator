@@ -1,3 +1,22 @@
+## 2026-12-18 21:48 UTC — final best-frontier resubmission 60080091
+
+- Replayed the exact-valid 124,309 frontier across all 1,000 scored puzzles after wave70; SHA-256 remained `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`.
+- Submitted Kaggle **60080091**; status is COMPLETE and public score is **124,309**, matching exact replay. This is an authorized duplicate of **60079412**.
+- The 21:48 UTC CLI leaderboard snapshot keeps `wata` first at **119,490**, a verified gap of **4,819** instructions.
+- Evidence: `evals/submission-60080091.json`, `evals/leaderboard-refresh-20261218T2148Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-18 21:44 UTC — wave70 worker negative control
+
+- The completed Ghazaros worker ran two 21-puzzle shards for 1,800 seconds per puzzle; `results.jsonl` recorded zero gains and the improved CSV contained no rows.
+- Exact audit preserved the valid, byte-identical **124,309** frontier; no duplicate Kaggle submission was made.
+- Evidence: `evals/live-refresh-20261219-wave70.json` and `work/refresh-20261219-live/wave70/kernels/ghazarosbarseghyan91__santa-2026-worker-1/out/results.jsonl`.
+
+## 2026-12-18 21:26 UTC — wave69 negative control
+
+- Two newly refreshed public portfolios were exact-audited against the **124,309** frontier.
+- Both candidate files were valid and supplied **0 strict row updates**; the output stayed byte-identical and no duplicate Kaggle submission was made.
+- Evidence: `evals/live-refresh-20261219-wave69.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 21:08 UTC — wave68 negative control
 
 - Seven newly updated public kernels and five newly updated datasets were exact-audited against the **124,309** frontier; nine complete portfolios supplied **0 strict row updates**.

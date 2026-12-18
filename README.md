@@ -16,7 +16,7 @@ The fresh Kaggle CLI snapshot still places `wata` first at **119,533**; the veri
 
 ## Current checkpoint — 2026-12-18 04:55 UTC
 
-The latest verified local portfolio is **124,322 instructions** across all 1,000 scored puzzles. Wave44 supplied one exact-valid strict reduction (`scored_0215`, 151→150) over the wave38 frontier. Kaggle submission `60043374` is COMPLETE at **124,322**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,533**, `67` at **119,578**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,789 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261218-wave44.json`, `evals/leaderboard-refresh-20261218T0455Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,322 instructions** across all 1,000 scored puzzles. Wave44 supplied one exact-valid strict reduction (`scored_0215`, 151→150) over the wave38 frontier. Wave45–46 negative controls found no further strict row. Kaggle submission `60043374` is COMPLETE at **124,322**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,533**, `67` at **119,578**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,789 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261218-wave44.json`, `evals/live-refresh-20261218-wave45.json`, `evals/live-refresh-20261218-wave46.json`, and `evals/current-baseline.json`.
 
 ## 2026-12-18 wave38 public-kernel frontier
 

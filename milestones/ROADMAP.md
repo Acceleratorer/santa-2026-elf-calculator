@@ -896,6 +896,7 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 
 - Exact-valid frontier: **124,322** across 1,000 scored puzzles; submission `60043374` is COMPLETE at 124,322.
 - Wave44 supplied one strict row (`scored_0215`, 151→150); the concurrent Banany portfolio supplied no additional update.
+- Waves45–46 checked six fresh portfolios with exact replay and found zero strict updates; no duplicate submission was made.
 - Public top 1 snapshot: **119,533** (`wata`); verified gap: **4,789** instructions.
 - Next search should prioritize newly published lineage bytes or synthesis states; repeated bounded controls remain negative.
 - Evidence: `evals/live-refresh-20261218-wave44.json`, `evals/leaderboard-refresh-20261218T0455Z.json`, and `evals/current-baseline.json`.

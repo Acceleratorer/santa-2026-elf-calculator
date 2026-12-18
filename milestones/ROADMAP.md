@@ -1,10 +1,16 @@
-## Current status — 2026-12-18 13:11 UTC
+## Current status — 2026-12-18 13:53 UTC
 
 - Exact-valid frontier: **124,316** across 1,000 scored puzzles; submission `60063052` is COMPLETE and matches local replay.
 - Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,826** instructions.
 - Wave51 supplied one strict exact-valid reduction on `scored_0765` from Boruikang's refreshed live-intel output.
-- The next search should target genuinely new public lineage bytes or synthesis states; repeated copies are already deduplicated.
-- Evidence: `evals/live-refresh-20261218-wave51.json`, `evals/leaderboard-refresh-20261218T1311Z.json`, and `evals/current-baseline.json`.
+- Waves52–54 found no further strict row, so the next search should target genuinely new public lineage bytes or synthesis states; repeated copies are already deduplicated.
+- Evidence: `evals/live-refresh-20261218-wave52.json`, `evals/live-refresh-20261218-wave53.json`, `evals/live-refresh-20261218-wave54.json`, and `evals/current-baseline.json`.
+
+## M31 — Record waves52–54 negative controls · complete
+
+- Twelve fresh public portfolios and six Sharad forks supplied zero strict updates over 124,316.
+- A native 200-puzzle `elfopt` probe also supplied zero strict updates and preserved the exact frontier hash.
+- No duplicate Kaggle submission was made.
 
 ## M30 — Submit the 124,316 wave51 frontier · complete
 

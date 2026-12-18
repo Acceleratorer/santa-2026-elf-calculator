@@ -1,3 +1,12 @@
+## 2026-12-18 20:35 UTC — wave67 negative control
+
+Three newly updated public kernels and one newly updated dataset were
+exact-audited against the **124,309** frontier. Four SHA-256-unique complete
+portfolios were valid and supplied **0 strict row updates**, so the submitted
+frontier was retained and no duplicate submission was made.
+
+Evidence: `live-refresh-20261219-wave67.json` and `current-baseline.json`.
+
 ## 2026-12-18 20:26 UTC — wave66 frontier and submission 60077980
 
 The fresh wave66 public refresh supplied two strict exact-valid reductions:

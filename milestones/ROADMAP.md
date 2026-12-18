@@ -3,7 +3,7 @@
 - Exact-valid frontier: **124,309** across 1,000 scored puzzles; latest submission `60077980` is COMPLETE and matches local replay.
 - Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,819** instructions.
 - Wave66 supplied strict exact-valid reductions on `scored_0045` and `scored_0055`.
-- Waves52–54, wave57, wave58, and waves61–65 plus the native wave65 pass were negative controls; wave66 is the current frontier.
+- Waves52–54, wave57, wave58, and waves61–65 plus the native wave65 pass and wave67 were negative controls; wave66 is the current frontier.
 - Evidence: `evals/live-refresh-20261219-wave66.json`, `evals/submission-60077980.json`, `evals/leaderboard-refresh-20261218T2026Z.json`, `evals/live-refresh-20261219-wave65.json`, and `evals/current-baseline.json`.
 
 ## M44 — Submit the 124,309 wave66 frontier · complete
@@ -12,6 +12,11 @@
 - Exact replay passed 1,000/1,000 rows for `merged-wave66.csv`.
 - Submitted `60077980`; Kaggle returned **124,309** with status COMPLETE.
 - The latest leaderboard top 1 is **119,490**, leaving a **4,819-instruction** gap.
+
+## M45 — Record wave67 negative control · complete
+
+- Three fresh kernels and one dataset supplied zero strict updates against 124,309; all accepted rows were exact-valid and no duplicate submission was made.
+- Evidence: `evals/live-refresh-20261219-wave67.json`.
 
 ## M42 — Record wave65 pool refresh negative control · complete
 

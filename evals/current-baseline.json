@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T15:51:30Z",
+  "checked_at_utc": "2026-12-18T16:43:11Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -3103,7 +3103,7 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/live-refresh-20261218-wave57.json",
+  "latest_negative_control": "evals/live-refresh-20261218-wave58.json",
   "latest_optimizer_audit": "evals/native-elfopt-20261206T2217Z.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
@@ -3706,5 +3706,18 @@
     "output_sha256": "79ea79dfb3de0ad9d2c00d00fdd945427fd2b208c30a1d962e132cf5aae4251d",
     "submission_made": false,
     "checked_at_utc": "2026-12-18T15:16:25Z"
+  },
+  "latest_wave58": {
+    "record": "evals/live-refresh-20261218-wave58.json",
+    "candidate_files_unique": 27,
+    "skipped_file_count": 3,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "score": 124315,
+    "valid": true,
+    "output_sha256": "79ea79dfb3de0ad9d2c00d00fdd945427fd2b208c30a1d962e132cf5aae4251d",
+    "submission_made": false,
+    "byte_identical_to_frontier": true,
+    "checked_at_utc": "2026-12-18T16:43:11Z"
   }
 }

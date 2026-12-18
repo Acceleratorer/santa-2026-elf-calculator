@@ -1,3 +1,9 @@
+## 2026-12-18 20:24 UTC — native elfopt wave65 negative control
+
+- The native `elfopt-goodpjw16.exe` pass ran on the 250 longest programs for 30 seconds per puzzle with eight workers.
+- Exact replay passed all 1,000 rows at **124,312** and supplied **0 strict updates**; the output hash matched the frontier byte-for-byte.
+- No duplicate Kaggle submission was made. Evidence: `evals/native-elfopt-20261219-wave65.json`.
+
 ## 2026-12-18 19:48 UTC — wave65 pool refresh negative control
 
 - Two newly updated public kernels and two newly updated datasets were exact-audited against the **124,312** frontier; four complete portfolios supplied **0 strict row updates**.

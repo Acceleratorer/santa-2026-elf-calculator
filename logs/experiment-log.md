@@ -1491,3 +1491,8 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Exact replay passed all 1,000 rows. Output SHA-256: `A016730BB67582DCEC2B6A4A962AD0E7C93B6D1F7BD22459C5DF7DE6398AFE1C`.
 - Kaggle submission **60043374** returned **124,322**, matching local replay. Fresh CLI leaderboard: `wata` **119,533**, `67` **119,578**, `KaizaburoChubachi` **120,300**. Verified gap: **4,789**; top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261218-wave44.json`, `evals/leaderboard-refresh-20261218T0455Z.json`, `evals/current-baseline.json`, and raw artifacts under ignored `work/refresh-20261218-live/wave44/`.
+## 2026-12-18 05:17 UTC — wave45–46 negative controls
+
+- Audited six fresh complete portfolios against the **124,322** frontier: Sefa/Jinusun/Omralinov in wave45 and ELDLABL0/Dariush/Ramprasad in wave46.
+- Both passes were exact-valid across 1,000 puzzles, with zero invalid rows and **0 strict updates**. Outputs remained byte-identical to wave44; no duplicate submission was made.
+- Evidence: `evals/live-refresh-20261218-wave45.json`, `evals/live-refresh-20261218-wave46.json`, and `evals/current-baseline.json`.

@@ -1,3 +1,7 @@
+## 2026-12-18 05:17 UTC — wave45–46 negative controls
+
+Six fresh public portfolios were exact-audited in two passes: Sefa, Jinusun, and Omralinov in wave45, followed by ELDLABL0, Dariush, and Ramprasad in wave46. All candidates were valid on 1,000 puzzles; both audits supplied **0 strict row updates** and preserved the 124,322 frontier byte-for-byte. No duplicate submission was made. Evidence: [`live-refresh-20261218-wave45.json`](live-refresh-20261218-wave45.json), [`live-refresh-20261218-wave46.json`](live-refresh-20261218-wave46.json), and [`current-baseline.json`](current-baseline.json).
+
 ## 2026-12-18 04:55 UTC — wave44 frontier and submission
 
 The fresh kernel refresh supplied two complete portfolios for audit. Ozertuu supplied one strict exact-valid reduction, `scored_0215` (151→150), lowering the frontier from **124,323** to **124,322**; Banany's portfolio was valid but supplied no additional row. Exact replay passed all 1,000 rows, and Kaggle submission **60043374** returned **124,322** with status COMPLETE. The fresh CLI snapshot reports `wata` at **119,533**, leaving a **4,789-instruction** gap. Evidence: [`live-refresh-20261218-wave44.json`](live-refresh-20261218-wave44.json), [`leaderboard-refresh-20261218T0455Z.json`](leaderboard-refresh-20261218T0455Z.json), [`current-baseline.json`](current-baseline.json), and raw artifacts under ignored `work/refresh-20261218-live/wave44/`.

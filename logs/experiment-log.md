@@ -1485,3 +1485,9 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - The merged wave43 output was byte-identical to wave38 (`2FEFD542...B607BD`). Per the authorized policy, submitted the verified frontier as Kaggle **60042238**; status COMPLETE and public score **124,323**.
 - Fresh Kaggle CLI leaderboard: `wata` **119,533**, `67` **119,578**, `KaizaburoChubachi` **120,300**. Verified gap: **4,790**; top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261218-wave43.json`, `evals/leaderboard-refresh-20261218T0420Z.json`, and `evals/current-baseline.json`.
+## 2026-12-18 04:55 UTC — wave44 frontier and submission 60043374
+
+- The fresh public-kernel refresh supplied Ozertuu's `santa-2026-open-frontier-lb-124-322` and Banany's Triwalk portfolio. Ozertuu supplied `scored_0215` (151→150), lowering the exact-valid frontier from **124,323** to **124,322**; Banany supplied zero additional strict rows.
+- Exact replay passed all 1,000 rows. Output SHA-256: `A016730BB67582DCEC2B6A4A962AD0E7C93B6D1F7BD22459C5DF7DE6398AFE1C`.
+- Kaggle submission **60043374** returned **124,322**, matching local replay. Fresh CLI leaderboard: `wata` **119,533**, `67` **119,578**, `KaizaburoChubachi` **120,300**. Verified gap: **4,789**; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261218-wave44.json`, `evals/leaderboard-refresh-20261218T0455Z.json`, `evals/current-baseline.json`, and raw artifacts under ignored `work/refresh-20261218-live/wave44/`.

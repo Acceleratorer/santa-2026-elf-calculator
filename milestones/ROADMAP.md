@@ -1,3 +1,18 @@
+## Current status — 2026-12-18 06:10 UTC
+
+- Exact-valid frontier: **124,321** across 1,000 scored puzzles; submission `60045878` is COMPLETE and matches local replay.
+- Public top 1 snapshot: **119,533** (`wata`); verified gap: **4,788** instructions.
+- Wave49 supplied one strict exact-valid reduction on `scored_0476` (188→187) from Sefa's HYPERWALK Pollard-Rho output.
+- The next search should target genuinely new public lineage bytes or synthesis states; repeated copies are already deduplicated.
+- Evidence: `evals/live-refresh-20261218-wave49.json`, `evals/leaderboard-refresh-20261218T0610Z.json`, and `evals/current-baseline.json`.
+
+## M28 — Submit the 124,321 wave49 frontier · complete
+
+- Wave49 supplied one strict exact-valid reduction from 124,322.
+- Exact replay passed 1,000/1,000 rows for `merged-wave49.csv`.
+- Submitted `60045878`; Kaggle returned **124,321** with status COMPLETE.
+- The latest downloaded leaderboard top 1 is **119,533**, leaving a **4,788-instruction** gap.
+
 ## 2026-12-03 register-aware scheduling checkpoint
 
 The fixed 255-value `scored_0129` DAG remains a useful register-wall benchmark: its published order peaks at 49 registers, and a 20,000-attempt randomized topological scheduler found no exact-valid 48-register schedule. Keep the frontier at 125,230; future work needs a changed value set, rematerialization, or new public lineage bytes.

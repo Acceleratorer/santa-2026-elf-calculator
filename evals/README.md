@@ -1,3 +1,18 @@
+## 2026-12-18 06:10 UTC — wave49 frontier and submission 60045878
+
+Sefa's HYPERWALK Pollard-Rho output supplied one strict exact-valid reduction,
+`scored_0476` (188→187), lowering the frontier from **124,322** to
+**124,321**. Exact replay passed all 1,000 rows. Kaggle submission
+**60045878** completed with public score **124,321**, matching local replay.
+The merged output SHA-256 is
+`ebfea193cd0a34186854c176b801e92c49a4bd6215abd3b007bece6bb2ae155e`.
+
+The 06:09 UTC leaderboard snapshot puts `wata` first at **119,533**, leaving
+a verified gap of **4,788** instructions. Top 1 remains unreached.
+
+Evidence: `live-refresh-20261218-wave49.json`,
+`leaderboard-refresh-20261218T0610Z.json`, and `current-baseline.json`.
+
 ## 2026-12-18 05:37 UTC — frontier resubmission 60044813
 
 The verified wave44 frontier was submitted again at the user's request after

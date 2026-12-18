@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-12-18T06:05:42Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
+  "frontier_path": "work/refresh-20261218-live/wave44/merged-wave44.csv",
+  "frontier_score": 124322,
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261218-live/wave49/sefa-hyperwalk/submission.csv",
+      "sha256": "d10324f28f68f5e3516c3fc32b2afe099923c390bbfba0b2c6d1e908c1d40044"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 124321,
+  "valid": true,
+  "output_path": "work/refresh-20261218-live/wave49/merged-wave49.csv",
+  "output_sha256": "ebfea193cd0a34186854c176b801e92c49a4bd6215abd3b007bece6bb2ae155e",
+  "changes": [
+    {
+      "puzzle_id": "scored_0476",
+      "previous_instructions": 188,
+      "instructions": 187,
+      "source": "work/refresh-20261218-live/wave49/sefa-hyperwalk/submission.csv"
+    }
+  ]
+}

@@ -1,24 +1,24 @@
 {
-  "checked_at_utc": "2026-12-18T05:49:22Z",
+  "checked_at_utc": "2026-12-18T06:09:55Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124322,
+  "verified_local_score": 124321,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261218-wave44.json",
+  "latest_refresh": "evals/live-refresh-20261218-wave49.json",
   "current_frontier": {
-    "score": 124322,
-    "output_path": "work/refresh-20261218-live/wave44/merged-wave44.csv",
-    "output_sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
+    "score": 124321,
+    "output_path": "work/refresh-20261218-live/wave49/merged-wave49.csv",
+    "output_sha256": "ebfea193cd0a34186854c176b801e92c49a4bd6215abd3b007bece6bb2ae155e",
     "strict_improvements": 1,
     "changed_puzzles_count": 1,
-    "source_version": "2026-12-18 wave44 Ozertuu refresh",
+    "source_version": "2026-12-18 wave49 Sefa HYPERWALK refresh",
     "source_refs": [
-      "ozertuu/santa-2026-open-frontier-lb-124-322"
+      "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-321"
     ]
   },
   "public_candidate_replays": [
@@ -2398,9 +2398,9 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T04:55:07Z",
+    "checked_at_utc": "2026-12-18T06:09:55Z",
     "source": "Kaggle CLI",
-    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
+    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 10",
     "top3": [
       {
         "team_name": "wata",
@@ -2427,25 +2427,25 @@
     "best_team_name": "wata",
     "second_team_name": "67",
     "third_team_name": "KaizaburoChubachi",
-    "verified_local_frontier": 124322,
-    "gap_to_verified_local": 4789,
+    "verified_local_frontier": 124321,
+    "gap_to_verified_local": 4788,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261218-live/wave44/leaderboard-cli.txt"
+    "raw_capture": "work/refresh-20261218-live/wave49/leaderboard-cli.txt"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "60044813",
+    "ref": "60045878",
     "status": "COMPLETE",
-    "public_score": 124322,
-    "local_score": 124322,
+    "public_score": 124321,
+    "local_score": 124321,
     "exact_replay_matches": true,
-    "file": "work/refresh-20261218-live/wave44/merged-wave44.csv",
-    "sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
-    "message": "Authorized resubmission of verified wave44 frontier after wave47-48 negative controls",
-    "submitted_at_utc": "2026-12-18T05:37:16.980000Z",
-    "completed_at_utc": "2026-12-18T05:49:22Z"
+    "file": "work/refresh-20261218-live/wave49/merged-wave49.csv",
+    "sha256": "ebfea193cd0a34186854c176b801e92c49a4bd6215abd3b007bece6bb2ae155e",
+    "message": "Wave49 Sefa HYPERWALK strict improvement scored_0476 188->187; frontier 124321",
+    "submitted_at_utc": "2026-12-18T06:07:03.920000Z",
+    "completed_at_utc": "2026-12-18T06:09:55Z"
   },
   "submissions": [
     {
@@ -3026,10 +3026,22 @@
       "message": "Authorized resubmission of verified wave44 frontier after wave47-48 negative controls",
       "submitted_at_utc": "2026-12-18T05:37:16.980000Z",
       "completed_at_utc": "2026-12-18T05:49:22Z"
+    },
+    {
+      "ref": "60045878",
+      "file": "merged-wave49.csv",
+      "status": "COMPLETE",
+      "public_score": 124321,
+      "local_score": 124321,
+      "exact_replay_matches": true,
+      "sha256": "ebfea193cd0a34186854c176b801e92c49a4bd6215abd3b007bece6bb2ae155e",
+      "message": "Wave49 Sefa HYPERWALK strict improvement scored_0476 188->187; frontier 124321",
+      "submitted_at_utc": "2026-12-18T06:07:03.920000Z",
+      "completed_at_utc": "2026-12-18T06:09:55Z"
     }
   ],
-  "local_gap_to_public_leader": 4789,
-  "latest_harvest_audit": "evals/live-refresh-20261218-wave48.json",
+  "local_gap_to_public_leader": 4788,
+  "latest_harvest_audit": "evals/live-refresh-20261218-wave49.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -3052,9 +3064,9 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T04:55:07Z",
+    "checked_at_utc": "2026-12-18T06:09:55Z",
     "source": "Kaggle CLI",
-    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
+    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 10",
     "top3": [
       {
         "team_name": "wata",
@@ -3081,16 +3093,14 @@
     "best_team_name": "wata",
     "second_team_name": "67",
     "third_team_name": "KaizaburoChubachi",
-    "verified_local_frontier": 124322,
-    "gap_to_verified_local": 4789,
+    "verified_local_frontier": 124321,
+    "gap_to_verified_local": 4788,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261218-live/wave44/leaderboard-cli.txt",
-    "raw_download": "work/refresh-20261218-live/wave44/leaderboard-cli.txt",
-    "downloaded_snapshot": null
+    "raw_capture": "work/refresh-20261218-live/wave49/leaderboard-cli.txt"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T0455Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T0610Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -3539,5 +3549,18 @@
     "checked_at_utc": "2026-12-18T05:31:58Z",
     "public_score": 124322,
     "completed_at_utc": "2026-12-18T05:49:22Z"
+  },
+  "latest_wave49": {
+    "record": "evals/live-refresh-20261218-wave49.json",
+    "candidate_files_unique": 1,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 1,
+    "score": 124321,
+    "valid": true,
+    "output_sha256": "ebfea193cd0a34186854c176b801e92c49a4bd6215abd3b007bece6bb2ae155e",
+    "submission_ref": "60045878",
+    "submission_status": "COMPLETE",
+    "public_score": 124321,
+    "checked_at_utc": "2026-12-18T06:05:42Z"
   }
 }

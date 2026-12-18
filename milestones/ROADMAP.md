@@ -884,3 +884,11 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 - **Live target:** `wata` at **119,533**; verified gap **4,790**; top 1 is not reached.
 - **Closed experiments:** seven newly published complete kernel portfolios were audited; all accepted rows were exact-valid and only the Goodpjw merge supplied an update.
 - **Next frontier:** continue harvesting new lineage bytes and testing a different synthesis basin; retain exact validation and submit only a verified lower total.
+## 2026-12-18 04:20 UTC — current status
+
+- Exact-valid frontier: **124,323** across 1,000 scored puzzles; authorized resubmission `60042238` is COMPLETE at 124,323.
+- Wave43 decoded and audited Cosmorin's notebook portfolio. It replayed valid at 124,424 and supplied zero strict updates.
+- Wave42's Jtheyogi HyperWalk control was valid at 124,323 and supplied zero strict updates; repeated bounded optimizer controls remain negative.
+- Public top 1 snapshot: **119,533** (`wata`); verified gap: **4,790** instructions.
+- Next search should prioritize genuinely new public lineage bytes or synthesis states; repeated portfolios and bounded optimizer controls have not improved the frontier.
+- Evidence: `evals/live-refresh-20261218-wave43.json`, `evals/leaderboard-refresh-20261218T0420Z.json`, and `evals/current-baseline.json`.

@@ -2,9 +2,15 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-18 02:46 UTC
+## 2026-12-18 wave43 audit and resubmission
 
-The latest verified local portfolio is **124,323 instructions** across all 1,000 scored puzzles. Wave38 supplied **one exact-valid strict reduction** (`scored_0911`, 75→74), lowering the 124,324 frontier by one instruction. Independent replay passed every row, and Kaggle submission `60039181` returned **124,323**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,533**, `67` at **119,578**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,790 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261218-wave38.json`, `evals/leaderboard-refresh-20261218T0246Z.json`, and `evals/current-baseline.json`.
+The Cosmorin public notebook was decoded and replayed against the official puzzle file. Its embedded portfolio is exact-valid on all 1,000 puzzles, but totals **124,424 instructions**, so it supplies no strict reduction over the **124,323** wave38 frontier. The merged output stayed byte-identical and was resubmitted as Kaggle submission **60042238**, which is COMPLETE at **124,323**.
+
+The fresh Kaggle CLI snapshot still places `wata` first at **119,533**; the verified local gap is **4,790 instructions** and top 1 remains unreached. Evidence: `evals/live-refresh-20261218-wave43.json`, `evals/leaderboard-refresh-20261218T0420Z.json`, `evals/current-baseline.json`, and the ignored raw artifacts under `work/refresh-20261218-live/wave43/`.
+
+## Current checkpoint — 2026-12-18 04:20 UTC
+
+The latest verified local portfolio is **124,323 instructions** across all 1,000 scored puzzles. Wave43 was a negative audit: Cosmorin's decoded notebook portfolio replayed valid at 124,424, so the wave38 frontier stayed unchanged. The authorized resubmission `60042238` is COMPLETE at **124,323**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,533**, `67` at **119,578**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,790 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261218-wave43.json`, `evals/leaderboard-refresh-20261218T0420Z.json`, and `evals/current-baseline.json`.
 
 ## 2026-12-18 wave38 public-kernel frontier
 

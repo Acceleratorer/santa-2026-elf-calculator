@@ -1,3 +1,12 @@
+## 2026-12-18 18:33 UTC — wave61 negative control
+
+Twenty fresh candidate files from the completed kernel refresh were exact-
+audited against the **124,312** wave60 frontier. Every accepted row was valid;
+the audit supplied **0 strict row updates** and preserved the wave60 output
+byte-for-byte. No duplicate submission was made.
+
+Evidence: `live-refresh-20261219-wave61.json` and `current-baseline.json`.
+
 ## 2026-12-18 18:19 UTC — wave60 frontier and submission 60074289
 
 The wave60 refresh supplied two strict exact-valid reductions, `scored_0576`

@@ -3,8 +3,15 @@
 - Exact-valid frontier: **124,312** across 1,000 scored puzzles; latest submission `60074289` is COMPLETE and matches local replay.
 - Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,822** instructions.
 - Wave60 supplied strict exact-valid reductions on `scored_0576` and `scored_0760`.
-- Waves52–54, wave57, and wave58 were negative controls; wave60 is the current frontier audit.
-- Evidence: `evals/live-refresh-20261219-wave60.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, and `evals/current-baseline.json`.
+- Waves52–54, wave57, wave58, and wave61 were negative controls; wave60 remains the current frontier.
+- Evidence: `evals/live-refresh-20261219-wave60.json`, `evals/live-refresh-20261219-wave61.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, and `evals/current-baseline.json`.
+
+## M38 — Record wave61 negative control · complete
+
+- Twenty fresh candidate files were exact-audited against the 124,312 frontier.
+- There were zero strict updates and zero invalid candidate rows; the output stayed byte-identical.
+- No duplicate submission was made.
+- Evidence: `evals/live-refresh-20261219-wave61.json`.
 
 ## M37 — Submit the 124,312 wave60 frontier · complete
 

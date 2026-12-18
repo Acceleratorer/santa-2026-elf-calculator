@@ -1,3 +1,9 @@
+## 2026-12-18 19:35 UTC — wave64 negative control
+
+- The new Akib register-analysis output supplied **0 strict updates** against the 124,312 frontier.
+- The built-in `prune_redundant_target_branches` optimizer ran across all 1,000 puzzles and also supplied **0 strict updates**.
+- The output stayed byte-identical at 124,312; one Ghazaros worker remained pending and no duplicate Kaggle submission was made. Evidence: `evals/live-refresh-20261219-wave64.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 19:22 UTC — wave63 negative control
 
 - Ten fresh outputs from Sharad v167 forks and new search kernels were exact-audited against the **124,312** frontier; all accepted rows were valid and supplied **0 strict updates**.

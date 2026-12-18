@@ -1,3 +1,10 @@
+## 2026-12-18 20:35 UTC — wave67 negative control
+
+- Three newly updated public kernels and one newly updated dataset were exact-audited against the **124,309** frontier; four complete portfolios supplied **0 strict row updates**.
+- All accepted rows were valid; the output stayed byte-identical and no duplicate Kaggle submission was made.
+- The Ghazaros worker remained pending with no downloadable output.
+- Evidence: `evals/live-refresh-20261219-wave67.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 20:26 UTC — wave66 frontier and submission 60077980
 
 - The fresh public wave supplied `scored_0045` (145→144) and `scored_0055` (71→69), lowering the exact-valid frontier from **124,312** to **124,309**.

@@ -3004,7 +3004,7 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/live-refresh-20261207-gpu-io-rowwise.json",
+  "latest_negative_control": "evals/live-refresh-20261218-wave37.json",
   "latest_optimizer_audit": "evals/native-elfopt-20261206T2217Z.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
@@ -3377,5 +3377,13 @@
     "output_sha256": "d1149f3018c77509728c0e1fb601b3d42674bb0be979fddeaac9ce793112dd0e",
     "submission_ref": "60036942",
     "checked_at_utc": "2026-12-18T01:42:30Z"
+  },
+  "latest_wave37": {
+    "record": "evals/live-refresh-20261218-wave37.json",
+    "score": 124324,
+    "valid": true,
+    "strict_row_updates": 0,
+    "submission_made": false,
+    "checked_at_utc": "2026-12-18T02:12:17Z"
   }
 }

@@ -1,3 +1,9 @@
+## 2026-12-18 19:22 UTC — wave63 negative control
+
+- Ten fresh outputs from Sharad v167 forks and new search kernels were exact-audited against the **124,312** frontier; all accepted rows were valid and supplied **0 strict updates**.
+- The output stayed byte-identical at 124,312; one Ghazaros worker kernel was still running at audit time, and no duplicate submission was made.
+- Evidence: `evals/live-refresh-20261219-wave63.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 19:04 UTC — wave62 negative control
 
 - Eight fresh public candidate outputs were exact-audited against the **124,312** wave60 frontier; all accepted rows were valid and supplied **0 strict updates**.

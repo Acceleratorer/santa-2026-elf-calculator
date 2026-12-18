@@ -6,6 +6,12 @@
 - Waves52–54 and wave57 found no strict row; the resubmission is recorded separately from the frontier audit.
 - Evidence: `evals/live-refresh-20261218-wave56.json`, `evals/live-refresh-20261218-wave57.json`, `evals/submission-60068894.json`, `evals/leaderboard-refresh-20261218T1551Z.json`, and `evals/current-baseline.json`.
 
+## M35 — Audit the new X-Ray lineage · complete
+
+- The `lucifer19` kernel supplied 27 exact candidate files; all accepted rows were valid and supplied zero strict updates over 124,315.
+- The rebuilt output stayed byte-identical to the submitted frontier, so no duplicate submission was made.
+- Evidence: `evals/live-refresh-20261218-wave58.json`.
+
 ## M33 — Record wave57 negative control · complete
 
 - Five fresh public outputs supplied zero strict updates over 124,315.

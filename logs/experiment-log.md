@@ -1559,3 +1559,10 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Submitted the verified best file as Kaggle **60068894**; CLI status is **COMPLETE** with public score **124,315**, matching local replay. This is an authorized resubmission of **60065840**.
 - The 15:51 UTC CLI leaderboard snapshot has `wata` first at **119,490** and `67` second at **119,500**; the verified gap remains **4,825** instructions.
 - Evidence: `evals/submission-60068894.json`, `evals/leaderboard-refresh-20261218T1551Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-18 16:43 UTC — wave58 X-Ray negative control
+
+- Downloaded the new `lucifer19/santa-2026-the-elf-calculator-x-ray` kernel and audited 27 SHA-256-unique exact candidate files.
+- All accepted rows were valid; the audit supplied **0 strict updates**, and the merged output stayed byte-identical to the 124,315 frontier. Three files with non-matching candidate IDs were skipped.
+- No duplicate Kaggle submission was made because submission **60068894** already contains this exact frontier.
+- Evidence: `evals/live-refresh-20261218-wave58.json` and `evals/current-baseline.json`.

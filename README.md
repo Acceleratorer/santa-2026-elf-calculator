@@ -8,6 +8,10 @@ The verified wave56 frontier was replayed at **124,315 instructions** across all
 
 The 15:51 UTC Kaggle CLI snapshot places `wata` first at **119,490** and `67` second at **119,500**; the verified local gap is **4,825 instructions** and top 1 remains unreached. Evidence: `evals/submission-60068894.json`, `evals/leaderboard-refresh-20261218T1551Z.json`, and `evals/current-baseline.json`.
 
+## 2026-12-18 wave58 negative control
+
+The new `lucifer19/santa-2026-the-elf-calculator-x-ray` kernel was audited across 27 exact candidate files. All accepted rows were valid, but there were **0 strict updates**; the rebuilt output stayed byte-identical at **124,315**. Evidence: `evals/live-refresh-20261218-wave58.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 wave57 negative control
 
 Five fresh public outputs were exact-audited against the **124,315** frontier. All selected rows were valid and supplied **0 strict updates**; the rebuilt output stayed byte-identical to wave56. Evidence: `evals/live-refresh-20261218-wave57.json` and `evals/current-baseline.json`.

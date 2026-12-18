@@ -1,24 +1,24 @@
 {
-  "checked_at_utc": "2026-12-18T06:09:55Z",
+  "checked_at_utc": "2026-12-18T12:49:00Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124321,
+  "verified_local_score": 124317,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261218-wave49.json",
+  "latest_refresh": "evals/live-refresh-20261218-wave50.json",
   "current_frontier": {
-    "score": 124321,
-    "output_path": "work/refresh-20261218-live/wave49/merged-wave49.csv",
-    "output_sha256": "ebfea193cd0a34186854c176b801e92c49a4bd6215abd3b007bece6bb2ae155e",
-    "strict_improvements": 1,
-    "changed_puzzles_count": 1,
-    "source_version": "2026-12-18 wave49 Sefa HYPERWALK refresh",
+    "score": 124317,
+    "output_path": "work/refresh-20261218-live/wave50/merged-wave50.csv",
+    "output_sha256": "ebbec146c7a44564070acd712cb6fac555d77c3324f8aed7f6bf5c1f1d244269",
+    "strict_improvements": 3,
+    "changed_puzzles_count": 3,
+    "source_version": "2026-12-18 wave50 Helloromiro graph rewrite refresh",
     "source_refs": [
-      "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-321"
+      "helloromiro/s26-rewrite-the-graph-lb-124-327"
     ]
   },
   "public_candidate_replays": [
@@ -2398,21 +2398,21 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T06:09:55Z",
+    "checked_at_utc": "2026-12-18T12:49:00Z",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 10",
     "top3": [
       {
         "team_name": "wata",
-        "score": 119533,
+        "score": 119490,
         "team_id": 17386277,
-        "submission_date": "2026-12-17 22:35:39"
+        "submission_date": "2026-12-18 08:38:26"
       },
       {
         "team_name": "67",
-        "score": 119578,
+        "score": 119532,
         "team_id": 17432876,
-        "submission_date": "2026-12-17 22:31:38"
+        "submission_date": "2026-12-18 08:34:45"
       },
       {
         "team_name": "KaizaburoChubachi",
@@ -2421,31 +2421,31 @@
         "submission_date": "2026-12-14 23:03:01"
       }
     ],
-    "best_score": 119533,
-    "second_score": 119578,
+    "best_score": 119490,
+    "second_score": 119532,
     "third_score": 120300,
     "best_team_name": "wata",
     "second_team_name": "67",
     "third_team_name": "KaizaburoChubachi",
-    "verified_local_frontier": 124321,
-    "gap_to_verified_local": 4788,
+    "verified_local_frontier": 124317,
+    "gap_to_verified_local": 4827,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261218-live/wave49/leaderboard-cli.txt"
+    "raw_capture": "work/refresh-20261218-live/wave50/leaderboard-cli.txt"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "60045878",
+    "ref": "60062207",
     "status": "COMPLETE",
-    "public_score": 124321,
-    "local_score": 124321,
+    "public_score": 124317,
+    "local_score": 124317,
     "exact_replay_matches": true,
-    "file": "work/refresh-20261218-live/wave49/merged-wave49.csv",
-    "sha256": "ebfea193cd0a34186854c176b801e92c49a4bd6215abd3b007bece6bb2ae155e",
-    "message": "Wave49 Sefa HYPERWALK strict improvement scored_0476 188->187; frontier 124321",
-    "submitted_at_utc": "2026-12-18T06:07:03.920000Z",
-    "completed_at_utc": "2026-12-18T06:09:55Z"
+    "file": "work/refresh-20261218-live/wave50/merged-wave50.csv",
+    "sha256": "ebbec146c7a44564070acd712cb6fac555d77c3324f8aed7f6bf5c1f1d244269",
+    "message": "Wave50 three strict updates scored_0040 scored_0279 scored_0708; frontier 124317",
+    "submitted_at_utc": "2026-12-18T12:48:11.287000Z",
+    "completed_at_utc": "2026-12-18T12:49:00Z"
   },
   "submissions": [
     {
@@ -3038,10 +3038,22 @@
       "message": "Wave49 Sefa HYPERWALK strict improvement scored_0476 188->187; frontier 124321",
       "submitted_at_utc": "2026-12-18T06:07:03.920000Z",
       "completed_at_utc": "2026-12-18T06:09:55Z"
+    },
+    {
+      "ref": "60062207",
+      "file": "merged-wave50.csv",
+      "status": "COMPLETE",
+      "public_score": 124317,
+      "local_score": 124317,
+      "exact_replay_matches": true,
+      "sha256": "ebbec146c7a44564070acd712cb6fac555d77c3324f8aed7f6bf5c1f1d244269",
+      "message": "Wave50 three strict updates scored_0040 scored_0279 scored_0708; frontier 124317",
+      "submitted_at_utc": "2026-12-18T12:48:11.287000Z",
+      "completed_at_utc": "2026-12-18T12:49:00Z"
     }
   ],
-  "local_gap_to_public_leader": 4788,
-  "latest_harvest_audit": "evals/live-refresh-20261218-wave49.json",
+  "local_gap_to_public_leader": 4827,
+  "latest_harvest_audit": "evals/live-refresh-20261218-wave50.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -3064,21 +3076,21 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T06:09:55Z",
+    "checked_at_utc": "2026-12-18T12:49:00Z",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 10",
     "top3": [
       {
         "team_name": "wata",
-        "score": 119533,
+        "score": 119490,
         "team_id": 17386277,
-        "submission_date": "2026-12-17 22:35:39"
+        "submission_date": "2026-12-18 08:38:26"
       },
       {
         "team_name": "67",
-        "score": 119578,
+        "score": 119532,
         "team_id": 17432876,
-        "submission_date": "2026-12-17 22:31:38"
+        "submission_date": "2026-12-18 08:34:45"
       },
       {
         "team_name": "KaizaburoChubachi",
@@ -3087,20 +3099,20 @@
         "submission_date": "2026-12-14 23:03:01"
       }
     ],
-    "best_score": 119533,
-    "second_score": 119578,
+    "best_score": 119490,
+    "second_score": 119532,
     "third_score": 120300,
     "best_team_name": "wata",
     "second_team_name": "67",
     "third_team_name": "KaizaburoChubachi",
-    "verified_local_frontier": 124321,
-    "gap_to_verified_local": 4788,
+    "verified_local_frontier": 124317,
+    "gap_to_verified_local": 4827,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261218-live/wave49/leaderboard-cli.txt"
+    "raw_capture": "work/refresh-20261218-live/wave50/leaderboard-cli.txt"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T0610Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T1249Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -3562,5 +3574,18 @@
     "submission_status": "COMPLETE",
     "public_score": 124321,
     "checked_at_utc": "2026-12-18T06:05:42Z"
+  },
+  "latest_wave50": {
+    "record": "evals/live-refresh-20261218-wave50.json",
+    "candidate_files_unique": 3,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 3,
+    "score": 124317,
+    "valid": true,
+    "output_sha256": "ebbec146c7a44564070acd712cb6fac555d77c3324f8aed7f6bf5c1f1d244269",
+    "submission_ref": "60062207",
+    "submission_status": "COMPLETE",
+    "public_score": 124317,
+    "checked_at_utc": "2026-12-18T09:38:09Z"
   }
 }

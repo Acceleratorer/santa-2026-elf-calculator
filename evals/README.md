@@ -1,3 +1,18 @@
+## 2026-12-18 12:49 UTC — wave50 frontier and submission 60062207
+
+Helloromiro's graph rewrite output supplied three strict exact-valid reductions:
+`scored_0040` (163→162), `scored_0279` (244→243), and `scored_0708`
+(138→136). The frontier fell from **124,321** to **124,317**. Exact replay
+passed all 1,000 rows. Kaggle submission **60062207** completed with public
+score **124,317**, matching local replay. The merged output SHA-256 is
+`ebbec146c7a44564070acd712cb6fac555d77c3324f8aed7f6bf5c1f1d244269`.
+
+The 12:49 UTC leaderboard snapshot puts `wata` first at **119,490**, leaving
+a verified gap of **4,827** instructions. Top 1 remains unreached.
+
+Evidence: `live-refresh-20261218-wave50.json`,
+`leaderboard-refresh-20261218T1249Z.json`, and `current-baseline.json`.
+
 ## 2026-12-18 06:10 UTC — wave49 frontier and submission 60045878
 
 Sefa's HYPERWALK Pollard-Rho output supplied one strict exact-valid reduction,

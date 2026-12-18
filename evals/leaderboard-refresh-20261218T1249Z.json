@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-18T12:49:00Z",
+  "source": "Kaggle CLI",
+  "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 10",
+  "top10": [
+    {"team_name": "wata", "score": 119490, "team_id": 17386277, "submission_date": "2026-12-18T08:38:26.503000"},
+    {"team_name": "67", "score": 119532, "team_id": 17432876, "submission_date": "2026-12-18T08:34:45.516000"},
+    {"team_name": "KaizaburoChubachi", "score": 120300, "team_id": 17386520, "submission_date": "2026-12-14T23:03:01.796000"},
+    {"team_name": "Los Santas", "score": 121175, "team_id": 17405703, "submission_date": "2026-12-18T12:39:09.456000"},
+    {"team_name": "Egor Trushin", "score": 121525, "team_id": 17398383, "submission_date": "2026-12-18T11:11:13.393000"},
+    {"team_name": "Mateo Llallire Meza", "score": 121646, "team_id": 17392524, "submission_date": "2026-12-18T08:21:07.523000"},
+    {"team_name": "Yash & Aneesh & PJ", "score": 121777, "team_id": 17385129, "submission_date": "2026-12-17T19:38:53.613000"},
+    {"team_name": "灭建国", "score": 121778, "team_id": 17392655, "submission_date": "2026-12-13T03:58:05.553000"},
+    {"team_name": "吃肥鱼的大白饭", "score": 121844, "team_id": 17392575, "submission_date": "2026-12-17T01:50:10.660000"},
+    {"team_name": "Rauru", "score": 121957, "team_id": 17514293, "submission_date": "2026-12-16T18:08:44.936000"}
+  ],
+  "best_score": 119490,
+  "best_team_name": "wata",
+  "verified_local_frontier": 124317,
+  "gap_to_verified_local": 4827,
+  "top1_reached": false
+}

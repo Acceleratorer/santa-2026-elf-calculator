@@ -1516,3 +1516,11 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Kaggle submission **60045878** completed at public score **124,321**, matching local replay.
 - The fresh CLI leaderboard has `wata` at **119,533**, leaving a verified gap of **4,788** instructions; top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261218-wave49.json` and `evals/leaderboard-refresh-20261218T0610Z.json`.
+
+## 2026-12-18 12:49 UTC — wave50 frontier and submission 60062207
+
+- Helloromiro's graph rewrite supplied `scored_0040` (163→162), `scored_0279` (244→243), and `scored_0708` (138→136), lowering the exact-valid frontier from **124,321** to **124,317**.
+- Exact replay passed all 1,000 rows. Output SHA-256: `ebbec146c7a44564070acd712cb6fac555d77c3324f8aed7f6bf5c1f1d244269`.
+- Kaggle submission **60062207** completed at public score **124,317**, matching local replay.
+- The fresh CLI leaderboard has `wata` at **119,490**, leaving a verified gap of **4,827** instructions; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261218-wave50.json` and `evals/leaderboard-refresh-20261218T1249Z.json`.

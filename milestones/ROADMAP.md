@@ -1,10 +1,10 @@
-## Current status — 2026-12-18 21:48 UTC
+## Current status — 2026-12-18 22:34 UTC
 
-- Exact-valid frontier: **124,309** across 1,000 scored puzzles; latest submission `60080091` is COMPLETE and matches local replay.
+- Exact-valid frontier: **124,309** across 1,000 scored puzzles; latest submission `60081036` is COMPLETE and matches local replay.
 - Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,819** instructions.
-- `60080091` is an authorized duplicate resubmission of `60079412`; the portfolio hash is unchanged.
-- Waves69–70 are complete negative controls; the worker produced zero gains and top 1 is not reached.
-- Evidence: `evals/submission-60080091.json`, `evals/live-refresh-20261219-wave69.json`, `evals/live-refresh-20261219-wave70.json`, and `evals/current-baseline.json`.
+- `60081036` is an authorized duplicate resubmission of `60080091`; the portfolio hash is unchanged.
+- Wave71 is a complete negative control with 17 audited portfolios and zero strict updates; top 1 is not reached.
+- Evidence: `evals/submission-60081036.json`, `evals/live-refresh-20261219-wave71-all.json`, `evals/leaderboard-refresh-20261218T2234Z.json`, and `evals/current-baseline.json`.
 
 ## Current status — 2026-12-18 20:26 UTC
 
@@ -30,6 +30,12 @@
 
 - The 300-second, eight-worker native pass over the 21 IDs assigned to the pending Ghazaros shard supplied zero strict updates and preserved the exact-valid 124,309 frontier byte-for-byte.
 - Evidence: `evals/native-elfopt-20261219-wave67-worker-slot1.json`.
+
+## M51 — Submit verified best frontier after wave71 · complete
+
+- Wave71 audited 17 unique portfolios with zero strict updates; exact replay preserved the valid 124,309 frontier.
+- Submitted `60081036`; Kaggle returned COMPLETE at 124,309, matching local replay.
+- Evidence: `evals/submission-60081036.json` and `evals/live-refresh-20261219-wave71-all.json`.
 
 ## M50 — Submit final verified frontier · complete
 

@@ -1,0 +1,12 @@
+{
+  "ref": "60074289",
+  "status": "COMPLETE",
+  "public_score": 124312,
+  "local_score": 124312,
+  "exact_replay_matches": true,
+  "file": "work/refresh-20261219-live/wave60/merged-wave60-final.csv",
+  "sha256": "9118d94c50cb67d78855c9185206f6a2fdefe861bd0fd877c258c1334cd2419f",
+  "message": "Wave60 strict exact-valid frontier 124312; scored_0576 152 to 151; scored_0760 97 to 96",
+  "submitted_at_utc": "2026-12-18T18:18:25.477000Z",
+  "status_checked_at_utc": "2026-12-18T18:19:38Z"
+}

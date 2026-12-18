@@ -2,6 +2,12 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
+## 2026-12-18 wave60 frontier and submission
+
+The wave60 refresh supplied two strict exact-valid reductions: `scored_0576` (152→151) and `scored_0760` (97→96), lowering the verified frontier from **124,314** to **124,312 instructions** across all 1,000 scored puzzles. Kaggle submission **60074289** is COMPLETE at public score **124,312**, matching exact replay. Output SHA-256: `9118d94c50cb67d78855c9185206f6a2fdefe861bd0fd877c258c1334cd2419f`.
+
+The 18:19 UTC Kaggle CLI snapshot places `wata` first at **119,490**, `67` second at **119,500**, and `KaizaburoChubachi` third at **120,300**; the verified local gap is **4,822 instructions** and top 1 remains unreached. Evidence: `evals/live-refresh-20261219-wave60.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, and `evals/current-baseline.json`.
+
 ## 2026-12-18 wave59 frontier and submission
 
 Dennis's public program portfolio supplied one strict exact-valid reduction: `scored_0105` (139→138), lowering the verified frontier from **124,315** to **124,314 instructions** across all 1,000 scored puzzles. Kaggle submission **60072352** is COMPLETE at public score **124,314**, matching exact replay. Output SHA-256: `810959d5b769e50ccfd517aeea314de30990e8b878341e43fbceff079adfdfb7`.
@@ -62,9 +68,9 @@ The Cosmorin public notebook was decoded and replayed against the official puzzl
 
 The fresh Kaggle CLI snapshot still places `wata` first at **119,533**; the verified local gap is **4,790 instructions** and top 1 remains unreached. Evidence: `evals/live-refresh-20261218-wave43.json`, `evals/leaderboard-refresh-20261218T0420Z.json`, `evals/current-baseline.json`, and the ignored raw artifacts under `work/refresh-20261218-live/wave43/`.
 
-## Current checkpoint — 2026-12-18 17:25 UTC
+## Current checkpoint — 2026-12-18 18:19 UTC
 
-The latest verified local portfolio is **124,314 instructions** across all 1,000 scored puzzles. Wave59 supplied one exact-valid strict reduction over wave56; waves52–54, wave57, and wave58 were negative controls. Kaggle submission `60072352` is COMPLETE at **124,314**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,490**, `67` at **119,500**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,824 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261218-wave59.json`, `evals/leaderboard-refresh-20261218T1725Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,312 instructions** across all 1,000 scored puzzles. Wave60 supplied two exact-valid strict reductions over wave59; waves52–54, wave57, and wave58 were negative controls. Kaggle submission `60074289` is COMPLETE at **124,312**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,490**, `67` at **119,500**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,822 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261219-wave60.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, and `evals/current-baseline.json`.
 
 ## 2026-12-18 wave38 public-kernel frontier
 

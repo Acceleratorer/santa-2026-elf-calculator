@@ -1,3 +1,11 @@
+## 2026-12-18 18:19 UTC — wave60 frontier and submission 60074289
+
+- The refreshed public pool supplied two strict exact-valid reductions: `scored_0576` (152→151) and `scored_0760` (97→96), lowering the frontier from **124,314** to **124,312**.
+- Exact replay passed all 1,000 rows. Output SHA-256: `9118d94c50cb67d78855c9185206f6a2fdefe861bd0fd877c258c1334cd2419f`.
+- Kaggle submission **60074289** completed at public score **124,312**, matching local replay.
+- The fresh CLI leaderboard has `wata` at **119,490** and `67` at **119,500**, leaving a verified gap of **4,822** instructions; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261219-wave60.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, and `evals/current-baseline.json`.
+
 ## 2026-12-18 17:25 UTC — wave59 frontier and submission 60072352
 
 - Dennis's public program portfolio supplied `scored_0105` (139→138), lowering the exact-valid frontier from **124,315** to **124,314**.

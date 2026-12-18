@@ -2,9 +2,8 @@
 
 The verified wave44 frontier was submitted again at the user's request after
 waves47–48 produced no strict row updates. Kaggle accepted submission
-**60044813** for `merged-wave44.csv`; the first status read was **PENDING** and
-the public score was not yet available. The local exact-valid score remains
-**124,322** with output SHA-256
+**60044813** for `merged-wave44.csv`; it completed with public score
+**124,322**, matching the local exact-valid score. The output SHA-256 is
 `a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c`.
 
 Evidence: `current-baseline.json`, `logs/experiment-log.md`, and Kaggle

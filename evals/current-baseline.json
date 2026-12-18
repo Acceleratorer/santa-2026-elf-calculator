@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T05:37:17Z",
+  "checked_at_utc": "2026-12-18T05:49:22Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2437,14 +2437,15 @@
   "submission_made": true,
   "latest_submission": {
     "ref": "60044813",
-    "status": "PENDING",
-    "public_score": null,
+    "status": "COMPLETE",
+    "public_score": 124322,
     "local_score": 124322,
     "exact_replay_matches": true,
     "file": "work/refresh-20261218-live/wave44/merged-wave44.csv",
     "sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
     "message": "Authorized resubmission of verified wave44 frontier after wave47-48 negative controls",
-    "submitted_at_utc": "2026-12-18T05:37:16.980000Z"
+    "submitted_at_utc": "2026-12-18T05:37:16.980000Z",
+    "completed_at_utc": "2026-12-18T05:49:22Z"
   },
   "submissions": [
     {
@@ -3017,13 +3018,14 @@
     {
       "ref": "60044813",
       "file": "merged-wave44.csv",
-      "status": "PENDING",
-      "public_score": null,
+      "status": "COMPLETE",
+      "public_score": 124322,
       "local_score": 124322,
       "exact_replay_matches": true,
       "sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
       "message": "Authorized resubmission of verified wave44 frontier after wave47-48 negative controls",
-      "submitted_at_utc": "2026-12-18T05:37:16.980000Z"
+      "submitted_at_utc": "2026-12-18T05:37:16.980000Z",
+      "completed_at_utc": "2026-12-18T05:49:22Z"
     }
   ],
   "local_gap_to_public_leader": 4789,
@@ -3533,7 +3535,9 @@
     "output_sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
     "submission_made": true,
     "submission_ref": "60044813",
-    "submission_status": "PENDING",
-    "checked_at_utc": "2026-12-18T05:31:58Z"
+    "submission_status": "COMPLETE",
+    "checked_at_utc": "2026-12-18T05:31:58Z",
+    "public_score": 124322,
+    "completed_at_utc": "2026-12-18T05:49:22Z"
   }
 }

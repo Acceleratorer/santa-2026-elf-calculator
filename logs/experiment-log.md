@@ -1,3 +1,11 @@
+## 2026-12-18 20:26 UTC — wave66 frontier and submission 60077980
+
+- The fresh public wave supplied `scored_0045` (145→144) and `scored_0055` (71→69), lowering the exact-valid frontier from **124,312** to **124,309**.
+- Exact replay passed all 1,000 rows; output SHA-256 is `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`.
+- Kaggle submission **60077980** completed at public score **124,309**, matching local replay.
+- The 20:26 UTC leaderboard still has `wata` at **119,490**, leaving a verified gap of **4,819** instructions; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261219-wave66.json`, `evals/submission-60077980.json`, `evals/leaderboard-refresh-20261218T2026Z.json`, and `evals/current-baseline.json`.
+
 ## 2026-12-18 20:24 UTC — native elfopt wave65 negative control
 
 - The native `elfopt-goodpjw16.exe` pass ran on the 250 longest programs for 30 seconds per puzzle with eight workers.

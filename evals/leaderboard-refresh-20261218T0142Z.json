@@ -1,0 +1,36 @@
+{
+  "checked_at_utc": "2026-12-18T01:42:30Z",
+  "source": "Kaggle CLI",
+  "command": "kaggle competitions leaderboard santa-2026 --download --path work/refresh-20261208-live/leaderboard-download36",
+  "top3": [
+    {
+      "team_name": "wata",
+      "score": 119533,
+      "team_id": 17386277,
+      "submission_date": "2026-12-17 22:35:39"
+    },
+    {
+      "team_name": "67",
+      "score": 119578,
+      "team_id": 17432876,
+      "submission_date": "2026-12-17 22:31:38"
+    },
+    {
+      "team_name": "KaizaburoChubachi",
+      "score": 120300,
+      "team_id": 17386520,
+      "submission_date": "2026-12-14 23:03:01"
+    }
+  ],
+  "best_score": 119533,
+  "second_score": 119578,
+  "third_score": 120300,
+  "best_team_name": "wata",
+  "second_team_name": "67",
+  "third_team_name": "KaizaburoChubachi",
+  "verified_local_frontier": 124324,
+  "gap_to_verified_local": 4791,
+  "top1_reached": false,
+  "raw_download": "work/refresh-20261208-live/leaderboard-download36/santa-2026.zip",
+  "downloaded_snapshot": "work/refresh-20261208-live/leaderboard-download36/santa-2026-publicleaderboard-2026-12-18T01:42:30.csv"
+}

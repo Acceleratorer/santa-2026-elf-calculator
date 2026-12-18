@@ -3,7 +3,7 @@
 - Exact-valid frontier: **124,309** across 1,000 scored puzzles; latest submission `60077980` is COMPLETE and matches local replay.
 - Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,819** instructions.
 - Wave66 supplied strict exact-valid reductions on `scored_0045` and `scored_0055`.
-- Waves52–54, wave57, wave58, and waves61–65 plus the native wave65 pass, wave67, and the native worker-shard pass were negative controls; wave66 is the current frontier.
+- Waves52–54, wave57, wave58, and waves61–65 plus the native wave65 pass, wave67–68, and the native worker-shard pass were negative controls; wave66 is the current frontier.
 - Evidence: `evals/live-refresh-20261219-wave66.json`, `evals/submission-60077980.json`, `evals/leaderboard-refresh-20261218T2026Z.json`, `evals/live-refresh-20261219-wave65.json`, and `evals/current-baseline.json`.
 
 ## M44 — Submit the 124,309 wave66 frontier · complete
@@ -22,6 +22,11 @@
 
 - The 300-second, eight-worker native pass over the 21 IDs assigned to the pending Ghazaros shard supplied zero strict updates and preserved the exact-valid 124,309 frontier byte-for-byte.
 - Evidence: `evals/native-elfopt-20261219-wave67-worker-slot1.json`.
+
+## M47 — Record wave68 negative control · complete
+
+- Seven fresh kernels and five datasets supplied zero strict updates against 124,309; all accepted rows were exact-valid and no duplicate submission was made.
+- Evidence: `evals/live-refresh-20261219-wave68.json`.
 
 ## M42 — Record wave65 pool refresh negative control · complete
 

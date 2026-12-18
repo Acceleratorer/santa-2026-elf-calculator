@@ -1,3 +1,12 @@
+## 2026-12-18 20:24 UTC — native elfopt wave65 negative control
+
+The native `elfopt-goodpjw16.exe` pass ran for 30 seconds on each of the 250
+longest frontier programs with eight workers. Exact replay remained valid for
+all 1,000 scored puzzles and supplied **0 strict updates**; the output was
+byte-identical to the 124,312 frontier. No submission was made.
+
+Evidence: `native-elfopt-20261219-wave65.json`.
+
 ## 2026-12-18 19:48 UTC — wave65 pool refresh negative control
 
 The two newly updated public kernels and two newly updated datasets were

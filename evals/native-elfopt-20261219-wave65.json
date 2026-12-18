@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-18T20:24:00Z",
+  "frontier_path": "work/refresh-20261219-live/wave60/merged-wave60-final.csv",
+  "output_path": "work/refresh-20261219-live/wave65/native-elfopt-30s-250.csv",
+  "frontier_score": 124312,
+  "score": 124312,
+  "valid": true,
+  "optimized_puzzles": 250,
+  "seconds_per_puzzle": 30,
+  "jobs": 8,
+  "strict_improvements": 0,
+  "frontier_sha256": "9118d94c50cb67d78855c9185206f6a2fdefe861bd0fd877c258c1334cd2419f",
+  "output_sha256": "9118d94c50cb67d78855c9185206f6a2fdefe861bd0fd877c258c1334cd2419f",
+  "byte_identical_to_frontier": true,
+  "binary": "work/native/elfopt-goodpjw16.exe",
+  "note": "Native elfopt pass over the 250 longest frontier programs; exact replay passed all 1,000 rows."
+}

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T05:17:06Z",
+  "checked_at_utc": "2026-12-18T05:37:17Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2436,14 +2436,15 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "60043374",
-    "status": "COMPLETE",
-    "public_score": 124322,
+    "ref": "60044813",
+    "status": "PENDING",
+    "public_score": null,
     "local_score": 124322,
     "exact_replay_matches": true,
     "file": "work/refresh-20261218-live/wave44/merged-wave44.csv",
     "sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
-    "message": "Wave44 Ozertuu strict exact-valid improvement scored_0215 151->150"
+    "message": "Authorized resubmission of verified wave44 frontier after wave47-48 negative controls",
+    "submitted_at_utc": "2026-12-18T05:37:16.980000Z"
   },
   "submissions": [
     {
@@ -3012,10 +3013,21 @@
       "file": "frontier-plus-2355Z-all.csv",
       "public_score": 127159,
       "status": "COMPLETE"
+    },
+    {
+      "ref": "60044813",
+      "file": "merged-wave44.csv",
+      "status": "PENDING",
+      "public_score": null,
+      "local_score": 124322,
+      "exact_replay_matches": true,
+      "sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
+      "message": "Authorized resubmission of verified wave44 frontier after wave47-48 negative controls",
+      "submitted_at_utc": "2026-12-18T05:37:16.980000Z"
     }
   ],
   "local_gap_to_public_leader": 4789,
-  "latest_harvest_audit": "evals/live-refresh-20261218-wave46.json",
+  "latest_harvest_audit": "evals/live-refresh-20261218-wave48.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -3027,7 +3039,7 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/live-refresh-20261218-wave46.json",
+  "latest_negative_control": "evals/live-refresh-20261218-wave48.json",
   "latest_optimizer_audit": "evals/native-elfopt-20261206T2217Z.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
@@ -3488,5 +3500,40 @@
     "output_sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
     "submission_made": false,
     "checked_at_utc": "2026-12-18T05:16:33Z"
+  },
+  "latest_wave47": {
+    "record": "evals/live-refresh-20261218-wave47.json",
+    "candidate_files_unique": 1,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "score": 124322,
+    "valid": true,
+    "output_sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
+    "submission_made": false,
+    "checked_at_utc": "2026-12-18T05:27:19Z"
+  },
+  "latest_wave47_ghazaros": {
+    "record": "evals/live-refresh-20261218-wave47-ghazaros.json",
+    "candidate_files_unique": 1,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "score": 124322,
+    "valid": true,
+    "output_sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
+    "submission_made": false,
+    "checked_at_utc": "2026-12-18T05:29:09Z"
+  },
+  "latest_wave48": {
+    "record": "evals/live-refresh-20261218-wave48.json",
+    "candidate_files_unique": 3,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "score": 124322,
+    "valid": true,
+    "output_sha256": "a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c",
+    "submission_made": true,
+    "submission_ref": "60044813",
+    "submission_status": "PENDING",
+    "checked_at_utc": "2026-12-18T05:31:58Z"
   }
 }

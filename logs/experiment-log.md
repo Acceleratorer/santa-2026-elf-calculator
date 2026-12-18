@@ -1,3 +1,10 @@
+## 2026-12-18 21:08 UTC — wave68 negative control
+
+- Seven newly updated public kernels and five newly updated datasets were exact-audited against the **124,309** frontier; nine complete portfolios supplied **0 strict row updates**.
+- All accepted rows were valid; the output stayed byte-identical and no duplicate Kaggle submission was made.
+- Ghazaros's worker remained `RUNNING` with no downloadable output; its refreshed `kg-state` best total was 124,310.
+- Evidence: `evals/live-refresh-20261219-wave68.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 20:55 UTC — native worker-shard negative control
 
 - The local `elfopt-goodpjw16.exe` pass ran for 300 seconds per puzzle on the 21 IDs assigned to the pending Ghazaros `tw_cycles` shard, with eight workers.

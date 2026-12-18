@@ -1,3 +1,13 @@
+## 2026-12-18 21:08 UTC — wave68 negative control
+
+Seven newly updated public kernels and five newly updated datasets were
+exact-audited against the **124,309** frontier. Nine SHA-256-unique complete
+portfolios were valid and supplied **0 strict row updates**; no duplicate
+submission was made. The pending Ghazaros worker still has no downloadable
+output.
+
+Evidence: `live-refresh-20261219-wave68.json` and `current-baseline.json`.
+
 ## 2026-12-18 20:55 UTC — native worker-shard negative control
 
 The local native `elfopt-goodpjw16.exe` pass ran for 300 seconds on each of

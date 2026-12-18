@@ -1532,3 +1532,9 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Kaggle submission **60063052** completed at public score **124,316**, matching local replay.
 - The fresh CLI leaderboard has `wata` at **119,490**, leaving a verified gap of **4,826** instructions; top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261218-wave51.json` and `evals/leaderboard-refresh-20261218T1311Z.json`.
+
+## 2026-12-18 13:53 UTC — waves52–54 negative controls
+
+- Wave52 exact-audited six complete portfolios from Avazaku, Dariush, Hazard, Prvsiyan, and Yummyummy; wave53 checked six Sharad v161 forks. All accepted rows were valid and both waves supplied **0 strict updates** over 124,316.
+- Wave54 ran `elfopt-latest.exe` on the 200 longest rows for 10 seconds per puzzle with eight workers. The output remained valid and byte-identical, with **0 strict updates**.
+- No duplicate Kaggle submission was made. Evidence: `evals/live-refresh-20261218-wave52.json`, `evals/live-refresh-20261218-wave53.json`, and `evals/live-refresh-20261218-wave54.json`.

@@ -1,3 +1,15 @@
+## 2026-12-18 13:53 UTC — waves52–54 negative controls
+
+Wave52 audited six complete portfolios from Avazaku, Dariush, Hazard, Prvsiyan,
+and Yummyummy; wave53 audited six Sharad v161 fork outputs. Every selected row
+was valid, and both waves supplied **0 strict row updates**. Wave54 then ran
+`elfopt-latest.exe` on the 200 longest rows for 10 seconds per puzzle with eight
+workers; it also supplied **0 strict updates**. All outputs stayed byte-identical
+to wave51 at **124,316**. No duplicate submission was made.
+
+Evidence: `live-refresh-20261218-wave52.json`,
+`live-refresh-20261218-wave53.json`, and `live-refresh-20261218-wave54.json`.
+
 ## 2026-12-18 13:11 UTC — wave51 frontier and submission 60063052
 
 Boruikang's refreshed live-intel portfolio supplied one strict exact-valid

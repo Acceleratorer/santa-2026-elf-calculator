@@ -2,6 +2,10 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
+## 2026-12-18 waves52–54 negative controls
+
+Wave52 and wave53 exact-audited twelve fresh public portfolios and fork outputs; all selected rows were valid with **0 strict updates** over 124,316. A wave54 native `elfopt-latest.exe` run over the 200 longest rows also found **0 strict updates** and remained byte-identical. Evidence: `evals/live-refresh-20261218-wave52.json`, `evals/live-refresh-20261218-wave53.json`, `evals/live-refresh-20261218-wave54.json`.
+
 ## 2026-12-18 wave51 frontier and submission
 
 Boruikang's refreshed live-intel portfolio supplied one strict exact-valid reduction: `scored_0765` (170→169), lowering the verified frontier from **124,317** to **124,316 instructions** across all 1,000 scored puzzles. Kaggle submission **60063052** is COMPLETE at **124,316**, matching exact replay. Output SHA-256: `393b2a15d50a88ddb428fd6867af35498afab9236e8e73e2c24a03803f715844`.

@@ -1,0 +1,76 @@
+{
+  "checked_at_utc": "2026-12-18T20:26:00Z",
+  "competition": "santa-2026",
+  "source": "kaggle competitions leaderboard --show --format json",
+  "top1": {
+    "teamId": 17386277,
+    "teamName": "wata",
+    "submissionDate": "2026-12-18T08:38:26.503000",
+    "score": "119490"
+  },
+  "top10": [
+    {
+      "teamId": 17386277,
+      "teamName": "wata",
+      "submissionDate": "2026-12-18T08:38:26.503000",
+      "score": "119490"
+    },
+    {
+      "teamId": 17432876,
+      "teamName": "67",
+      "submissionDate": "2026-12-18T15:45:24.350000",
+      "score": "119500"
+    },
+    {
+      "teamId": 17386520,
+      "teamName": "KaizaburoChubachi",
+      "submissionDate": "2026-12-14T23:03:01.796000",
+      "score": "120300"
+    },
+    {
+      "teamId": 17405703,
+      "teamName": "Los Santas",
+      "submissionDate": "2026-12-18T19:30:40.650000",
+      "score": "121065"
+    },
+    {
+      "teamId": 17514293,
+      "teamName": "Rauru",
+      "submissionDate": "2026-12-18T16:13:55.406000",
+      "score": "121408"
+    },
+    {
+      "teamId": 17398383,
+      "teamName": "Egor Trushin",
+      "submissionDate": "2026-12-18T11:11:13.393000",
+      "score": "121525"
+    },
+    {
+      "teamId": 17392524,
+      "teamName": "Mateo Llallire Meza",
+      "submissionDate": "2026-12-18T19:27:32.496000",
+      "score": "121601"
+    },
+    {
+      "teamId": 17385129,
+      "teamName": "Yash & Aneesh & PJ",
+      "submissionDate": "2026-12-18T16:32:36.290000",
+      "score": "121671"
+    },
+    {
+      "teamId": 17392655,
+      "teamName": "灭建国",
+      "submissionDate": "2026-12-13T03:58:05.553000",
+      "score": "121778"
+    },
+    {
+      "teamId": 17392575,
+      "teamName": "吃肥鱼的大白饭",
+      "submissionDate": "2026-12-17T01:50:10.660000",
+      "score": "121844"
+    }
+  ],
+  "verified_local_frontier": 124309,
+  "gap_to_top1": 4819,
+  "top1_reached": false
+}

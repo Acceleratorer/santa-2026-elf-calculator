@@ -1,10 +1,15 @@
-## Current status — 2026-12-18 14:21 UTC
+## Current status — 2026-12-18 15:16 UTC
 
 - Exact-valid frontier: **124,315** across 1,000 scored puzzles; submission `60065840` is COMPLETE and matches local replay.
 - Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,825** instructions.
 - Wave56 supplied one strict exact-valid reduction on `scored_0359` from Goodpjw's refreshed deep-rebuild output.
-- Waves52–54 found no strict row; the next search should target genuinely new public lineage bytes or synthesis states.
-- Evidence: `evals/live-refresh-20261218-wave56.json`, `evals/leaderboard-refresh-20261218T1421Z.json`, and `evals/current-baseline.json`.
+- Waves52–54 and wave57 found no strict row; the next search should target genuinely new public lineage bytes or synthesis states.
+- Evidence: `evals/live-refresh-20261218-wave56.json`, `evals/live-refresh-20261218-wave57.json`, `evals/leaderboard-refresh-20261218T1421Z.json`, and `evals/current-baseline.json`.
+
+## M33 — Record wave57 negative control · complete
+
+- Five fresh public outputs supplied zero strict updates over 124,315.
+- The exact-valid output remained byte-identical; no duplicate submission was made.
 
 ## M32 — Submit the 124,315 wave56 frontier · complete
 

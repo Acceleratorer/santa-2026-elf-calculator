@@ -1546,3 +1546,9 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Kaggle submission **60065840** completed at public score **124,315**, matching local replay.
 - The fresh CLI leaderboard has `wata` at **119,490**, leaving a verified gap of **4,825** instructions; top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261218-wave56.json` and `evals/leaderboard-refresh-20261218T1421Z.json`.
+
+## 2026-12-18 15:16 UTC — wave57 negative control
+
+- Exact-audited five complete outputs from Boruikang, Ghazaros, Prvsiyan, and Dennis against **124,315**.
+- All selected rows were valid; the audit supplied **0 strict updates** and preserved the wave56 hash. No duplicate Kaggle submission was made.
+- Evidence: `evals/live-refresh-20261218-wave57.json` and `evals/current-baseline.json`.

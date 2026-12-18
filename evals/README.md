@@ -1,3 +1,12 @@
+## 2026-12-18 15:16 UTC — wave57 negative control
+
+Five complete outputs from Boruikang, Ghazaros, Prvsiyan, and Dennis were
+exact-audited against the **124,315** frontier. Every selected row was valid;
+the audit supplied **0 strict row updates** and preserved the wave56 output
+byte-for-byte. No duplicate submission was made.
+
+Evidence: `live-refresh-20261218-wave57.json` and `current-baseline.json`.
+
 ## 2026-12-18 14:21 UTC — wave56 frontier and submission 60065840
 
 Goodpjw's refreshed deep-rebuild portfolio supplied one strict exact-valid

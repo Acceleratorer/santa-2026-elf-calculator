@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-18T15:51:30Z",
+  "competition": "santa-2026",
+  "submission_ref": "60068894",
+  "status": "COMPLETE",
+  "public_score": 124315,
+  "local_score": 124315,
+  "exact_replay_matches": true,
+  "file": "work/refresh-20261218-live/wave56/merged-wave56.csv",
+  "sha256": "79ea79dfb3de0ad9d2c00d00fdd945427fd2b208c30a1d962e132cf5aae4251d",
+  "description": "Authorized best frontier resubmission wave56 exact-valid 124315",
+  "submitted_at_utc": "2026-12-18T15:36:19.210000Z",
+  "duplicate_of": "60065840",
+  "reason": "Authorized resubmission of the verified best frontier"
+}

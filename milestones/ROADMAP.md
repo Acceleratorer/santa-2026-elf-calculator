@@ -1,15 +1,21 @@
-## Current status — 2026-12-18 15:16 UTC
+## Current status — 2026-12-18 15:51 UTC
 
-- Exact-valid frontier: **124,315** across 1,000 scored puzzles; submission `60065840` is COMPLETE and matches local replay.
+- Exact-valid frontier: **124,315** across 1,000 scored puzzles; latest submission `60068894` is COMPLETE and matches local replay.
 - Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,825** instructions.
 - Wave56 supplied one strict exact-valid reduction on `scored_0359` from Goodpjw's refreshed deep-rebuild output.
-- Waves52–54 and wave57 found no strict row; the next search should target genuinely new public lineage bytes or synthesis states.
-- Evidence: `evals/live-refresh-20261218-wave56.json`, `evals/live-refresh-20261218-wave57.json`, `evals/leaderboard-refresh-20261218T1421Z.json`, and `evals/current-baseline.json`.
+- Waves52–54 and wave57 found no strict row; the resubmission is recorded separately from the frontier audit.
+- Evidence: `evals/live-refresh-20261218-wave56.json`, `evals/live-refresh-20261218-wave57.json`, `evals/submission-60068894.json`, `evals/leaderboard-refresh-20261218T1551Z.json`, and `evals/current-baseline.json`.
 
 ## M33 — Record wave57 negative control · complete
 
 - Five fresh public outputs supplied zero strict updates over 124,315.
 - The exact-valid output remained byte-identical; no duplicate submission was made.
+
+## M34 — Resubmit the verified 124,315 frontier · complete
+
+- Exact replay passed 1,000/1,000 rows for the wave56 frontier file.
+- Submitted `60068894`; Kaggle returned **124,315** with status COMPLETE, matching local replay.
+- This authorized resubmission duplicates the verified score in `60065840`; the public top 1 snapshot remains **119,490**.
 
 ## M32 — Submit the 124,315 wave56 frontier · complete
 

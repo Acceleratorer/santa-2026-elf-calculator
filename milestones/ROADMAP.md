@@ -1047,6 +1047,13 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 - **Live target:** `wata` at **119,533**; verified gap **4,790**; top 1 is not reached.
 - **Closed experiments:** seven newly published complete kernel portfolios were audited; all accepted rows were exact-valid and only the Goodpjw merge supplied an update.
 - **Next frontier:** continue harvesting new lineage bytes and testing a different synthesis basin; retain exact validation and submit only a verified lower total.
+
+## Milestone — 2026-12-18 23:43 UTC
+
+- **Held:** exact-valid frontier **124,309** across all 1,000 scored puzzles. Waves72–74 supplied no strict updates after auditing 38 unique fresh candidate files in total.
+- **Submitted:** authorized best-frontier resubmission **60082414**, COMPLETE at public score **124,309**, matching exact replay and duplicating **60081036**.
+- **Evidence:** output SHA-256 `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`; reports `evals/live-refresh-20261219-wave72-final.json`, `evals/live-refresh-20261219-wave73.json`, `evals/live-refresh-20261219-wave74.json`, `evals/replay-20261219-best.json`, and `evals/submission-60082414.json`.
+- **Live target:** `wata` at **119,490**; verified gap **4,819**. Top 1 is not reached. Next work needs a genuinely new lineage or synthesis state, not another replay of the same public banks.
 ## 2026-12-18 04:20 UTC — current status
 
 - Exact-valid frontier: **124,323** across 1,000 scored puzzles; authorized resubmission `60042238` is COMPLETE at 124,323.

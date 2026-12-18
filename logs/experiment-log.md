@@ -1682,3 +1682,11 @@ Resubmitted the verified best 124,309 frontier after exact replay. Kaggle marked
 submission **60079412** COMPLETE at public score **124,309**, matching local
 replay; it duplicates **60077980** by authorization. Evidence:
 `evals/submission-60079412.json`.
+
+## 2026-12-18 23:43 UTC — waves72–74 negative controls and submission 60082414
+
+- Waves72–74 exact-audited 27, 6, and 5 unique candidate portfolios from the refreshed public kernels and datasets. Every accepted row was valid; all three waves supplied **0 strict updates** over the 124,309 frontier.
+- The best file was replayed exactly across **1,000/1,000 puzzles** at **124,309 instructions**, with SHA-256 `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`.
+- Per the user's authorized duplicate-submit policy, the verified best file was submitted as Kaggle **60082414**. Kaggle marked it **COMPLETE** at public score **124,309**, matching local replay; it duplicates **60081036**.
+- The current CLI top 1 is `wata` at **119,490**, leaving a verified gap of **4,819** instructions. Top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261219-wave72-final.json`, `evals/live-refresh-20261219-wave73.json`, `evals/live-refresh-20261219-wave74.json`, `evals/replay-20261219-best.json`, `evals/submission-60082414.json`, and `evals/leaderboard-refresh-20261218T2342Z.json`.

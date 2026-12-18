@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-18T23:40:13Z",
+  "file": "work/submit-best-20261219.csv",
+  "puzzles": 1000,
+  "programs": 1000,
+  "score": 124309,
+  "valid": true,
+  "invalid_programs": 0,
+  "missing": 0,
+  "extra": 0,
+  "sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b"
+}

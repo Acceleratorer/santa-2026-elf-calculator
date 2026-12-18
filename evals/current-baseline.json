@@ -3116,7 +3116,7 @@
     }
   ],
   "local_gap_to_public_leader": 4822,
-  "latest_harvest_audit": "evals/live-refresh-20261219-wave63.json",
+  "latest_harvest_audit": "evals/live-refresh-20261219-wave64.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -3128,7 +3128,7 @@
     "top1_reached": false
   },
   "workspace_audit": "evals/public-refresh-negative-2026-12-02T0045Z.json",
-  "latest_negative_control": "evals/live-refresh-20261219-wave63.json",
+  "latest_negative_control": "evals/live-refresh-20261219-wave64.json",
   "latest_optimizer_audit": "evals/live-refresh-20261219-wave62.json",
   "latest_lns_relink_audit": "evals/lns-relink-audit-20261202.json",
   "latest_audits": {
@@ -3817,5 +3817,22 @@
       "ghazarosbarseghyan91/santa-2026-worker-1"
     ],
     "checked_at_utc": "2026-12-18T19:22:00Z"
+  },
+  "latest_wave64": {
+    "record": "evals/live-refresh-20261219-wave64.json",
+    "candidate_files_unique": 1,
+    "skipped_file_count": 0,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "score": 124312,
+    "valid": true,
+    "output_sha256": "9118d94c50cb67d78855c9185206f6a2fdefe861bd0fd877c258c1334cd2419f",
+    "byte_identical_to_frontier": true,
+    "submission_made": false,
+    "local_prune_strict_updates": 0,
+    "pending_kernels": [
+      "ghazarosbarseghyan91/santa-2026-worker-1"
+    ],
+    "checked_at_utc": "2026-12-18T19:35:27Z"
   }
 }

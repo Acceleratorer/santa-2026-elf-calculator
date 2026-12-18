@@ -1,3 +1,13 @@
+## 2026-12-18 19:35 UTC — wave64 negative control
+
+The new Akib register-analysis output and the built-in
+`prune_redundant_target_branches` optimizer were exact-validated across the
+1,000-puzzle frontier. Both supplied **0 strict row updates** and preserved
+the output byte-for-byte at **124,312**. One Ghazaros worker kernel remains
+pending. No duplicate submission was made.
+
+Evidence: `live-refresh-20261219-wave64.json` and `current-baseline.json`.
+
 ## 2026-12-18 19:22 UTC — wave63 negative control
 
 Ten fresh outputs from the Sharad v167 forks, Akib double-deletion search,

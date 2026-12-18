@@ -1,3 +1,13 @@
+## 2026-12-18 21:17 UTC — verified best resubmission 60079412
+
+The exact-valid 124,309 frontier was replayed again across all 1,000 scored
+puzzles and resubmitted as Kaggle **60079412**. Kaggle returned **COMPLETE**
+with public score **124,309**, matching the local replay. This is an authorized
+resubmission of **60077980**; output SHA-256 remains
+`7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`.
+
+Evidence: `evals/submission-60079412.json` and `evals/current-baseline.json`.
+
 ## 2026-12-18 21:08 UTC — wave68 negative control
 
 Seven newly updated public kernels and five newly updated datasets were

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T20:26:00Z",
+  "checked_at_utc": "2026-12-18T21:17:19Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2438,18 +2438,32 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "60077980",
+    "ref": "60079412",
     "status": "COMPLETE",
     "public_score": 124309,
     "local_score": 124309,
     "exact_replay_matches": true,
     "file": "work/refresh-20261219-live/wave66/merged-wave66.csv",
     "sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
-    "message": "Wave66 strict exact-valid frontier 124309; scored_0045 145 to 144; scored_0055 71 to 69",
-    "submitted_at_utc": "2026-12-18T20:25:07.030000Z",
-    "status_checked_at_utc": "2026-12-18T20:26:00Z"
+    "message": "Verified best frontier resubmission 124309 after wave68 merge",
+    "submitted_at_utc": "2026-12-18T21:16:43.313Z",
+    "status_checked_at_utc": "2026-12-18T21:17:19Z",
+    "duplicate_of": "60077980"
   },
   "submissions": [
+    {
+      "ref": "60079412",
+      "status": "COMPLETE",
+      "public_score": 124309,
+      "local_score": 124309,
+      "exact_replay_matches": true,
+      "file": "work/refresh-20261219-live/wave66/merged-wave66.csv",
+      "sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+      "message": "Verified best frontier resubmission 124309 after wave68 merge",
+      "submitted_at_utc": "2026-12-18T21:16:43.313Z",
+      "status_checked_at_utc": "2026-12-18T21:17:19Z",
+      "duplicate_of": "60077980"
+    },
     {
       "ref": "60077980",
       "status": "COMPLETE",

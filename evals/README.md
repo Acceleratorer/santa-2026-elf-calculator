@@ -1,3 +1,18 @@
+## 2026-12-18 13:11 UTC — wave51 frontier and submission 60063052
+
+Boruikang's refreshed live-intel portfolio supplied one strict exact-valid
+reduction, `scored_0765` (170→169), lowering the frontier from **124,317** to
+**124,316**. Exact replay passed all 1,000 rows. Kaggle submission
+**60063052** completed with public score **124,316**, matching local replay.
+The merged output SHA-256 is
+`393b2a15d50a88ddb428fd6867af35498afab9236e8e73e2c24a03803f715844`.
+
+The 13:11 UTC leaderboard snapshot puts `wata` first at **119,490**, leaving
+a verified gap of **4,826** instructions. Top 1 remains unreached.
+
+Evidence: `live-refresh-20261218-wave51.json`,
+`leaderboard-refresh-20261218T1311Z.json`, and `current-baseline.json`.
+
 ## 2026-12-18 12:49 UTC — wave50 frontier and submission 60062207
 
 Helloromiro's graph rewrite output supplied three strict exact-valid reductions:

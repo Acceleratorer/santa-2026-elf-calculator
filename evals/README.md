@@ -1,3 +1,15 @@
+## 2026-12-18 19:48 UTC — wave65 pool refresh negative control
+
+The two newly updated public kernels and two newly updated datasets were
+exact-audited against the **124,312** frontier. Four SHA-256-unique complete
+portfolios were accepted, and Ghazaros's `pool.json` was additionally scanned
+for all 1,000 puzzle candidate lists. Every checked row was valid; neither
+path supplied a strict row update, so the frontier output stayed byte-identical.
+No duplicate submission was made.
+
+Evidence: `live-refresh-20261219-wave65.json` and
+`leaderboard-refresh-20261218T2000Z.json`.
+
 ## 2026-12-18 19:35 UTC — wave64 negative control
 
 The new Akib register-analysis output and the built-in

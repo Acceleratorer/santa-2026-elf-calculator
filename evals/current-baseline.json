@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T02:46:07Z",
+  "checked_at_utc": "2026-12-18T04:20:14Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2436,16 +2436,26 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": 60039181,
+    "ref": "60042238",
     "status": "COMPLETE",
     "public_score": 124323,
     "local_score": 124323,
     "exact_replay_matches": true,
     "file": "work/refresh-20261218-live/wave38/merged-wave38.csv",
     "sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
-    "message": "Wave38 Goodpjw deep rebuild strict row scored_0911 75->74; exact-valid 1000 puzzles"
+    "message": "Resubmitted verified exact-valid frontier after wave43 negative audit"
   },
   "submissions": [
+    {
+      "ref": "60042238",
+      "status": "COMPLETE",
+      "public_score": 124323,
+      "local_score": 124323,
+      "exact_replay_matches": true,
+      "file": "work/refresh-20261218-live/wave38/merged-wave38.csv",
+      "sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
+      "message": "Resubmitted verified exact-valid frontier after wave43 negative audit"
+    },
     {
       "ref": "60039181",
       "file": "merged-wave38.csv",
@@ -2995,7 +3005,7 @@
     }
   ],
   "local_gap_to_public_leader": 4790,
-  "latest_harvest_audit": "evals/live-refresh-20261218-wave38.json",
+  "latest_harvest_audit": "evals/live-refresh-20261218-wave43.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -3018,7 +3028,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T02:46:07Z",
+    "checked_at_utc": "2026-12-18T04:20:14Z",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20",
     "top3": [
@@ -3050,13 +3060,13 @@
     "verified_local_frontier": 124323,
     "gap_to_verified_local": 4790,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261218-live/wave38/leaderboard-cli.txt",
-    "raw_download": "work/refresh-20261218-live/wave38/leaderboard-cli.txt",
+    "raw_capture": "work/refresh-20261218-live/wave43/leaderboard-cli.txt",
+    "raw_download": "work/refresh-20261218-live/wave43/leaderboard-cli.txt",
     "downloaded_snapshot": null
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T0246Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T0420Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -3401,5 +3411,19 @@
     "output_sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
     "submission_ref": "60039181",
     "checked_at_utc": "2026-12-18T02:42:41Z"
+  },
+  "latest_wave43": {
+    "record": "evals/live-refresh-20261218-wave43.json",
+    "candidate_files_unique": 1,
+    "skipped_file_count": 0,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "score": 124323,
+    "valid": true,
+    "output_sha256": "2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd",
+    "submission_ref": "60042238",
+    "submission_status": "COMPLETE",
+    "checked_at_utc": "2026-12-18T04:15:16Z",
+    "note": "Cosmorin notebook decoded and replayed at 124424; no strict update over wave38."
   }
 }

@@ -1552,3 +1552,10 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - Exact-audited five complete outputs from Boruikang, Ghazaros, Prvsiyan, and Dennis against **124,315**.
 - All selected rows were valid; the audit supplied **0 strict updates** and preserved the wave56 hash. No duplicate Kaggle submission was made.
 - Evidence: `evals/live-refresh-20261218-wave57.json` and `evals/current-baseline.json`.
+
+## 2026-12-18 15:36 UTC — authorized best-frontier resubmission 60068894
+
+- Replayed `work/refresh-20261218-live/wave56/merged-wave56.csv` exactly: **1,000/1,000 valid**, **124,315 instructions**, SHA-256 `79ea79dfb3de0ad9d2c00d00fdd945427fd2b208c30a1d962e132cf5aae4251d`.
+- Submitted the verified best file as Kaggle **60068894**; CLI status is **COMPLETE** with public score **124,315**, matching local replay. This is an authorized resubmission of **60065840**.
+- The 15:51 UTC CLI leaderboard snapshot has `wata` first at **119,490** and `67` second at **119,500**; the verified gap remains **4,825** instructions.
+- Evidence: `evals/submission-60068894.json`, `evals/leaderboard-refresh-20261218T1551Z.json`, and `evals/current-baseline.json`.

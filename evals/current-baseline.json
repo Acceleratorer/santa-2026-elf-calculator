@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T15:16:25Z",
+  "checked_at_utc": "2026-12-18T15:51:30Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -2398,7 +2398,7 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T14:21:45Z",
+    "checked_at_utc": "2026-12-18T15:51:30Z",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 3",
     "top3": [
@@ -2410,9 +2410,9 @@
       },
       {
         "team_name": "67",
-        "score": 119532,
+        "score": 119500,
         "team_id": 17432876,
-        "submission_date": "2026-12-18 08:34:45"
+        "submission_date": "2026-12-18 15:45:24"
       },
       {
         "team_name": "KaizaburoChubachi",
@@ -2422,7 +2422,7 @@
       }
     ],
     "best_score": 119490,
-    "second_score": 119532,
+    "second_score": 119500,
     "third_score": 120300,
     "best_team_name": "wata",
     "second_team_name": "67",
@@ -2430,24 +2430,38 @@
     "verified_local_frontier": 124315,
     "gap_to_verified_local": 4825,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261218-live/wave56/leaderboard-cli.txt"
+    "raw_capture": "work/refresh-20261218-live/wave58/leaderboard-cli.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "60065840",
+    "ref": "60068894",
     "status": "COMPLETE",
     "public_score": 124315,
     "local_score": 124315,
     "exact_replay_matches": true,
     "file": "work/refresh-20261218-live/wave56/merged-wave56.csv",
     "sha256": "79ea79dfb3de0ad9d2c00d00fdd945427fd2b208c30a1d962e132cf5aae4251d",
-    "message": "Wave56 Goodpjw strict improvement scored_0359 102->101; frontier 124315",
-    "submitted_at_utc": "2026-12-18T14:20:54.403000Z",
-    "completed_at_utc": "2026-12-18T14:21:45Z"
+    "message": "Authorized best frontier resubmission wave56 exact-valid 124315",
+    "submitted_at_utc": "2026-12-18T15:36:19.210000Z",
+    "status_checked_at_utc": "2026-12-18T15:51:30Z",
+    "duplicate_of": "60065840"
   },
   "submissions": [
+    {
+      "ref": "60068894",
+      "status": "COMPLETE",
+      "public_score": 124315,
+      "local_score": 124315,
+      "exact_replay_matches": true,
+      "file": "work/refresh-20261218-live/wave56/merged-wave56.csv",
+      "sha256": "79ea79dfb3de0ad9d2c00d00fdd945427fd2b208c30a1d962e132cf5aae4251d",
+      "message": "Authorized best frontier resubmission wave56 exact-valid 124315",
+      "submitted_at_utc": "2026-12-18T15:36:19.210000Z",
+      "status_checked_at_utc": "2026-12-18T15:51:30Z",
+      "duplicate_of": "60065840"
+    },
     {
       "ref": "60043374",
       "status": "COMPLETE",
@@ -3100,7 +3114,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T14:21:45Z",
+    "checked_at_utc": "2026-12-18T15:51:30Z",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 3",
     "top3": [
@@ -3112,9 +3126,9 @@
       },
       {
         "team_name": "67",
-        "score": 119532,
+        "score": 119500,
         "team_id": 17432876,
-        "submission_date": "2026-12-18 08:34:45"
+        "submission_date": "2026-12-18 15:45:24"
       },
       {
         "team_name": "KaizaburoChubachi",
@@ -3124,7 +3138,7 @@
       }
     ],
     "best_score": 119490,
-    "second_score": 119532,
+    "second_score": 119500,
     "third_score": 120300,
     "best_team_name": "wata",
     "second_team_name": "67",
@@ -3132,11 +3146,11 @@
     "verified_local_frontier": 124315,
     "gap_to_verified_local": 4825,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261218-live/wave56/leaderboard-cli.txt"
+    "raw_capture": "work/refresh-20261218-live/wave58/leaderboard-cli.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T1421Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T1551Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -3671,6 +3685,16 @@
     "submission_status": "COMPLETE",
     "public_score": 124315,
     "checked_at_utc": "2026-12-18T14:20:10Z"
+  },
+  "latest_resubmission": {
+    "record": "evals/submission-60068894.json",
+    "submission_ref": "60068894",
+    "status": "COMPLETE",
+    "public_score": 124315,
+    "local_score": 124315,
+    "exact_replay_matches": true,
+    "duplicate_of": "60065840",
+    "checked_at_utc": "2026-12-18T15:51:30Z"
   },
   "latest_wave57": {
     "record": "evals/live-refresh-20261218-wave57.json",

@@ -1,3 +1,14 @@
+## 2026-12-18 19:22 UTC — wave63 negative control
+
+Ten fresh outputs from the Sharad v167 forks, Akib double-deletion search,
+Jinusun register-wall atlas, and related refreshes were exact-audited against
+the **124,312** frontier. Every accepted row was valid; the audit supplied
+**0 strict row updates** and preserved the output byte-for-byte. One Ghazaros
+worker kernel was still running and remains pending. No duplicate submission
+was made.
+
+Evidence: `live-refresh-20261219-wave63.json` and `current-baseline.json`.
+
 ## 2026-12-18 19:04 UTC — wave62 negative control
 
 Eight fresh public candidate outputs and a native `elfopt-goodpjw16.exe` probe

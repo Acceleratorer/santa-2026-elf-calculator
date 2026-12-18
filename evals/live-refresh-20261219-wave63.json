@@ -1,0 +1,65 @@
+{
+  "checked_at_utc": "2026-12-18T19:22:00Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "9118d94c50cb67d78855c9185206f6a2fdefe861bd0fd877c258c1334cd2419f",
+  "frontier_path": "work/refresh-20261219-live/wave60/merged-wave60-final.csv",
+  "frontier_score": 124312,
+  "candidate_files_unique": 10,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261219-live/wave63/kernels/akibshaikh07__santa-2026-double-deletion-search-v15/submission.csv",
+      "sha256": "30ecdac7af8b9600ed9648c471240169685fafd5ed4fbd256e095fa4dec9090f"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave63/kernels/boruikang__santa-2026-live-intel-frontier-lb-124-312/submission.csv",
+      "sha256": "276ec12ba51123e1f1a722c038e4bed44e0a062d0e4bd0ff8da5bbe60867bb4f"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave63/kernels/jinusun__santa-2026-lb-124-312-register-wall-atlas/submission.csv",
+      "sha256": "a93d0d0af743f39e0e47f243fb994a478560248a411bd087ec2af017bc1fc8a6"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave63/kernels/prvsiyan__santa-is-not-happy/submission.csv",
+      "sha256": "e1906d107e31e70ec2393b872069af461d7da8ee0606cae45b0261bdb3afd6bd"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave63/kernels/sharad9369__santa-2026-v167-avazaku-fork/submission.csv",
+      "sha256": "029978993da9055117e435a2211d1e8b208205e44e6f03af112d9f1515b896c8"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave63/kernels/sharad9369__santa-2026-v167-dennis-fork/submission.csv",
+      "sha256": "bf1555312c0e12915b2b46b5f94a0ffc4fdb3d3b44e2c372c32326229870b461"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave63/kernels/sharad9369__santa-2026-v167-helloromiro-fork/submission.csv",
+      "sha256": "b11d89e87c1a388d5a68d3cda8102feefe56b891da7f913fd688705c2c0c511c"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave63/kernels/sharad9369__santa-2026-v167-ozertuu-fork/submission.csv",
+      "sha256": "86578d2da2695c8276f919b368a3427468571edd377393f7df97e473b256d461"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave63/kernels/sharad9369__santa-2026-v167-viktor100k-fork/submission.csv",
+      "sha256": "9659786df8d10f22b76a7d297536ebba8ced5c828b3caca64d14c3014a23196e"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave63/kernels/prvsiyan__santa-is-not-happy/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124312,
+  "valid": true,
+  "output_path": "work/refresh-20261219-live/wave63/merged-wave63.csv",
+  "output_sha256": "9118d94c50cb67d78855c9185206f6a2fdefe861bd0fd877c258c1334cd2419f",
+  "changes": [],
+  "byte_identical_to_frontier": true,
+  "submission_made": false,
+  "pending_kernels": [
+    "ghazarosbarseghyan91/santa-2026-worker-1"
+  ],
+  "note": "Ten fresh v167/fork/search candidate outputs supplied zero strict updates against wave60; one Ghazaros worker kernel remained RUNNING and was not yet included."
+}

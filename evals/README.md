@@ -1,3 +1,24 @@
+## 2026-12-18 05:37 UTC — frontier resubmission 60044813
+
+The verified wave44 frontier was submitted again at the user's request after
+waves47–48 produced no strict row updates. Kaggle accepted submission
+**60044813** for `merged-wave44.csv`; the first status read was **PENDING** and
+the public score was not yet available. The local exact-valid score remains
+**124,322** with output SHA-256
+`a016730bb67582dcec2b6a4a962ad0e7c93b6d1f7bd22459c5df7de6398afe1c`.
+
+Evidence: `current-baseline.json`, `logs/experiment-log.md`, and Kaggle
+submission ref `60044813`.
+
+## 2026-12-18 05:32 UTC — wave47–48 negative controls
+
+Boruikang, Ghazaros, Ishan, and Viktor artifacts were exact-audited against
+the 124,322 frontier. All selected rows were valid on 1,000 puzzles; the
+audits supplied **0 strict row updates** and preserved the wave44 output
+byte-for-byte. Evidence: `live-refresh-20261218-wave47.json`,
+`live-refresh-20261218-wave47-ghazaros.json`, and
+`live-refresh-20261218-wave48.json`.
+
 ## 2026-12-18 05:17 UTC — wave45–46 negative controls
 
 Six fresh public portfolios were exact-audited in two passes: Sefa, Jinusun, and Omralinov in wave45, followed by ELDLABL0, Dariush, and Ramprasad in wave46. All candidates were valid on 1,000 puzzles; both audits supplied **0 strict row updates** and preserved the 124,322 frontier byte-for-byte. No duplicate submission was made. Evidence: [`live-refresh-20261218-wave45.json`](live-refresh-20261218-wave45.json), [`live-refresh-20261218-wave46.json`](live-refresh-20261218-wave46.json), and [`current-baseline.json`](current-baseline.json).

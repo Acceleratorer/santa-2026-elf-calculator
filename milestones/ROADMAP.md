@@ -1,10 +1,10 @@
-## Current status — 2026-12-18 21:17 UTC
+## Current status — 2026-12-18 21:48 UTC
 
-- Exact-valid frontier: **124,309** across 1,000 scored puzzles; latest submission `60079412` is COMPLETE and matches local replay.
+- Exact-valid frontier: **124,309** across 1,000 scored puzzles; latest submission `60080091` is COMPLETE and matches local replay.
 - Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,819** instructions.
-- `60079412` is an authorized duplicate resubmission of `60077980`; the portfolio hash is unchanged.
-- Wave68 and the pending worker remain negative/unfinished controls; top 1 is not reached.
-- Evidence: `evals/submission-60079412.json`, `evals/live-refresh-20261219-wave68.json`, and `evals/current-baseline.json`.
+- `60080091` is an authorized duplicate resubmission of `60079412`; the portfolio hash is unchanged.
+- Waves69–70 are complete negative controls; the worker produced zero gains and top 1 is not reached.
+- Evidence: `evals/submission-60080091.json`, `evals/live-refresh-20261219-wave69.json`, `evals/live-refresh-20261219-wave70.json`, and `evals/current-baseline.json`.
 
 ## Current status — 2026-12-18 20:26 UTC
 

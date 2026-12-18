@@ -14,9 +14,10 @@ Evidence: `submission-60080091.json`,
 ## 2026-12-18 21:44 UTC — wave70 worker negative control
 
 The completed Ghazaros worker ran two 21-puzzle search shards for 1,800
-seconds per puzzle. It produced no improved programs; the empty output was
-exact-audited as a valid, byte-identical **124,309** frontier. No duplicate
-submission was made.
+seconds per puzzle. It produced no improved programs. Its empty candidate CSV
+was skipped because it did not contain the full puzzle ID set; the audit then
+exact-replayed the unchanged merged frontier, which remained valid and
+byte-identical at **124,309**. No duplicate submission was made.
 
 Evidence: `live-refresh-20261219-wave70.json` and the downloaded worker
 `results.jsonl`.

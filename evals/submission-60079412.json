@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-18T21:17:19Z",
+  "submission_ref": "60079412",
+  "file": "work/refresh-20261219-live/wave66/merged-wave66.csv",
+  "status": "COMPLETE",
+  "public_score": 124309,
+  "local_score": 124309,
+  "valid": true,
+  "sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+  "top1": {
+    "teamId": 17386277,
+    "teamName": "wata",
+    "submissionDate": "2026-12-18T08:38:26.503000",
+    "score": "119490"
+  },
+  "verified_gap_to_top1": 4819,
+  "top1_reached": false,
+  "duplicate_of": "60077980"
+}

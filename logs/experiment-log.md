@@ -1648,3 +1648,10 @@ The refreshed Ishan frontier dataset supplied one strict exact-valid saving on `
 - All accepted rows were valid; the audit supplied **0 strict updates**, and the merged output stayed byte-identical to the 124,315 frontier. Three files with non-matching candidate IDs were skipped.
 - No duplicate Kaggle submission was made because submission **60068894** already contains this exact frontier.
 - Evidence: `evals/live-refresh-20261218-wave58.json` and `evals/current-baseline.json`.
+
+## 2026-12-18 21:17 UTC — submission 60079412
+
+Resubmitted the verified best 124,309 frontier after exact replay. Kaggle marked
+submission **60079412** COMPLETE at public score **124,309**, matching local
+replay; it duplicates **60077980** by authorization. Evidence:
+`evals/submission-60079412.json`.

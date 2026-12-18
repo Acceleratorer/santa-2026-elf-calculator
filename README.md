@@ -2,9 +2,16 @@
 
 A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current checkpoint — 2026-12-18 01:42 UTC
+## Current checkpoint — 2026-12-18 02:46 UTC
 
-The latest verified local portfolio is **124,324 instructions** across all 1,000 scored puzzles. Wave36 supplied **63 exact-valid strict reductions**, lowering the 124,423 frontier by 99 instructions. Independent replay passed every row, and Kaggle submission `60036942` returned **124,324**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,533**, `67` at **119,578**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,791 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261218-wave36.json`, `evals/leaderboard-refresh-20261218T0142Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,323 instructions** across all 1,000 scored puzzles. Wave38 supplied **one exact-valid strict reduction** (`scored_0911`, 75→74), lowering the 124,324 frontier by one instruction. Independent replay passed every row, and Kaggle submission `60039181` returned **124,323**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,533**, `67` at **119,578**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,790 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261218-wave38.json`, `evals/leaderboard-refresh-20261218T0246Z.json`, and `evals/current-baseline.json`.
+
+## 2026-12-18 wave38 public-kernel frontier
+
+- The refreshed public kernels supplied one strict exact-valid reduction: `scored_0911` (75→74), lowering the frontier from **124,324** to **124,323**.
+- The audit checked seven unique complete portfolios; all selected rows were valid, with zero invalid shorter rows. Exact replay passed all 1,000 rows. Output SHA-256: `2FEFD5424542CE68ECC219294C7BDB0FD3674DBE8BFDE4E0BBC1F64249B607BD`.
+- Kaggle submission **60039181** is COMPLETE at **124,323**. The latest CLI leaderboard shows `wata` at **119,533**, leaving a **4,790-instruction** gap. Top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261218-wave38.json`, `evals/leaderboard-refresh-20261218T0246Z.json`, and raw artifacts under ignored `work/refresh-20261218-live/wave38/`.
 
 ## 2026-12-18 wave36 Ishan frontier
 

@@ -876,3 +876,11 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 - **Live target:** `wata` at **119,533**; verified gap **4,791**; top 1 is not reached.
 - **Closed experiments:** 14-portfolio kernel audit after the Ishan merge found no further strict rows; all accepted rows remained exact-valid.
 - **Next frontier:** continue with newly published lineages or a different synthesis basin; retain exact validation and submit only a verified lower total.
+
+## Milestone — 2026-12-18 02:42 UTC
+
+- **Reached:** exact-valid frontier **124,323**; public Kaggle submission **60039181** matches replay.
+- **Evidence:** one strict row from Goodpjw's deep-rebuild kernel (`scored_0911`, 75→74); output hash `2FEFD5424542CE68ECC219294C7BDB0FD3674DBE8BFDE4E0BBC1F64249B607BD`.
+- **Live target:** `wata` at **119,533**; verified gap **4,790**; top 1 is not reached.
+- **Closed experiments:** seven newly published complete kernel portfolios were audited; all accepted rows were exact-valid and only the Goodpjw merge supplied an update.
+- **Next frontier:** continue harvesting new lineage bytes and testing a different synthesis basin; retain exact validation and submit only a verified lower total.

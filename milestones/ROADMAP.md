@@ -1,10 +1,16 @@
-## Current status — 2026-12-18 18:19 UTC
+## Current status — 2026-12-18 20:00 UTC
 
 - Exact-valid frontier: **124,312** across 1,000 scored puzzles; latest submission `60074289` is COMPLETE and matches local replay.
 - Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,822** instructions.
 - Wave60 supplied strict exact-valid reductions on `scored_0576` and `scored_0760`.
-- Waves52–54, wave57, wave58, and waves61–64 were negative controls; wave60 remains the current frontier.
-- Evidence: `evals/live-refresh-20261219-wave60.json`, `evals/live-refresh-20261219-wave61.json`, `evals/live-refresh-20261219-wave62.json`, `evals/live-refresh-20261219-wave63.json`, `evals/live-refresh-20261219-wave64.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, and `evals/current-baseline.json`.
+- Waves52–54, wave57, wave58, and waves61–65 were negative controls; wave60 remains the current frontier.
+- Evidence: `evals/live-refresh-20261219-wave60.json`, `evals/live-refresh-20261219-wave61.json`, `evals/live-refresh-20261219-wave62.json`, `evals/live-refresh-20261219-wave63.json`, `evals/live-refresh-20261219-wave64.json`, `evals/live-refresh-20261219-wave65.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, `evals/leaderboard-refresh-20261218T2000Z.json`, and `evals/current-baseline.json`.
+
+## M42 — Record wave65 pool refresh negative control · complete
+
+- Four newly updated public portfolios and Ghazaros's full 1,000-puzzle `pool.json` candidate bank supplied zero strict updates against 124,312.
+- All accepted rows were exact-valid; the output remained byte-identical and no duplicate submission was made.
+- Evidence: `evals/live-refresh-20261219-wave65.json`.
 
 ## M41 — Record wave64 register and prune negative controls · complete
 

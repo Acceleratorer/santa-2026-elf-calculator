@@ -1,3 +1,11 @@
+## 2026-12-18 19:48 UTC — wave65 pool refresh negative control
+
+- Two newly updated public kernels and two newly updated datasets were exact-audited against the **124,312** frontier; four complete portfolios supplied **0 strict row updates**.
+- Ghazaros's new `pool.json` was scanned across all 1,000 puzzle candidate lists; it supplied **0 valid shorter rows** and no invalid shorter rows.
+- The output stayed byte-identical at 124,312, so no duplicate Kaggle submission was made. The Ghazaros worker remained pending.
+- The 20:00 UTC leaderboard snapshot still puts `wata` first at **119,490**, leaving a verified gap of **4,822** instructions.
+- Evidence: `evals/live-refresh-20261219-wave65.json`, `evals/leaderboard-refresh-20261218T2000Z.json`, and `evals/current-baseline.json`.
+
 ## 2026-12-18 19:35 UTC — wave64 negative control
 
 - The new Akib register-analysis output supplied **0 strict updates** against the 124,312 frontier.

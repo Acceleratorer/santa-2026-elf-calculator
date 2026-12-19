@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-19T12:24:24Z",
+  "competition": "santa-2026",
+  "submission_ref": "60112477",
+  "file": "work/refresh-20261219-live/wave82/merged-wave82-final.csv",
+  "status": "COMPLETE",
+  "public_score": 124207,
+  "local_score": 124207,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "b4c6b0c0613d4a613b1b399096e18f1ff4f9d4a1c845213697550a2102f82afa",
+  "submitted_at_utc": "2026-12-19T12:19:52.320000Z",
+  "top1": {
+    "teamId": 17386277,
+    "teamName": "wata",
+    "submissionDate": "2026-12-18T08:38:26.503000",
+    "score": "119490"
+  },
+  "verified_gap_to_top1": 4717,
+  "top1_reached": false,
+  "message": "Authorized best frontier after bounded native optimization; exact replay valid at 124207 instructions",
+  "previous_best_submission": "60111108"
+}

@@ -1,0 +1,132 @@
+{
+  "checked_at_utc": "2026-12-18T23:14:39Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+  "frontier_path": "work/refresh-20261219-live/wave66/merged-wave66.csv",
+  "frontier_score": 124309,
+  "candidate_files_unique": 27,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/georgymamarin__santa-2026-two-program-lineages/best_programs.csv",
+      "sha256": "dcc57c48fe6dd12a3e3f67fda0a52c421f9be3f5cf3b973b5deb5fd33685faf7"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/georgymamarin__santa-2026-two-program-lineages/submission.csv",
+      "sha256": "28f1b494d7787acdb2676ef1d92b1b574ee10d5b9e1a41c616dde92c50c7b2ed"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/goodpjw2008__santa-2026-dag-lns-programs/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/goodpjw2008__santa-2026-dag-lns-programs/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/goodpjw2008__santa-2026-dag-lns-programs/our_programs.csv",
+      "sha256": "87073cce22d32feb55aadc766ce0aec75997a8f864537347865775780abfbdf8"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/goodpjw2008__santa-2026-dag-lns-programs/public_frontier.csv",
+      "sha256": "b69185cf234037daa115723f871f102d38511dd28526db1cbca578a751091059"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/ishankarnick__santa-2026-frontier-programs/submission.csv",
+      "sha256": "ef29261dda378d6ff7d0a4ce55a64147ff0b818b9f224e5bd8754e66bb8cd381"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/leoprovorov__santa-2026-ice-and-fire-programs/public_merge.csv",
+      "sha256": "17ccdb8f3c30969d7f30de6f70d02621ec9ec2091af5ee61c2d1369990ebd441"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/ozertuu__santa-2026-sota-portfolio-programs/best_programs.csv",
+      "sha256": "f5350a907958692f15fcf9bdaff81a49f3af4df0c0971475085f59aaab0963e1"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/sefacicek46__santa-2026-hyperwalk-programs-127988/best_programs.csv",
+      "sha256": "fb27112dc2580963a741175353b7a02e98ade7df180de525131d35fbbbd07bd0"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/sefacicek46__santa-2026-hyperwalk-programs-127988/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/sefacicek46__santa-2026-hyperwalk-programs-127988/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/sefacicek46__santa-2026-hyperwalk-programs-127988/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/viktorbarbarich__santa-2026-value-graph-lns-programs/rescheduled_programs.csv",
+      "sha256": "6f0772a0b7d2a7f4de659ff8b1ed46b643bb48cd8a060f7c6d190fa4773ed20f"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/leoprovorov__santa-2026-ice-and-fire-programs/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/akibshaikh07__santa-2026-lb-124-312-register-analysis/submission.csv",
+      "sha256": "30ecdac7af8b9600ed9648c471240169685fafd5ed4fbd256e095fa4dec9090f"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/amanatar__santa-2026-fast-validator-eda-sota-baseline/submission.csv",
+      "sha256": "e279a47e001a190202af83fcd6a5224b440e2817626f5a7f1d8d18428f545a3d"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/fhjzwh__how-to-hit-124-272-public-exact-lab-x-carbon/submission.csv",
+      "sha256": "62f581d0f1aaadcd0c5db91ab6879971bc019821281a391c27375afc70fd583a"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/hazard1919__124-317-verified-public-lab-santa-2026/submission.csv",
+      "sha256": "04a58ebcd75845a88fb7d49a8a1c80210a12c4e9d5dabf06e6fb8832e5ed5967"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/kmmmvs__analysis-santa-2026/submission.csv",
+      "sha256": "8daccf6c0f29d9c8615a799d0ca99cfda0504c56d706b2fede1b39bc4e375e75"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/sharad9369__santa-2026-v167-avazaku-fork/submission.csv",
+      "sha256": "029978993da9055117e435a2211d1e8b208205e44e6f03af112d9f1515b896c8"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/sharad9369__santa-2026-v167-boruikang-fork/submission.csv",
+      "sha256": "276ec12ba51123e1f1a722c038e4bed44e0a062d0e4bd0ff8da5bbe60867bb4f"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/sharad9369__santa-2026-v167-dennis-fork/submission.csv",
+      "sha256": "bf1555312c0e12915b2b46b5f94a0ffc4fdb3d3b44e2c372c32326229870b461"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/sharad9369__santa-2026-v167-helloromiro-fork/submission.csv",
+      "sha256": "b11d89e87c1a388d5a68d3cda8102feefe56b891da7f913fd688705c2c0c511c"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/sharad9369__santa-2026-v167-jinusun-fork/submission.csv",
+      "sha256": "a93d0d0af743f39e0e47f243fb994a478560248a411bd087ec2af017bc1fc8a6"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/sharad9369__santa-2026-v167-ozertuu-fork/submission.csv",
+      "sha256": "86578d2da2695c8276f919b368a3427468571edd377393f7df97e473b256d461"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave72/kernels/sharad9369__santa-2026-v167-viktor100k-fork/submission.csv",
+      "sha256": "9659786df8d10f22b76a7d297536ebba8ced5c828b3caca64d14c3014a23196e"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/refresh-20261219-live/wave72/datasets/georgymamarin__santa-2026-two-program-lineages/bank.csv",
+      "reason": "work\\refresh-20261219-live\\wave72\\datasets\\georgymamarin__santa-2026-two-program-lineages\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    }
+  ],
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124309,
+  "valid": true,
+  "output_path": "work/refresh-20261219-live/wave72/merged-wave72-final.csv",
+  "output_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+  "changes": []
+}

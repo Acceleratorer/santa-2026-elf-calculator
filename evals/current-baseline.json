@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T22:34:59Z",
+  "checked_at_utc": "2026-12-18T23:42:40Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,14 +9,14 @@
   "verified_local_score": 124309,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261219-wave71-all.json",
+  "latest_refresh": "evals/live-refresh-20261219-wave74.json",
   "current_frontier": {
     "score": 124309,
     "output_path": "work/refresh-20261219-live/wave66/merged-wave66.csv",
     "output_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
     "strict_improvements": 2,
     "changed_puzzles_count": 2,
-    "source_version": "2026-12-19 wave66 public refresh",
+    "source_version": "2026-12-19 wave66 public refresh; wave72-74 negative controls",
     "source_refs": [
       "banany338/santa-2026-124-424-explained-triwalk-anneal",
       "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-309",
@@ -2400,9 +2400,9 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T20:26:00Z",
+    "checked_at_utc": "2026-12-18T23:42:40Z",
     "source": "Kaggle CLI",
-    "command": "kaggle competitions leaderboard santa-2026 --show --format json",
+    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 3",
     "top3": [
       {
         "team_name": "wata",
@@ -2432,25 +2432,38 @@
     "verified_local_frontier": 124309,
     "gap_to_verified_local": 4819,
     "top1_reached": false,
-    "raw_capture": "work/refresh-20261219-live/wave66/leaderboard-cli.json"
+    "raw_capture": "work/leaderboard-20261219-top3.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "60081036",
+    "ref": "60082414",
     "status": "COMPLETE",
     "public_score": 124309,
     "local_score": 124309,
     "exact_replay_matches": true,
-    "file": "work/refresh-20261219-live/wave66/merged-wave66.csv",
+    "file": "work/submit-best-20261219.csv",
     "sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
-    "message": "Verified best frontier resubmission after wave71 audit",
-    "submitted_at_utc": "2026-12-18T22:34:11.753Z",
-    "status_checked_at_utc": "2026-12-18T22:34:59Z",
-    "duplicate_of": "60080091"
+    "message": "Authorized best-frontier resubmission after wave74 exact replay",
+    "submitted_at_utc": "2026-12-18T23:40:34.757000Z",
+    "status_checked_at_utc": "2026-12-18T23:42:40Z",
+    "duplicate_of": "60081036"
   },
   "submissions": [
+    {
+      "ref": "60082414",
+      "status": "COMPLETE",
+      "public_score": 124309,
+      "local_score": 124309,
+      "exact_replay_matches": true,
+      "file": "work/submit-best-20261219.csv",
+      "sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+      "message": "Authorized best-frontier resubmission after wave74 exact replay",
+      "submitted_at_utc": "2026-12-18T23:40:34.757000Z",
+      "status_checked_at_utc": "2026-12-18T23:42:40Z",
+      "duplicate_of": "60081036"
+    },
     {
       "ref": "60081036",
       "file": "merged-wave66.csv",
@@ -3178,7 +3191,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T22:34:59Z",
+    "checked_at_utc": "2026-12-18T23:42:40Z",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 3",
     "top3": [
@@ -3210,7 +3223,7 @@
     "verified_local_frontier": 124309,
     "gap_to_verified_local": 4819,
     "top1_reached": false,
-    "raw_capture": "evals/leaderboard-refresh-20261218T2234Z.json"
+    "raw_capture": "work/leaderboard-20261219-top3.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
@@ -3751,14 +3764,14 @@
     "checked_at_utc": "2026-12-18T14:20:10Z"
   },
   "latest_resubmission": {
-    "record": "evals/submission-60081036.json",
-    "submission_ref": "60081036",
+    "record": "evals/submission-60082414.json",
+    "submission_ref": "60082414",
     "status": "COMPLETE",
     "public_score": 124309,
     "local_score": 124309,
     "exact_replay_matches": true,
-    "duplicate_of": "60080091",
-    "checked_at_utc": "2026-12-18T22:34:59Z"
+    "duplicate_of": "60081036",
+    "checked_at_utc": "2026-12-18T23:42:40Z"
   },
   "latest_wave57": {
     "record": "evals/live-refresh-20261218-wave57.json",
@@ -3980,5 +3993,45 @@
     "submission_made": true,
     "submission_ref": "60081036",
     "checked_at_utc": "2026-12-18T22:27:06Z"
+  },
+  "latest_wave72": {
+    "record": "evals/live-refresh-20261219-wave72-final.json",
+    "candidate_files_unique": 27,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "frontier_score": 124309,
+    "score": 124309,
+    "valid": true,
+    "output_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+    "byte_identical_to_frontier": true,
+    "submission_made": false,
+    "checked_at_utc": "2026-12-18T23:14:39Z"
+  },
+  "latest_wave73": {
+    "record": "evals/live-refresh-20261219-wave73.json",
+    "candidate_files_unique": 6,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "frontier_score": 124309,
+    "score": 124309,
+    "valid": true,
+    "output_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+    "byte_identical_to_frontier": true,
+    "submission_made": false,
+    "checked_at_utc": "2026-12-18T23:30:01Z"
+  },
+  "latest_wave74": {
+    "record": "evals/live-refresh-20261219-wave74.json",
+    "candidate_files_unique": 5,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "frontier_score": 124309,
+    "score": 124309,
+    "valid": true,
+    "output_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
+    "byte_identical_to_frontier": true,
+    "submission_made": true,
+    "submission_ref": "60082414",
+    "checked_at_utc": "2026-12-18T23:42:40Z"
   }
 }

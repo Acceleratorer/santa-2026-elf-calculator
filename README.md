@@ -15,11 +15,14 @@ A small Python toolkit for checking arithmetic programs, comparing public portfo
 ## Current verified frontier
 
 The best exact-valid portfolio is **124,309 instructions** across all 1,000
-scored puzzles. Kaggle submission **60081036** is COMPLETE with the same
-public score; wave71 found no strict updates. Evidence:
-`evals/current-baseline.json`, `evals/submission-60081036.json`,
-`evals/live-refresh-20261219-wave71-all.json`, and
-`evals/leaderboard-refresh-20261218T2234Z.json`.
+scored puzzles. Kaggle submission **60082414** is COMPLETE with the same
+public score; waves72–74 audited 38 per-wave candidate files (31 distinct
+SHA-256s) and found no strict updates. Evidence:
+`evals/current-baseline.json`, `evals/submission-60082414.json`,
+`evals/live-refresh-20261219-wave72-final.json`,
+`evals/live-refresh-20261219-wave73.json`,
+`evals/live-refresh-20261219-wave74.json`, and
+`evals/leaderboard-refresh-20261218T2342Z.json`.
 
 ## 2026-12-18 wave64 negative control
 
@@ -103,9 +106,9 @@ The Cosmorin public notebook was decoded and replayed against the official puzzl
 
 The fresh Kaggle CLI snapshot still places `wata` first at **119,533**; the verified local gap is **4,790 instructions** and top 1 remains unreached. Evidence: `evals/live-refresh-20261218-wave43.json`, `evals/leaderboard-refresh-20261218T0420Z.json`, `evals/current-baseline.json`, and the ignored raw artifacts under `work/refresh-20261218-live/wave43/`.
 
-## Current checkpoint — 2026-12-18 18:19 UTC
+## Current checkpoint — 2026-12-18 23:43 UTC
 
-The latest verified local portfolio is **124,312 instructions** across all 1,000 scored puzzles. Wave60 supplied two exact-valid strict reductions over wave59; waves61–64 were negative controls, along with waves52–54, wave57, and wave58. Kaggle submission `60074289` is COMPLETE at **124,312**, matching local replay. The latest Kaggle CLI snapshot shows `wata` at **119,490**, `67` at **119,500**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,822 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261219-wave60.json`, `evals/live-refresh-20261219-wave61.json`, `evals/live-refresh-20261219-wave62.json`, `evals/live-refresh-20261219-wave63.json`, `evals/live-refresh-20261219-wave64.json`, `evals/submission-60074289.json`, `evals/leaderboard-refresh-20261218T1819Z.json`, and `evals/current-baseline.json`.
+The latest verified local portfolio is **124,309 instructions** across all 1,000 scored puzzles. Waves72–74 checked 38 per-wave candidate files (31 distinct SHA-256s) and supplied no strict update, so the frontier remains byte-identical to wave66. Kaggle submission `60082414` is COMPLETE at **124,309**, matching exact replay and duplicating `60081036` under the user's authorized submit policy. The latest CLI snapshot shows `wata` at **119,490**, `67` at **119,500**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,819 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261219-wave72-final.json`, `evals/live-refresh-20261219-wave73.json`, `evals/live-refresh-20261219-wave74.json`, `evals/replay-20261219-best.json`, `evals/submission-60082414.json`, `evals/leaderboard-refresh-20261218T2342Z.json`, and `evals/current-baseline.json`.
 
 ## 2026-12-18 wave38 public-kernel frontier
 

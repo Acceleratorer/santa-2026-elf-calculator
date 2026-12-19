@@ -673,3 +673,11 @@ All three audits rebuilt the same exact-valid output hash `b46e0d057e71c674bd8e0
 - `leaderboard-refresh-20261218T0246Z.json` — current CLI top three and verified **4,790-instruction** gap.
 - Submission `60039181` is COMPLETE with public score **124,323**; exact replay matches.
 - Output hash: `2fefd5424542ce68ecc219294c7bdb0fd3674dbe8bfde4e0bbc1f64249b607bd`.
+
+## 2026-12-18 waves72–74 and authorized submission
+
+Wave72 checked 27 unique candidate files, wave73 checked 6, and wave74 checked 5 newly downloaded kernel outputs: 38 per-wave entries and 31 distinct SHA-256s across the three reports. All accepted rows replayed validly and none beat the exact-valid **124,309** frontier. The final file replayed at **1,000/1,000 valid puzzles** and **124,309 instructions** with SHA-256 `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`.
+
+The user authorized submitting the best file even when it does not reduce the score, so the exact frontier was submitted as Kaggle **60082414**. It completed at public score **124,309**, matching replay and duplicating **60081036**. The CLI leader is `wata` at **119,490**, so the verified gap is **4,819** instructions and top 1 is not reached.
+
+Evidence: `live-refresh-20261219-wave72-final.json`, `live-refresh-20261219-wave73.json`, `live-refresh-20261219-wave74.json`, `replay-20261219-best.json`, `submission-60082414.json`, and `leaderboard-refresh-20261218T2342Z.json`.

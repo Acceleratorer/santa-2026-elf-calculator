@@ -1,6 +1,14 @@
 # Research sources
 
-Last checked 2026-12-19 11:19 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-19 13:14 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-19 wave84–85 live refresh
+
+- The [Cosmorin public-exact kernel](https://www.kaggle.com/code/cosmorin/santa-2026-world-1-public-exact-124-206) supplied the only strict row reduction: `scored_0040` 161→160, bringing the exact-valid frontier to **124,206**.
+- Six later complete portfolios from [Viktor](https://www.kaggle.com/code/viktorbarbarich/100k-is-probably-out-of-reach-trying-to-prove-it), [Borui](https://www.kaggle.com/code/boruikang/santa-2026-live-intel-frontier-lb-124-206), [Ghazaros](https://www.kaggle.com/code/ghazarosbarseghyan91/santa-2026-error-chunk-merge), [Leo](https://www.kaggle.com/code/leoprovorov/engine-race-triwalk-vs-value-set-lns), [Dennis](https://www.kaggle.com/code/dennis6886/santa-2026-public-program-portfolio), and [Naminorin](https://www.kaggle.com/code/fhjzwh/santa-2026-world-1-public-exact-124-206) were exact-audited with no strict row updates.
+- The Georgy lineage-bank audit checked 2,795 rows across 985 puzzle IDs and found no shorter row. The 23,721-program Ghazaros JSON pool had no program shorter than the current selected row for its puzzle in a length-only prefilter.
+- The latest leaderboard snapshot keeps `wata` at **119,490**, leaving a **4,716-instruction** gap. Submission **60114040** is COMPLETE at 124,206.
+- Evidence and hashes: [`evals/live-refresh-20261219-wave84-full.json`](../evals/live-refresh-20261219-wave84-full.json), [`evals/live-refresh-20261219-wave85-kernels.json`](../evals/live-refresh-20261219-wave85-kernels.json), [`evals/georgy-bank-row-audit-20261219-wave85.json`](../evals/georgy-bank-row-audit-20261219-wave85.json), [`evals/ghazaros-pool-length-audit-20261219-wave84.json`](../evals/ghazaros-pool-length-audit-20261219-wave84.json), and [`evals/submission-60114040.json`](../evals/submission-60114040.json).
 
 ## 2026-12-19 wave81 public refresh
 

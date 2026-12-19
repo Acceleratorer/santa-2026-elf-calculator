@@ -1,42 +1,47 @@
 # Santa 2026 — The Elf Calculator
 
-A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
+A small Python toolkit for checking arithmetic programs, comparing public
+portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier
+## Current verified frontier — 2026-12-19 (Wave84)
 
-The best exact-valid portfolio is **124,208 instructions** across all 1,000
-scored puzzles. Kaggle submission **60109844** is COMPLETE at the same public
-score. Wave80 audited 12 unique candidate files across two passes and found
-one strict valid improvement (`scored_0206`, 140→139) in Goodpjw's
-gap-guided output; wave81's three-pass refresh added no shorter rows. The current
-Kaggle CLI leaderboard shows wata at **119,490**, leaving **4,718
-instructions**; top 1 is not reached. Evidence: `evals/current-baseline.json`,
-`evals/live-refresh-20261219-wave80-summary.json`,
-`evals/replay-20261219-wave80.json`, `evals/submission-60108126.json`, and
-`evals/submission-60109844.json`, and
-`evals/leaderboard-refresh-20261219T1119Z.json`.
+The best exact-valid portfolio is **124,206 instructions** across all 1,000
+scored puzzles. Kaggle submission **60114040** is COMPLETE at the same public
+score. Wave84 audited 20 unique candidate CSVs and found one strict valid
+reduction on `scored_0040` (161→160). Wave85 checked six newer portfolios, a
+2,795-row Georgy lineage bank, and a 23,721-program Ghazaros pool; none beat
+the frontier. The standard audit skipped the repeated-ID bank CSV, which was
+then checked row by row. No invalid shorter rows were accepted. The current
+leaderboard has `wata` at **119,490**, a **4,716-instruction** gap. Top 1 is
+not reached.
 
-The latest wave81 scan checked six unique public candidates across three
-passes and found no shorter valid row. The exact-valid frontier was resubmitted
-as **60109844**, which is COMPLETE at 124,208. See
-`evals/live-refresh-20261219-wave81-summary.json` and
-`evals/submission-60109844.json`.
+Evidence: [`evals/live-refresh-20261219-wave84-full.json`](evals/live-refresh-20261219-wave84-full.json),
+[`evals/replay-20261219-wave84.json`](evals/replay-20261219-wave84.json),
+[`evals/submission-60114040.json`](evals/submission-60114040.json),
+[`evals/leaderboard-refresh-20261219T1314Z.json`](evals/leaderboard-refresh-20261219T1314Z.json),
+[`evals/live-refresh-20261219-wave85-kernels.json`](evals/live-refresh-20261219-wave85-kernels.json),
+[`evals/georgy-bank-row-audit-20261219-wave85.json`](evals/georgy-bank-row-audit-20261219-wave85.json),
+and [`evals/current-baseline.json`](evals/current-baseline.json).
 
-## 2026-12-19 wave80 frontier and submission
+## Previous verified checkpoints
 
-The refreshed public pool supplied `scored_0206` at 139 instructions, lowering the verified total from 124,209 to **124,208**. Kaggle submission **60108126** is COMPLETE and matches exact replay. The public leader remains at 119,490; the gap is **4,718** instructions.
-
-## 2026-12-19 wave81 follow-up scan
-
-Six unique refreshed public candidates added no shorter row, so the exact-valid frontier remains **124,208**. The verified best was resubmitted as Kaggle **60109844**, COMPLETE at 124,208.
-
-## 2026-12-19 wave79 frontier and submission
-
-The refreshed public pool supplied `scored_0157` at 139 instructions, lowering the verified total from 124,210 to **124,209**. Kaggle submission **60107494** is COMPLETE and matches exact replay. The public leader remains at 119,490; the gap is **4,719** instructions.
-
-## 2026-12-19 wave78 frontier and submission
-
-Sefa's refreshed [HyperWalk program dataset](https://www.kaggle.com/datasets/sefacicek46/santa-2026-hyperwalk-programs-127988) shortened two rows, lowering the verified total from 124,213 to **124,210**. Kaggle submission **60106699** is COMPLETE and matches exact replay. The public leader remains at 119,490; the gap is **4,720** instructions.
+- **Wave83:** Submission **60112477** completed at 124,207; the bounded native
+  search produced no complete candidate. See
+  [`evals/native-optimizer-20261219-wave83.json`](evals/native-optimizer-20261219-wave83.json)
+  and [`evals/submission-60112477.json`](evals/submission-60112477.json).
+- **Wave82:** One strict reduction on `scored_0934` (133→132) produced a
+  124,207 frontier. Submission **60111108** is recorded in
+  [`evals/current-baseline.json`](evals/current-baseline.json), and the later
+  Wave83 submission matches that frontier. See
+  [`evals/live-refresh-20261219-wave82-final.json`](evals/live-refresh-20261219-wave82-final.json)
+  and [`evals/submission-60112477.json`](evals/submission-60112477.json).
+- **Wave81:** No strict updates; submission **60109844** completed at 124,208.
+  See [`evals/live-refresh-20261219-wave81-summary.json`](evals/live-refresh-20261219-wave81-summary.json)
+  and [`evals/submission-60109844.json`](evals/submission-60109844.json).
+- **Wave80:** One strict reduction on `scored_0206` (140→139) produced 124,208;
+  submission **60108126** completed at that score. See
+  [`evals/replay-20261219-wave80.json`](evals/replay-20261219-wave80.json)
+  and [`evals/submission-60108126.json`](evals/submission-60108126.json).
 
 ## 2026-12-18 21:17 UTC — verified best resubmission 60079412
 
@@ -130,7 +135,7 @@ The Cosmorin public notebook was decoded and replayed against the official puzzl
 
 The fresh Kaggle CLI snapshot still places `wata` first at **119,533**; the verified local gap is **4,790 instructions** and top 1 remains unreached. Evidence: `evals/live-refresh-20261218-wave43.json`, `evals/leaderboard-refresh-20261218T0420Z.json`, `evals/current-baseline.json`, and the ignored raw artifacts under `work/refresh-20261218-live/wave43/`.
 
-## Current checkpoint — 2026-12-18 23:43 UTC
+## Historical checkpoint — 2026-12-18 23:43 UTC
 
 The latest verified local portfolio is **124,309 instructions** across all 1,000 scored puzzles. Waves72–74 checked 38 per-wave candidate files (31 distinct SHA-256s) and supplied no strict update, so the frontier remains byte-identical to wave66. Kaggle submission `60082414` is COMPLETE at **124,309**, matching exact replay and duplicating `60081036` under the user's authorized submit policy. The latest CLI snapshot shows `wata` at **119,490**, `67` at **119,500**, and `KaizaburoChubachi` at **120,300**; the verified gap is **4,819 instructions** and top 1 remains unreached. Provenance is recorded in `evals/live-refresh-20261219-wave72-final.json`, `evals/live-refresh-20261219-wave73.json`, `evals/live-refresh-20261219-wave74.json`, `evals/replay-20261219-best.json`, `evals/submission-60082414.json`, `evals/leaderboard-refresh-20261218T2342Z.json`, and `evals/current-baseline.json`.
 
@@ -350,7 +355,7 @@ The prior refresh reached **125,288 instructions**, saving one instruction on `s
 The prior 14:28 UTC frontier was 125,289 (submission `59162701`).
 
 
-## Latest verified refresh
+## Historical verified refresh
 
 The 2026-11-30 17:13 UTC refresh reached **125,286 instructions**, saving one instruction on `scored_0142` versus 125,287. All 1,000 rows passed exact replay. Output SHA-256: `0C637C97DAAA217E9E9195519B9EA646BBB6528C796F77A8FD8E764C2985AE74`. Kaggle submission `59167865` returned 125,286. The current public leader is 123,397, so the verified gap is 1,889 instructions. Full provenance is in `evals/frontier-refresh-2026-12-01T1710Z.json`.
 
@@ -360,7 +365,7 @@ The 17:36 UTC public refresh replayed five complete outputs from the newest OpPr
 
 The 17:53 UTC refresh found a shared one-instruction saving on `scored_0948` (115→114), reaching **125,285**. Exact replay and Kaggle submission `59169264` agree; output SHA-256 is `75F9C4DC09AB7CB290B89D3E2D42B20486B46F0987D6FC0F0D4112862B1C39CF`. The public leader was 123,393 at the latest check, so the gap is 1,892. Full provenance is in `evals/frontier-refresh-2026-12-01T1750Z.json`.
 
-## Latest verified refresh
+## Historical verified refresh
 
 The 2026-11-30 19:05 UTC refresh reached **125,284 instructions**, saving one instruction on `scored_0428` versus 125,285. All 1,000 rows passed exact replay. Output SHA-256: `C81CB38FC50EDA8AE4D83A56635448C72AE80C74D83EEFAE569E45F3E2188B1A`. Kaggle submission `59171547` returned 125,284. The current public leader is 123,390, leaving a 1,894-instruction gap. Full provenance is in `evals/frontier-refresh-2026-12-01T2000Z.json`.
 

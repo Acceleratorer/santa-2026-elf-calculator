@@ -1,0 +1,43 @@
+{
+  "checked_at_utc": "2026-12-19T13:14:10Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "8a262fdccf660ebc91930e9268f29c71b19195cf9cf39febf778b176e6a027c4",
+  "frontier_path": "work/refresh-20261219-live/wave84/merged-wave84-full.csv",
+  "frontier_score": 124206,
+  "candidate_files_unique": 6,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261219-live/wave85/kernels/borui/submission.csv",
+      "sha256": "e41e61c23f54aa45dc51cceaad89c78d865a966f330be8cdc85f3d926ca1f159"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave85/kernels/dennis/submission.csv",
+      "sha256": "cdd5dc71da110fa5b96f5c56adcd90385ae31dc1f67bf703a09e1eaa372351a0"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave85/kernels/ghazaros-error/submission.csv",
+      "sha256": "b94ef66af21ed51aaeb9df8cea9e195e9a805580c1dc723b248f8aef2f0e6510"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave85/kernels/leo-race/submission.csv",
+      "sha256": "c2dab8e7a375b78ad4768308fb691eadf444274c0fe039794d9be41206dc70b8"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave85/kernels/naminorin/submission.csv",
+      "sha256": "68b27d090822e0bdac741a571975ce4d9744fe7a291b2f76d2746b71fde1aa78"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave85/kernels/viktor/submission.csv",
+      "sha256": "8bbc14f6e32c039d614fba2a82f41b2b6a266cd169f1ccb1a95531aeafc8a23e"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124206,
+  "valid": true,
+  "output_path": "work/refresh-20261219-live/wave85/merged-wave85-kernels.csv",
+  "output_sha256": "8a262fdccf660ebc91930e9268f29c71b19195cf9cf39febf778b176e6a027c4",
+  "changes": []
+}

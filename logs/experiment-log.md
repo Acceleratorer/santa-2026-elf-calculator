@@ -1,3 +1,35 @@
+## 2026-12-19 13:14 UTC — wave85 post-submission negative control
+
+- Six newer complete kernel portfolios were exact-audited against the
+  **124,206** Wave84 frontier. All rows were valid; there were **0 strict row
+  updates**, so the output remained byte-identical and no duplicate submission
+  was made.
+- The Georgy lineage bank row scan covered 2,795 rows across 985 puzzle IDs;
+  it found no shorter valid or invalid row. The 23,721-program Ghazaros pool
+  had no candidate shorter than the selected frontier rows in a length-only
+  prefilter, so no exact validation was needed for that pool.
+- Kaggle still shows `wata` first at **119,490**, leaving **4,716** instructions.
+- Evidence: `evals/live-refresh-20261219-wave85-kernels.json`,
+  `evals/georgy-bank-row-audit-20261219-wave85.json`,
+  `evals/ghazaros-pool-length-audit-20261219-wave84.json`, and
+  `evals/leaderboard-refresh-20261219T1314Z.json`.
+
+## 2026-12-19 12:57 UTC — wave84 frontier and submission 60114040
+
+- The expanded audit scanned 20 unique candidate CSVs from the refreshed
+  wave84 kernel and dataset bundles. It found one strict exact-valid reduction:
+  `scored_0040` 161→160. One Georgy lineage-bank CSV was skipped because its
+  duplicate puzzle IDs do not match the submission format; zero invalid
+  shorter rows were accepted.
+- Exact evaluation passed all 1,000 scored puzzles at **124,206** instructions.
+  Output SHA-256: `8a262fdccf660ebc91930e9268f29c71b19195cf9cf39febf778b176e6a027c4`.
+- Kaggle submission **60114040** returned COMPLETE at **124,206**, matching
+  local replay. The current CLI leaderboard has `wata` first at **119,490**, a
+  **4,716-instruction** gap; top 1 is not reached.
+- Evidence: `evals/live-refresh-20261219-wave84-full.json`,
+  `evals/replay-20261219-wave84.json`, `evals/submission-60114040.json`, and
+  `evals/leaderboard-refresh-20261219T1300Z.json`.
+
 ## 2026-12-19 12:19 UTC — wave83 verified best-frontier submission 60112477
 
 - The native Goodpjw optimizer was launched on the 300 longest programs with 16 workers, three construction attempts, and 25 seconds of local search per puzzle. All workers remained active after 25 minutes, so the run was interrupted; it produced no complete candidate CSV and no accepted native changes.

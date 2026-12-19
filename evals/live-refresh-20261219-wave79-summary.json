@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-19T10:20:38Z",
+  "competition": "santa-2026",
+  "frontier_path": "work/refresh-20261219-live/wave78/merged-wave78.csv",
+  "frontier_score": 124210,
+  "frontier_sha256": "8a45e96204bdb679614f3c3b98a4b51af079c6b77fb4521093bf548735d7bf6e",
+  "initial_audit": "evals/live-refresh-20261219-wave79.json",
+  "followup_audit": "evals/live-refresh-20261219-wave79-final.json",
+  "audit_passes": 2,
+  "candidate_files_unique": 14,
+  "candidate_file_checks": 15,
+  "duplicate_followup_files": 1,
+  "invalid_candidate_rows": 0,
+  "skipped_file_count": 0,
+  "strict_row_updates": 1,
+  "changes": [
+    {
+      "puzzle_id": "scored_0157",
+      "previous_instructions": 140,
+      "instructions": 139,
+      "source": "work/refresh-20261219-live/wave79/kernels/goodpjw2008__gap-guided-124-209/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-209"
+    }
+  ],
+  "followup_result": {
+    "candidate_ref": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-209",
+    "status": "COMPLETE",
+    "strict_row_updates": 0,
+    "byte_identical_to_prior_candidate": true
+  },
+  "score": 124209,
+  "valid": true,
+  "output_path": "work/refresh-20261219-live/wave79/merged-wave79-final.csv",
+  "output_sha256": "d52a75cf701cbd7148e16030d4cfb4c9df60e4c66f5fcb4c483ce25f4666e0c2",
+  "submission_made": true,
+  "submission_ref": "60107494"
+}

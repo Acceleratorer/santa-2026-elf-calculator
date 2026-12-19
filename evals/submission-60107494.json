@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-12-19T10:20:38Z",
+  "competition": "santa-2026",
+  "submission_ref": "60107494",
+  "file": "work/refresh-20261219-live/wave79/merged-wave79-final.csv",
+  "status": "COMPLETE",
+  "public_score": 124209,
+  "local_score": 124209,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "d52a75cf701cbd7148e16030d4cfb4c9df60e4c66f5fcb4c483ce25f4666e0c2",
+  "submitted_at_utc": "2026-12-19T10:19:53.123000Z",
+  "top1": {
+    "teamId": 17386277,
+    "teamName": "wata",
+    "submissionDate": "2026-12-18T08:38:26.503000",
+    "score": "119490"
+  },
+  "verified_gap_to_top1": 4719,
+  "top1_reached": false,
+  "message": "Wave79 verified best frontier; exact replay 124209 across 1000 puzzles",
+  "ref": "60107494",
+  "status_checked_at_utc": "2026-12-19T10:20:38Z"
+}

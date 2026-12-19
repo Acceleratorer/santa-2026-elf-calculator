@@ -1,6 +1,18 @@
 # Research sources
 
-Last checked 2026-12-19 10:04 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-19 10:38 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-19 wave80 public refresh
+
+- The [Goodpjw gap-guided GPU rebuild](https://www.kaggle.com/code/goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-208) supplied `scored_0206` at 139 instructions, lowering the exact-valid frontier to **124,208**.
+- Two audit passes covered 12 unique complete CSV candidates, including refreshed [Sefa HyperWalk](https://www.kaggle.com/datasets/sefacicek46/santa-2026-hyperwalk-programs-127988) and [Ozertuu SOTA portfolio](https://www.kaggle.com/datasets/ozertuu/santa-2026-sota-portfolio-programs) datasets plus recent Sefa, Ozertuu, and [Dennis portfolio](https://www.kaggle.com/code/dennis6886/santa-2026-public-program-portfolio) kernel outputs. The follow-up found no further strict row.
+- Evidence: [`evals/live-refresh-20261219-wave80-summary.json`](../evals/live-refresh-20261219-wave80-summary.json), [`evals/live-refresh-20261219-wave80.json`](../evals/live-refresh-20261219-wave80.json), and [`evals/live-refresh-20261219-wave80-final.json`](../evals/live-refresh-20261219-wave80-final.json).
+
+## 2026-12-19 wave79 public refresh
+
+- The refreshed [Goodpjw DAG-LNS dataset](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs) and [gap-guided GPU rebuild kernel](https://www.kaggle.com/code/goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-209) supplied `scored_0157` at 139 instructions, lowering the exact-valid frontier to **124,209**.
+- The refreshed [Sefa HyperWalk dataset](https://www.kaggle.com/datasets/sefacicek46/santa-2026-hyperwalk-programs-127988) and completed [Pollard-Rho kernel](https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-209) were also audited; the kernel output was byte-identical to its dataset artifact and added no further row.
+- Evidence: [`evals/live-refresh-20261219-wave79-summary.json`](../evals/live-refresh-20261219-wave79-summary.json), [`evals/live-refresh-20261219-wave79.json`](../evals/live-refresh-20261219-wave79.json), and [`evals/live-refresh-20261219-wave79-final.json`](../evals/live-refresh-20261219-wave79-final.json).
 
 ## 2026-12-19 wave78 public refresh
 

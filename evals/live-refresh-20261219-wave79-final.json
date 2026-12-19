@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-19T10:19:12Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "d52a75cf701cbd7148e16030d4cfb4c9df60e4c66f5fcb4c483ce25f4666e0c2",
+  "frontier_path": "work/refresh-20261219-live/wave79/merged-wave79.csv",
+  "frontier_score": 124209,
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261219-live/wave79/kernels/sefacicek46__hyperwalk-pollard-rho-124-209/submission.csv",
+      "sha256": "3e1fb72db2c4bc409c8b98e00cd16dd57ec2f229c514e5ad929d6794a400e7d8"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124209,
+  "valid": true,
+  "output_path": "work/refresh-20261219-live/wave79/merged-wave79-final.csv",
+  "output_sha256": "d52a75cf701cbd7148e16030d4cfb4c9df60e4c66f5fcb4c483ce25f4666e0c2",
+  "changes": []
+}

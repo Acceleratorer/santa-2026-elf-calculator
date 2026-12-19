@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-12-19T10:38:04Z",
+  "competition": "santa-2026",
+  "submission_ref": "60108126",
+  "file": "work/refresh-20261219-live/wave80/merged-wave80-final.csv",
+  "status": "COMPLETE",
+  "public_score": 124208,
+  "local_score": 124208,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "42f0eb4b26801c7d87ef3c5636357f2a701f9d13add5244981983fd8b7e11180",
+  "submitted_at_utc": "2026-12-19T10:32:58.460000Z",
+  "top1": {
+    "teamId": 17386277,
+    "teamName": "wata",
+    "submissionDate": "2026-12-18T08:38:26.503000",
+    "score": "119490"
+  },
+  "verified_gap_to_top1": 4718,
+  "top1_reached": false,
+  "message": "Wave80 verified best frontier; exact replay 124208 across 1000 puzzles",
+  "ref": "60108126",
+  "status_checked_at_utc": "2026-12-19T10:38:04Z"
+}

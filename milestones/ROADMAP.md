@@ -1,9 +1,23 @@
-## Current status — 2026-12-19 10:04 UTC
+## Current status — 2026-12-19 10:38 UTC
 
-- Exact-valid frontier and Kaggle submission 60106699: **124,210**, COMPLETE, matching all 1,000 local replays.
-- Wave78 selected two strict improvements from Sefa's refreshed HyperWalk dataset; a separate model-guided native pass over 15 high-residual puzzles found no further improvements.
-- Current public top 1 is **119,490**, leaving **4,720** instructions. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261219-wave78.json`, `evals/replay-20261219-wave78.json`, `evals/submission-60106699.json`, `evals/model-guided-wave78-negative.json`, and `evals/leaderboard-refresh-20261219T1004Z.json`.
+- Exact-valid frontier and Kaggle submission 60108126: **124,208**, COMPLETE, matching all 1,000 local replays.
+- Wave80 found one strict update on `scored_0206`; a second pass over 12 unique public candidates supplied no additional rows.
+- Current public top 1 is **119,490**, leaving **4,718** instructions. Top 1 is not reached.
+- Evidence: `evals/live-refresh-20261219-wave80-summary.json`, `evals/replay-20261219-wave80.json`, `evals/submission-60108126.json`, and `evals/leaderboard-refresh-20261219T1033Z.json`.
+
+## M56 — Refresh public artifacts and submit the wave80 frontier · complete
+
+- The Goodpjw gap-guided output shortened `scored_0206` (140→139), lowering the total from 124,209 to **124,208**.
+- Twelve unique candidate CSVs across two audit passes produced no invalid rows; the follow-up pass found no further strict changes.
+- Exact replay passed all 1,000 rows. Kaggle submission **60108126** is COMPLETE at **124,208**.
+- The latest public top 1 is **119,490**, leaving a **4,718-instruction** gap.
+
+## M55 — Audit fresh public programs and submit the wave79 frontier · complete
+
+- Fourteen unique candidate files were audited; Goodpjw's gap-guided output shortened `scored_0157` (140→139).
+- The Sefa HYPERWALK Pollard-Rho output added no further strict rows.
+- Exact replay passed all 1,000 rows. Kaggle submission **60107494** is COMPLETE at **124,209**.
+- The latest public top 1 is **119,490**, leaving a **4,719-instruction** gap.
 
 ## M54 — Rebuild and submit the refreshed wave78 frontier · complete
 

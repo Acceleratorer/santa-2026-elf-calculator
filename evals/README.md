@@ -1,15 +1,24 @@
 ## Latest verified submission — 2026-12-19
 
-Submission **60108126** completed at **124,208**, matching exact replay across
-all 1,000 puzzles. Wave80 audited 12 unique candidates across two passes and
-found one strict improvement on `scored_0206`; the refreshed follow-up pool
-added no shorter row. The public leader `wata` remains at **119,490**, leaving
-a **4,718-instruction** gap. Top 1 is not reached. See
+Submission **60109844** completed at **124,208**, matching exact replay across
+all 1,000 puzzles. Wave81's three-pass audit covered six unique portfolios,
+including completed Ghazaros and Viktor kernels; it found no strict row
+improvements, invalid rows, or skipped files. The submitted file is byte-
+identical to the wave80 frontier. The public leader `wata` remains at
+**119,490**, leaving a **4,718-instruction** gap. Top 1 is not reached. See
+`submission-60109844.json`, `live-refresh-20261219-wave81-summary.json`,
+`live-refresh-20261219-wave81-final.json`, and
+`leaderboard-refresh-20261219T1119Z.json`.
+
+The prior best-frontier submission **60108126** also completed at 124,208.
+Wave80 found one strict improvement on `scored_0206`; wave81 added no shorter
+rows and resubmitted the same exact-valid frontier by request. See
 `submission-60108126.json`, `replay-20261219-wave80.json`,
-`live-refresh-20261219-wave80-summary.json`,
-`live-refresh-20261219-wave80.json`,
-`live-refresh-20261219-wave80-final.json`,
-`leaderboard-refresh-20261219T1033Z.json`, and `current-baseline.json`.
+`live-refresh-20261219-wave80-summary.json`, and `current-baseline.json`.
+
+Wave80's original audit evidence is in `live-refresh-20261219-wave80.json`,
+`live-refresh-20261219-wave80-final.json`, and
+`leaderboard-refresh-20261219T1033Z.json`.
 
 ## 2026-12-18 22:34 UTC — best-frontier resubmission 60081036
 

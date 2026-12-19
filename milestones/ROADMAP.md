@@ -1,9 +1,16 @@
-## Current status — 2026-12-19 10:38 UTC
+## Current status — 2026-12-19 11:19 UTC
 
-- Exact-valid frontier and Kaggle submission 60108126: **124,208**, COMPLETE, matching all 1,000 local replays.
+- Exact-valid frontier and Kaggle submission 60109844: **124,208**, COMPLETE, matching all 1,000 local replays.
 - Wave80 found one strict update on `scored_0206`; a second pass over 12 unique public candidates supplied no additional rows.
 - Current public top 1 is **119,490**, leaving **4,718** instructions. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261219-wave80-summary.json`, `evals/replay-20261219-wave80.json`, `evals/submission-60108126.json`, and `evals/leaderboard-refresh-20261219T1033Z.json`.
+- Wave81's three-pass scan of six unique candidates found no shorter valid program; the unchanged best frontier was resubmitted after exact replay.
+- Evidence: `evals/live-refresh-20261219-wave81-summary.json`, `evals/replay-20261219-wave80.json`, `evals/submission-60109844.json`, and `evals/leaderboard-refresh-20261219T1119Z.json`.
+
+## M57 — Refresh new public runs and resubmit the best frontier · complete; no score change
+
+- Six unique public candidates across three audit passes produced zero strict updates, invalid rows, or skipped files.
+- The exact-valid frontier remains **124,208**; Kaggle submission **60109844** is COMPLETE at the same score.
+- Current public top 1 remains **119,490**, leaving a **4,718-instruction** gap.
 
 ## M56 — Refresh public artifacts and submit the wave80 frontier · complete
 

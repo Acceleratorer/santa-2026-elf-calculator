@@ -1,9 +1,15 @@
-## Current status — 2026-12-19 08:33 UTC
+## Current status — 2026-12-19 10:04 UTC
 
-- Exact-valid frontier and Kaggle submission 60102725: **124,213**, COMPLETE, matching all 1,000 local replays.
-- Wave77 audited 17 unique public artifacts and found one strict update on `scored_0733` (86→85).
-- Current public top 1 is **119,490**, leaving **4,723** instructions. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261219-wave77.json`, `evals/replay-20261219-wave77.json`, `evals/submission-60102725.json`, and `evals/leaderboard-refresh-20261219T0833Z.json`.
+- Exact-valid frontier and Kaggle submission 60106699: **124,210**, COMPLETE, matching all 1,000 local replays.
+- Wave78 selected two strict improvements from Sefa's refreshed HyperWalk dataset; a separate model-guided native pass over 15 high-residual puzzles found no further improvements.
+- Current public top 1 is **119,490**, leaving **4,720** instructions. Top 1 is not reached.
+- Evidence: `evals/live-refresh-20261219-wave78.json`, `evals/replay-20261219-wave78.json`, `evals/submission-60106699.json`, `evals/model-guided-wave78-negative.json`, and `evals/leaderboard-refresh-20261219T1004Z.json`.
+
+## M54 — Rebuild and submit the refreshed wave78 frontier · complete
+
+- Sefa's latest HyperWalk dataset supplied `scored_0206` (141→140) and `scored_0332` (128→126); the merged frontier fell from 124,213 to **124,210**.
+- Exact replay passed 1,000/1,000 programs. Kaggle submission **60106699** is COMPLETE at **124,210**.
+- The latest public top 1 is **119,490**, leaving a **4,720-instruction** gap.
 
 ## M53 — Submit the verified wave77 frontier · complete
 

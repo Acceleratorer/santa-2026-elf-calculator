@@ -1,6 +1,12 @@
 # Research sources
 
-Last checked 2026-12-19 08:33 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-19 10:04 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-19 wave78 public refresh
+
+- The refreshed [Sefa HyperWalk program dataset](https://www.kaggle.com/datasets/sefacicek46/santa-2026-hyperwalk-programs-127988) supplied `scored_0206` at 140 instructions and `scored_0332` at 126, lowering the exact-valid frontier to **124,210**.
+- Sefa's public beam-dictionary kernel errored on an outdated 124,481 assertion after computing 124,210; the published dataset artifact was downloaded separately and exact-replayed. Evidence is in [`evals/live-refresh-20261219-wave78.json`](../evals/live-refresh-20261219-wave78.json).
+- A complexity-model-guided, 300-second native search over the 15 highest adjusted residuals found no additional improvement; see [`evals/model-guided-wave78-negative.json`](../evals/model-guided-wave78-negative.json).
 
 ## 2026-12-19 wave77 public refresh
 

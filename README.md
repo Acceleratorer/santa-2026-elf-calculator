@@ -6,16 +6,17 @@ portfolios, and rebuilding the shortest valid program for each puzzle.
 ## Current verified frontier — 2026-12-19 (Wave89)
 
 The best exact-valid portfolio is **124,203 instructions** across all 1,000
-scored puzzles. Kaggle submission **60122305** is COMPLETE at the same public
-score. Wave89's public artifact and bounded CP-SAT searches found no shorter
+scored puzzles. Kaggle submission **60123722** is COMPLETE at the same public
+score, resubmitting the exact Wave89 artifact on request. Wave89's public
+artifact and bounded CP-SAT searches found no shorter
 rows; the submitted file is byte-identical to the Wave88 frontier. Exact replay
 passed all 1,000 puzzles. The current public leaderboard has `wata` at
 **119,490**, a **4,713-instruction** gap. Top 1 is not reached.
 
 Evidence: [`evals/live-refresh-20261219-wave89.json`](evals/live-refresh-20261219-wave89.json),
 [`evals/mikhail-cpsat-wave89.json`](evals/mikhail-cpsat-wave89.json),
-[`evals/submission-60122305.json`](evals/submission-60122305.json),
-[`evals/leaderboard-refresh-20261219T1618Z.json`](evals/leaderboard-refresh-20261219T1618Z.json),
+[`evals/submission-60123722.json`](evals/submission-60123722.json),
+[`evals/leaderboard-refresh-20261219T1645Z.json`](evals/leaderboard-refresh-20261219T1645Z.json),
 and [`evals/current-baseline.json`](evals/current-baseline.json).
 
 ## Previous verified checkpoints

@@ -3,31 +3,23 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-19 (Wave93)
+## Current verified frontier — 2026-12-19 (Wave94)
 
 The best exact-valid portfolio is **124,199 instructions** across all 1,000
-scored puzzles. Kaggle submission **60127383** is COMPLETE at **124,199**,
-matching exact replay. Wave91 used Goodpjw's refreshed gap-guided kernel to
-shorten `scored_0658` from 158 to 157 instructions. Waves92–93 audited 22
-unique refreshed public portfolios and found no further strict row updates;
-a separate C++ constructor pilot on the 80 longest rows also found none. The
-best file was resubmitted per user request. The current CLI leaderboard has
-`wata` at **119,490**, leaving a **4,709-instruction** gap. Top 1 is not
+scored puzzles. Kaggle submission **60128561** is COMPLETE at **124,199**,
+matching exact replay. Wave94 tested the MIT-licensed Triwalk annealing and
+cone-LNS engine on the 80 longest rows; all 80 candidates were valid, but none
+was strictly shorter. The optimized MinGW builds crashed, so further use of
+that engine is gated on a supported Linux run or a fix. The leaderboard still
+has `wata` at **119,490**, leaving a **4,709-instruction** gap. Top 1 is not
 reached.
 
-Evidence: [`evals/live-refresh-20261219-wave92.json`](evals/live-refresh-20261219-wave92.json),
-[`evals/live-refresh-20261219-wave93.json`](evals/live-refresh-20261219-wave93.json),
-[`evals/constructor-pilot-20261219-wave93.json`](evals/constructor-pilot-20261219-wave93.json),
-[`evals/replay-20261219-wave93.json`](evals/replay-20261219-wave93.json),
-[`evals/submission-60127383.json`](evals/submission-60127383.json),
-[`evals/leaderboard-refresh-20261219T1834Z.json`](evals/leaderboard-refresh-20261219T1834Z.json),
-[`evals/live-refresh-20261219-wave90.json`](evals/live-refresh-20261219-wave90.json),
-[`evals/live-refresh-20261219-wave90-late.json`](evals/live-refresh-20261219-wave90-late.json),
-[`evals/live-refresh-20261219-wave91.json`](evals/live-refresh-20261219-wave91.json),
-[`evals/replay-20261219-wave91.json`](evals/replay-20261219-wave91.json),
-[`evals/submission-60125259.json`](evals/submission-60125259.json),
-[`evals/leaderboard-refresh-20261219T1736Z.json`](evals/leaderboard-refresh-20261219T1736Z.json),
-and [`evals/current-baseline.json`](evals/current-baseline.json).
+Evidence: [`evals/triwalk-pilot-20261219-wave94.json`](evals/triwalk-pilot-20261219-wave94.json),
+[`evals/replay-20261219-wave94.json`](evals/replay-20261219-wave94.json),
+[`evals/submission-60128561.json`](evals/submission-60128561.json),
+[`evals/leaderboard-refresh-20261219T1916Z.json`](evals/leaderboard-refresh-20261219T1916Z.json),
+[`evals/current-baseline.json`](evals/current-baseline.json), and
+[`milestones/2026-12-19-wave94-negative.md`](milestones/2026-12-19-wave94-negative.md).
 
 ## Previous verified checkpoints
 

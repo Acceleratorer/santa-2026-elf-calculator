@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T18:34:35Z",
+  "checked_at_utc": "2026-12-19T19:16:01Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,33 +9,32 @@
   "verified_local_score": 124199,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261219-wave93.json",
+  "latest_refresh": "evals/triwalk-pilot-20261219-wave94.json",
   "current_frontier": {
     "score": 124199,
-    "output_path": "work/refresh-20261219-live/wave93/merged-wave93.csv",
+    "output_path": "work/refresh-20261219-live/wave94/merged-wave94.csv",
     "output_sha256": "0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
     "strict_improvements": 0,
     "changed_puzzles_count": 0,
-    "source_version": "2026-12-19 Wave93 public refresh and constructor pilot; no strict updates",
+    "source_version": "2026-12-19 Wave94 Triwalk pilot; no strict updates",
     "source_refs": [
-      "evals/live-refresh-20261219-wave92.json",
-      "evals/live-refresh-20261219-wave93.json",
-      "evals/constructor-pilot-20261219-wave93.json",
-      "evals/live-refresh-20261219-wave91.json"
+      "evals/triwalk-pilot-20261219-wave94.json",
+      "evals/replay-20261219-wave94.json",
+      "evals/live-refresh-20261219-wave93.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-19T18:34:35Z",
+    "checked_at_utc": "2026-12-19T19:16:01Z",
     "competition": "santa-2026",
-    "submission_ref": "60127383",
-    "file": "work/refresh-20261219-live/wave93/merged-wave93.csv",
+    "submission_ref": "60128561",
+    "file": "work/refresh-20261219-live/wave94/merged-wave94.csv",
     "status": "COMPLETE",
     "public_score": 124199,
     "local_score": 124199,
     "exact_replay_matches": true,
     "valid": true,
     "sha256": "0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
-    "submitted_at_utc": "2026-12-19T18:34:22.253Z",
+    "submitted_at_utc": "2026-12-19T19:12:05.433Z",
     "top1": {
       "teamId": 17386277,
       "teamName": "wata",
@@ -43,21 +42,21 @@
     },
     "verified_gap_to_top1": 4709,
     "top1_reached": false,
-    "message": "Wave93 found no improvement; after the constructor pilot, per user request submitted the exact best file, which matches exact replay",
-    "ref": "60127383",
-    "status_checked_at_utc": "2026-12-19T18:34:35Z",
-    "previous_best_submission": "60126808",
-    "audit_report": "evals/live-refresh-20261219-wave93.json",
-    "replay_report": "evals/replay-20261219-wave93.json",
-    "record": "evals/submission-60127383.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261219T1834Z.json"
+    "message": "Wave94 Triwalk pilot found no strict updates; per user request submitted the exact best file after full replay",
+    "ref": "60128561",
+    "status_checked_at_utc": "2026-12-19T19:16:01Z",
+    "previous_best_submission": "60127383",
+    "audit_report": "evals/triwalk-pilot-20261219-wave94.json",
+    "replay_report": "evals/replay-20261219-wave94.json",
+    "record": "evals/submission-60128561.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261219T1916Z.json"
   },
   "public_leader": {
     "team_name": "wata",
     "score": 119490,
     "verified_gap": 4709,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261219T1834Z.json"
+    "record": "evals/leaderboard-refresh-20261219T1916Z.json"
   },
   "public_candidate_replays": [
     {
@@ -4690,5 +4689,23 @@
     "gap_to_top1": 4709,
     "top1_reached": false,
     "checked_at_utc": "2026-12-19T17:36:30Z"
+  },
+  "latest_wave94": {
+    "record": "evals/triwalk-pilot-20261219-wave94.json",
+    "replay": "evals/replay-20261219-wave94.json",
+    "puzzles_requested": 80,
+    "puzzles_valid": 80,
+    "strict_row_updates": 0,
+    "score": 124199,
+    "valid": true,
+    "output_sha256": "0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
+    "byte_identical_to_frontier": true,
+    "submission_ref": "60128561",
+    "submission_status": "COMPLETE",
+    "submission_public_score": 124199,
+    "top1_score": 119490,
+    "gap_to_top1": 4709,
+    "top1_reached": false,
+    "checked_at_utc": "2026-12-19T19:16:01Z"
   }
 }

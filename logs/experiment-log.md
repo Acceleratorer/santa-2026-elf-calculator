@@ -1800,3 +1800,16 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - Kaggle submission **60125259** completed at **124,199**, matching the staged CSV and local replay.
 - The fresh leaderboard snapshot still places `wata` at **119,490**; gap **4,709**, top 1 not reached.
 - Evidence: `evals/live-refresh-20261219-wave91.json`, `evals/replay-20261219-wave91.json`, `evals/submission-60125259.json`, and `evals/leaderboard-refresh-20261219T1736Z.json`.
+
+## 2026-12-19 18:00 UTC — Wave92 public refresh; no score change
+
+- Eighteen unique refreshed public artifacts produced no strict row updates; the exact-valid frontier remained 124,199 with the Wave91 SHA-256.
+- The titled 124,197 kernel did not provide a 124,197 submission artifact. No duplicate submission was made in this pass.
+- Evidence: `evals/live-refresh-20261219-wave92.json` and `logs/2026-12-19-wave92.md`.
+
+## 2026-12-19 18:34 UTC — Wave93 refresh, constructor pilot, and final submission 60127383
+
+- Four unique refreshed public portfolios yielded no strict updates. A separate MIT C++ constructor pilot generated 80 valid programs for the longest rows but shortened none; the pilot averaged 10.35 instructions per target.
+- Exact replay passed all 1,000 puzzles at 124,199, SHA-256 `0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8`. The best was first submitted as 60126808 after the audit, then finally resubmitted as 60127383 after the constructor pilot, per user request; both completed at the same score.
+- The latest CLI leader remains wata at 119,490; the gap is 4,709. Top 1 is not reached.
+- Evidence: the Wave93 audit, constructor pilot, replay, final submission 60127383, and 18:34 UTC leaderboard JSON records.

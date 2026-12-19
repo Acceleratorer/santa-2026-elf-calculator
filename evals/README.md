@@ -1,23 +1,17 @@
-## Latest verified submission — 2026-12-19 (Wave84)
+## Latest verified submission — 2026-12-19 (Wave87)
 
-Wave84 audited 20 unique candidate CSVs from refreshed kernel and dataset
-artifacts. It found one strict exact-valid reduction, `scored_0040` (161→160),
-lowering the verified frontier from **124,207** to **124,206** instructions.
-One Georgy lineage-bank CSV was skipped because it contains repeated puzzle
-IDs; no invalid candidate rows were accepted. Exact evaluation passed all
-1,000 scored puzzles. Kaggle submission **60114040** is COMPLETE at **124,206**,
-matching the local replay. A post-submission Wave85 scan checked six newer portfolios, the Georgy
-lineage bank (2,795 rows), and the Ghazaros pool (23,721 programs); none
-shortened the frontier. The latest CLI leaderboard keeps `wata` first at
-**119,490**, leaving a **4,716-instruction** gap; top 1 is not reached.
+Wave87 audited three unique candidate portfolios against the Wave84 frontier.
+Ozertuu's Open Frontier portfolio supplied one strict exact-valid reduction,
+`scored_0350` (50→48), lowering the verified score from **124,206** to
+**124,204** instructions. No invalid candidate rows were accepted. Exact
+evaluation passed all 1,000 scored puzzles. Kaggle submission **60115948** is
+COMPLETE at **124,204**, matching the local replay. The latest CLI leaderboard
+keeps `wata` first at **119,490**, leaving a **4,714-instruction** gap; top 1
+is not reached.
 
-Evidence: [`live-refresh-20261219-wave84-full.json`](live-refresh-20261219-wave84-full.json),
-[`replay-20261219-wave84.json`](replay-20261219-wave84.json),
-[`submission-60114040.json`](submission-60114040.json),
-[`leaderboard-refresh-20261219T1314Z.json`](leaderboard-refresh-20261219T1314Z.json),
-[`live-refresh-20261219-wave85-kernels.json`](live-refresh-20261219-wave85-kernels.json),
-[`georgy-bank-row-audit-20261219-wave85.json`](georgy-bank-row-audit-20261219-wave85.json),
-[`ghazaros-pool-length-audit-20261219-wave84.json`](ghazaros-pool-length-audit-20261219-wave84.json),
+Evidence: [`live-refresh-20261219-wave87.json`](live-refresh-20261219-wave87.json),
+[`submission-60115948.json`](submission-60115948.json),
+[`leaderboard-refresh-20261219T1346Z.json`](leaderboard-refresh-20261219T1346Z.json),
 and [`current-baseline.json`](current-baseline.json).
 
 ## Previous verified submission — 2026-12-19 (Wave83)

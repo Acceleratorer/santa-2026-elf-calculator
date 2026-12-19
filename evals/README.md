@@ -1,26 +1,23 @@
-## Latest verified submission — 2026-12-19 (Wave89)
+## Latest verified submission — 2026-12-19 (Wave91)
 
-Wave89 reran a public artifact audit and bounded Mikhail CP-SAT searches across
-all 199 feasible-list IDs: 30 longest puzzles at up to 60 seconds each, 168
-other list entries in shards at up to 20 seconds each, and `scored_0604` (also
-in the feasible list) in a targeted search capped at 240 seconds. The
-out-of-list `scored_0274` also received a 240-second search; `scored_0604`
-received a wider 600-second search. All candidate
-portfolios exact-replayed valid at **124,203** and remained byte-identical to
-the existing frontier. The exact artifact was resubmitted on request as Kaggle
-submission **60123722**, COMPLETE at **124,203**, with the same SHA-256 as
-submission 60122305. `wata` remains first at **119,490**, leaving a
-**4,713-point** gap. Top 1 is not reached.
+Wave90 reduced the exact-valid frontier from **124,203** to **124,200** with
+two Ghazaros rows. A later refresh of the Ghazaros and Ishan public datasets
+found no more strict updates. Wave91 downloaded Goodpjw's new gap-guided
+kernel and shortened `scored_0658` from 158 to 157, producing **124,199**.
+The staged file passed exact replay on all 1,000 puzzles, and Kaggle submission
+**60125259** is COMPLETE at the same public score. Its SHA-256 is
+`0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8`.
+`wata` remains first at **119,490**, leaving a **4,709-point** gap. Top 1 is
+not reached.
 
-Evidence: [`live-refresh-20261219-wave89.json`](live-refresh-20261219-wave89.json),
-[`ghazaros-pool-audit-20261219-wave89.json`](ghazaros-pool-audit-20261219-wave89.json),
-[`mikhail-cpsat-wave89.json`](mikhail-cpsat-wave89.json),
-[`mikhail-targeted-cpsat-wave89.json`](mikhail-targeted-cpsat-wave89.json),
-[`mikhail-wide-scored-0604-wave89.json`](mikhail-wide-scored-0604-wave89.json),
-the three `mikhail-remaining-wave89-shard-*.json` reports,
-[`submission-60123722.json`](submission-60123722.json),
-[`submission-60122305.json`](submission-60122305.json), and
-[`leaderboard-refresh-20261219T1645Z.json`](leaderboard-refresh-20261219T1645Z.json).
+Evidence: [`live-refresh-20261219-wave90.json`](live-refresh-20261219-wave90.json),
+[`live-refresh-20261219-wave90-late.json`](live-refresh-20261219-wave90-late.json),
+[`live-refresh-20261219-wave91.json`](live-refresh-20261219-wave91.json),
+[`replay-20261219-wave91.json`](replay-20261219-wave91.json),
+[`submission-60124820.json`](submission-60124820.json),
+[`submission-60125259.json`](submission-60125259.json),
+[`leaderboard-refresh-20261219T1736Z.json`](leaderboard-refresh-20261219T1736Z.json),
+and [`current-baseline.json`](current-baseline.json).
 
 ## Previous verified submission — 2026-12-19 (Wave88)
 

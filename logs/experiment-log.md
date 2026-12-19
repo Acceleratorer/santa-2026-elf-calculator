@@ -1785,3 +1785,18 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - The authorized best file was submitted as Kaggle **60122305**. Kaggle marked it COMPLETE at **124,203**, matching local replay.
 - `wata` remains first at **119,490**, leaving a **4,713-instruction** gap. Top 1 is not reached.
 - Evidence: `evals/live-refresh-20261219-wave89.json`, the Wave89 CP-SAT reports, `evals/submission-60122305.json`, and `evals/leaderboard-refresh-20261219T1618Z.json`.
+
+## 2026-12-19 17:16 UTC — Wave90 frontier and submission 60124820
+
+- The Wave90 public artifact audit accepted two strict Ghazaros rows: `scored_0400` (210→208) and `scored_0677` (211→210). The exact-valid frontier fell from **124,203** to **124,200**.
+- Exact replay passed all 1,000 puzzles; output SHA-256: `53da31bc46e8a578d0c25ff30b0a3a51ec4284b61714507d890302869439fee1`.
+- Kaggle submission **60124820** completed at public score **124,200**. A subsequent Ghazaros/Ishan dataset refresh found zero further updates.
+- Evidence: `evals/live-refresh-20261219-wave90.json`, `evals/live-refresh-20261219-wave90-late.json`, and `evals/submission-60124820.json`.
+
+## 2026-12-19 17:29 UTC — Wave91 frontier and submission 60125259
+
+- Goodpjw's new gap-guided kernel supplied one strict exact-valid row: `scored_0658` (158→157), lowering the frontier from **124,200** to **124,199**.
+- Exact replay passed all 1,000 puzzles; output SHA-256: `0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8`.
+- Kaggle submission **60125259** completed at **124,199**, matching the staged CSV and local replay.
+- The fresh leaderboard snapshot still places `wata` at **119,490**; gap **4,709**, top 1 not reached.
+- Evidence: `evals/live-refresh-20261219-wave91.json`, `evals/replay-20261219-wave91.json`, `evals/submission-60125259.json`, and `evals/leaderboard-refresh-20261219T1736Z.json`.

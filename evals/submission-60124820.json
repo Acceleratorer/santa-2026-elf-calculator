@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-12-19T17:36:30Z",
+  "competition": "santa-2026",
+  "submission_id": 60124820,
+  "file": "santa-2026-best-124200-wave90.csv",
+  "submitted_at_utc": "2026-12-19T17:16:57.817Z",
+  "description": "Wave90 best verified portfolio; scored_0400 210 to 208 and scored_0677 211 to 210",
+  "status": "COMPLETE",
+  "public_score": 124200,
+  "local_score": 124200,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "53da31bc46e8a578d0c25ff30b0a3a51ec4284b61714507d890302869439fee1",
+  "previous_best_submission": 60123722,
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20261219T1736Z.json"
+}

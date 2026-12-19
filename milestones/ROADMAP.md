@@ -1,9 +1,16 @@
-## Current status — 2026-12-19 16:18 UTC
+## Current status — 2026-12-19 17:36 UTC
 
-- Exact-valid frontier and Kaggle submission **60122305**: **124,203**, COMPLETE, matching exact replay across 1,000 puzzles.
-- Wave89 searched all 199 IDs in Mikhail's feasible lists and audited eight public CSVs plus 23,721 pool programs. It found **0 strict row updates**; every output remained byte-identical to the frontier.
-- Current public top 1 is **119,490**, leaving **4,713** instructions. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261219-wave89.json`, `evals/mikhail-cpsat-wave89.json`, `evals/mikhail-targeted-cpsat-wave89.json`, `evals/mikhail-wide-scored-0604-wave89.json`, `evals/submission-60122305.json`, and `evals/leaderboard-refresh-20261219T1618Z.json`.
+- Exact-valid frontier and Kaggle submission **60125259**: **124,199**, COMPLETE, matching replay across 1,000 puzzles.
+- Wave90 accepted two Ghazaros rows and reduced 124,203 to 124,200. Wave91 accepted one Goodpjw gap-guided row (`scored_0658`, 158→157) and reduced the frontier to 124,199.
+- The current Kaggle CLI leader is `wata` at **119,490**, leaving **4,709** points; a score of 119,489 or lower is needed to pass. Top 1 is not reached.
+- Evidence: `evals/live-refresh-20261219-wave90.json`, `evals/live-refresh-20261219-wave90-late.json`, `evals/live-refresh-20261219-wave91.json`, `evals/replay-20261219-wave91.json`, `evals/submission-60125259.json`, and `evals/leaderboard-refresh-20261219T1736Z.json`.
+
+## M64 — Refresh public lineages and submit the best verified file · complete
+
+- Wave90 audited 16 unique candidates and found two strict, valid rows (`scored_0400`, 210→208; `scored_0677`, 211→210). Submission **60124820** is COMPLETE at 124,200. Its late Ghazaros/Ishan refresh found no further strict rows.
+- Wave91 audited both output CSVs from `goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-199`. One valid row shortened `scored_0658` from 158 to 157; the merged file replayed valid at **124,199** and submission **60125259** is COMPLETE at that score.
+- The leaderboard leader remains `wata` at **119,490**; the current gap is **4,709**, so top 1 is not reached. Another 4,710 instructions must be removed to strictly pass the observed score.
+- Evidence: the Wave90/Wave91 evals and replay, submission records **60124820** and **60125259**, and the 17:36 UTC leaderboard snapshot.
 
 ## M63 — Search the bounded exact-DAG frontier and submit the best file · complete; no score change
 
@@ -21,8 +28,10 @@
 
 ### Next direction
 
-- Keep harvesting distinct public solution lineages and exact-replay only shorter candidates. The frontier needs at least 4,714 further instructions removed to strictly pass the current 119,490 leader.
-- Focus analysis on puzzles with the largest instruction counts and candidates with different construction strategies; record each negative search in `evals/` and summarize decisions in `logs/` and this roadmap.
+- Keep harvesting distinct public solution lineages and exact-replay only shorter candidates. The frontier needs at least **4,710** further instructions removed to strictly pass the current 119,490 leader.
+- Focus analysis on puzzles with the largest instruction counts and candidates with different construction strategies; record each negative search in `evals/` and summarize decisions in `logs/` and this roadmap. Avoid repeating incumbent-limited CP-SAT searches without adding a new state or recipe family.
+
+Milestone details: [`2026-12-19-wave91-frontier.md`](2026-12-19-wave91-frontier.md).
 
 ## M61 — Submit the verified Wave87 frontier · complete
 

@@ -1,3 +1,19 @@
+# Santa 2026 — The Elf Calculator
+
+A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
+
+## Current verified frontier
+
+The best exact-valid portfolio is **124,213 instructions** across all 1,000
+scored puzzles. Kaggle submission **60102725** is COMPLETE at the same public
+score. Wave77 audited 17 unique candidate files and found one strict valid
+improvement (`scored_0733`, 86→85) in the refreshed Ghazaros KG-state dataset.
+The current Kaggle CLI leaderboard shows wata at **119,490**, leaving **4,723
+instructions**; top 1 is not reached. Evidence: `evals/current-baseline.json`,
+`evals/live-refresh-20261219-wave77.json`, `evals/replay-20261219-wave77.json`,
+`evals/submission-60102725.json`, and
+`evals/leaderboard-refresh-20261219T0833Z.json`.
+
 ## 2026-12-18 21:17 UTC — verified best resubmission 60079412
 
 The exact-valid 124,309 frontier was replayed again across all 1,000 scored
@@ -7,28 +23,6 @@ resubmission of **60077980**; output SHA-256 remains
 `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`.
 
 Evidence: `evals/submission-60079412.json` and `evals/current-baseline.json`.
-
-# Santa 2026 — The Elf Calculator
-
-A small Python toolkit for checking arithmetic programs, comparing public portfolios, and rebuilding the shortest valid program for each puzzle.
-
-## Current verified frontier
-
-The best exact-valid portfolio is **124,214 instructions** across all 1,000
-scored puzzles. Kaggle submission **60100893** is COMPLETE at the same public
-score. Wave75 produced 52 strict row improvements (124,309 → 124,214) from
-30 unique candidate files. A row-wise audit of Georgy’s 2,831-program bank,
-the 23,721-program Ghazaros pool, six fresh wave76 artifacts, and a 250-puzzle
-native optimizer pass supplied no further updates. The current Kaggle CLI
-leaderboard shows wata at **119,490**, leaving **4,724 instructions**; top 1
-is not reached. Evidence: evals/current-baseline.json,
-evals/live-refresh-20261219-wave75-full.json,
-evals/georgy-bank-row-audit-20261219-wave75.json,
-evals/live-refresh-20261219-wave76.json,
-evals/native-elfopt-20261219-wave76.json,
-evals/replay-20261219-wave76.json,
-evals/submission-60100893.json, and
-evals/leaderboard-refresh-20261219T0754Z.json.
 
 ## 2026-12-18 wave64 negative control
 

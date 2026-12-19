@@ -1,9 +1,20 @@
-## Current status — 2026-12-19 07:54 UTC
+## Current status — 2026-12-19 08:33 UTC
 
-- Exact-valid frontier and Kaggle submission 60100893: **124,214**, COMPLETE, matching all 1,000 local replays.
-- Wave75 contributed 52 strict row improvements; wave76, the Georgy bank row audit, Ghazaros pool, and native optimizer were negative controls.
-- Current public top 1 is wata at **119,490**, leaving **4,724** instructions. Top 1 is not reached.
-- Evidence: evals/submission-60100893.json, evals/live-refresh-20261219-wave75-full.json, evals/georgy-bank-row-audit-20261219-wave75.json, evals/ghazaros-pool-audit-20261219-wave75.json, evals/live-refresh-20261219-wave76.json, evals/native-elfopt-20261219-wave76.json, and evals/leaderboard-refresh-20261219T0754Z.json.
+- Exact-valid frontier and Kaggle submission 60102725: **124,213**, COMPLETE, matching all 1,000 local replays.
+- Wave77 audited 17 unique public artifacts and found one strict update on `scored_0733` (86→85).
+- Current public top 1 is **119,490**, leaving **4,723** instructions. Top 1 is not reached.
+- Evidence: `evals/live-refresh-20261219-wave77.json`, `evals/replay-20261219-wave77.json`, `evals/submission-60102725.json`, and `evals/leaderboard-refresh-20261219T0833Z.json`.
+
+## M53 — Submit the verified wave77 frontier · complete
+
+- The refreshed Ghazaros KG-state candidate shortened `scored_0733` from 86 to 85 instructions.
+- The rebuilt portfolio passed exact replay for all 1,000 scored puzzles at **124,213**; SHA-256 `4f3d213ff007b5ad45c6016d95cf70c706df7788abd220e2b484a9d18d5321c1`.
+- Kaggle submission **60102725** is COMPLETE at **124,213**, matching replay.
+- The public leader remains **119,490**, leaving a **4,723-instruction** gap. Top 1 is not reached.
+
+## Next research direction
+
+- Search for new value-DAG construction lineages and model-guided synthesis. Repeated local scheduling and pruning passes have not closed the remaining gap; keep using exact replay and record negative results.
 
 ## M52 — Submit the verified wave75 frontier and close wave76 checks · complete
 

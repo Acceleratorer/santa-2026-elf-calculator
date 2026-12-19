@@ -1,0 +1,94 @@
+{
+  "checked_at_utc": "2026-12-19T08:17:07Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+  "frontier_path": "work/submit-best-20261219-wave76.csv",
+  "frontier_score": 124214,
+  "candidate_files_unique": 17,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/ghazarosbarseghyan91__kg-state/best.csv",
+      "sha256": "34accbf1541cfa93dc443af47d8eaf1f7b5efb5a6beb94f09fef68b0b4b5adc0"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/goodpjw2008__dag-lns/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/goodpjw2008__dag-lns/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/goodpjw2008__dag-lns/our_programs.csv",
+      "sha256": "aee5570a3cc98fd49adc4efda727ff8439aecb11a1884401950edc7edc7ffc04"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/ishankarnick__frontier/submission.csv",
+      "sha256": "719d3ea08644746b80026db4e00ce7c649e61cf55fca8c2fc93571ba5eed3d07"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/leoprovorov__ice-fire/public_merge.csv",
+      "sha256": "448413440236accd59ec8bdbe91b526332b7c879081bc7f052fb7502b3e3c619"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/ozertuu__portfolio/best_programs.csv",
+      "sha256": "b0a12c0a05851eb289be0cb120c4528e6f720b09a4f5c7cff3b626325245d30e"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/sefacicek46__hyperwalk/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/sefacicek46__hyperwalk/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/sefacicek46__hyperwalk/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/viktorbarbarich__best-programs/best_programs.csv",
+      "sha256": "304e0dd1a4ec2a8be9617d58d6623f1f6aacb5b8bd36b7ace42daae26e594584"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/viktorbarbarich__value-graph/rescheduled_programs.csv",
+      "sha256": "54484c0ad0e938f44e100be4bd7930fc068898c9bd9eb5db23029f956a904ba1"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/datasets/leoprovorov__ice-fire/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/kernels/cosmorin__world1-124213/submission.csv",
+      "sha256": "d312b70a0a059d6bab6835bc55a00d58b552fb015a0b5751457f1598b27d5bd7"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/kernels/dennis6886__public-portfolio/submission.csv",
+      "sha256": "5c59780ab9eea14c9402f5d463b15d7d3815c13e7be8019d9276c6792d29f863"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/kernels/goodpjw2008__gap-guided/submission.csv",
+      "sha256": "a7b6612465049adb663174ff50ecdcc63873e9373af40307fa1e8ce20315b87d"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave77/kernels/jinusun__register-wall/submission.csv",
+      "sha256": "910443ea7099aadb78decf0296bbba8b07d76de18792259602d0f305e1cb15c0"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 124213,
+  "valid": true,
+  "output_path": "work/refresh-20261219-live/wave77/merged-wave77.csv",
+  "output_sha256": "4f3d213ff007b5ad45c6016d95cf70c706df7788abd220e2b484a9d18d5321c1",
+  "changes": [
+    {
+      "puzzle_id": "scored_0733",
+      "previous_instructions": 86,
+      "instructions": 85,
+      "source": "work/refresh-20261219-live/wave77/datasets/ghazarosbarseghyan91__kg-state/best.csv"
+    }
+  ]
+}

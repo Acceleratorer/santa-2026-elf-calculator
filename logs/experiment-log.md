@@ -1755,3 +1755,11 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - Per the user's authorized duplicate-submit policy, the verified best file was submitted as Kaggle **60082414**. Kaggle marked it **COMPLETE** at public score **124,309**, matching local replay; it duplicates **60081036**.
 - The current CLI top 1 is `wata` at **119,490**, leaving a verified gap of **4,819** instructions. Top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261219-wave72-final.json`, `evals/live-refresh-20261219-wave73.json`, `evals/live-refresh-20261219-wave74.json`, `evals/replay-20261219-best.json`, `evals/submission-60082414.json`, and `evals/leaderboard-refresh-20261218T2342Z.json`.
+
+## 2026-12-19 13:45 UTC — Wave87 frontier and submission 60115948
+
+- Ozertuu's Open Frontier kernel supplied one exact-valid row improvement: `scored_0350` 50→48. Three unique candidates were audited; no invalid or skipped rows.
+- Exact replay passed 1,000/1,000 puzzles at **124,204** instructions; output SHA-256 `2a2edcfcf23239b270bc0e7d1d4afc8f514d8441bb7ba823fa23f13b8de39ef0`.
+- Kaggle submission **60115948** is COMPLETE at public score **124,204**, matching local replay.
+- `wata` remains first at **119,490**, leaving a **4,714-instruction** gap. Top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261219-wave87.json`, `evals/submission-60115948.json`, and `evals/leaderboard-refresh-20261219T1346Z.json`.

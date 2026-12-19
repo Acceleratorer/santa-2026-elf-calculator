@@ -1,9 +1,16 @@
-## Current status — 2026-12-19 13:14 UTC
+## Current status — 2026-12-19 13:46 UTC
 
-- Exact-valid frontier and Kaggle submission **60114040**: **124,206**, COMPLETE, matching exact evaluation across 1,000 puzzles.
-- Wave84 shortened `scored_0040` from 161 to 160. Wave85 portfolios and direct row/pool scans found no further change.
-- Current public top 1 is **119,490**, leaving **4,716** instructions. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261219-wave84-full.json`, `evals/submission-60114040.json`, `evals/live-refresh-20261219-wave85-kernels.json`, and `evals/current-baseline.json`.
+- Exact-valid frontier and Kaggle submission **60115948**: **124,204**, COMPLETE, matching exact evaluation across 1,000 puzzles.
+- Wave87 shortened `scored_0350` from 50 to 48 using Ozertuu's Open Frontier portfolio.
+- Current public top 1 is **119,490**, leaving **4,714** instructions. Top 1 is not reached.
+- Evidence: `evals/live-refresh-20261219-wave87.json`, `evals/submission-60115948.json`, `evals/leaderboard-refresh-20261219T1346Z.json`, and `evals/current-baseline.json`.
+
+## M61 — Submit the verified Wave87 frontier · complete
+
+- Three unique public kernel portfolios supplied one strict exact-valid reduction; `scored_0350` went from 50 to 48 instructions.
+- Exact replay passed all 1,000 puzzles at **124,204**. Kaggle submission **60115948** is COMPLETE at the same public score.
+- The current public top 1 is **119,490**, leaving a **4,714-instruction** gap. Top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261219-wave87.json`, `evals/submission-60115948.json`, and `evals/leaderboard-refresh-20261219T1346Z.json`.
 
 ## M60 — Audit post-submission Wave85 artifacts · complete; no score change
 

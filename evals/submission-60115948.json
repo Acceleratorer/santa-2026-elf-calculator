@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-12-19T13:51:30Z",
+  "competition": "santa-2026",
+  "submission_ref": "60115948",
+  "file": "work/refresh-20261219-live/wave87/merged-wave87.csv",
+  "status": "COMPLETE",
+  "public_score": 124204,
+  "local_score": 124204,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "2a2edcfcf23239b270bc0e7d1d4afc8f514d8441bb7ba823fa23f13b8de39ef0",
+  "submitted_at_utc": "2026-12-19T13:45:16.383Z",
+  "top1": {
+    "teamId": 17386277,
+    "teamName": "wata",
+    "score": "119490"
+  },
+  "verified_gap_to_top1": 4714,
+  "top1_reached": false,
+  "message": "Wave87 exact-valid frontier: 124204 instructions across all 1000 scored puzzles; scored_0350 shortened from 50 to 48",
+  "ref": "60115948",
+  "status_checked_at_utc": "2026-12-19T13:51:30Z",
+  "previous_best_submission": "60114040",
+  "audit_report": "evals/live-refresh-20261219-wave87.json"
+}

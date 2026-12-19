@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-19T07:54:20Z",
+  "competition": "santa-2026",
+  "file": "work/submit-best-20261219-wave76.csv",
+  "sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+  "puzzles_file": "data/raw/puzzles.csv",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "puzzles_checked": 1000,
+  "invalid_programs": 0,
+  "score": 124214,
+  "valid": true,
+  "metric": "total instruction count; lower is better",
+  "native_optimizer": {
+    "record": "evals/native-elfopt-20261219-wave76.json",
+    "optimized_puzzles": 250,
+    "seconds_per_puzzle": 30,
+    "jobs": 16,
+    "strict_improvements": 0
+  }
+}

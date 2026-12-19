@@ -1,3 +1,21 @@
+## 2026-12-19 07:54 UTC — wave75 frontier and submission 60100893
+
+Wave75’s refreshed public portfolios supplied **52 strict exact-valid row
+reductions**, lowering the local total from 124,309 to **124,214**. The
+2,831-row Georgy bank audit, 23,721-program Ghazaros pool audit, six fresh
+wave76 artifacts, and the native 30-second pass on 250 puzzles supplied no
+further changes. Exact replay passed all 1,000 rows. Kaggle submission
+60100893 returned COMPLETE at **124,214**. The current CLI top 1 is wata at
+**119,490**, leaving a **4,724-instruction** gap.
+
+Evidence: evals/live-refresh-20261219-wave75-full.json,
+evals/georgy-bank-row-audit-20261219-wave75.json,
+evals/ghazaros-pool-audit-20261219-wave75.json,
+evals/live-refresh-20261219-wave76.json,
+evals/native-elfopt-20261219-wave76.json,
+evals/replay-20261219-wave76.json,
+evals/submission-60100893.json, and evals/leaderboard-refresh-20261219T0754Z.json.
+
 ## 2026-12-18 22:34 UTC — best-frontier resubmission 60081036
 
 - Wave71 audited 17 unique complete portfolios; all accepted rows were valid and supplied 0 strict updates over the 124,309 frontier.

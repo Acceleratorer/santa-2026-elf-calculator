@@ -1,26 +1,29 @@
 {
-  "checked_at_utc": "2026-12-18T23:42:40Z",
+  "checked_at_utc": "2026-12-19T07:54:20Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124309,
+  "verified_local_score": 124214,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261219-wave74.json",
+  "latest_refresh": "evals/live-refresh-20261219-wave76.json",
   "current_frontier": {
-    "score": 124309,
-    "output_path": "work/refresh-20261219-live/wave66/merged-wave66.csv",
-    "output_sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
-    "strict_improvements": 2,
-    "changed_puzzles_count": 2,
-    "source_version": "2026-12-19 wave66 public refresh; wave72-74 negative controls",
+    "score": 124214,
+    "output_path": "work/submit-best-20261219-wave76.csv",
+    "output_sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+    "strict_improvements": 52,
+    "changed_puzzles_count": 52,
+    "source_version": "2026-12-19 waves75-76 public refresh; bank and native negative controls",
     "source_refs": [
-      "banany338/santa-2026-124-424-explained-triwalk-anneal",
-      "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-309",
-      "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-309"
+      "goodpjw2008/santa-2026-dag-lns-programs",
+      "dennis6886/santa-2026-public-program-portfolio",
+      "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-214",
+      "prvsiyan/santa-is-not-happy",
+      "georgymamarin/santa-2026-two-program-lineages",
+      "ghazarosbarseghyan91/santa-2026-program-pool"
     ]
   },
   "public_candidate_replays": [
@@ -2400,27 +2403,27 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T23:42:40Z",
+    "checked_at_utc": "2026-12-19T07:54:20Z",
     "source": "Kaggle CLI",
-    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 3",
+    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20 --format json",
     "top3": [
       {
         "team_name": "wata",
         "score": 119490,
         "team_id": 17386277,
-        "submission_date": "2026-12-18 08:38:26"
+        "submission_date": "2026-12-18T08:38:26.503000"
       },
       {
         "team_name": "67",
         "score": 119500,
         "team_id": 17432876,
-        "submission_date": "2026-12-18 15:45:24"
+        "submission_date": "2026-12-18T15:45:24.350000"
       },
       {
         "team_name": "KaizaburoChubachi",
         "score": 120300,
         "team_id": 17386520,
-        "submission_date": "2026-12-14 23:03:01"
+        "submission_date": "2026-12-14T23:03:01.796000"
       }
     ],
     "best_score": 119490,
@@ -2429,26 +2432,37 @@
     "best_team_name": "wata",
     "second_team_name": "67",
     "third_team_name": "KaizaburoChubachi",
-    "verified_local_frontier": 124309,
-    "gap_to_verified_local": 4819,
+    "verified_local_frontier": 124214,
+    "gap_to_verified_local": 4724,
     "top1_reached": false,
-    "raw_capture": "work/leaderboard-20261219-top3.json"
+    "raw_capture": "work/leaderboard-20261219T0754Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "ref": "60082414",
+    "checked_at_utc": "2026-12-19T07:54:20Z",
+    "competition": "santa-2026",
+    "submission_ref": "60100893",
+    "file": "work/submit-best-20261219-wave76.csv",
     "status": "COMPLETE",
-    "public_score": 124309,
-    "local_score": 124309,
+    "public_score": 124214,
+    "local_score": 124214,
     "exact_replay_matches": true,
-    "file": "work/submit-best-20261219.csv",
-    "sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
-    "message": "Authorized best-frontier resubmission after wave74 exact replay",
-    "submitted_at_utc": "2026-12-18T23:40:34.757000Z",
-    "status_checked_at_utc": "2026-12-18T23:42:40Z",
-    "duplicate_of": "60081036"
+    "valid": true,
+    "sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+    "submitted_at_utc": "2026-12-19T07:46:40.620000Z",
+    "top1": {
+      "teamId": 17386277,
+      "teamName": "wata",
+      "submissionDate": "2026-12-18T08:38:26.503000",
+      "score": "119490"
+    },
+    "verified_gap_to_top1": 4724,
+    "top1_reached": false,
+    "message": "Verified wave76 best frontier: 124214 instructions, exact replay valid across 1000 puzzles",
+    "ref": "60100893",
+    "status_checked_at_utc": "2026-12-19T07:54:20Z"
   },
   "submissions": [
     {
@@ -3165,9 +3179,21 @@
       "message": "Wave56 Goodpjw strict improvement scored_0359 102->101; frontier 124315",
       "submitted_at_utc": "2026-12-18T14:20:54.403000Z",
       "completed_at_utc": "2026-12-18T14:21:45Z"
+    },
+    {
+      "ref": "60100893",
+      "file": "submit-best-20261219-wave76.csv",
+      "status": "COMPLETE",
+      "public_score": 124214,
+      "local_score": 124214,
+      "exact_replay_matches": true,
+      "sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+      "message": "Verified wave76 best frontier: 124214 instructions, exact replay valid across 1000 puzzles",
+      "submitted_at_utc": "2026-12-19T07:46:40.620000Z",
+      "completed_at_utc": "2026-12-19T07:54:20Z"
     }
   ],
-  "local_gap_to_public_leader": 4819,
+  "local_gap_to_public_leader": 4724,
   "latest_harvest_audit": "evals/live-refresh-20261219-wave68.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -3191,27 +3217,27 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-18T23:42:40Z",
+    "checked_at_utc": "2026-12-19T07:54:20Z",
     "source": "Kaggle CLI",
-    "command": "kaggle competitions leaderboard santa-2026 --show --format json --page-size 3",
+    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 20 --format json",
     "top3": [
       {
         "team_name": "wata",
         "score": 119490,
         "team_id": 17386277,
-        "submission_date": "2026-12-18 08:38:26"
+        "submission_date": "2026-12-18T08:38:26.503000"
       },
       {
         "team_name": "67",
         "score": 119500,
         "team_id": 17432876,
-        "submission_date": "2026-12-18 15:45:24"
+        "submission_date": "2026-12-18T15:45:24.350000"
       },
       {
         "team_name": "KaizaburoChubachi",
         "score": 120300,
         "team_id": 17386520,
-        "submission_date": "2026-12-14 23:03:01"
+        "submission_date": "2026-12-14T23:03:01.796000"
       }
     ],
     "best_score": 119490,
@@ -3220,14 +3246,14 @@
     "best_team_name": "wata",
     "second_team_name": "67",
     "third_team_name": "KaizaburoChubachi",
-    "verified_local_frontier": 124309,
-    "gap_to_verified_local": 4819,
+    "verified_local_frontier": 124214,
+    "gap_to_verified_local": 4724,
     "top1_reached": false,
-    "raw_capture": "work/leaderboard-20261219-top3.json"
+    "raw_capture": "work/leaderboard-20261219T0754Z.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261218T1819Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261219T0754Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -4033,5 +4059,61 @@
     "submission_made": true,
     "submission_ref": "60082414",
     "checked_at_utc": "2026-12-18T23:42:40Z"
+  },
+  "latest_wave75": {
+    "record": "evals/live-refresh-20261219-wave75-full.json",
+    "candidate_files_unique": 30,
+    "skipped_file_count": 1,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 52,
+    "frontier_score": 124309,
+    "score": 124214,
+    "valid": true,
+    "output_sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+    "submission_made": false,
+    "checked_at_utc": "2026-12-19T07:24:20Z"
+  },
+  "latest_georgy_bank_audit": {
+    "record": "evals/georgy-bank-row-audit-20261219-wave75.json",
+    "rows_scanned": 2831,
+    "distinct_candidate_ids": 993,
+    "valid_shorter_rows": 0,
+    "invalid_shorter_rows": 0,
+    "strict_row_updates": 0,
+    "score": 124214,
+    "valid": true,
+    "checked_at_utc": "2026-12-19T07:31:52Z"
+  },
+  "latest_wave76": {
+    "record": "evals/live-refresh-20261219-wave76.json",
+    "candidate_files_unique": 6,
+    "skipped_file_count": 0,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "frontier_score": 124214,
+    "score": 124214,
+    "valid": true,
+    "output_sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+    "byte_identical_to_frontier": true,
+    "submission_made": true,
+    "submission_ref": "60100893",
+    "checked_at_utc": "2026-12-19T07:36:19Z"
+  },
+  "latest_wave76_native_optimizer": {
+    "checked_at_utc": "2026-12-19T07:54:20Z",
+    "frontier_path": "work/refresh-20261219-live/wave76/merged-wave76.csv",
+    "output_path": "work/refresh-20261219-live/wave76/native-elfopt-30s-250.csv",
+    "frontier_score": 124214,
+    "score": 124214,
+    "valid": true,
+    "optimized_puzzles": 250,
+    "seconds_per_puzzle": 30,
+    "jobs": 16,
+    "strict_improvements": 0,
+    "frontier_sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+    "output_sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+    "byte_identical_to_frontier": true,
+    "binary": "work/native/elfopt-goodpjw16.exe",
+    "note": "Native elfopt pass over the 250 longest wave76 programs; exact replay passed all 1,000 rows."
   }
 }

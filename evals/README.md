@@ -1,3 +1,15 @@
+## Latest verified submission — 2026-12-19
+
+Submission 60100893 completed at **124,214**, matching exact replay across all
+1,000 puzzles. The score is 95 instructions below the previous verified
+frontier. The latest CLI leaderboard puts wata first at **119,490**, so the
+remaining gap is **4,724**. Wave76 and the native optimizer found no additional
+strict updates. See submission-60100893.json, replay-20261219-wave76.json,
+live-refresh-20261219-wave75-full.json,
+georgy-bank-row-audit-20261219-wave75.json,
+live-refresh-20261219-wave76.json, native-elfopt-20261219-wave76.json,
+and leaderboard-refresh-20261219T0754Z.json.
+
 ## 2026-12-18 22:34 UTC — best-frontier resubmission 60081036
 
 Wave71 audited 17 unique complete portfolios and found **0 strict updates**.

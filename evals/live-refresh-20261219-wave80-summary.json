@@ -33,7 +33,7 @@
     ],
     "status": "COMPLETE",
     "strict_row_updates": 0,
-    "byte_identical_to_prior_candidate": true
+    "merged_output_byte_identical_to_prior_frontier": true
   },
   "score": 124208,
   "valid": true,

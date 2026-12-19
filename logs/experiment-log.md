@@ -1,3 +1,10 @@
+## 2026-12-19 19:16 UTC — wave94 Triwalk pilot and best resubmission 60128561
+
+- The MIT Triwalk engine was run on the 80 longest rows. The Windows debug build returned 80 valid candidates, but there were zero strict row updates; panel total stayed 18,839. Optimized MinGW builds crashed in `rebuild_single_target`, so they were not used for the full panel.
+- Exact replay passed the unchanged 1,000-row frontier at **124,199**, SHA-256 `0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8`.
+- Per user request, Kaggle submission **60128561** is COMPLETE at **124,199**. The leader `wata` remains at **119,490**, leaving a **4,709-instruction** gap; top 1 is not reached.
+- Evidence: `evals/triwalk-pilot-20261219-wave94.json`, `evals/replay-20261219-wave94.json`, `evals/submission-60128561.json`, and `evals/leaderboard-refresh-20261219T1916Z.json`.
+
 ## 2026-12-19 14:44 UTC — wave88 frontier and submission 60117862
 
 - The complete public refresh and dataset audit scanned 23 unique CSV artifacts against the **124,204** Wave87 frontier: ten kernel outputs, twelve dataset/frontier sources, and the intermediate Wave88 merge. Dennis's portfolio shortened `scored_0694` from 140 to 139; the other candidates, including the HyperWalk output, supplied no strict update.

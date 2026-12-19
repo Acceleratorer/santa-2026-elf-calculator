@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-12-19T19:16:01Z",
+  "competition": "santa-2026",
+  "submission_id": 60128561,
+  "file": "merged-wave94.csv",
+  "submitted_at_utc": "2026-12-19T19:12:05.433Z",
+  "description": "Verified best 124199 after Wave94 Triwalk audit",
+  "status": "COMPLETE",
+  "public_score": 124199,
+  "local_score": 124199,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
+  "previous_best_submission": 60127383,
+  "audit_report": "evals/triwalk-pilot-20261219-wave94.json",
+  "replay_report": "evals/replay-20261219-wave94.json",
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20261219T1916Z.json"
+}

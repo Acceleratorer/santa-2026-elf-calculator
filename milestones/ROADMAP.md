@@ -1,10 +1,24 @@
-## Current status — 2026-12-19 18:34 UTC
+## Current status — 2026-12-19 19:16 UTC
 
-- Exact-valid frontier and final Kaggle submission **60127383**: **124,199**, COMPLETE, matching replay across 1,000 puzzles.
-- Wave90 accepted two Ghazaros rows and reduced 124,203 to 124,200. Wave91 accepted one Goodpjw gap-guided row (`scored_0658`, 158→157) and reduced the frontier to 124,199.
-- Waves92–93 found no strict updates in 22 unique refreshed public portfolios. A separate C++ constructor pilot on the 80 longest rows also found none. The best was submitted after the audit as **60126808**, then resubmitted after the constructor pilot as **60127383**, per user request.
-- The current Kaggle CLI leader is `wata` at **119,490**, leaving **4,709** points; a score of 119,489 or lower is needed to pass. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261219-wave92.json`, `evals/live-refresh-20261219-wave93.json`, `evals/constructor-pilot-20261219-wave93.json`, `evals/replay-20261219-wave93.json`, `evals/submission-60127383.json`, and `evals/leaderboard-refresh-20261219T1834Z.json`.
+- Exact-valid frontier and latest Kaggle submission **60128561**: **124,199**, COMPLETE, matching replay across 1,000 puzzles.
+- Wave90 accepted two Ghazaros rows and Wave91 accepted one Goodpjw row, reaching 124,199. Waves92–93 found no further public-portfolio updates. Wave94's Triwalk pilot found no strict update on 80 rows; its optimized MinGW builds crashed in `rebuild_single_target`, while the full debug-build panel completed validly.
+- Per user request, the best was submitted after Wave94; Kaggle submission **60128561** is COMPLETE at 124,199.
+- The Kaggle CLI leader is `wata` at **119,490**, leaving **4,709** instructions to pass; top 1 is not reached.
+- Evidence: `evals/triwalk-pilot-20261219-wave94.json`, `evals/replay-20261219-wave94.json`, `evals/submission-60128561.json`, `evals/leaderboard-refresh-20261219T1916Z.json`, and `evals/current-baseline.json`.
+
+## M66 — Run Triwalk pilot and submit the best verified file · complete; no score change
+
+- The MIT Triwalk engine (commit `212f9f3`) was tried on the 80 longest rows. The debug build returned 80/80 valid candidates with zero strict reductions; the merged portfolio remained byte-identical at **124,199**.
+- Optimized MinGW builds crashed in `rebuild_single_target`; ASan/UBSan runtimes are missing in the current toolchain. No source was modified. Reproduce on the documented Linux target before more compute is spent on this engine.
+- Exact replay passed all 1,000 rows; submission **60128561** is COMPLETE at the same score. The public leader `wata` remains at **119,490**, a **4,709-instruction** gap.
+- Evidence: the Wave94 pilot and replay records, submission record, and 19:16 UTC leaderboard snapshot.
+
+### Next direction
+
+- Debug or reproduce the Triwalk optimized build in Linux before another full run.
+- Prioritize new value-generation and cross-target shared-subgraph methods on the highest-headroom puzzles; continue accepting only exact-valid strict row savings.
+
+Milestones: [`2026-12-19-wave94-negative.md`](2026-12-19-wave94-negative.md), [`2026-12-19-wave93-negative.md`](2026-12-19-wave93-negative.md).
 
 ## M65 — Refresh, try a new constructor, and resubmit the best file · complete; no score change
 

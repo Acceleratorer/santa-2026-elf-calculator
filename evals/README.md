@@ -676,7 +676,7 @@ All three audits rebuilt the same exact-valid output hash `b46e0d057e71c674bd8e0
 
 ## 2026-12-18 waves72–74 and authorized submission
 
-Wave72 checked 27 unique candidate files, wave73 checked 6, and wave74 checked 5 newly downloaded kernel outputs. All accepted rows replayed validly and none beat the exact-valid **124,309** frontier. The final file replayed at **1,000/1,000 valid puzzles** and **124,309 instructions** with SHA-256 `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`.
+Wave72 checked 27 unique candidate files, wave73 checked 6, and wave74 checked 5 newly downloaded kernel outputs: 38 per-wave entries and 31 distinct SHA-256s across the three reports. All accepted rows replayed validly and none beat the exact-valid **124,309** frontier. The final file replayed at **1,000/1,000 valid puzzles** and **124,309 instructions** with SHA-256 `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`.
 
 The user authorized submitting the best file even when it does not reduce the score, so the exact frontier was submitted as Kaggle **60082414**. It completed at public score **124,309**, matching replay and duplicating **60081036**. The CLI leader is `wata` at **119,490**, so the verified gap is **4,819** instructions and top 1 is not reached.
 

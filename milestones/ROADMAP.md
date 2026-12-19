@@ -1,10 +1,10 @@
-## Current status — 2026-12-18 22:34 UTC
+## Current status — 2026-12-18 23:43 UTC
 
-- Exact-valid frontier: **124,309** across 1,000 scored puzzles; latest submission `60081036` is COMPLETE and matches local replay.
+- Exact-valid frontier: **124,309** across all 1,000 scored puzzles; latest submission `60082414` is COMPLETE and matches exact replay.
 - Public top 1 snapshot: **119,490** (`wata`); verified gap: **4,819** instructions.
-- `60081036` is an authorized duplicate resubmission of `60080091`; the portfolio hash is unchanged.
-- Wave71 is a complete negative control with 17 audited portfolios and zero strict updates; top 1 is not reached.
-- Evidence: `evals/submission-60081036.json`, `evals/live-refresh-20261219-wave71-all.json`, `evals/leaderboard-refresh-20261218T2234Z.json`, and `evals/current-baseline.json`.
+- `60082414` is an authorized duplicate resubmission of `60081036`; the portfolio hash is unchanged.
+- Waves72–74 audited 38 per-wave candidate entries (31 distinct SHA-256s) and supplied zero strict updates; top 1 is not reached.
+- Evidence: `evals/submission-60082414.json`, `evals/live-refresh-20261219-wave72-final.json`, `evals/live-refresh-20261219-wave73.json`, `evals/live-refresh-20261219-wave74.json`, `evals/leaderboard-refresh-20261218T2342Z.json`, and `evals/current-baseline.json`.
 
 ## Current status — 2026-12-18 20:26 UTC
 
@@ -1050,11 +1050,11 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 
 ## Milestone — 2026-12-18 23:43 UTC
 
-- **Held:** exact-valid frontier **124,309** across all 1,000 scored puzzles. Waves72–74 supplied no strict updates after auditing 38 unique fresh candidate files in total.
+- **Held:** exact-valid frontier **124,309** across all 1,000 scored puzzles. Waves72–74 supplied no strict updates after auditing 38 per-wave candidate files (31 distinct SHA-256s).
 - **Submitted:** authorized best-frontier resubmission **60082414**, COMPLETE at public score **124,309**, matching exact replay and duplicating **60081036**.
 - **Evidence:** output SHA-256 `7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b`; reports `evals/live-refresh-20261219-wave72-final.json`, `evals/live-refresh-20261219-wave73.json`, `evals/live-refresh-20261219-wave74.json`, `evals/replay-20261219-best.json`, and `evals/submission-60082414.json`.
 - **Live target:** `wata` at **119,490**; verified gap **4,819**. Top 1 is not reached. Next work needs a genuinely new lineage or synthesis state, not another replay of the same public banks.
-## 2026-12-18 04:20 UTC — current status
+## Historical checkpoint — 2026-12-18 04:20 UTC
 
 - Exact-valid frontier: **124,323** across 1,000 scored puzzles; authorized resubmission `60042238` is COMPLETE at 124,323.
 - Wave43 decoded and audited Cosmorin's notebook portfolio. It replayed valid at 124,424 and supplied zero strict updates.
@@ -1062,7 +1062,7 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 - Public top 1 snapshot: **119,533** (`wata`); verified gap: **4,790** instructions.
 - Next search should prioritize genuinely new public lineage bytes or synthesis states; repeated portfolios and bounded optimizer controls have not improved the frontier.
 - Evidence: `evals/live-refresh-20261218-wave43.json`, `evals/leaderboard-refresh-20261218T0420Z.json`, and `evals/current-baseline.json`.
-## 2026-12-18 04:55 UTC — current status
+## Historical checkpoint — 2026-12-18 04:55 UTC
 
 - Exact-valid frontier: **124,322** across 1,000 scored puzzles; submission `60043374` is COMPLETE at 124,322.
 - Wave44 supplied one strict row (`scored_0215`, 151→150); the concurrent Banany portfolio supplied no additional update.

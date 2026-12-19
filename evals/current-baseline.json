@@ -2438,45 +2438,31 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "checked_at_utc": "2026-12-18T23:42:40Z",
-    "submission_ref": "60082414",
-    "file": "work/submit-best-20261219.csv",
+    "ref": "60082414",
     "status": "COMPLETE",
     "public_score": 124309,
     "local_score": 124309,
-    "valid": true,
+    "exact_replay_matches": true,
+    "file": "work/submit-best-20261219.csv",
     "sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
-    "top1": {
-      "teamId": 17386277,
-      "teamName": "wata",
-      "submissionDate": "2026-12-18T08:38:26.503000",
-      "score": "119490"
-    },
-    "verified_gap_to_top1": 4819,
-    "top1_reached": false,
-    "duplicate_of": "60081036",
-    "message": "Authorized best-frontier resubmission after wave74 exact replay"
+    "message": "Authorized best-frontier resubmission after wave74 exact replay",
+    "submitted_at_utc": "2026-12-18T23:40:34.757000Z",
+    "status_checked_at_utc": "2026-12-18T23:42:40Z",
+    "duplicate_of": "60081036"
   },
   "submissions": [
     {
-      "checked_at_utc": "2026-12-18T23:42:40Z",
-      "submission_ref": "60082414",
-      "file": "work/submit-best-20261219.csv",
+      "ref": "60082414",
       "status": "COMPLETE",
       "public_score": 124309,
       "local_score": 124309,
-      "valid": true,
+      "exact_replay_matches": true,
+      "file": "work/submit-best-20261219.csv",
       "sha256": "7eea050f072034af11e39696434bfb3fca389d784864bd3034803e74f2f64b1b",
-      "top1": {
-        "teamId": 17386277,
-        "teamName": "wata",
-        "submissionDate": "2026-12-18T08:38:26.503000",
-        "score": "119490"
-      },
-      "verified_gap_to_top1": 4819,
-      "top1_reached": false,
-      "duplicate_of": "60081036",
-      "message": "Authorized best-frontier resubmission after wave74 exact replay"
+      "message": "Authorized best-frontier resubmission after wave74 exact replay",
+      "submitted_at_utc": "2026-12-18T23:40:34.757000Z",
+      "status_checked_at_utc": "2026-12-18T23:42:40Z",
+      "duplicate_of": "60081036"
     },
     {
       "ref": "60081036",

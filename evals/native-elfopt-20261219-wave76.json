@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-19T07:54:20Z",
+  "frontier_path": "work/refresh-20261219-live/wave76/merged-wave76.csv",
+  "output_path": "work/refresh-20261219-live/wave76/native-elfopt-30s-250.csv",
+  "frontier_score": 124214,
+  "score": 124214,
+  "valid": true,
+  "optimized_puzzles": 250,
+  "seconds_per_puzzle": 30,
+  "jobs": 16,
+  "strict_improvements": 0,
+  "frontier_sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+  "output_sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e",
+  "byte_identical_to_frontier": true,
+  "binary": "work/native/elfopt-goodpjw16.exe",
+  "note": "Native elfopt pass over the 250 longest wave76 programs; exact replay passed all 1,000 rows."
+}

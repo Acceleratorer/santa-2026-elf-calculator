@@ -1,3 +1,17 @@
+## Current status — 2026-12-19 07:54 UTC
+
+- Exact-valid frontier and Kaggle submission 60100893: **124,214**, COMPLETE, matching all 1,000 local replays.
+- Wave75 contributed 52 strict row improvements; wave76, the Georgy bank row audit, Ghazaros pool, and native optimizer were negative controls.
+- Current public top 1 is wata at **119,490**, leaving **4,724** instructions. Top 1 is not reached.
+- Evidence: evals/submission-60100893.json, evals/live-refresh-20261219-wave75-full.json, evals/georgy-bank-row-audit-20261219-wave75.json, evals/ghazaros-pool-audit-20261219-wave75.json, evals/live-refresh-20261219-wave76.json, evals/native-elfopt-20261219-wave76.json, and evals/leaderboard-refresh-20261219T0754Z.json.
+
+## M52 — Submit the verified wave75 frontier and close wave76 checks · complete
+
+- Wave75 merged 52 strict exact-valid rows, lowering the verified total from 124,309 to **124,214**.
+- Georgy’s 2,831-row bank, Ghazaros’s 23,721-program pool, six new wave76 artifacts, and 250 native optimizer jobs supplied zero additional updates.
+- Exact replay passed 1,000/1,000 programs. Kaggle submission 60100893 is COMPLETE at **124,214**.
+- The latest public top 1 is **119,490**, leaving a **4,724-instruction** gap.
+
 ## Current status — 2026-12-18 23:43 UTC
 
 - Exact-valid frontier: **124,309** across all 1,000 scored puzzles; latest submission `60082414` is COMPLETE and matches exact replay.

@@ -14,15 +14,21 @@ A small Python toolkit for checking arithmetic programs, comparing public portfo
 
 ## Current verified frontier
 
-The best exact-valid portfolio is **124,309 instructions** across all 1,000
-scored puzzles. Kaggle submission **60082414** is COMPLETE with the same
-public score; waves72–74 audited 38 per-wave candidate files (31 distinct
-SHA-256s) and found no strict updates. Evidence:
-`evals/current-baseline.json`, `evals/submission-60082414.json`,
-`evals/live-refresh-20261219-wave72-final.json`,
-`evals/live-refresh-20261219-wave73.json`,
-`evals/live-refresh-20261219-wave74.json`, and
-`evals/leaderboard-refresh-20261218T2342Z.json`.
+The best exact-valid portfolio is **124,214 instructions** across all 1,000
+scored puzzles. Kaggle submission **60100893** is COMPLETE at the same public
+score. Wave75 produced 52 strict row improvements (124,309 → 124,214) from
+30 unique candidate files. A row-wise audit of Georgy’s 2,831-program bank,
+the 23,721-program Ghazaros pool, six fresh wave76 artifacts, and a 250-puzzle
+native optimizer pass supplied no further updates. The current Kaggle CLI
+leaderboard shows wata at **119,490**, leaving **4,724 instructions**; top 1
+is not reached. Evidence: evals/current-baseline.json,
+evals/live-refresh-20261219-wave75-full.json,
+evals/georgy-bank-row-audit-20261219-wave75.json,
+evals/live-refresh-20261219-wave76.json,
+evals/native-elfopt-20261219-wave76.json,
+evals/replay-20261219-wave76.json,
+evals/submission-60100893.json, and
+evals/leaderboard-refresh-20261219T0754Z.json.
 
 ## 2026-12-18 wave64 negative control
 

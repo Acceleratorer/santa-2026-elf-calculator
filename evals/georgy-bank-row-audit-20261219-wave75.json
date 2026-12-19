@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-19T07:31:52Z",
+  "source": "work/refresh-20261219-live/wave75/datasets/georgymamarin__santa-2026-two-program-lineages/bank.csv",
+  "frontier": "work/refresh-20261219-live/wave75/merged-wave75-full.csv",
+  "frontier_score": 124214,
+  "rows_scanned": 2831,
+  "distinct_candidate_ids": 993,
+  "valid_shorter_rows": 0,
+  "invalid_shorter_rows": 0,
+  "invalid_examples": [],
+  "strict_row_updates": 0,
+  "changed_ids": {},
+  "score": 124214,
+  "valid": true,
+  "output": "work/refresh-20261219-live/wave75/merged-wave75-bank-audited.csv",
+  "output_sha256": "cab6a2190d3cbfaa78972708aa6436e4c465f9ecdbd4b0986fafecaf866d695e"
+}

@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-19T15:13:14Z",
+  "competition": "santa-2026",
+  "source": "work/refresh-20261219-live/wave89/datasets/ghazaros/pool.json",
+  "source_sha256": "c6284e357b3f849e66e45d324ecec292fa70000038e8585e4bd15b0689d843a3",
+  "frontier": "work/refresh-20261219-live/wave88/merged-wave88-datasets.csv",
+  "frontier_sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69",
+  "frontier_score": 124203,
+  "pool_candidates_scanned": 23721,
+  "shorter_rows_validated": 0,
+  "valid_shorter_rows": 0,
+  "invalid_shorter_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124203,
+  "valid": true,
+  "output": "work/refresh-20261219-live/wave89/merged-wave89-ghazaros-pool.csv",
+  "output_sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69",
+  "changes": []
+}

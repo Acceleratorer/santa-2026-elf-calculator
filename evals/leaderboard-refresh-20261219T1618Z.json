@@ -1,0 +1,127 @@
+{
+  "checked_at_utc": "2026-12-19T16:18:38Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI",
+  "rows": [
+    {
+      "teamId": 17386277,
+      "teamName": "wata",
+      "submissionDate": "2026-12-18T08:38:26.503000",
+      "score": "119490"
+    },
+    {
+      "teamId": 17432876,
+      "teamName": "67",
+      "submissionDate": "2026-12-18T15:45:24.350000",
+      "score": "119500"
+    },
+    {
+      "teamId": 17386520,
+      "teamName": "KaizaburoChubachi",
+      "submissionDate": "2026-12-14T23:03:01.796000",
+      "score": "120300"
+    },
+    {
+      "teamId": 17405703,
+      "teamName": "Los Santas",
+      "submissionDate": "2026-12-19T15:59:55.160000",
+      "score": "120833"
+    },
+    {
+      "teamId": 17422830,
+      "teamName": "thoth",
+      "submissionDate": "2026-12-18T23:11:50.836000",
+      "score": "121052"
+    },
+    {
+      "teamId": 17385129,
+      "teamName": "Yash & Aneesh & PJ",
+      "submissionDate": "2026-12-19T15:23:45.783000",
+      "score": "121113"
+    },
+    {
+      "teamId": 17514293,
+      "teamName": "Rauru",
+      "submissionDate": "2026-12-19T15:14:04.280000",
+      "score": "121213"
+    },
+    {
+      "teamId": 17387314,
+      "teamName": "Elias & Luis & Steven",
+      "submissionDate": "2026-12-19T14:17:00.313000",
+      "score": "121361"
+    },
+    {
+      "teamId": 17392524,
+      "teamName": "Mateo Llallire Meza",
+      "submissionDate": "2026-12-19T15:32:45.163000",
+      "score": "121374"
+    },
+    {
+      "teamId": 17384923,
+      "teamName": "Santa's TOY",
+      "submissionDate": "2026-12-19T15:16:58.653000",
+      "score": "121443"
+    },
+    {
+      "teamId": 17398383,
+      "teamName": "Egor Trushin",
+      "submissionDate": "2026-12-19T14:02:26.943000",
+      "score": "121453"
+    },
+    {
+      "teamId": 17392655,
+      "teamName": "灭建国",
+      "submissionDate": "2026-12-13T03:58:05.553000",
+      "score": "121778"
+    },
+    {
+      "teamId": 17618357,
+      "teamName": "yuito komine",
+      "submissionDate": "2026-12-19T11:34:50.393000",
+      "score": "121829"
+    },
+    {
+      "teamId": 17392575,
+      "teamName": "吃肥鱼的大白饭",
+      "submissionDate": "2026-12-17T01:50:10.660000",
+      "score": "121844"
+    },
+    {
+      "teamId": 17582793,
+      "teamName": "一切都是为了女皇大人",
+      "submissionDate": "2026-12-19T13:33:24.990000",
+      "score": "122020"
+    },
+    {
+      "teamId": 17499874,
+      "teamName": "无敌奶龙大王",
+      "submissionDate": "2026-12-19T14:58:35.476000",
+      "score": "122022"
+    },
+    {
+      "teamId": 17387552,
+      "teamName": "Victor Mercklé",
+      "submissionDate": "2026-12-12T19:16:29.113000",
+      "score": "122039"
+    },
+    {
+      "teamId": 17385452,
+      "teamName": "Smart Santa 🎅",
+      "submissionDate": "2026-12-19T09:52:46.613000",
+      "score": "122044"
+    },
+    {
+      "teamId": 17384541,
+      "teamName": "Shun_PI",
+      "submissionDate": "2026-12-19T10:08:06.746000",
+      "score": "122065"
+    },
+    {
+      "teamId": 17385187,
+      "teamName": "エメラルド🟢メダルくれチーム",
+      "submissionDate": "2026-12-19T15:11:28.576000",
+      "score": "122145"
+    }
+  ]
+}

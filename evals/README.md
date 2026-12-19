@@ -1,4 +1,26 @@
-## Latest verified submission — 2026-12-19 (Wave88)
+## Latest verified submission — 2026-12-19 (Wave89)
+
+Wave89 reran a public artifact audit and bounded Mikhail CP-SAT searches across
+all 199 feasible-list IDs: 30 longest puzzles at up to 60 seconds each, 168
+other list entries in shards at up to 20 seconds each, and `scored_0604` (also
+in the feasible list) in a targeted search capped at 240 seconds. The
+out-of-list `scored_0274` also received a 240-second search; `scored_0604`
+received a wider 600-second search. All candidate
+portfolios exact-replayed valid at **124,203** and remained byte-identical to
+the existing frontier. Kaggle submission **60122305** is COMPLETE at the same
+public score; `wata` remains first at **119,490**, leaving a **4,713-point**
+gap. Top 1 is not reached.
+
+Evidence: [`live-refresh-20261219-wave89.json`](live-refresh-20261219-wave89.json),
+[`ghazaros-pool-audit-20261219-wave89.json`](ghazaros-pool-audit-20261219-wave89.json),
+[`mikhail-cpsat-wave89.json`](mikhail-cpsat-wave89.json),
+[`mikhail-targeted-cpsat-wave89.json`](mikhail-targeted-cpsat-wave89.json),
+[`mikhail-wide-scored-0604-wave89.json`](mikhail-wide-scored-0604-wave89.json),
+the three `mikhail-remaining-wave89-shard-*.json` reports,
+[`submission-60122305.json`](submission-60122305.json), and
+[`leaderboard-refresh-20261219T1618Z.json`](leaderboard-refresh-20261219T1618Z.json).
+
+## Previous verified submission — 2026-12-19 (Wave88)
 
 Wave88 audited 23 unique candidate CSVs against the **124,204** frontier and
 accepted one strict exact-valid reduction: `scored_0694` (140→139), lowering

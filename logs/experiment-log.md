@@ -1769,6 +1769,7 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - The current CLI top 1 is `wata` at **119,490**, leaving a verified gap of **4,819** instructions. Top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261219-wave72-final.json`, `evals/live-refresh-20261219-wave73.json`, `evals/live-refresh-20261219-wave74.json`, `evals/replay-20261219-best.json`, `evals/submission-60082414.json`, and `evals/leaderboard-refresh-20261218T2342Z.json`.
 
+
 ## 2026-12-19 13:45 UTC — Wave87 frontier and submission 60115948
 
 - Ozertuu's Open Frontier kernel supplied one exact-valid row improvement: `scored_0350` 50→48. Three unique candidates were audited; no invalid or skipped rows.
@@ -1776,3 +1777,11 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - Kaggle submission **60115948** is COMPLETE at public score **124,204**, matching local replay.
 - `wata` remains first at **119,490**, leaving a **4,714-instruction** gap. Top 1 remains unreached.
 - Evidence: `evals/live-refresh-20261219-wave87.json`, `evals/submission-60115948.json`, and `evals/leaderboard-refresh-20261219T1346Z.json`.
+
+## 2026-12-19 16:08 UTC — Wave89 exact-search negative control and submission 60122305
+
+- The refreshed public CSV audit and Ghazaros pool scan added **0** strict rows. Mikhail's CP-SAT solver also added **0** rows across all 199 feasible-list IDs; broader searches of `scored_0604` and `scored_0274` did not improve their incumbent lengths.
+- Exact replay passed all 1,000 puzzles at **124,203**; the output remained byte-identical with SHA-256 `6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69`.
+- The authorized best file was submitted as Kaggle **60122305**. Kaggle marked it COMPLETE at **124,203**, matching local replay.
+- `wata` remains first at **119,490**, leaving a **4,713-instruction** gap. Top 1 is not reached.
+- Evidence: `evals/live-refresh-20261219-wave89.json`, the Wave89 CP-SAT reports, `evals/submission-60122305.json`, and `evals/leaderboard-refresh-20261219T1618Z.json`.

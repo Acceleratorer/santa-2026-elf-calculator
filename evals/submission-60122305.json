@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-19T16:18:38Z",
+  "competition": "santa-2026",
+  "submission_id": 60122305,
+  "file": "merged-wave89.csv",
+  "submitted_at_utc": "2026-12-19T16:08:02.937000",
+  "description": "Wave89 best verified frontier; exact-valid 124203",
+  "status": "COMPLETE",
+  "public_score": 124203,
+  "local_score": 124203,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69",
+  "previous_best_submission": 60117862
+}

@@ -1,25 +1,40 @@
 {
-  "checked_at_utc": "2026-12-19T13:51:30Z",
+  "checked_at_utc": "2026-12-19T14:44:33Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124204,
+  "verified_local_score": 124203,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261219-wave87.json",
+  "latest_refresh": "evals/live-refresh-20261219-wave88-all.json",
   "current_frontier": {
-    "score": 124204,
-    "output_path": "work/refresh-20261219-live/wave87/merged-wave87.csv",
-    "output_sha256": "2a2edcfcf23239b270bc0e7d1d4afc8f514d8441bb7ba823fa23f13b8de39ef0",
+    "score": 124203,
+    "output_path": "work/refresh-20261219-live/wave88/merged-wave88-datasets.csv",
+    "output_sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69",
     "strict_improvements": 1,
     "changed_puzzles_count": 1,
-    "source_version": "2026-12-19 Wave87 exact audit; scored_0350 50 to 48",
+    "source_version": "2026-12-19 Wave88 exact audit; scored_0694 140 to 139",
     "source_refs": [
-      "ozertuu/santa-2026-open-frontier-lb-124-204"
+      "work/refresh-20261219-live/wave88/dennis/submission.csv"
     ]
+  },
+  "latest_submission": {
+    "ref": "60117862",
+    "status": "COMPLETE",
+    "public_score": 124203,
+    "exact_replay_matches": true,
+    "sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69",
+    "record": "evals/submission-60117862.json"
+  },
+  "public_leader": {
+    "team_name": "wata",
+    "score": 119490,
+    "verified_gap": 4713,
+    "top1_reached": false,
+    "record": "evals/leaderboard-refresh-20261219T1444Z.json"
   },
   "public_candidate_replays": [
     {

@@ -3,19 +3,18 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-19 (Wave87)
+## Current verified frontier — 2026-12-19 (Wave88)
 
-The best exact-valid portfolio is **124,204 instructions** across all 1,000
-scored puzzles. Kaggle submission **60115948** is COMPLETE at the same public
-score. Wave87 audited three unique candidate portfolios and accepted one
-strict exact-valid reduction: `scored_0350` (50→48) from Ozertuu's Open
-Frontier. Exact replay passed all 1,000 puzzles; no invalid candidate rows
-were accepted. The current public leaderboard has `wata` at **119,490**, a
-**4,714-instruction** gap. Top 1 is not reached.
+The best exact-valid portfolio is **124,203 instructions** across all 1,000
+scored puzzles. Kaggle submission **60117862** is COMPLETE at the same public
+score. Wave88 audited 23 unique candidate CSVs and accepted one strict
+exact-valid reduction: `scored_0694` (140→139). Exact replay passed all 1,000
+puzzles; no invalid shorter rows were accepted. The current public leaderboard
+has `wata` at **119,490**, a **4,713-instruction** gap. Top 1 is not reached.
 
-Evidence: [`evals/live-refresh-20261219-wave87.json`](evals/live-refresh-20261219-wave87.json),
-[`evals/submission-60115948.json`](evals/submission-60115948.json),
-[`evals/leaderboard-refresh-20261219T1346Z.json`](evals/leaderboard-refresh-20261219T1346Z.json),
+Evidence: [`evals/live-refresh-20261219-wave88-all.json`](evals/live-refresh-20261219-wave88-all.json),
+[`evals/submission-60117862.json`](evals/submission-60117862.json),
+[`evals/leaderboard-refresh-20261219T1444Z.json`](evals/leaderboard-refresh-20261219T1444Z.json),
 and [`evals/current-baseline.json`](evals/current-baseline.json).
 
 ## Previous verified checkpoints

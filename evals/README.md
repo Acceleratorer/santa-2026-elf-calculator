@@ -1,18 +1,29 @@
-## Latest verified submission — 2026-12-19 (Wave87)
+## Latest verified submission — 2026-12-19 (Wave88)
 
-Wave87 audited three unique candidate portfolios against the Wave84 frontier.
-Ozertuu's Open Frontier portfolio supplied one strict exact-valid reduction,
-`scored_0350` (50→48), lowering the verified score from **124,206** to
-**124,204** instructions. No invalid candidate rows were accepted. Exact
-evaluation passed all 1,000 scored puzzles. Kaggle submission **60115948** is
-COMPLETE at **124,204**, matching the local replay. The latest CLI leaderboard
-keeps `wata` first at **119,490**, leaving a **4,714-instruction** gap; top 1
-is not reached.
+Wave88 audited 23 unique candidate CSVs against the **124,204** frontier and
+accepted one strict exact-valid reduction: `scored_0694` (140→139), lowering
+the verified score to **124,203** instructions. The Georgy bank's duplicate-ID
+CSV was excluded from the standard merge and separately row-audited; it
+supplied no shorter row. No invalid shorter rows were accepted. Exact local
+evaluation passed all 1,000 scored puzzles. Kaggle submission **60117862** is
+COMPLETE at **124,203**, matching the replay and artifact hash. The latest CLI
+leaderboard keeps `wata` first at **119,490**, leaving a **4,713-instruction**
+gap; top 1 is not reached.
 
-Evidence: [`live-refresh-20261219-wave87.json`](live-refresh-20261219-wave87.json),
-[`submission-60115948.json`](submission-60115948.json),
-[`leaderboard-refresh-20261219T1346Z.json`](leaderboard-refresh-20261219T1346Z.json),
+Evidence: [`live-refresh-20261219-wave88.json`](live-refresh-20261219-wave88.json),
+[`live-refresh-20261219-wave88-all.json`](live-refresh-20261219-wave88-all.json),
+[`georgy-bank-row-audit-20261219-wave88.json`](georgy-bank-row-audit-20261219-wave88.json),
+[`submission-60117862.json`](submission-60117862.json),
+[`leaderboard-refresh-20261219T1444Z.json`](leaderboard-refresh-20261219T1444Z.json),
 and [`current-baseline.json`](current-baseline.json).
+
+## Previous verified submission — 2026-12-19 (Wave87)
+
+Wave87 lowered the verified score from **124,206** to **124,204** by
+shortening `scored_0350` (50→48). Kaggle submission **60115948** completed at
+the replayed score. The public leader `wata` was at **119,490**, a
+**4,714-instruction** gap. See `live-refresh-20261219-wave87.json`,
+`submission-60115948.json`, and `leaderboard-refresh-20261219T1346Z.json`.
 
 ## Previous verified submission — 2026-12-19 (Wave83)
 

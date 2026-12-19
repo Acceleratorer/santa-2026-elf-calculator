@@ -1,3 +1,16 @@
+## 2026-12-19 14:44 UTC — wave88 frontier and submission 60117862
+
+- The complete public refresh and dataset audit scanned 23 unique CSV artifacts against the **124,204** Wave87 frontier: ten kernel outputs, twelve dataset/frontier sources, and the intermediate Wave88 merge. Dennis's portfolio shortened `scored_0694` from 140 to 139; the other candidates, including the HyperWalk output, supplied no strict update.
+- The Georgy bank contains duplicate puzzle IDs and was skipped by the standard merger; a separate 2,795-row scan found no shorter valid or invalid rows. The merged output exact-replayed at **124,203** across 1,000 puzzles.
+- Kaggle submission **60117862** is COMPLETE at **124,203**, matching local replay and SHA-256 `6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69`.
+- The current CLI leaderboard puts `wata` first at **119,490**, leaving a **4,713-instruction** gap; top 1 is not reached.
+- Evidence: `evals/live-refresh-20261219-wave88.json`, `evals/live-refresh-20261219-wave88-all.json`, `evals/georgy-bank-row-audit-20261219-wave88.json`, `evals/submission-60117862.json`, and `evals/leaderboard-refresh-20261219T1444Z.json`.
+
+## 2026-12-19 13:34 UTC — wave86 refreshed-kernel negative audit
+
+- Two unique refreshed kernel portfolios were checked against the then-current **124,206** frontier. Both contained no strict row improvement; the output remained exact-valid and byte-identical, so no submission was made.
+- Evidence: `evals/live-refresh-20261219-wave86-kernels.json`.
+
 ## 2026-12-19 13:14 UTC — wave85 post-submission negative control
 
 - Six newer complete kernel portfolios were exact-audited against the

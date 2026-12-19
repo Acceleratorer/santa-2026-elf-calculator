@@ -1,11 +1,11 @@
 # Optimizer directions
 
-## Current state — 2026-12-19 (Wave85)
+## Current state — 2026-12-19 (Wave88)
 
-- Verified local frontier: **124,206** instructions across all 1,000 scored puzzles; Kaggle submission `60114040` is COMPLETE at the same score.
-- Public leader: `wata` at **119,490**, leaving a **4,716-instruction** gap. Top 1 is not reached.
-- Wave84's expanded audit shortened `scored_0040` from 161 to 160. Wave85's six new portfolios and row-level audits of the Georgy bank and Ghazaros pool found no further strict candidate.
-- Avoid replaying the same public pool: candidate paths, hashes, and negative controls are recorded in `evals/live-refresh-20261219-wave84-full.json`, `evals/live-refresh-20261219-wave85-kernels.json`, and `evals/current-baseline.json`.
+- Verified local frontier: **124,203** instructions across all 1,000 scored puzzles; Kaggle submission `60117862` is COMPLETE at the same score.
+- Public leader: `wata` at **119,490**, leaving a **4,713-instruction** gap. Top 1 is not reached.
+- Wave88's 23-artifact audit shortened `scored_0694` from 140 to 139. The HyperWalk artifact and separate Georgy bank row scan supplied no additional strict reduction.
+- Avoid replaying the same public pool: candidate paths and hashes are in `evals/live-refresh-20261219-wave88-all.json`; submission and leaderboard status are in `evals/submission-60117862.json` and `evals/leaderboard-refresh-20261219T1444Z.json`.
 
 ## Earlier findings from public sources
 
@@ -17,21 +17,21 @@ The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpj
 
 ## Next work
 
-1. Recompute the highest residual and live-register-pressure targets from the 124,206 frontier; treat the December 3 puzzle rankings as historical until refreshed.
+1. Recompute the highest residual and live-register-pressure targets from the 124,203 frontier; treat the December 3 puzzle rankings as historical until refreshed.
 2. Test structurally different value-DAG or multi-target construction lineages. The recent public portfolio audit found no new strict rows, so another pass through the same candidates is unlikely to help.
 3. Focus bounded synthesis on high-pressure targets where register scheduling may still add an instruction; the reported 49-register case is a lead to recheck, not a proof of a one-instruction saving.
 4. Keep a practice or held-out validation gate for new search strategies, then exact-replay the full scored portfolio before submission.
-5. When submitting the best frontier, record the local exact score and Kaggle public score separately. Top 1 currently requires **119,490**; the current local frontier remains above it.
+5. When submitting the best frontier, record the local exact score and Kaggle public score separately. Top 1 currently requires **119,490**; the current local frontier remains 4,713 instructions above it.
 
 ## Reproducibility
 
 Historical optimizer pilots and their limits are recorded below and in
 `evals/README.md` and `logs/experiment-log.md`. The latest candidate hashes,
 frontier, exact evaluation, submission, and leaderboard are pinned in
-`evals/live-refresh-20261219-wave84-full.json`,
-`evals/live-refresh-20261219-wave85-kernels.json`,
-`evals/submission-60114040.json`, `evals/leaderboard-refresh-20261219T1314Z.json`,
-and `evals/current-baseline.json`. Raw downloads and generated CSVs stay under
+`evals/live-refresh-20261219-wave88-all.json`,
+`evals/submission-60117862.json`,
+`evals/leaderboard-refresh-20261219T1444Z.json`, and
+`evals/current-baseline.json`. Raw downloads and generated CSVs stay under
 ignored `work/`.
 
 - Historical public-input manifest: `evals/public-audit-inputs.json`.

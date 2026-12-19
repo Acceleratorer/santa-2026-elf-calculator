@@ -1,0 +1,66 @@
+{
+  "checked_at_utc": "2026-12-19T14:08:12Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "2a2edcfcf23239b270bc0e7d1d4afc8f514d8441bb7ba823fa23f13b8de39ef0",
+  "frontier_path": "work/refresh-20261219-live/wave87/merged-wave87.csv",
+  "frontier_score": 124204,
+  "candidate_files_unique": 10,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261219-live/wave88/banany/submission.csv",
+      "sha256": "b65e0edbbd17416d0b10d57cf7c97cdc3d647f3796d988c5a4a0d8813fb838a3"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave88/boruikang/submission.csv",
+      "sha256": "be6bda6740e80c035b52b19721d6733fc1efd04c9db2e80490b5cd05b737d8d9"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave88/dennis/submission.csv",
+      "sha256": "acc00cf804e4190ab4539e599ff74e2de788f5c7aed09e9651c7ba870f40aead"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave88/goodpjw/submission.csv",
+      "sha256": "e02a316b589eee4c6133fdd43c9e45a69bf8e91d2e85c398da747c77002827e1"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave88/goodpjw/submission_live_merge.csv",
+      "sha256": "f139e99c08b04551c03ebeba6f15e1c5a4c2a10967045f204ce602ddb58af45b"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave88/jinusun/submission.csv",
+      "sha256": "979c7ddd186b3705562421f127f69632c9720032ab1320295e69bc2dd0c5ba85"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave88/leo-cut-regrow/submission.csv",
+      "sha256": "c2dab8e7a375b78ad4768308fb691eadf444274c0fe039794d9be41206dc70b8"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave88/sharad-hyperwalk/submission.csv",
+      "sha256": "8127baeecd920c022ea8434f33f89748867a56c9891a10a47c10dd7d6ac61f2f"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave88/sharad-jinusun/submission.csv",
+      "sha256": "0df78e46d6c723b0d0dfe6f6350bbc95c8eadf7c574ee5e03784a30677954da1"
+    },
+    {
+      "path": "work/refresh-20261219-live/wave88/sharad-viktor/submission.csv",
+      "sha256": "8bbc14f6e32c039d614fba2a82f41b2b6a266cd169f1ccb1a95531aeafc8a23e"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 124203,
+  "valid": true,
+  "output_path": "work/refresh-20261219-live/wave88/merged-wave88.csv",
+  "output_sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69",
+  "changes": [
+    {
+      "puzzle_id": "scored_0694",
+      "previous_instructions": 140,
+      "instructions": 139,
+      "source": "work/refresh-20261219-live/wave88/dennis/submission.csv"
+    }
+  ]
+}

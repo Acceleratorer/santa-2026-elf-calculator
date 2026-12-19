@@ -1,9 +1,21 @@
-## Current status — 2026-12-19 13:46 UTC
+## Current status — 2026-12-19 14:44 UTC
 
-- Exact-valid frontier and Kaggle submission **60115948**: **124,204**, COMPLETE, matching exact evaluation across 1,000 puzzles.
-- Wave87 shortened `scored_0350` from 50 to 48 using Ozertuu's Open Frontier portfolio.
-- Current public top 1 is **119,490**, leaving **4,714** instructions. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261219-wave87.json`, `evals/submission-60115948.json`, `evals/leaderboard-refresh-20261219T1346Z.json`, and `evals/current-baseline.json`.
+- Exact-valid frontier and Kaggle submission **60117862**: **124,203**, COMPLETE, matching exact evaluation across 1,000 puzzles.
+- Wave88 shortened `scored_0694` from 140 to 139; 23 unique candidate CSVs yielded one strict valid update.
+- Current public top 1 is **119,490**, leaving **4,713** instructions. Top 1 is not reached.
+- Evidence: `evals/live-refresh-20261219-wave88-all.json`, `evals/submission-60117862.json`, `evals/leaderboard-refresh-20261219T1444Z.json`, and `evals/current-baseline.json`.
+
+## M62 — Submit the verified Wave88 frontier · complete
+
+- The refreshed portfolio and dataset audit scanned 23 unique CSV artifacts. Dennis's portfolio shortened `scored_0694` (140→139); the HyperWalk artifact and the separately checked Georgy row bank added no further strict reductions.
+- Exact replay passed all 1,000 scored puzzles at **124,203**. Kaggle submission **60117862** is COMPLETE at the same public score and artifact hash.
+- The current public top 1 is **119,490**, leaving a **4,713-instruction** gap. Top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261219-wave88.json`, `evals/live-refresh-20261219-wave88-all.json`, `evals/georgy-bank-row-audit-20261219-wave88.json`, `evals/submission-60117862.json`, and `evals/leaderboard-refresh-20261219T1444Z.json`.
+
+### Next direction
+
+- Keep harvesting distinct public solution lineages and exact-replay only shorter candidates. The frontier needs at least 4,714 further instructions removed to strictly pass the current 119,490 leader.
+- Focus analysis on puzzles with the largest instruction counts and candidates with different construction strategies; record each negative search in `evals/` and summarize decisions in `logs/` and this roadmap.
 
 ## M61 — Submit the verified Wave87 frontier · complete
 

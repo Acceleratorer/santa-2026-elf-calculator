@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-19T14:28:03Z",
+  "source": "work/refresh-20261219-live/wave88/datasets/georgy/bank.csv",
+  "source_sha256": "62c9612932f3c38d9dbd9bc46e05e7cbe14f515b1c9127049d89d6b22eb2335b",
+  "frontier": "work/refresh-20261219-live/wave88/merged-wave88-datasets.csv",
+  "frontier_sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69",
+  "frontier_score": 124203,
+  "rows_scanned": 2795,
+  "distinct_candidate_ids": 986,
+  "shorter_rows_validated": 0,
+  "valid_shorter_rows": 0,
+  "invalid_shorter_rows": 0,
+  "strict_row_updates": 0,
+  "changes": [],
+  "score": 124203,
+  "valid": true,
+  "output": "work/refresh-20261219-live/wave88/merged-wave88-georgy-bank.csv",
+  "output_sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69"
+}

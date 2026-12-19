@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-12-19T14:44:33Z",
+  "competition": "santa-2026",
+  "metric": "total instruction count; lower is better",
+  "source": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
+  "top1": {
+    "team_id": 17386277,
+    "team_name": "wata",
+    "submission_date": "2026-12-18T08:38:26.503000",
+    "score": 119490
+  },
+  "top_10": [
+    {"team_id": 17386277, "team_name": "wata", "submission_date": "2026-12-18T08:38:26.503000", "score": 119490},
+    {"team_id": 17432876, "team_name": "67", "submission_date": "2026-12-18T15:45:24.350000", "score": 119500},
+    {"team_id": 17386520, "team_name": "KaizaburoChubachi", "submission_date": "2026-12-14T23:03:01.796000", "score": 120300},
+    {"team_id": 17405703, "team_name": "Los Santas", "submission_date": "2026-12-19T14:07:11.266000", "score": 120847},
+    {"team_id": 17422830, "team_name": "thoth", "submission_date": "2026-12-18T23:11:50.836000", "score": 121052},
+    {"team_id": 17385129, "team_name": "Yash & Aneesh & PJ", "submission_date": "2026-12-19T08:38:32.633000", "score": 121291},
+    {"team_id": 17514293, "team_name": "Rauru", "submission_date": "2026-12-19T08:17:42.956000", "score": 121300},
+    {"team_id": 17387314, "team_name": "Elias & Luis & Steven", "submission_date": "2026-12-19T14:17:00.313000", "score": 121361},
+    {"team_id": 17392524, "team_name": "Mateo Llallire Meza", "submission_date": "2026-12-19T14:32:36.113000", "score": 121381},
+    {"team_id": 17398383, "team_name": "Egor Trushin", "submission_date": "2026-12-19T14:02:26.943000", "score": 121453}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-12-19T14:44:33Z",
+  "competition": "santa-2026",
+  "submission_ref": "60117862",
+  "file": "work/refresh-20261219-live/wave88/merged-wave88-datasets.csv",
+  "status": "COMPLETE",
+  "public_score": 124203,
+  "local_score": 124203,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69",
+  "submitted_at_utc": "2026-12-19T14:23:18.390Z",
+  "top1": {
+    "team_id": 17386277,
+    "team_name": "wata",
+    "score": 119490
+  },
+  "verified_gap_to_top1": 4713,
+  "top1_reached": false,
+  "previous_best_submission": "60115948",
+  "audit_reports": [
+    "evals/live-refresh-20261219-wave88.json",
+    "evals/live-refresh-20261219-wave88-all.json",
+    "evals/georgy-bank-row-audit-20261219-wave88.json"
+  ],
+  "status_source": "kaggle competitions submissions santa-2026 --format json --page-size 1",
+  "message": "Wave88 exact-valid frontier: 124203 instructions across all 1000 scored puzzles; scored_0694 reduced from 140 to 139"
+}

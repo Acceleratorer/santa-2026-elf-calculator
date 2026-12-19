@@ -3,6 +3,9 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2026-12-19-wave88.md — Wave88 exact-valid frontier and completed submission 60117862.
+- 2026-12-19-wave87.md — wave87 candidate audit and verified submission 60115948.
+- 2026-12-19-wave86-kernel-audit.md — two refreshed kernel outputs; no frontier change.
 - 2026-12-19-wave81.md — wave81 candidate audit and verified resubmission 60109844.
 - 2026-12-19-wave80.md — wave80 frontier and submission 60108126.
 - 2026-12-19-wave79.md — wave79 frontier and submission 60107494.

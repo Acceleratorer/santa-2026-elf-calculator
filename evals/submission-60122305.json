@@ -5,7 +5,7 @@
   "file": "merged-wave89.csv",
   "submitted_at_utc": "2026-12-19T16:08:02.937000",
   "description": "Wave89 best verified frontier; exact-valid 124203",
-  "status": "SubmissionStatus.COMPLETE",
+  "status": "COMPLETE",
   "public_score": 124203,
   "local_score": 124203,
   "valid": true,

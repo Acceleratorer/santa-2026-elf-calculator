@@ -1,11 +1,13 @@
 ## Latest verified submission — 2026-12-19
 
-Submission **60102725** completed at **124,213**, matching exact replay across
-all 1,000 puzzles. Wave77 found one strict improvement on `scored_0733`; the
-public leader `wata` remains at **119,490**, leaving a **4,723-instruction**
-gap. Top 1 is not reached. See `submission-60102725.json`,
-`replay-20261219-wave77.json`, `live-refresh-20261219-wave77.json`,
-`leaderboard-refresh-20261219T0833Z.json`, and `current-baseline.json`.
+Submission **60106699** completed at **124,210**, matching exact replay across
+all 1,000 puzzles. Wave78 found two strict improvements in Sefa's refreshed
+HyperWalk portfolio; the public leader `wata` remains at **119,490**, leaving a
+**4,720-instruction** gap. A 15-puzzle, 300-second-per-puzzle model-guided
+native pass was byte-identical to its frontier. Top 1 is not reached. See
+`submission-60106699.json`, `replay-20261219-wave78.json`,
+`live-refresh-20261219-wave78.json`, `model-guided-wave78-negative.json`,
+`leaderboard-refresh-20261219T1004Z.json`, and `current-baseline.json`.
 
 ## 2026-12-18 22:34 UTC — best-frontier resubmission 60081036
 

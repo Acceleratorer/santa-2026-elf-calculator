@@ -1,0 +1,122 @@
+{
+  "checked_at_utc": "2026-12-19T10:04:42Z",
+  "model_ref": "sefacicek46/santa-2026-elf-calculator-complexity-predictor/Other/gbr-v1/1",
+  "model_title": "Santa 2026 Elf Calculator Complexity Predictor",
+  "training_frontier_score": 125262,
+  "cross_validation": {
+    "mae_ops": 6.712,
+    "rmse_ops": 9.065,
+    "r2": 0.9773
+  },
+  "model_artifact_sha256": "243e8baa7a7caa3d69b5a69ef7cd01aac19f63ddfbba92f0d854e0e947a9633a",
+  "metrics_artifact_sha256": "675ec5581990af4b1fe43c68da7efa68f0164b55ef7fc311ab51154f859930f0",
+  "residual_adjustment": "model residual minus training-frontier instruction savings already present in current frontier",
+  "selected_puzzles": [
+    {
+      "puzzle_id": "scored_0876",
+      "training_frontier_instructions": 185,
+      "current_instructions": 185,
+      "adjusted_residual_ops": 34.43
+    },
+    {
+      "puzzle_id": "scored_0692",
+      "training_frontier_instructions": 185,
+      "current_instructions": 185,
+      "adjusted_residual_ops": 30.68
+    },
+    {
+      "puzzle_id": "scored_0803",
+      "training_frontier_instructions": 112,
+      "current_instructions": 111,
+      "adjusted_residual_ops": 26.48
+    },
+    {
+      "puzzle_id": "scored_0079",
+      "training_frontier_instructions": 128,
+      "current_instructions": 128,
+      "adjusted_residual_ops": 26.14
+    },
+    {
+      "puzzle_id": "scored_0089",
+      "training_frontier_instructions": 105,
+      "current_instructions": 104,
+      "adjusted_residual_ops": 22.92
+    },
+    {
+      "puzzle_id": "scored_0501",
+      "training_frontier_instructions": 107,
+      "current_instructions": 107,
+      "adjusted_residual_ops": 22.78
+    },
+    {
+      "puzzle_id": "scored_0795",
+      "training_frontier_instructions": 171,
+      "current_instructions": 167,
+      "adjusted_residual_ops": 20.9
+    },
+    {
+      "puzzle_id": "scored_0037",
+      "training_frontier_instructions": 187,
+      "current_instructions": 183,
+      "adjusted_residual_ops": 20.56
+    },
+    {
+      "puzzle_id": "scored_0505",
+      "training_frontier_instructions": 103,
+      "current_instructions": 102,
+      "adjusted_residual_ops": 20.2
+    },
+    {
+      "puzzle_id": "scored_0179",
+      "training_frontier_instructions": 193,
+      "current_instructions": 189,
+      "adjusted_residual_ops": 20.19
+    },
+    {
+      "puzzle_id": "scored_0304",
+      "training_frontier_instructions": 119,
+      "current_instructions": 119,
+      "adjusted_residual_ops": 19.43
+    },
+    {
+      "puzzle_id": "scored_0118",
+      "training_frontier_instructions": 95,
+      "current_instructions": 95,
+      "adjusted_residual_ops": 19.42
+    },
+    {
+      "puzzle_id": "scored_0573",
+      "training_frontier_instructions": 171,
+      "current_instructions": 168,
+      "adjusted_residual_ops": 17.98
+    },
+    {
+      "puzzle_id": "scored_0610",
+      "training_frontier_instructions": 252,
+      "current_instructions": 249,
+      "adjusted_residual_ops": 17.74
+    },
+    {
+      "puzzle_id": "scored_0740",
+      "training_frontier_instructions": 117,
+      "current_instructions": 112,
+      "adjusted_residual_ops": 15.32
+    }
+  ],
+  "optimizer": {
+    "binary": "work/native/elfopt-goodpjw16.exe",
+    "seconds_per_puzzle": 300,
+    "optimized_puzzles": 15,
+    "jobs": 16
+  },
+  "frontier_path": "work/refresh-20261219-live/wave77/merged-wave77.csv",
+  "frontier_score": 124213,
+  "frontier_sha256": "4f3d213ff007b5ad45c6016d95cf70c706df7788abd220e2b484a9d18d5321c1",
+  "output_path": "work/model-guided/wave78-native-300s-15.csv",
+  "output_score": 124213,
+  "output_valid": true,
+  "strict_improvements": 0,
+  "byte_identical_to_frontier": true,
+  "output_sha256": "4f3d213ff007b5ad45c6016d95cf70c706df7788abd220e2b484a9d18d5321c1",
+  "submission_made": false
+}

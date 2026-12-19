@@ -1,0 +1,48 @@
+{
+  "checked_at_utc": "2026-12-19T10:04:42Z",
+  "competition": "santa-2026",
+  "frontier_path": "work/refresh-20261219-live/wave77/merged-wave77.csv",
+  "frontier_score": 124213,
+  "frontier_sha256": "4f3d213ff007b5ad45c6016d95cf70c706df7788abd220e2b484a9d18d5321c1",
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "ref": "sefacicek46/santa-2026-hyperwalk-programs-127988",
+      "path": "work/refresh-20261219-live/wave78/datasets/sefacicek46__hyperwalk-0940/best_programs.csv",
+      "sha256": "d65446d1f1ba5b12d6ceab46c767b0f17167e03c4b7191f36acc3a3a6620e0e7",
+      "score": 124210,
+      "valid": true
+    }
+  ],
+  "invalid_candidate_rows": 0,
+  "skipped_file_count": 0,
+  "strict_row_updates": 2,
+  "selected_rows_from_frontier": 998,
+  "selected_rows_from_candidate": 2,
+  "changes": [
+    {
+      "puzzle_id": "scored_0206",
+      "previous_instructions": 141,
+      "instructions": 140,
+      "source": "work/refresh-20261219-live/wave78/datasets/sefacicek46__hyperwalk-0940/best_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0332",
+      "previous_instructions": 128,
+      "instructions": 126,
+      "source": "work/refresh-20261219-live/wave78/datasets/sefacicek46__hyperwalk-0940/best_programs.csv"
+    }
+  ],
+  "score": 124210,
+  "valid": true,
+  "output_path": "work/refresh-20261219-live/wave78/merged-wave78.csv",
+  "output_sha256": "8a45e96204bdb679614f3c3b98a4b51af079c6b77fb4521093bf548735d7bf6e",
+  "submission_made": true,
+  "submission_ref": "60106699",
+  "kernel_run": {
+    "ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-210",
+    "run_at_utc": "2026-12-19T09:40:27.770000Z",
+    "status": "ERROR",
+    "reason": "Notebook asserted the stale total 124481 but its exact replay computed 124210; no submission.csv was written by that run."
+  }
+}

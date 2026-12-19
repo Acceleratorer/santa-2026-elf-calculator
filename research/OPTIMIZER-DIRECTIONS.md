@@ -1,6 +1,14 @@
 # Optimizer directions
 
-## Current state — 2026-12-19 (Wave88)
+## Current state — 2026-12-19 (Wave89)
+
+- Verified local frontier: **124,203** instructions across all 1,000 scored puzzles; Kaggle submission `60122305` is COMPLETE at the same score.
+- Public leader: `wata` at **119,490**, leaving a **4,713-instruction** gap. Top 1 is not reached.
+- Wave89 found no strict updates across eight complete public CSVs, 23,721 Ghazaros pool programs, or 199 Mikhail feasible-list puzzles. The bounded CP-SAT outputs all have the same SHA-256 as the frontier.
+- `scored_0604` stayed at 104 instructions after the 3,706-value, two-layer 600-second search; `scored_0274` stayed at 129 after the two-layer 240-second search. Increasing the same bounded hub universe did not expose a better program.
+- Evidence: `evals/live-refresh-20261219-wave89.json`, `evals/ghazaros-pool-audit-20261219-wave89.json`, all `evals/mikhail-*-wave89*.json` reports, `evals/submission-60122305.json`, and `evals/leaderboard-refresh-20261219T1618Z.json`.
+
+## Previous state — 2026-12-19 (Wave88)
 
 - Verified local frontier: **124,203** instructions across all 1,000 scored puzzles; Kaggle submission `60117862` is COMPLETE at the same score.
 - Public leader: `wata` at **119,490**, leaving a **4,713-instruction** gap. Top 1 is not reached.
@@ -17,20 +25,20 @@ The refreshed [Goodpjw optimizer dataset](https://www.kaggle.com/datasets/goodpj
 
 ## Next work
 
-1. Recompute the highest residual and live-register-pressure targets from the 124,203 frontier; treat the December 3 puzzle rankings as historical until refreshed.
-2. Test structurally different value-DAG or multi-target construction lineages. The recent public portfolio audit found no new strict rows, so another pass through the same candidates is unlikely to help.
-3. Focus bounded synthesis on high-pressure targets where register scheduling may still add an instruction; the reported 49-register case is a lead to recheck, not a proof of a one-instruction saving.
-4. Keep a practice or held-out validation gate for new search strategies, then exact-replay the full scored portfolio before submission.
-5. When submitting the best frontier, record the local exact score and Kaggle public score separately. Top 1 currently requires **119,490**; the current local frontier remains 4,713 instructions above it.
+1. Prioritize genuinely new construction lineages, portfolio sources, or synthesis methods; repeated bounded CP-SAT over the same incumbent/hub values produced no reduction across the full 199-ID feasible list.
+2. Refresh residual-headroom and register-pressure rankings, then target a different search basin rather than increasing the same hub cap again.
+3. Keep a practice or held-out validation gate for new strategies, then exact-replay all 1,000 scored puzzles before submission.
+4. Keep local exact and Kaggle public scores separate in the record. The top score observed in this refresh is **119,490**; the local frontier is **4,713** instructions above it.
 
 ## Reproducibility
 
 Historical optimizer pilots and their limits are recorded below and in
 `evals/README.md` and `logs/experiment-log.md`. The latest candidate hashes,
 frontier, exact evaluation, submission, and leaderboard are pinned in
-`evals/live-refresh-20261219-wave88-all.json`,
-`evals/submission-60117862.json`,
-`evals/leaderboard-refresh-20261219T1444Z.json`, and
+`evals/live-refresh-20261219-wave89.json`,
+`evals/mikhail-cpsat-wave89.json`,
+`evals/submission-60122305.json`,
+`evals/leaderboard-refresh-20261219T1618Z.json`, and
 `evals/current-baseline.json`. Raw downloads and generated CSVs stay under
 ignored `work/`.
 

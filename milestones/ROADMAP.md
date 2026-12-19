@@ -1,9 +1,16 @@
-## Current status — 2026-12-19 14:44 UTC
+## Current status — 2026-12-19 16:18 UTC
 
-- Exact-valid frontier and Kaggle submission **60117862**: **124,203**, COMPLETE, matching exact evaluation across 1,000 puzzles.
-- Wave88 shortened `scored_0694` from 140 to 139; 23 unique candidate CSVs yielded one strict valid update.
+- Exact-valid frontier and Kaggle submission **60122305**: **124,203**, COMPLETE, matching exact replay across 1,000 puzzles.
+- Wave89 searched all 199 IDs in Mikhail's feasible lists and audited eight public CSVs plus 23,721 pool programs. It found **0 strict row updates**; every output remained byte-identical to the frontier.
 - Current public top 1 is **119,490**, leaving **4,713** instructions. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261219-wave88-all.json`, `evals/submission-60117862.json`, `evals/leaderboard-refresh-20261219T1444Z.json`, and `evals/current-baseline.json`.
+- Evidence: `evals/live-refresh-20261219-wave89.json`, `evals/mikhail-cpsat-wave89.json`, `evals/mikhail-targeted-cpsat-wave89.json`, `evals/mikhail-wide-scored-0604-wave89.json`, `evals/submission-60122305.json`, and `evals/leaderboard-refresh-20261219T1618Z.json`.
+
+## M63 — Search the bounded exact-DAG frontier and submit the best file · complete; no score change
+
+- The 30 longest feasible-list puzzles were searched for up to 60 seconds each; 168 other list entries were searched in three shards for up to 20 seconds each. `scored_0604` (also in the list) and the out-of-list `scored_0274` received two-layer searches capped at 240 seconds; `scored_0604` also received a wider 3,706-value search capped at 600 seconds.
+- No run found a strict row reduction. Every output exact-replayed valid at **124,203** with SHA-256 `6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69`.
+- The user-authorized best file was submitted as Kaggle **60122305**; it is COMPLETE at **124,203**. The live leader `wata` remains at **119,490**; the gap is **4,713**.
+- Evidence: the Wave89 eval reports listed above. Raw CSVs and solver logs remain under ignored `work/refresh-20261219-live/wave89/`.
 
 ## M62 — Submit the verified Wave88 frontier · complete
 

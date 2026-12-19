@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-19T15:47:55Z",
+  "source": "mikhail84/santa-2026-exact (CC0-1.0)",
+  "method": "wide two-layer CP-SAT value-universe search for scored_0604",
+  "frontier": "work/refresh-20261219-live/wave88/merged-wave88-datasets.csv",
+  "frontier_sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69",
+  "frontier_score": 124203,
+  "record": {
+    "puzzle_id": "scored_0604",
+    "incumbent_instructions": 104,
+    "status": "FEASIBLE",
+    "objective": 104.0,
+    "bound": 79.0,
+    "universe_size": 3706,
+    "hubs": 3600,
+    "layers": [
+      1800,
+      1800
+    ],
+    "wall_seconds": 602.261
+  },
+  "score": 124203,
+  "valid": true,
+  "elapsed_seconds": 689.188,
+  "output": "work/refresh-20261219-live/wave89/mikhail-wide-scored-0604.csv",
+  "output_sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69"
+}

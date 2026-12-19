@@ -5,19 +5,30 @@ A small Python toolkit for checking arithmetic programs, comparing public portfo
 ## Current verified frontier
 
 The best exact-valid portfolio is **124,208 instructions** across all 1,000
-scored puzzles. Kaggle submission **60108126** is COMPLETE at the same public
+scored puzzles. Kaggle submission **60109844** is COMPLETE at the same public
 score. Wave80 audited 12 unique candidate files across two passes and found
 one strict valid improvement (`scored_0206`, 140→139) in Goodpjw's
-gap-guided output; the follow-up refresh added no further rows. The current
+gap-guided output; wave81's three-pass refresh added no shorter rows. The current
 Kaggle CLI leaderboard shows wata at **119,490**, leaving **4,718
 instructions**; top 1 is not reached. Evidence: `evals/current-baseline.json`,
 `evals/live-refresh-20261219-wave80-summary.json`,
 `evals/replay-20261219-wave80.json`, `evals/submission-60108126.json`, and
-`evals/leaderboard-refresh-20261219T1033Z.json`.
+`evals/submission-60109844.json`, and
+`evals/leaderboard-refresh-20261219T1119Z.json`.
+
+The latest wave81 scan checked six unique public candidates across three
+passes and found no shorter valid row. The exact-valid frontier was resubmitted
+as **60109844**, which is COMPLETE at 124,208. See
+`evals/live-refresh-20261219-wave81-summary.json` and
+`evals/submission-60109844.json`.
 
 ## 2026-12-19 wave80 frontier and submission
 
 The refreshed public pool supplied `scored_0206` at 139 instructions, lowering the verified total from 124,209 to **124,208**. Kaggle submission **60108126** is COMPLETE and matches exact replay. The public leader remains at 119,490; the gap is **4,718** instructions.
+
+## 2026-12-19 wave81 follow-up scan
+
+Six unique refreshed public candidates added no shorter row, so the exact-valid frontier remains **124,208**. The verified best was resubmitted as Kaggle **60109844**, COMPLETE at 124,208.
 
 ## 2026-12-19 wave79 frontier and submission
 

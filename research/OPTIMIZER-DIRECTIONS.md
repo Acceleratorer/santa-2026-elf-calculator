@@ -1,9 +1,10 @@
-## Current checkpoint — 2026-12-19 10:38 UTC
+## Current checkpoint — 2026-12-19 11:19 UTC
 
-- Verified frontier: **124,208**; Kaggle submission `60108126` is COMPLETE and matches exact replay.
+- Verified frontier: **124,208**; Kaggle submission `60109844` is COMPLETE and matches exact replay.
 - The refreshed Goodpjw gap-guided portfolio supplied `scored_0206` at 139 instructions. A later Sefa, Ozertuu, and Dennis refresh supplied no further strict row.
 - A 15-puzzle complexity-model-guided native pass over wave78's high-residual rows found no gain; see `evals/model-guided-wave78-negative.json`.
 - Top 1 is **119,490**, leaving a **4,718-instruction** gap. Continue with new value-DAG construction lineages and stronger synthesis states.
+- Wave81 checked six unique portfolios across three passes, including completed Ghazaros and Viktor kernels; no strict improvements, invalid rows, or skipped files were found. The verified best frontier was resubmitted. See `evals/live-refresh-20261219-wave81-summary.json`.
 
 
 ## 2026-12-03 12:46 UTC — new research gate

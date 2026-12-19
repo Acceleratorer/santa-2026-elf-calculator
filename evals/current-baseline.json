@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T10:38:04Z",
+  "checked_at_utc": "2026-12-19T11:19:15Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 124208,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261219-wave80-summary.json",
+  "latest_refresh": "evals/live-refresh-20261219-wave81-summary.json",
   "current_frontier": {
     "score": 124208,
     "output_path": "work/refresh-20261219-live/wave80/merged-wave80-final.csv",
@@ -2398,9 +2398,10 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-19T10:33:42Z",
+    "checked_at_utc": "2026-12-19T11:19:15Z",
+    "competition": "santa-2026",
     "source": "Kaggle CLI",
-    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 3 --format json",
+    "command": "kaggle competitions leaderboard santa-2026 --show --page-size 5 --format json",
     "top3": [
       {
         "team_name": "wata",
@@ -2421,6 +2422,38 @@
         "submission_date": "2026-12-14T23:03:01.796000"
       }
     ],
+    "top5": [
+      {
+        "team_name": "wata",
+        "score": 119490,
+        "team_id": 17386277,
+        "submission_date": "2026-12-18T08:38:26.503000"
+      },
+      {
+        "team_name": "67",
+        "score": 119500,
+        "team_id": 17432876,
+        "submission_date": "2026-12-18T15:45:24.350000"
+      },
+      {
+        "team_name": "KaizaburoChubachi",
+        "score": 120300,
+        "team_id": 17386520,
+        "submission_date": "2026-12-14T23:03:01.796000"
+      },
+      {
+        "team_name": "Los Santas",
+        "score": 120887,
+        "team_id": 17405703,
+        "submission_date": "2026-12-19T10:51:04.563000"
+      },
+      {
+        "team_name": "thoth",
+        "score": 121052,
+        "team_id": 17422830,
+        "submission_date": "2026-12-18T23:11:50.836000"
+      }
+    ],
     "best_score": 119490,
     "second_score": 119500,
     "third_score": 120300,
@@ -2435,17 +2468,17 @@
   "raw_data_committed": false,
   "submission_made": true,
   "latest_submission": {
-    "checked_at_utc": "2026-12-19T10:38:04Z",
+    "checked_at_utc": "2026-12-19T11:19:15Z",
     "competition": "santa-2026",
-    "submission_ref": "60108126",
-    "file": "work/refresh-20261219-live/wave80/merged-wave80-final.csv",
+    "submission_ref": "60109844",
+    "file": "work/refresh-20261219-live/wave81/merged-wave81-final.csv",
     "status": "COMPLETE",
     "public_score": 124208,
     "local_score": 124208,
     "exact_replay_matches": true,
     "valid": true,
     "sha256": "42f0eb4b26801c7d87ef3c5636357f2a701f9d13add5244981983fd8b7e11180",
-    "submitted_at_utc": "2026-12-19T10:32:58.460000Z",
+    "submitted_at_utc": "2026-12-19T11:17:50.900000Z",
     "top1": {
       "teamId": 17386277,
       "teamName": "wata",
@@ -2454,13 +2487,37 @@
     },
     "verified_gap_to_top1": 4718,
     "top1_reached": false,
-    "message": "Wave80 verified best frontier; exact replay 124208 across 1000 puzzles",
-    "ref": "60108126",
-    "status_checked_at_utc": "2026-12-19T10:38:04Z"
+    "message": "Wave81 verified best frontier: 124208 instructions; exact replay valid across 1000 puzzles",
+    "ref": "60109844",
+    "status_checked_at_utc": "2026-12-19T11:19:15Z"
   },
   "submissions": [
     {
-      "checked_at_utc": "2026-12-19T10:38:04Z",
+      "checked_at_utc": "2026-12-19T11:19:15Z",
+      "competition": "santa-2026",
+      "submission_ref": "60109844",
+      "file": "work/refresh-20261219-live/wave81/merged-wave81-final.csv",
+      "status": "COMPLETE",
+      "public_score": 124208,
+      "local_score": 124208,
+      "exact_replay_matches": true,
+      "valid": true,
+      "sha256": "42f0eb4b26801c7d87ef3c5636357f2a701f9d13add5244981983fd8b7e11180",
+      "submitted_at_utc": "2026-12-19T11:17:50.900000Z",
+      "top1": {
+        "teamId": 17386277,
+        "teamName": "wata",
+        "submissionDate": "2026-12-18T08:38:26.503000",
+        "score": "119490"
+      },
+      "verified_gap_to_top1": 4718,
+      "top1_reached": false,
+      "message": "Wave81 verified best frontier: 124208 instructions; exact replay valid across 1000 puzzles",
+      "ref": "60109844",
+      "status_checked_at_utc": "2026-12-19T11:19:15Z"
+    },
+    {
+      "checked_at_utc": "2026-12-19T11:06:57Z",
       "competition": "santa-2026",
       "submission_ref": "60108126",
       "file": "work/refresh-20261219-live/wave80/merged-wave80-final.csv",
@@ -2481,7 +2538,7 @@
       "top1_reached": false,
       "message": "Wave80 verified best frontier; exact replay 124208 across 1000 puzzles",
       "ref": "60108126",
-      "status_checked_at_utc": "2026-12-19T10:38:04Z"
+      "status_checked_at_utc": "2026-12-19T11:06:57Z"
     },
     {
       "ref": "60107494",
@@ -3271,7 +3328,8 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-19T10:33:42Z",
+    "checked_at_utc": "2026-12-19T11:19:15Z",
+    "competition": "santa-2026",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 5 --format json",
     "top3": [
@@ -3294,6 +3352,38 @@
         "submission_date": "2026-12-14T23:03:01.796000"
       }
     ],
+    "top5": [
+      {
+        "team_name": "wata",
+        "score": 119490,
+        "team_id": 17386277,
+        "submission_date": "2026-12-18T08:38:26.503000"
+      },
+      {
+        "team_name": "67",
+        "score": 119500,
+        "team_id": 17432876,
+        "submission_date": "2026-12-18T15:45:24.350000"
+      },
+      {
+        "team_name": "KaizaburoChubachi",
+        "score": 120300,
+        "team_id": 17386520,
+        "submission_date": "2026-12-14T23:03:01.796000"
+      },
+      {
+        "team_name": "Los Santas",
+        "score": 120887,
+        "team_id": 17405703,
+        "submission_date": "2026-12-19T10:51:04.563000"
+      },
+      {
+        "team_name": "thoth",
+        "score": 121052,
+        "team_id": 17422830,
+        "submission_date": "2026-12-18T23:11:50.836000"
+      }
+    ],
     "best_score": 119490,
     "second_score": 119500,
     "third_score": 120300,
@@ -3306,7 +3396,7 @@
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261219T1033Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261219T1119Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -4239,5 +4329,29 @@
     "submission_made": true,
     "submission_ref": "60108126",
     "checked_at_utc": "2026-12-19T10:37:39Z"
+  },
+  "latest_wave81": {
+    "record": "evals/live-refresh-20261219-wave81-summary.json",
+    "initial_audit": "evals/live-refresh-20261219-wave81.json",
+    "followup_audit": "evals/live-refresh-20261219-wave81-final.json",
+    "candidate_files_unique": 6,
+    "candidate_file_checks": 12,
+    "duplicate_followup_files": 6,
+    "audit_passes": 3,
+    "skipped_file_count": 0,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "frontier_score": 124208,
+    "score": 124208,
+    "valid": true,
+    "output_sha256": "42f0eb4b26801c7d87ef3c5636357f2a701f9d13add5244981983fd8b7e11180",
+    "submission_made": true,
+    "latest_submission_ref": "60109844",
+    "submission_status": "COMPLETE",
+    "submission_public_score": 124208,
+    "top1_score": 119490,
+    "gap_to_top1": 4718,
+    "top1_reached": false,
+    "checked_at_utc": "2026-12-19T11:19:15Z"
   }
 }

@@ -1,6 +1,14 @@
 # Research sources
 
-Last checked 2026-12-19 10:38 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-19 11:19 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-19 wave81 public refresh
+
+- The refreshed [Jinusun register-wall atlas](https://www.kaggle.com/code/jinusun/santa-2026-lb-124-208-register-wall-atlas), [OpPrime six-program portfolio](https://www.kaggle.com/code/farshidamira/opprime-six-public-programs-in-1-place), and [Borui live-intel frontier](https://www.kaggle.com/code/boruikang/santa-2026-live-intel-frontier-lb-124-208) outputs supplied no shorter valid row.
+- The [Ishan frontier dataset](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs) was refreshed and its program file duplicated an already audited artifact. The two initial passes found no strict updates; the expanded three-pass audit covered six unique candidate files.
+- The completed [Ghazaros verified-merge kernel](https://www.kaggle.com/code/ghazarosbarseghyan91/santa-2026-verified-merge) and [Viktor search kernel](https://www.kaggle.com/code/viktorbarbarich/100k-is-probably-out-of-reach-trying-to-prove-it) each produced a valid 124,208 portfolio. Neither added a strict row; the expanded three-pass audit covered six unique CSVs.
+- The [community report on O(1) DAG search](https://www.kaggle.com/competitions/santa-2026/discussion/769588) supports testing new construction lineages rather than repeating local polishing; prioritize structurally different seeds.
+- Evidence: [`evals/live-refresh-20261219-wave81-summary.json`](../evals/live-refresh-20261219-wave81-summary.json), [`evals/live-refresh-20261219-wave81.json`](../evals/live-refresh-20261219-wave81.json), [`evals/live-refresh-20261219-wave81-final.json`](../evals/live-refresh-20261219-wave81-final.json), and [`evals/submission-60109844.json`](../evals/submission-60109844.json).
 
 ## 2026-12-19 wave80 public refresh
 

@@ -1,6 +1,13 @@
 # Research sources
 
-Last checked 2026-12-19 13:14 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-19 13:46 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-19 wave87 frontier
+
+- [Ozertuu — Open Frontier LB 124,204](https://www.kaggle.com/code/ozertuu/santa-2026-open-frontier-lb-124-204) supplied the strict `scored_0350` reduction (50→48); the merged portfolio is exact-valid at **124,204**.
+- The refreshed [Borui live-intel frontier](https://www.kaggle.com/code/boruikang/santa-2026-live-intel-frontier-lb-124-206) and [Sameer intermediate-disappearance search](https://www.kaggle.com/code/sameershaikh27/santa-2026-can-one-intermediate-disappear) added no shorter rows.
+- Kaggle submission **60115948** is COMPLETE at 124,204. The CLI leaderboard still has `wata` at **119,490**, leaving a verified gap of **4,714**. Top 1 is not reached.
+- Evidence: [`evals/live-refresh-20261219-wave87.json`](../evals/live-refresh-20261219-wave87.json), [`evals/submission-60115948.json`](../evals/submission-60115948.json), and [`evals/leaderboard-refresh-20261219T1346Z.json`](../evals/leaderboard-refresh-20261219T1346Z.json).
 
 ## 2026-12-19 wave84–85 live refresh
 

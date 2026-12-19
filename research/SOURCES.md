@@ -1,8 +1,15 @@
 # Research sources
 
-Last checked 2026-12-19 13:46 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-19 14:44 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/public-audit-inputs.json`, and the latest harvest records under `evals/`.
 
-## 2026-12-19 wave87 frontier
+## 2026-12-19 wave88 frontier (current)
+
+- [Dennis — Public Program Portfolio](https://www.kaggle.com/code/dennis6886/santa-2026-public-program-portfolio) supplied the strict `scored_0694` reduction (140→139); the merged portfolio is exact-valid at **124,203**.
+- The full audit covered 23 unique CSV artifacts. The refreshed HyperWalk output added no shorter row; the duplicate-ID Georgy bank was separately scanned and added no valid improvement.
+- Kaggle submission **60117862** is COMPLETE at **124,203**. The CLI leaderboard has `wata` at **119,490**, leaving a verified gap of **4,713**. Top 1 is not reached.
+- Evidence: [`evals/live-refresh-20261219-wave88-all.json`](../evals/live-refresh-20261219-wave88-all.json), [`evals/georgy-bank-row-audit-20261219-wave88.json`](../evals/georgy-bank-row-audit-20261219-wave88.json), [`evals/submission-60117862.json`](../evals/submission-60117862.json), and [`evals/leaderboard-refresh-20261219T1444Z.json`](../evals/leaderboard-refresh-20261219T1444Z.json).
+
+## 2026-12-19 wave87 frontier (previous)
 
 - [Ozertuu — Open Frontier LB 124,204](https://www.kaggle.com/code/ozertuu/santa-2026-open-frontier-lb-124-204) supplied the strict `scored_0350` reduction (50→48); the merged portfolio is exact-valid at **124,204**.
 - The refreshed [Borui live-intel frontier](https://www.kaggle.com/code/boruikang/santa-2026-live-intel-frontier-lb-124-206) and [Sameer intermediate-disappearance search](https://www.kaggle.com/code/sameershaikh27/santa-2026-can-one-intermediate-disappear) added no shorter rows.

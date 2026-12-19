@@ -7,9 +7,10 @@ in the feasible list) in a targeted search capped at 240 seconds. The
 out-of-list `scored_0274` also received a 240-second search; `scored_0604`
 received a wider 600-second search. All candidate
 portfolios exact-replayed valid at **124,203** and remained byte-identical to
-the existing frontier. Kaggle submission **60122305** is COMPLETE at the same
-public score; `wata` remains first at **119,490**, leaving a **4,713-point**
-gap. Top 1 is not reached.
+the existing frontier. The exact artifact was resubmitted on request as Kaggle
+submission **60123722**, COMPLETE at **124,203**, with the same SHA-256 as
+submission 60122305. `wata` remains first at **119,490**, leaving a
+**4,713-point** gap. Top 1 is not reached.
 
 Evidence: [`live-refresh-20261219-wave89.json`](live-refresh-20261219-wave89.json),
 [`ghazaros-pool-audit-20261219-wave89.json`](ghazaros-pool-audit-20261219-wave89.json),
@@ -17,8 +18,9 @@ Evidence: [`live-refresh-20261219-wave89.json`](live-refresh-20261219-wave89.jso
 [`mikhail-targeted-cpsat-wave89.json`](mikhail-targeted-cpsat-wave89.json),
 [`mikhail-wide-scored-0604-wave89.json`](mikhail-wide-scored-0604-wave89.json),
 the three `mikhail-remaining-wave89-shard-*.json` reports,
+[`submission-60123722.json`](submission-60123722.json),
 [`submission-60122305.json`](submission-60122305.json), and
-[`leaderboard-refresh-20261219T1618Z.json`](leaderboard-refresh-20261219T1618Z.json).
+[`leaderboard-refresh-20261219T1645Z.json`](leaderboard-refresh-20261219T1645Z.json).
 
 ## Previous verified submission — 2026-12-19 (Wave88)
 

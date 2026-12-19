@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-12-19T16:45:12Z",
+  "competition": "santa-2026",
+  "submission_id": 60123722,
+  "file": "santa-2026-best-124203-wave89.csv",
+  "submitted_at_utc": "2026-12-19T16:44:01.747Z",
+  "description": "Best verified exact-valid portfolio resubmitted per user request; Wave89 score 124203",
+  "status": "COMPLETE",
+  "public_score": 124203,
+  "local_score": 124203,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "6ade98a8393b0a1e6937446bd4716c0473d0faeb39933bc2d4a30bd5e8e48d69",
+  "previous_best_submission": 60122305,
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20261219T1645Z.json"
+}

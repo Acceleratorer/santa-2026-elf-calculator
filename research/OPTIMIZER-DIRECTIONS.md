@@ -1,9 +1,10 @@
-## Current checkpoint — 2026-12-19 10:04 UTC
+## Current checkpoint — 2026-12-19 10:38 UTC
 
-- Verified frontier: **124,210**; Kaggle submission `60106699` is COMPLETE and matches exact replay.
-- The refreshed Sefa HyperWalk dataset supplied two strict rows; exact merge evidence is in `evals/live-refresh-20261219-wave78.json`.
-- The Sefa complexity predictor (trained on the 125,262 frontier, CV MAE 6.712) was used to rank its 15 highest positive residual puzzles after adjusting for improvements already made. A 300-second native pass found no strict reductions and returned a byte-identical file (`evals/model-guided-wave78-negative.json`).
-- Top 1 is **119,490**, leaving a **4,720-instruction** gap. Continue with new value-DAG construction lineages and stronger synthesis states rather than repeating the same short local-search pass.
+- Verified frontier: **124,208**; Kaggle submission `60108126` is COMPLETE and matches exact replay.
+- The refreshed Goodpjw gap-guided portfolio supplied `scored_0206` at 139 instructions. A later Sefa, Ozertuu, and Dennis refresh supplied no further strict row.
+- A 15-puzzle complexity-model-guided native pass over wave78's high-residual rows found no gain; see `evals/model-guided-wave78-negative.json`.
+- Top 1 is **119,490**, leaving a **4,718-instruction** gap. Continue with new value-DAG construction lineages and stronger synthesis states.
+
 
 ## 2026-12-03 12:46 UTC — new research gate
 

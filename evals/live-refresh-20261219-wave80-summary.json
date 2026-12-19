@@ -1,0 +1,50 @@
+{
+  "checked_at_utc": "2026-12-19T10:37:39Z",
+  "competition": "santa-2026",
+  "frontier_path": "work/refresh-20261219-live/wave79/merged-wave79-final.csv",
+  "frontier_score": 124209,
+  "frontier_sha256": "d52a75cf701cbd7148e16030d4cfb4c9df60e4c66f5fcb4c483ce25f4666e0c2",
+  "initial_audit": "evals/live-refresh-20261219-wave80.json",
+  "followup_audit": "evals/live-refresh-20261219-wave80-final.json",
+  "audit_passes": 2,
+  "candidate_files_unique": 12,
+  "candidate_file_checks": 20,
+  "duplicate_followup_files": 8,
+  "invalid_candidate_rows": 0,
+  "skipped_file_count": 0,
+  "strict_row_updates": 1,
+  "changes": [
+    {
+      "puzzle_id": "scored_0206",
+      "previous_instructions": 140,
+      "instructions": 139,
+      "source": "work/refresh-20261219-live/wave80/kernels/goodpjw2008__gap-guided-124-208/submission.csv",
+      "source_ref": "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-208"
+    }
+  ],
+  "followup_result": {
+    "candidate_refs": [
+      "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-208",
+      "ozertuu/santa-2026-open-frontier-lb-124-208",
+      "dennis6886/santa-2026-public-program-portfolio",
+      "goodpjw2008/santa-2026-dag-lns-programs",
+      "sefacicek46/santa-2026-hyperwalk-programs-127988",
+      "ozertuu/santa-2026-sota-portfolio-programs"
+    ],
+    "status": "COMPLETE",
+    "strict_row_updates": 0,
+    "byte_identical_to_prior_candidate": true
+  },
+  "score": 124208,
+  "valid": true,
+  "output_path": "work/refresh-20261219-live/wave80/merged-wave80-final.csv",
+  "output_sha256": "42f0eb4b26801c7d87ef3c5636357f2a701f9d13add5244981983fd8b7e11180",
+  "submission_made": true,
+  "submission_ref": "60108126",
+  "top1": {
+    "team_name": "wata",
+    "score": 119490
+  },
+  "verified_gap_to_top1": 4718,
+  "top1_reached": false
+}

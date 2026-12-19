@@ -4,15 +4,24 @@ A small Python toolkit for checking arithmetic programs, comparing public portfo
 
 ## Current verified frontier
 
-The best exact-valid portfolio is **124,210 instructions** across all 1,000
-scored puzzles. Kaggle submission **60106699** is COMPLETE at the same public
-score. The refreshed Sefa HyperWalk portfolio supplied two strict valid
-improvements (`scored_0206`, 141→140; `scored_0332`, 128→126). The current
-Kaggle CLI leaderboard shows wata at **119,490**, leaving **4,720
+The best exact-valid portfolio is **124,208 instructions** across all 1,000
+scored puzzles. Kaggle submission **60108126** is COMPLETE at the same public
+score. Wave80 audited 12 unique candidate files across two passes and found
+one strict valid improvement (`scored_0206`, 140→139) in Goodpjw's
+gap-guided output; the follow-up refresh added no further rows. The current
+Kaggle CLI leaderboard shows wata at **119,490**, leaving **4,718
 instructions**; top 1 is not reached. Evidence: `evals/current-baseline.json`,
-`evals/live-refresh-20261219-wave78.json`, `evals/replay-20261219-wave78.json`,
-`evals/submission-60106699.json`, and
-`evals/leaderboard-refresh-20261219T1004Z.json`.
+`evals/live-refresh-20261219-wave80-summary.json`,
+`evals/replay-20261219-wave80.json`, `evals/submission-60108126.json`, and
+`evals/leaderboard-refresh-20261219T1033Z.json`.
+
+## 2026-12-19 wave80 frontier and submission
+
+The refreshed public pool supplied `scored_0206` at 139 instructions, lowering the verified total from 124,209 to **124,208**. Kaggle submission **60108126** is COMPLETE and matches exact replay. The public leader remains at 119,490; the gap is **4,718** instructions.
+
+## 2026-12-19 wave79 frontier and submission
+
+The refreshed public pool supplied `scored_0157` at 139 instructions, lowering the verified total from 124,210 to **124,209**. Kaggle submission **60107494** is COMPLETE and matches exact replay. The public leader remains at 119,490; the gap is **4,719** instructions.
 
 ## 2026-12-19 wave78 frontier and submission
 

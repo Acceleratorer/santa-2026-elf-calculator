@@ -1,6 +1,11 @@
 # Research sources
 
-Last checked 2026-12-11 21:40 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+Last checked 2026-12-19 08:33 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in evals/current-baseline.json, evals/public-audit-inputs.json, and the latest harvest records under evals.
+
+## 2026-12-19 wave77 public refresh
+
+- The refreshed [Ghazaros KG-state dataset](https://www.kaggle.com/datasets/ghazarosbarseghyan91/santa-2026-kg-state) supplied `scored_0733` at 85 instructions, one below the prior 86-instruction row.
+- The 17-file audit and selected frontier are recorded in [`evals/live-refresh-20261219-wave77.json`](../evals/live-refresh-20261219-wave77.json); the submission and exact replay are in [`evals/submission-60102725.json`](../evals/submission-60102725.json) and [`evals/replay-20261219-wave77.json`](../evals/replay-20261219-wave77.json).
 
 ## 2026-12-11 wave19 public refresh
 

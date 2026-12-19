@@ -1,0 +1,57 @@
+{
+  "checked_at_utc": "2026-12-19T12:24:24Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier": {
+    "path": "work/refresh-20261219-live/wave82/merged-wave82-final.csv",
+    "score": 124207,
+    "sha256": "b4c6b0c0613d4a613b1b399096e18f1ff4f9d4a1c845213697550a2102f82afa"
+  },
+  "optimizer": {
+    "runner": "tools/native_optimize.py",
+    "source": "work/refresh-20261219-live/wave82/datasets/goodpjw-1147/elfopt.cpp",
+    "source_sha256": "16f12d4963acfe795f89f9632e941fb1aea9d8d8de55ac958a45b17a02881db2",
+    "binary": "work/refresh-20261219-live/wave82/native/elfopt.exe",
+    "binary_sha256": "deb9238a69396b6d09b5f420c2d55287336370fc54c48949390c21c51abb16bf",
+    "target": "300 longest programs",
+    "seconds_per_puzzle": 25,
+    "jobs": 16,
+    "extra_args": "--construct 3 --cmax 5 --crand 3 --kicks 2 --hall 1"
+  },
+  "run": {
+    "started_local": "2026-12-19T18:53:00+07:00",
+    "interrupted_local": "2026-12-19T19:18:09+07:00",
+    "elapsed_minutes": 25,
+    "status": "interrupted_without_complete_candidate",
+    "active_workers_at_stop": 16,
+    "candidate_file_created": false,
+    "accepted_native_improvements": 0,
+    "reason": "All worker processes remained active past the 25-minute bound; the run was interrupted before the runner produced a complete candidate CSV."
+  },
+  "exact_replay": {
+    "path": "work/refresh-20261219-live/wave82/merged-wave82-final.csv",
+    "valid": true,
+    "puzzle_count": 1000,
+    "total_instructions": 124207,
+    "invalid_programs": 0,
+    "sha256": "b4c6b0c0613d4a613b1b399096e18f1ff4f9d4a1c845213697550a2102f82afa"
+  },
+  "submission": {
+    "ref": "60112477",
+    "file": "merged-wave82-final.csv",
+    "status": "COMPLETE",
+    "public_score": 124207,
+    "local_score": 124207,
+    "exact_replay_matches": true,
+    "submitted_at_utc": "2026-12-19T12:19:52.320000Z",
+    "duplicates_previous_best": "60111108"
+  },
+  "leaderboard": {
+    "checked_at_utc": "2026-12-19T12:24:24Z",
+    "source": "Kaggle CLI",
+    "top_team": "wata",
+    "top_score": 119490,
+    "gap": 4717,
+    "top1_reached": false
+  }
+}

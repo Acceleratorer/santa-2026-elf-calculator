@@ -1,4 +1,19 @@
-## Latest verified submission — 2026-12-19
+## Latest verified submission — 2026-12-19 (Wave83)
+
+Kaggle submission **60112477** completed at **124,207**, matching exact replay
+across all 1,000 scored puzzles. It resubmits the Wave82 frontier after the
+bounded native search did not finish and produced no candidate file. The
+public leader `wata` remains at **119,490**, leaving a **4,717-instruction**
+gap; top 1 is not reached. See `native-optimizer-20261219-wave83.json`,
+`submission-60112477.json`, and `live-refresh-20261219-wave82-final.json`.
+
+Wave82's public refresh supplied one strict exact-valid reduction on
+`scored_0934` (133→132), lowering the frontier from 124,208 to **124,207**.
+Submission **60111108** is COMPLETE at that score. See
+`live-refresh-20261219-wave82.json`, `live-refresh-20261219-wave82-final.json`,
+`ghazaros-pool-audit-20261219-wave82.json`, and the Wave83 frontier report.
+
+## Prior verified frontier — 2026-12-19 (Wave81)
 
 Submission **60109844** completed at **124,208**, matching exact replay across
 all 1,000 puzzles. Wave81's three-pass audit covered six unique portfolios,

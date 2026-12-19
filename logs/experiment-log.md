@@ -1,3 +1,18 @@
+## 2026-12-19 12:19 UTC — wave83 verified best-frontier submission 60112477
+
+- The native Goodpjw optimizer was launched on the 300 longest programs with 16 workers, three construction attempts, and 25 seconds of local search per puzzle. All workers remained active after 25 minutes, so the run was interrupted; it produced no complete candidate CSV and no accepted native changes.
+- Exact replay of the Wave82 frontier passed all 1,000 puzzles at **124,207** instructions; SHA-256 `b4c6b0c0613d4a613b1b399096e18f1ff4f9d4a1c845213697550a2102f82afa`.
+- Authorized submission **60112477** returned COMPLETE at **124,207**, matching replay. It duplicates the previous best submission **60111108**.
+- The refreshed CLI leaderboard keeps `wata` first at **119,490**, a **4,717-instruction** gap. Top 1 is not reached.
+- Evidence: `evals/native-optimizer-20261219-wave83.json`, `evals/submission-60112477.json`, and `evals/live-refresh-20261219-wave82-final.json`.
+
+## 2026-12-19 11:50 UTC — wave82 public refresh and frontier 60111108
+
+- The 21-portfolio candidate audit supplied one strict valid reduction: `scored_0934` 133→132.
+- The merged frontier exact-replayed at **124,207** across 1,000 puzzles; SHA-256 `b4c6b0c0613d4a613b1b399096e18f1ff4f9d4a1c845213697550a2102f82afa`.
+- Kaggle submission **60111108** is COMPLETE at **124,207**. The current public leader at the next check was `wata` at **119,490**.
+- Evidence: `evals/live-refresh-20261219-wave82.json`, `evals/live-refresh-20261219-wave82-final.json`, and `evals/ghazaros-pool-audit-20261219-wave82.json`.
+
 ## 2026-12-19 07:54 UTC — wave75 frontier and submission 60100893
 
 Wave75’s refreshed public portfolios supplied **52 strict exact-valid row

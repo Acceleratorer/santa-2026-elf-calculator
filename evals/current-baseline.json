@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T17:36:30Z",
+  "checked_at_utc": "2026-12-19T18:34:35Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,31 +9,33 @@
   "verified_local_score": 124199,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261219-wave91.json",
+  "latest_refresh": "evals/live-refresh-20261219-wave93.json",
   "current_frontier": {
     "score": 124199,
-    "output_path": "work/refresh-20261219-live/wave91/merged-wave91.csv",
+    "output_path": "work/refresh-20261219-live/wave93/merged-wave93.csv",
     "output_sha256": "0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
-    "strict_improvements": 1,
-    "changed_puzzles_count": 1,
-    "source_version": "2026-12-19 Wave91 public-kernel refresh; Goodpjw gap-guided GPU rebuild",
+    "strict_improvements": 0,
+    "changed_puzzles_count": 0,
+    "source_version": "2026-12-19 Wave93 public refresh and constructor pilot; no strict updates",
     "source_refs": [
-      "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-199",
-      "evals/live-refresh-20261219-wave90.json"
+      "evals/live-refresh-20261219-wave92.json",
+      "evals/live-refresh-20261219-wave93.json",
+      "evals/constructor-pilot-20261219-wave93.json",
+      "evals/live-refresh-20261219-wave91.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-19T17:36:30Z",
+    "checked_at_utc": "2026-12-19T18:34:35Z",
     "competition": "santa-2026",
-    "submission_ref": "60125259",
-    "file": "work/submission-staging/santa-2026-best-124199-wave91.csv",
+    "submission_ref": "60127383",
+    "file": "work/refresh-20261219-live/wave93/merged-wave93.csv",
     "status": "COMPLETE",
     "public_score": 124199,
     "local_score": 124199,
     "exact_replay_matches": true,
     "valid": true,
     "sha256": "0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
-    "submitted_at_utc": "2026-12-19T17:29:29.457Z",
+    "submitted_at_utc": "2026-12-19T18:34:22.253Z",
     "top1": {
       "teamId": 17386277,
       "teamName": "wata",
@@ -41,21 +43,21 @@
     },
     "verified_gap_to_top1": 4709,
     "top1_reached": false,
-    "message": "Wave91 improved scored_0658 from 158 to 157; exact replay and Kaggle score match",
-    "ref": "60125259",
-    "status_checked_at_utc": "2026-12-19T17:36:30Z",
-    "previous_best_submission": "60124820",
-    "audit_report": "evals/live-refresh-20261219-wave91.json",
-    "replay_report": "evals/replay-20261219-wave91.json",
-    "record": "evals/submission-60125259.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261219T1736Z.json"
+    "message": "Wave93 found no improvement; after the constructor pilot, per user request submitted the exact best file, which matches exact replay",
+    "ref": "60127383",
+    "status_checked_at_utc": "2026-12-19T18:34:35Z",
+    "previous_best_submission": "60126808",
+    "audit_report": "evals/live-refresh-20261219-wave93.json",
+    "replay_report": "evals/replay-20261219-wave93.json",
+    "record": "evals/submission-60127383.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261219T1834Z.json"
   },
   "public_leader": {
     "team_name": "wata",
     "score": 119490,
     "verified_gap": 4709,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261219T1736Z.json"
+    "record": "evals/leaderboard-refresh-20261219T1834Z.json"
   },
   "public_candidate_replays": [
     {

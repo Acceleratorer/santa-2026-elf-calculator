@@ -1,6 +1,19 @@
 # Optimizer directions
 
-## Current state — 2026-12-19 (Wave89)
+## Current state — 2026-12-19 (Wave93)
+
+- Exact-valid frontier: **124,199** across all 1,000 puzzles; final post-pilot Kaggle submission **60127383** is COMPLETE at the same score.
+- Public leader: `wata` at **119,490**, leaving a **4,709** gap. Top 1 is not reached.
+- Waves92–93 audited 22 unique refreshed public portfolios with zero strict updates. An MIT C++ constructor pilot on the 80 longest rows returned valid programs but no row shorter than the frontier; its panel averaged 10.35 instructions/target.
+- Evidence: `evals/live-refresh-20261219-wave92.json`, `evals/live-refresh-20261219-wave93.json`, `evals/constructor-pilot-20261219-wave93.json`, `evals/submission-60127383.json`, and `evals/leaderboard-refresh-20261219T1834Z.json`.
+
+### Next work
+
+1. Explore a different value-generation basin with explicit cross-target reuse; repeated portfolio merges and incumbent-only search have saturated.
+2. Use a held-out hard panel before scaling, then exact-replay all 1,000 puzzles and submit only a valid frontier.
+3. Preserve source attribution. Kaggle discussion 766518 raised prize-eligibility questions about reusing public instruction sequences; do not describe eligibility as settled.
+
+## Previous state — 2026-12-19 (Wave89)
 
 - Verified local frontier: **124,203** instructions across all 1,000 scored puzzles; Kaggle submission `60122305` is COMPLETE at the same score.
 - Public leader: `wata` at **119,490**, leaving a **4,713-instruction** gap. Top 1 is not reached.

@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-12-19T18:28:00Z",
+  "source": {
+    "repository": "https://github.com/cataluna84/santa-2026-elf-calculator",
+    "commit": "212f9f3b4733f461eafd9acf2ba742fe8f7366c3",
+    "license": "MIT",
+    "local_path": "work/research/cataluna-cleanroom/cpp/constructor"
+  },
+  "experiment": "C++ constructor pilot on the 80 longest current frontier rows",
+  "command": "g++ -O3 -march=native -std=c++20 -fopenmp -Wall -Wextra -Wpedantic; constructor --threads 4 --budget-ms 1500 --save-top-k 0",
+  "input_frontier": "work/refresh-20261219-live/wave91/merged-wave91.csv",
+  "input_score": 124199,
+  "puzzles_requested": 80,
+  "puzzles_valid": 80,
+  "candidate_score_on_panel": 25162,
+  "candidate_instructions_per_target": 10.35,
+  "wall_seconds": 75.97,
+  "candidate_path": "work/refresh-20261219-live/wave93/cataluna/candidate-top80.csv",
+  "merged_path": "work/refresh-20261219-live/wave93/cataluna/merged-top80.csv",
+  "merged_score": 124199,
+  "strict_row_updates": 0,
+  "merged_valid": true,
+  "merged_sha256": "0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
+  "result": "No candidate beat the current frontier on this panel; do not scale this constructor unchanged."
+}

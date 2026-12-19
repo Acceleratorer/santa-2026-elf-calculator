@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-19T18:14:57Z",
+  "competition": "santa-2026",
+  "puzzles_path": "data/raw/puzzles.csv",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "file": "work/refresh-20261219-live/wave93/merged-wave93.csv",
+  "programs": 1000,
+  "score": 124199,
+  "valid": true,
+  "invalid_programs": 0,
+  "exact_replay_matches": true,
+  "sha256": "0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
+  "command": "PYTHONPATH=src python -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261219-live/wave93/merged-wave93.csv"
+}

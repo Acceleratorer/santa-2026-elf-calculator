@@ -1,9 +1,24 @@
-## Current status — 2026-12-19 17:36 UTC
+## Current status — 2026-12-19 18:34 UTC
 
-- Exact-valid frontier and Kaggle submission **60125259**: **124,199**, COMPLETE, matching replay across 1,000 puzzles.
+- Exact-valid frontier and final Kaggle submission **60127383**: **124,199**, COMPLETE, matching replay across 1,000 puzzles.
 - Wave90 accepted two Ghazaros rows and reduced 124,203 to 124,200. Wave91 accepted one Goodpjw gap-guided row (`scored_0658`, 158→157) and reduced the frontier to 124,199.
+- Waves92–93 found no strict updates in 22 unique refreshed public portfolios. A separate C++ constructor pilot on the 80 longest rows also found none. The best was submitted after the audit as **60126808**, then resubmitted after the constructor pilot as **60127383**, per user request.
 - The current Kaggle CLI leader is `wata` at **119,490**, leaving **4,709** points; a score of 119,489 or lower is needed to pass. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261219-wave90.json`, `evals/live-refresh-20261219-wave90-late.json`, `evals/live-refresh-20261219-wave91.json`, `evals/replay-20261219-wave91.json`, `evals/submission-60125259.json`, and `evals/leaderboard-refresh-20261219T1736Z.json`.
+- Evidence: `evals/live-refresh-20261219-wave92.json`, `evals/live-refresh-20261219-wave93.json`, `evals/constructor-pilot-20261219-wave93.json`, `evals/replay-20261219-wave93.json`, `evals/submission-60127383.json`, and `evals/leaderboard-refresh-20261219T1834Z.json`.
+
+## M65 — Refresh, try a new constructor, and resubmit the best file · complete; no score change
+
+- Wave92 audited 18 unique public portfolios; Wave93 audited four unique refreshed portfolios. Neither pass found a strict row reduction or invalid shorter row.
+- The independent MIT C++ constructor was compiled from commit `212f9f3` and run on the 80 longest frontier rows. Its 80 valid programs totaled 25,162 instructions (10.35 per target); none shortened the incumbent. Scaling this version unchanged is not justified.
+- Exact replay passed all 1,000 puzzles at **124,199**, SHA-256 `0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8`. The final post-pilot Kaggle submission **60127383** is COMPLETE at the same score.
+- The leader remains `wata` at **119,490**; the gap is **4,709** and top 1 remains unreached.
+- Evidence: the Wave92/Wave93 evals, constructor pilot, replay, submission, and 18:34 UTC leaderboard snapshot.
+
+### Next direction
+
+- Find a materially different construction basin; do not repeat the same public merges or scale the tested constructor unchanged. Evaluate new value-generation and cross-target sharing ideas on a held-out hard panel, then require exact validation before merging.
+
+Milestones: [`2026-12-19-wave92-negative.md`](2026-12-19-wave92-negative.md), [`2026-12-19-wave93-negative.md`](2026-12-19-wave93-negative.md).
 
 ## M64 — Refresh public lineages and submit the best verified file · complete
 

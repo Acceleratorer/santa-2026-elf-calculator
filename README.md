@@ -3,17 +3,25 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-19 (Wave91)
+## Current verified frontier — 2026-12-19 (Wave93)
 
 The best exact-valid portfolio is **124,199 instructions** across all 1,000
-scored puzzles. Kaggle submission **60125259** is COMPLETE at **124,199**,
+scored puzzles. Kaggle submission **60127383** is COMPLETE at **124,199**,
 matching exact replay. Wave91 used Goodpjw's refreshed gap-guided kernel to
-shorten `scored_0658` from 158 to 157 instructions. Wave90 had lowered the
-frontier from 124,203 to 124,200 with two Ghazaros rows; its later public-data
-refresh found no additional changes. The current CLI leaderboard has `wata`
-at **119,490**, leaving a **4,709-instruction** gap. Top 1 is not reached.
+shorten `scored_0658` from 158 to 157 instructions. Waves92–93 audited 22
+unique refreshed public portfolios and found no further strict row updates;
+a separate C++ constructor pilot on the 80 longest rows also found none. The
+best file was resubmitted per user request. The current CLI leaderboard has
+`wata` at **119,490**, leaving a **4,709-instruction** gap. Top 1 is not
+reached.
 
-Evidence: [`evals/live-refresh-20261219-wave90.json`](evals/live-refresh-20261219-wave90.json),
+Evidence: [`evals/live-refresh-20261219-wave92.json`](evals/live-refresh-20261219-wave92.json),
+[`evals/live-refresh-20261219-wave93.json`](evals/live-refresh-20261219-wave93.json),
+[`evals/constructor-pilot-20261219-wave93.json`](evals/constructor-pilot-20261219-wave93.json),
+[`evals/replay-20261219-wave93.json`](evals/replay-20261219-wave93.json),
+[`evals/submission-60127383.json`](evals/submission-60127383.json),
+[`evals/leaderboard-refresh-20261219T1834Z.json`](evals/leaderboard-refresh-20261219T1834Z.json),
+[`evals/live-refresh-20261219-wave90.json`](evals/live-refresh-20261219-wave90.json),
 [`evals/live-refresh-20261219-wave90-late.json`](evals/live-refresh-20261219-wave90-late.json),
 [`evals/live-refresh-20261219-wave91.json`](evals/live-refresh-20261219-wave91.json),
 [`evals/replay-20261219-wave91.json`](evals/replay-20261219-wave91.json),

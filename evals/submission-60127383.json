@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-12-19T18:34:35Z",
+  "competition": "santa-2026",
+  "submission_id": 60127383,
+  "file": "merged-wave93.csv",
+  "submitted_at_utc": "2026-12-19T18:34:22.253Z",
+  "description": "Wave93 final best after constructor pilot; exact-valid 124199; SHA256 0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
+  "status": "COMPLETE",
+  "public_score": 124199,
+  "local_score": 124199,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
+  "previous_best_submission": 60126808,
+  "audit_report": "evals/live-refresh-20261219-wave93.json",
+  "replay_report": "evals/replay-20261219-wave93.json",
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20261219T1834Z.json"
+}

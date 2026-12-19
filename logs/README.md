@@ -3,6 +3,8 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2026-12-19-wave91.md — Goodpjw gap-guided strict row improvement and completed submission 60125259.
+- 2026-12-19-wave90.md — Ghazaros strict updates, completed submission 60124820, and no-change late refresh.
 - 2026-12-19-wave89.md — Wave89 search results and completed best-frontier submission 60122305.
 - 2026-12-19-wave88.md — Wave88 exact-valid frontier and completed submission 60117862.
 - 2026-12-19-wave87.md — wave87 candidate audit and verified submission 60115948.

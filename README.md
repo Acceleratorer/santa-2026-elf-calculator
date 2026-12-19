@@ -3,20 +3,22 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-19 (Wave89)
+## Current verified frontier — 2026-12-19 (Wave91)
 
-The best exact-valid portfolio is **124,203 instructions** across all 1,000
-scored puzzles. Kaggle submission **60123722** is COMPLETE at the same public
-score, resubmitting the exact Wave89 artifact on request. Wave89's public
-artifact and bounded CP-SAT searches found no shorter
-rows; the submitted file is byte-identical to the Wave88 frontier. Exact replay
-passed all 1,000 puzzles. The current public leaderboard has `wata` at
-**119,490**, a **4,713-instruction** gap. Top 1 is not reached.
+The best exact-valid portfolio is **124,199 instructions** across all 1,000
+scored puzzles. Kaggle submission **60125259** is COMPLETE at **124,199**,
+matching exact replay. Wave91 used Goodpjw's refreshed gap-guided kernel to
+shorten `scored_0658` from 158 to 157 instructions. Wave90 had lowered the
+frontier from 124,203 to 124,200 with two Ghazaros rows; its later public-data
+refresh found no additional changes. The current CLI leaderboard has `wata`
+at **119,490**, leaving a **4,709-instruction** gap. Top 1 is not reached.
 
-Evidence: [`evals/live-refresh-20261219-wave89.json`](evals/live-refresh-20261219-wave89.json),
-[`evals/mikhail-cpsat-wave89.json`](evals/mikhail-cpsat-wave89.json),
-[`evals/submission-60123722.json`](evals/submission-60123722.json),
-[`evals/leaderboard-refresh-20261219T1645Z.json`](evals/leaderboard-refresh-20261219T1645Z.json),
+Evidence: [`evals/live-refresh-20261219-wave90.json`](evals/live-refresh-20261219-wave90.json),
+[`evals/live-refresh-20261219-wave90-late.json`](evals/live-refresh-20261219-wave90-late.json),
+[`evals/live-refresh-20261219-wave91.json`](evals/live-refresh-20261219-wave91.json),
+[`evals/replay-20261219-wave91.json`](evals/replay-20261219-wave91.json),
+[`evals/submission-60125259.json`](evals/submission-60125259.json),
+[`evals/leaderboard-refresh-20261219T1736Z.json`](evals/leaderboard-refresh-20261219T1736Z.json),
 and [`evals/current-baseline.json`](evals/current-baseline.json).
 
 ## Previous verified checkpoints

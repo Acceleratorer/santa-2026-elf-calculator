@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-12-19T17:36:30Z",
+  "competition": "santa-2026",
+  "submission_id": 60125259,
+  "file": "santa-2026-best-124199-wave91.csv",
+  "submitted_at_utc": "2026-12-19T17:29:29.457Z",
+  "description": "Wave91 best verified exact-valid portfolio: 124199 instructions; scored_0658 158 to 157",
+  "status": "COMPLETE",
+  "public_score": 124199,
+  "local_score": 124199,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8",
+  "previous_best_submission": 60124820,
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20261219T1736Z.json"
+}

@@ -10,5 +10,5 @@
   "score": 124208,
   "valid": true,
   "metric": "total instruction count; lower is better",
-  "command": "$env:PYTHONPATH='src'; python -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261219-live/wave80/merged-wave80.csv"
+  "command": "$env:PYTHONPATH='src'; python -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/refresh-20261219-live/wave80/merged-wave80-final.csv"
 }

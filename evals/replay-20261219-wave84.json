@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-19T12:55:51Z",
+  "competition": "santa-2026",
+  "method": "Exact evaluator invoked by tools/harvest_audit.py after portfolio merge",
+  "puzzles": 1000,
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/refresh-20261219-live/wave82/merged-wave82-final.csv",
+  "frontier_score": 124207,
+  "output_path": "work/refresh-20261219-live/wave84/merged-wave84-full.csv",
+  "score": 124206,
+  "valid": true,
+  "invalid_programs": 0,
+  "sha256": "8a262fdccf660ebc91930e9268f29c71b19195cf9cf39febf778b176e6a027c4",
+  "matches_kaggle_submission": true,
+  "submission_ref": "60114040",
+  "submission_public_score": 124206
+}

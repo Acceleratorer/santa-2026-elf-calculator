@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-12-19T13:17:52Z",
+  "source": "work/refresh-20261219-live/wave84/datasets/georgy-lineages/bank.csv",
+  "source_sha256": "837aa1b0db66f66b37167a59fbfa2e26e52e085d3bef18140ac70df62319e333",
+  "frontier": "work/refresh-20261219-live/wave84/merged-wave84-full.csv",
+  "frontier_sha256": "8a262fdccf660ebc91930e9268f29c71b19195cf9cf39febf778b176e6a027c4",
+  "frontier_score": 124206,
+  "rows_scanned": 2795,
+  "distinct_candidate_ids": 985,
+  "valid_shorter_rows": 0,
+  "invalid_shorter_rows": 0,
+  "strict_row_updates": 0,
+  "changed_ids": {},
+  "score": 124206,
+  "valid": true,
+  "output": "work/refresh-20261219-live/wave85/merged-wave85-georgy-bank.csv",
+  "output_sha256": "8a262fdccf660ebc91930e9268f29c71b19195cf9cf39febf778b176e6a027c4"
+}

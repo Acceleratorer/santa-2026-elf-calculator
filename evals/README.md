@@ -1,4 +1,26 @@
-## Latest verified submission — 2026-12-19 (Wave83)
+## Latest verified submission — 2026-12-19 (Wave84)
+
+Wave84 audited 20 unique candidate CSVs from refreshed kernel and dataset
+artifacts. It found one strict exact-valid reduction, `scored_0040` (161→160),
+lowering the verified frontier from **124,207** to **124,206** instructions.
+One Georgy lineage-bank CSV was skipped because it contains repeated puzzle
+IDs; no invalid candidate rows were accepted. Exact evaluation passed all
+1,000 scored puzzles. Kaggle submission **60114040** is COMPLETE at **124,206**,
+matching the local replay. A post-submission Wave85 scan checked six newer portfolios, the Georgy
+lineage bank (2,795 rows), and the Ghazaros pool (23,721 programs); none
+shortened the frontier. The latest CLI leaderboard keeps `wata` first at
+**119,490**, leaving a **4,716-instruction** gap; top 1 is not reached.
+
+Evidence: [`live-refresh-20261219-wave84-full.json`](live-refresh-20261219-wave84-full.json),
+[`replay-20261219-wave84.json`](replay-20261219-wave84.json),
+[`submission-60114040.json`](submission-60114040.json),
+[`leaderboard-refresh-20261219T1314Z.json`](leaderboard-refresh-20261219T1314Z.json),
+[`live-refresh-20261219-wave85-kernels.json`](live-refresh-20261219-wave85-kernels.json),
+[`georgy-bank-row-audit-20261219-wave85.json`](georgy-bank-row-audit-20261219-wave85.json),
+[`ghazaros-pool-length-audit-20261219-wave84.json`](ghazaros-pool-length-audit-20261219-wave84.json),
+and [`current-baseline.json`](current-baseline.json).
+
+## Previous verified submission — 2026-12-19 (Wave83)
 
 Kaggle submission **60112477** completed at **124,207**, matching exact replay
 across all 1,000 scored puzzles. It resubmits the Wave82 frontier after the
@@ -392,11 +414,11 @@ A bounded register-aware scheduling probe tested the 255-value DAG for `scored_0
 
 Four newly run complete portfolios from Elias, Mahdi, Ozertuu, and Ishan were exact-audited against the 125,230 frontier. All selected rows were valid; the audit found **0 invalid candidate rows** and **0 strict row updates**, with the rebuilt output byte-identical at SHA-256 `1ba26f27633ff6c34bd059fb754ba06dcc98646f7dbb025b0c1d376b946a4bf7`. Benchmark v5.1 was downloaded for research only and contains no competition submission rows. Evidence: [`harvest-20261203T1245Z.json`](harvest-20261203T1245Z.json).
 
-## Current checkpoint — 2026-12-03 12:30 UTC
+## Historical checkpoint — 2026-12-03 12:30 UTC
 
 The exact-valid local frontier is **125,230 instructions** across all 1,000 scored puzzles. Goodpjw's Triwalk artifact supplied one strict row reduction (`scored_0558`, 105 → 104). Independent replay passed all 1,000 rows, and Kaggle submission **59301760** returned 125,230. The live Kaggle CLI snapshot reports `Smart Santa 🎅` at **122,651**, `ghostmaxxx` at **122,652**, and `wata` at **123,206**; the verified gap is **2,579 instructions** and top 1 remains unreached. Evidence: [`harvest-20261203T1211Z.json`](harvest-20261203T1211Z.json), [`leaderboard-refresh-20261203T1230Z.json`](leaderboard-refresh-20261203T1230Z.json), and [`current-baseline.json`](current-baseline.json).
 
-## Current checkpoint — 2026-12-03 12:01 UTC
+## Historical checkpoint — 2026-12-03 12:01 UTC
 
 The exact-valid local frontier is **125,231 instructions** across all 1,000 scored puzzles. Alex Chilton's fresh Rudolph kernel supplied one strict row reduction (`scored_0606`, 148 → 147). Kaggle submission **59296190** returned 125,231 and matched exact replay. The 12:01 UTC Kaggle CLI snapshot still shows `Smart Santa 🎅` at **122,651**, `ghostmaxxx` at **122,652**, and `wata` at **123,206**; the verified gap is **2,580 instructions** and top 1 remains unreached. A replay of 145 complete post-merge portfolios found **0 strict row updates**, **0 invalid rows**, and the same output hash; three partial files were skipped by exact-ID filtering. Evidence: [`harvest-20261204-postmerge-current.json`](harvest-20261204-postmerge-current.json), [`leaderboard-refresh-20261203T1201Z.json`](leaderboard-refresh-20261203T1201Z.json), [`harvest-20261203T1112Z.json`](harvest-20261203T1112Z.json), [`native-elfopt-20261203T1105Z.json`](native-elfopt-20261203T1105Z.json), and [`current-baseline.json`](current-baseline.json).
 
@@ -418,7 +440,7 @@ The final local Kaggle refresh audited **164 SHA-256-unique complete portfolios*
 
 # Evaluations
 
-## Current checkpoint — 2026-12-07 09:10 UTC
+## Historical checkpoint — 2026-12-07 09:10 UTC
 
 The exact-valid frontier is **125,095 instructions** across all 1,000 scored puzzles. The late kernel wave audited three unique complete portfolios; the beam-dictionary portfolio supplied one strict row reduction (`scored_0154`, 147 → 146). Exact replay passed every row and produced SHA-256 `ce19a0c88938549599ccf2256215b307a62735c262cb862699be4adbc69ae5cf`. Kaggle submission **59461725** completed at public score **125,095**, matching local replay. The 09:10 UTC CLI snapshot reports `Smart Santa 🎅` at **122,577**, `wata` at **122,578**, and `ghostmaxxx` at **122,586**, leaving a verified gap of **2,518 instructions**; top 1 remains unreached.
 
@@ -426,7 +448,7 @@ Evidence: [`live-refresh-20261207-latest-kernels.json`](live-refresh-20261207-la
 
 The GPU-IO dataset row-wise audit covered 4,167 parsed rows, including duplicate-ID filtered files, and found **0 strict updates**; CPU bilinear smoke and the 13-engine C++ bounded wave compiled and ran, but produced **0 wins**. The engine compile/smoke inventory is recorded in [`live-refresh-20261207-engine-smoke.json`](live-refresh-20261207-engine-smoke.json). The row-wise evidence is in [`live-refresh-20261207-gpu-io-rowwise.json`](live-refresh-20261207-gpu-io-rowwise.json) and [`live-refresh-20261207-late.json`](live-refresh-20261207-late.json).
 
-## Current checkpoint — 2026-12-06 22:06 UTC
+## Historical checkpoint — 2026-12-06 22:06 UTC
 
 The exact-valid local frontier is **125,096 instructions** across all 1,000 scored puzzles. Eight SHA-256-unique complete public kernel portfolios were audited against 125,098; all selected rows were valid and Avazaku supplied two strict updates (`scored_0154`, 148→147, and `scored_0531`, 174→173). Exact replay and Kaggle submission **59460550** returned 125,096. The 22:06 UTC CLI snapshot reports `Smart Santa 🎅` at **122,585**, `ghostmaxxx` at **122,586**, and `wata` at **122,680**, leaving a verified gap of **2,511 instructions**. Top 1 remains unreached. Evidence: [`live-refresh-20261207-new-kernels.json`](live-refresh-20261207-new-kernels.json), [`leaderboard-refresh-20261206T2206Z.json`](leaderboard-refresh-20261206T2206Z.json), and [`current-baseline.json`](current-baseline.json).
 
@@ -434,7 +456,7 @@ A post-merge sweep of the 22:06–22:09 UTC kernel outputs found one unique cand
 
 The 22:21–22:24 UTC dataset wave (Ishan, Viktor, and Prvsiyan) supplied four unique CSV portfolios; the refreshed Prvsiyan compressed JSON map was also converted and replayed. All selected rows were valid and **0 strict updates** beat 125,096, so no duplicate submission was made. Evidence: [`live-refresh-20261207-new-datasets.json`](live-refresh-20261207-new-datasets.json) and [`live-refresh-20261207-prvsiyan-json.json`](live-refresh-20261207-prvsiyan-json.json).
 
-## Current checkpoint — 2026-12-06 20:57 UTC
+## Historical checkpoint — 2026-12-06 20:57 UTC
 
 The exact-valid local frontier is **125,098 instructions** across all 1,000 scored puzzles. A new checkpoint harvest audited 300 SHA-256-unique complete portfolios and supplied 11 strict row updates, lowering 125,113 to 125,099. Seven kernel artifacts from five public sources were then audited and Alex Chilton supplied one more strict row (`scored_0424`, 194→193), lowering the frontier to 125,098. Both replays were valid; Kaggle submissions `59458485` and `59458570` returned 125,099 and 125,098 respectively. The 20:57 UTC CLI snapshot reports `Smart Santa 🎅` at **122,585**, `ghostmaxxx` at **122,586**, and `wata` at **122,680**, leaving a verified gap of **2,513 instructions**. Top 1 remains unreached. Evidence: [`live-refresh-20261206-wave4.json`](live-refresh-20261206-wave4.json), [`live-refresh-20261206-wave5.json`](live-refresh-20261206-wave5.json), [`leaderboard-refresh-20261206T2057Z.json`](leaderboard-refresh-20261206T2057Z.json), and [`current-baseline.json`](current-baseline.json).
 

@@ -1,9 +1,23 @@
-## Current status — 2026-12-19 12:24 UTC
+## Current status — 2026-12-19 13:14 UTC
 
-- Exact-valid frontier and Kaggle submission 60112477: **124,207**, COMPLETE, matching all 1,000 local replays.
-- Wave82 supplied one strict update on `scored_0934` (133→132); the bounded Wave83 native pass produced no candidate file.
-- Current public top 1 is **119,490**, leaving **4,717** instructions. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261219-wave82-final.json`, `evals/native-optimizer-20261219-wave83.json`, `evals/submission-60112477.json`, and `evals/current-baseline.json`.
+- Exact-valid frontier and Kaggle submission **60114040**: **124,206**, COMPLETE, matching exact evaluation across 1,000 puzzles.
+- Wave84 shortened `scored_0040` from 161 to 160. Wave85 portfolios and direct row/pool scans found no further change.
+- Current public top 1 is **119,490**, leaving **4,716** instructions. Top 1 is not reached.
+- Evidence: `evals/live-refresh-20261219-wave84-full.json`, `evals/submission-60114040.json`, `evals/live-refresh-20261219-wave85-kernels.json`, and `evals/current-baseline.json`.
+
+## M60 — Audit post-submission Wave85 artifacts · complete; no score change
+
+- Six newer complete portfolios, a 2,795-row Georgy bank, and a 23,721-program Ghazaros pool supplied no strict improvement over 124,206.
+- The standard CSV audit skipped the duplicate-ID bank; a row-level scan confirmed zero shorter valid or invalid rows. The Ghazaros pool length prefilter found zero programs shorter than the selected frontier rows.
+- No duplicate Kaggle submission was made; submission **60114040** remains the best verified result.
+- Evidence: `evals/live-refresh-20261219-wave85-kernels.json`, `evals/georgy-bank-row-audit-20261219-wave85.json`, and `evals/ghazaros-pool-length-audit-20261219-wave84.json`.
+
+## M59 — Submit the verified Wave84 frontier · complete
+
+- Wave84's expanded portfolio audit found one strict valid reduction on `scored_0040` (161→160), lowering the verified total to **124,206**.
+- Submission **60114040** is COMPLETE at **124,206**, matching exact evaluation across all 1,000 puzzles.
+- The latest public top 1 is **119,490**, leaving a **4,716-instruction** gap.
+- Evidence: `evals/live-refresh-20261219-wave84-full.json`, `evals/replay-20261219-wave84.json`, and `evals/submission-60114040.json`.
 
 ## M58 — Submit the verified best frontier after bounded Wave83 search · complete
 

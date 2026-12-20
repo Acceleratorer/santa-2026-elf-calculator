@@ -1,0 +1,181 @@
+{
+  "checked_at_utc": "2026-12-20T10:02:37Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
+  "frontier_path": "work/refresh-20261220-live/wave105/merged-wave105.csv",
+  "frontier_score": 124178,
+  "candidate_files_unique": 14,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261220-live/wave107/kernels/leo-engine/submission.csv",
+      "sha256": "1c2d396cdf3c2111b2893741842e2d668c8e95aefbd00075dde7a282d811a6ca"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/georgy/best_programs.csv",
+      "sha256": "df64e3bf6843d7600ebb579a7d0c897999460e14a6a8d53eabc24dfb10f011d3"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/georgy/submission.csv",
+      "sha256": "d6b7056ee41a5b4251ce49985937d30b7abebe02ed472b5d8d23ed22856f2bdb"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/ghazaros/best.csv",
+      "sha256": "5ef3fe0e97289c1e1b9f21c57b68c2e4892a518fde9258868e156b04ffebb0a7"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/goodpjw/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/goodpjw/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/goodpjw/our_programs.csv",
+      "sha256": "bfbea0c3b5c435e9f4bc8646542cac2faa4aeffa1dcb7f0dffa1198ea8111aa2"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/ishank/submission.csv",
+      "sha256": "08bbedcfc8401abb511ff34a2b546e899e8a6fa0469828d52c159ea080e247b4"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/leo/public_merge.csv",
+      "sha256": "c624d08bb69175de382d24325ad98af1edd11b9c3ef4991400069f2a93d65586"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/sefa/best_programs.csv",
+      "sha256": "aea638127db5881108102ea052952b17f2df1d51b2f14fee97d7848551be7675"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/sefa/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/sefa/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/sefa/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/leo/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/refresh-20261220-live/wave107/datasets/georgy/bank.csv",
+      "reason": "work\\refresh-20261220-live\\wave107\\datasets\\georgy\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    }
+  ],
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124178,
+  "valid": true,
+  "output_path": "work/refresh-20261220-live/wave107/merged-wave107.csv",
+  "output_sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
+  "changes": [],
+  "competition": "santa-2026",
+  "source": "Kaggle CLI refreshed datasets and public kernel outputs",
+  "reviewed_datasets": [
+    {
+      "ref": "ishankarnick/santa-2026-frontier-programs",
+      "last_updated": "2026-12-20T09:38:34.630000"
+    },
+    {
+      "ref": "ozertuu/santa-2026-sota-portfolio-programs",
+      "last_updated": "2026-12-20T08:26:32.287000"
+    },
+    {
+      "ref": "boruikang/santa-2026-leaderboard-and-baseline-intel",
+      "last_updated": "2026-12-20T09:02:52.860000"
+    },
+    {
+      "ref": "sefacicek46/santa-2026-hyperwalk-programs-127988",
+      "last_updated": "2026-12-20T08:27:21.093000"
+    },
+    {
+      "ref": "georgymamarin/santa-2026-two-program-lineages",
+      "last_updated": "2026-12-20T08:08:32.700000"
+    },
+    {
+      "ref": "goodpjw2008/santa-2026-dag-lns-programs",
+      "last_updated": "2026-12-20T08:36:50.443000"
+    },
+    {
+      "ref": "ghazarosbarseghyan91/santa-2026-program-pool",
+      "last_updated": "2026-12-20T07:48:30.300000"
+    },
+    {
+      "ref": "leoprovorov/santa-2026-ice-and-fire-programs",
+      "last_updated": "2026-12-20T09:41:14.063000"
+    }
+  ],
+  "reviewed_kernels": [
+    {
+      "ref": "leoprovorov/engine-race-triwalk-vs-value-set-lns",
+      "last_run": "2026-12-20T08:54:41.283000",
+      "candidate_csv_downloaded": true
+    },
+    {
+      "ref": "leoprovorov/cut-regrow-value-set-search-santa-2026",
+      "last_run": "2026-12-20T09:41:39.167000",
+      "variant_files_downloaded": 4
+    },
+    {
+      "ref": "katsudonchan/124-171-santa-verified-public-lab",
+      "last_run": "2026-12-20T08:43:31.000000",
+      "candidate_csv_downloaded": false
+    },
+    {
+      "ref": "cosmorin/how-to-mint-124-178-public-exact-lab-x-neon",
+      "last_run": "2026-12-20T09:41:59.863000",
+      "candidate_csv_downloaded": false
+    }
+  ],
+  "variant_audit": {
+    "source": "Leo Cut & Regrow kernel variants.txt",
+    "audit_record": "work/refresh-20261220-live/wave106/leo-variants-audit.json",
+    "candidate_programs": 100,
+    "invalid_programs": 0,
+    "strict_row_updates": 0,
+    "same_variant_hashes_as_wave106": true,
+    "merged_score": 124178,
+    "merged_sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590"
+  },
+  "unverified_claim": {
+    "source_ref": "katsudonchan/124-171-santa-verified-public-lab",
+    "claimed_score": 124171,
+    "available_run_log_scores": [
+      124180,
+      124178
+    ],
+    "candidate_csv_available": false,
+    "independently_replayed": false,
+    "reason": "The public source describes a 124171 team best, but its available run log verifies only 124180 and 124178 inputs and the kernel output contains no 124171 submission CSV."
+  },
+  "models_catalogued": [
+    {
+      "ref": "sefacicek46/santa-2026-elf-calculator-complexity-predictor",
+      "purpose": "Predicts program lengths to rank possible outliers."
+    },
+    {
+      "ref": "sanstvqx/elf-difficulty-model",
+      "purpose": "Classifies puzzles by expected difficulty."
+    }
+  ],
+  "model_artifact_note": "Kaggle model metadata was retrieved. Listing model files through a guessed sklearn variation failed with Kaggle CLI KeyError MODEL_FRAMEWORK_SKLEARN; model weights were not loaded or used.",
+  "submission_ref": "60160738",
+  "submission_status": "COMPLETE",
+  "submission_public_score": 124178,
+  "submission_status_checked_at_utc": "2026-12-20T12:17:24Z",
+  "leaderboard": {
+    "team_name": "wata",
+    "score": 119366,
+    "gap_to_frontier": 4812,
+    "checked_at_utc": "2026-12-20T12:17:24Z"
+  },
+  "top1_reached": false
+}

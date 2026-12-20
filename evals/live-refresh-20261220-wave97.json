@@ -1,0 +1,63 @@
+{
+  "checked_at_utc": "2026-12-20T07:55:56Z",
+  "competition": "santa-2026",
+  "wave": 97,
+  "frontier_path": "work/refresh-20261220-live/wave96/merged-wave96.csv",
+  "frontier_score": 124180,
+  "frontier_sha256": "05f04585a89117d9a18d33acbfbac60f92e08ceb8e21da41a3ff1e6045e1877c",
+  "kernel_refs": [
+    "cosmorin/santa-2026-world-1-public-exact-124-180",
+    "dennis6886/santa-2026-elf-calculator-public-merge",
+    "fhjzwh/santa-2026-world-1-public-exact-124-181",
+    "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-180",
+    "ozertuu/santa-2026-open-frontier-lb-124-180",
+    "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-180"
+  ],
+  "pending_kernel_refs": [
+    {
+      "ref": "leoprovorov/engine-race-triwalk-vs-value-set-lns",
+      "status": "RUNNING"
+    },
+    {
+      "ref": "ghazarosbarseghyan91/santa-2026-error-chunk-merge",
+      "status": "RUNNING"
+    }
+  ],
+  "candidate_files_unique": 6,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261220-live/wave97/kernels/cosmorin/submission.csv",
+      "sha256": "7197d21fb084f5924deafd589a976d96371915086c93517df9b3e560a7e8617b"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave97/kernels/dennis/submission.csv",
+      "sha256": "1756cfc3e9bc26e5d2e838968cf90b82495485c32bb06120ec3b58278c24babb"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave97/kernels/fhjzwh/submission.csv",
+      "sha256": "67f1bcbdc5dbacffc641da2833520f8fc0a3778eee8265bb762fa2a36ac08ebc"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave97/kernels/hyperwalk/submission.csv",
+      "sha256": "231a29c0f8aa2d1146fda2fad8f5eb1dc304c915ef846007388ae5745c77dd8e"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave97/kernels/omralinovtllama/submission.csv",
+      "sha256": "fb1bd1c8ab70fbf0d6fc3169b736f7d02acf50e5629f6563470673347c46c0fe"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave97/kernels/ozertuu/submission.csv",
+      "sha256": "f4ca6fcfec47833d1cd2f47313d779176f42743d14e58bccbdb0a62ffa99f6ca"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "changes": [],
+  "score": 124180,
+  "valid": true,
+  "output_path": "work/refresh-20261220-live/wave97/merged-wave97.csv",
+  "output_sha256": "05f04585a89117d9a18d33acbfbac60f92e08ceb8e21da41a3ff1e6045e1877c",
+  "result": "Six newer public outputs were valid; none strictly improved the 124180 frontier. Two public kernels were still running at check time."
+}

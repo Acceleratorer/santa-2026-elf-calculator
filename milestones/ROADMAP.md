@@ -1,10 +1,22 @@
-## Current status — 2026-12-19 19:16 UTC
+## Current status — 2026-12-20 07:55 UTC
 
-- Exact-valid frontier and latest Kaggle submission **60128561**: **124,199**, COMPLETE, matching replay across 1,000 puzzles.
-- Wave90 accepted two Ghazaros rows and Wave91 accepted one Goodpjw row, reaching 124,199. Waves92–93 found no further public-portfolio updates. Wave94's Triwalk pilot found no strict update on 80 rows; its optimized MinGW builds crashed in `rebuild_single_target`, while the full debug-build panel completed validly.
-- Per user request, the best was submitted after Wave94; Kaggle submission **60128561** is COMPLETE at 124,199.
-- The Kaggle CLI leader is `wata` at **119,490**, leaving **4,709** instructions to pass; top 1 is not reached.
-- Evidence: `evals/triwalk-pilot-20261219-wave94.json`, `evals/replay-20261219-wave94.json`, `evals/submission-60128561.json`, `evals/leaderboard-refresh-20261219T1916Z.json`, and `evals/current-baseline.json`.
+- Exact-valid frontier and latest Kaggle submission **60155747**: **124,180**, COMPLETE, matching replay across 1,000 puzzles.
+- Wave96 accepted 17 strict rows from 13 unique public CSV outputs, saving 18 instructions. Wave97 checked six newer outputs and found no further changes.
+- The Kaggle CLI leader is `wata` at **119,366**, leaving **4,814** instructions to pass; top 1 is not reached.
+- Evidence: the Wave96 refresh/replay/submission and Wave97 audit/leaderboard records in `evals/`.
+
+## M68 — Refresh public kernel outputs and submit the best frontier · complete
+
+- Wave96 audited 13 unique outputs from 11 public lineages and accepted 17 exact-valid row reductions, reaching **124,180**.
+- Wave97's six newer outputs supplied no strict row update. Two public kernels were still running at the check time.
+- Exact replay passed all 1,000 puzzles. Submission **60155747** is COMPLETE at **124,180** with matching artifact hash.
+- The live leader `wata` is at **119,366**, leaving a **4,814-instruction** gap. Top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261220-wave96.json`, `evals/replay-20261220-wave96.json`, `evals/live-refresh-20261220-wave97.json`, `evals/submission-60155747.json`, and `evals/leaderboard-refresh-20261220T0755Z.json`.
+
+### Next direction
+
+- Recheck the two public kernels still running in Wave97, then continue with newly published lineages or materially different synthesis states.
+- The current frontier needs at least **4,815** further instructions removed to strictly pass the live leader.
 
 ## M66 — Run Triwalk pilot and submit the best verified file · complete; no score change
 

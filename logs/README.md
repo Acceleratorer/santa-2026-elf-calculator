@@ -3,6 +3,9 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2026-12-20-wave97.md — six more fresh public outputs; no change after Wave96, with two kernels still running.
+- 2026-12-20-wave96.md — 17 strict row reductions, exact replay, and submission 60155747 at 124,180.
+- 2026-12-20-wave95.md — one fresh public row improvement, negative targeted optimizer, exact replay, and submission 60129745.
 - 2026-12-19-wave94.md — Triwalk pilot, 0 strict updates, exact replay, and best submission 60128561.
 - 2026-12-19-wave93.md — 4 refreshed portfolios and constructor pilot; final best submission 60127383.
 - 2026-12-19-wave92.md — 18 unique public artifacts; no strict update.

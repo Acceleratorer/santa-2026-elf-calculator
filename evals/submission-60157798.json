@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-20T08:42:16Z",
+  "competition": "santa-2026",
+  "submission_id": 60157798,
+  "file": "merged-final.csv",
+  "path": "work/refresh-20261220-live/wave101/merged-final.csv",
+  "submitted_at_reported_by_kaggle": "2026-12-20T08:41:00.037000",
+  "description": "Wave101 verified best frontier 124178",
+  "status": "COMPLETE",
+  "public_score": 124178,
+  "local_score": 124178,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
+  "previous_best_submission": 60155747,
+  "audit_report": "evals/live-refresh-20261220-wave101.json",
+  "replay_report": "evals/replay-20261220-wave101.json",
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20261220T0846Z.json"
+}

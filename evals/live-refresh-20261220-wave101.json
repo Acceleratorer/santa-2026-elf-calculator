@@ -1,0 +1,90 @@
+{
+  "checked_at_utc": "2026-12-20T08:39:29Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "05f04585a89117d9a18d33acbfbac60f92e08ceb8e21da41a3ff1e6045e1877c",
+  "frontier_path": "work/refresh-20261220-live/wave96/merged-wave96.csv",
+  "frontier_score": 124180,
+  "candidate_files_unique": 16,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261220-live/wave100/avazaku/submission.csv",
+      "sha256": "1ff58a4bde6ece9a916c681454ec59c00fcff7d1b3f7b2ccf77865561ce0a8db"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave100/ghazaros-error/submission.csv",
+      "sha256": "bde6faca41417d049d628eca3a499dac268ea1ee530749ea55edd835a4a98a37"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave100/goodpjw/submission.csv",
+      "sha256": "fb1bd1c8ab70fbf0d6fc3169b736f7d02acf50e5629f6563470673347c46c0fe"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave100/goodpjw/submission_live_merge.csv",
+      "sha256": "5e6e56e2ecca8a14ee4209d5fe7e76a3eb53dd8914b01a9540e7a03987d553d4"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave100/jinusun/submission.csv",
+      "sha256": "35f4a3391d1aac2418b454d668d01a5bd103fef93b2c5179ee695a805ea74447"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave100/leoprovorov/submission.csv",
+      "sha256": "8467d446c3e27dacd598e6b82b0f65a9a0375fd478d39c7f40ba9eafa65dab6d"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave100/prvsiyan/submission.csv",
+      "sha256": "fab0076b9629780530a486db700b2c5abd6edfbefd2ba9801ce0822f4214f5d3"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave100/prvsiyan/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave101/merged-wave101.csv",
+      "sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave101/ghazar/best.csv",
+      "sha256": "5ef3fe0e97289c1e1b9f21c57b68c2e4892a518fde9258868e156b04ffebb0a7"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave101/goodpjw/public_frontier.csv",
+      "sha256": "28ff2f36c43a99d7ad1244b69ce9a40ccc7a67f59788f337192e1009d5ea2a03"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave101/ishan/submission.csv",
+      "sha256": "08bbedcfc8401abb511ff34a2b546e899e8a6fa0469828d52c159ea080e247b4"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave101/mikhail/best_submission.csv",
+      "sha256": "8c92c949ea51ea3e2bc5222b723dde3edaeb31d5a39ae118ddff5e41c98884fa"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave101/ozertuu/best_programs.csv",
+      "sha256": "bfbea0c3b5c435e9f4bc8646542cac2faa4aeffa1dcb7f0dffa1198ea8111aa2"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave101/sefa/best_programs.csv",
+      "sha256": "aea638127db5881108102ea052952b17f2df1d51b2f14fee97d7848551be7675"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave101/viktor/best_programs.csv",
+      "sha256": "8bbc14f6e32c039d614fba2a82f41b2b6a266cd169f1ccb1a95531aeafc8a23e"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 124178,
+  "valid": true,
+  "output_path": "work/refresh-20261220-live/wave101/merged-final.csv",
+  "output_sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
+  "changes": [
+    {
+      "puzzle_id": "scored_0038",
+      "previous_instructions": 136,
+      "instructions": 134,
+      "source": "work/refresh-20261220-live/wave101/merged-wave101.csv"
+    }
+  ]
+}

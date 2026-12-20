@@ -1,25 +1,8 @@
-## Latest verified submission — 2026-12-20 (Waves100–102)
+## Latest verified submission — 2026-12-20 (Waves100–105)
 
-Wave101's refreshed Ishank portfolio supplied one strict exact-valid
-reduction: `scored_0038` (136→134), lowering the frontier from **124,180** to
-**124,178**. Wave100 checked eight unique public CSVs without a change. A
-separate exact audit of 23,721 programs from Ghazar's pool found no shorter
-row. Wave102 checked nine recent kernel outputs, deduplicated to eight unique
-CSV portfolios, and found no further change. Exact replay passed all 1,000
-puzzles. Kaggle submission **60157798** is COMPLETE at **124,178**, matching
-replay and SHA-256
-`22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590`.
-The current CLI leader `wata` is at **119,366**, leaving a **4,812** gap; top 1
-is not reached.
+Wave101 shortened `scored_0038` from 136 to 134, lowering the exact-valid frontier from **124,180** to **124,178**. Waves100 and 102–105 found no further strict updates. Wave105 audited two unique complete CSVs from the refreshed Ishank dataset and a new GPU Pollard-Rho kernel. Exact replay passed all 1,000 puzzles. Kaggle submission **60159598** is COMPLETE at **124,178**, matching replay and SHA-256 `22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590`. The current leader `wata` is at **119,366**, leaving a **4,812** gap; top 1 is not reached.
 
-Evidence: [`live-refresh-20261220-wave100.json`](live-refresh-20261220-wave100.json),
-[`live-refresh-20261220-wave101.json`](live-refresh-20261220-wave101.json),
-[`ghazaros-pool-audit-20261220-wave101.json`](ghazaros-pool-audit-20261220-wave101.json),
-[`replay-20261220-wave101.json`](replay-20261220-wave101.json),
-[`submission-60157798.json`](submission-60157798.json),
-[`live-refresh-20261220-wave102.json`](live-refresh-20261220-wave102.json),
-[`leaderboard-refresh-20261220T0846Z.json`](leaderboard-refresh-20261220T0846Z.json),
-and [`current-baseline.json`](current-baseline.json).
+Evidence: [`live-refresh-20261220-wave105.json`](live-refresh-20261220-wave105.json), [`replay-20261220-wave105.json`](replay-20261220-wave105.json), [`submission-60159598.json`](submission-60159598.json), [`leaderboard-refresh-20261220T0930Z.json`](leaderboard-refresh-20261220T0930Z.json), and [`current-baseline.json`](current-baseline.json).
 
 ## Previous verified improvement — 2026-12-19 (Wave91)
 

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T08:52:17Z",
+  "checked_at_utc": "2026-12-20T09:30:44Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,56 +9,57 @@
   "verified_local_score": 124178,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261220-wave102.json",
+  "latest_refresh": "evals/live-refresh-20261220-wave105.json",
   "current_frontier": {
     "score": 124178,
-    "output_path": "work/refresh-20261220-live/wave101/merged-final.csv",
+    "output_path": "work/refresh-20261220-live/wave105/merged-wave105.csv",
     "output_sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
-    "strict_improvements": 1,
-    "changed_puzzles_count": 1,
-    "source_version": "2026-12-20 Wave101; Wave102 checked newer public outputs with no further change",
+    "strict_improvements": 0,
+    "changed_puzzles_count": 0,
+    "source_version": "2026-12-20 Wave101; Waves102\u2013105 checked newer public outputs with no further change",
     "source_refs": [
-      "evals/live-refresh-20261220-wave100.json",
       "evals/live-refresh-20261220-wave101.json",
-      "evals/ghazaros-pool-audit-20261220-wave101.json",
       "evals/live-refresh-20261220-wave102.json",
-      "evals/replay-20261220-wave101.json"
+      "evals/live-refresh-20261220-wave103.json",
+      "evals/live-refresh-20261220-wave104.json",
+      "evals/live-refresh-20261220-wave105.json",
+      "evals/replay-20261220-wave105.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-20T08:42:16Z",
+    "checked_at_utc": "2026-12-20T09:30:44Z",
     "competition": "santa-2026",
-    "submission_ref": "60157798",
-    "file": "work/refresh-20261220-live/wave101/merged-final.csv",
+    "submission_ref": "60159598",
+    "file": "merged-wave105.csv",
     "status": "COMPLETE",
     "public_score": 124178,
     "local_score": 124178,
     "exact_replay_matches": true,
     "valid": true,
     "sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
-    "submitted_at_reported_by_kaggle": "2026-12-20T08:41:00.037000",
+    "submitted_at_reported_by_kaggle": "2026-12-20T09:29:50.217000",
     "top1": {
       "teamId": 17386277,
       "teamName": "wata",
-      "score": "119366"
+      "score": 119366
     },
     "verified_gap_to_top1": 4812,
     "top1_reached": false,
-    "message": "Wave101 accepted one exact-valid 2-instruction reduction; Wave102 found no further changes",
-    "ref": "60157798",
-    "status_checked_at_utc": "2026-12-20T08:42:16Z",
-    "previous_best_submission": "60155747",
-    "audit_report": "evals/live-refresh-20261220-wave101.json",
-    "replay_report": "evals/replay-20261220-wave101.json",
-    "record": "evals/submission-60157798.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261220T0846Z.json"
+    "message": "Wave105 found no strict updates; exact-valid best 124178 submitted per user request",
+    "ref": "60159598",
+    "status_checked_at_utc": "2026-12-20T09:30:44Z",
+    "previous_best_submission": "60159037",
+    "audit_report": "evals/live-refresh-20261220-wave105.json",
+    "replay_report": "evals/replay-20261220-wave105.json",
+    "record": "evals/submission-60159598.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261220T0930Z.json"
   },
   "public_leader": {
     "team_name": "wata",
     "score": 119366,
     "verified_gap": 4812,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261220T0846Z.json"
+    "record": "evals/leaderboard-refresh-20261220T0930Z.json"
   },
   "public_candidate_replays": [
     {

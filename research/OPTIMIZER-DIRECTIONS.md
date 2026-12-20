@@ -1,11 +1,11 @@
 # Optimizer directions
 
-## Current state — 2026-12-19 (Wave93)
+## Current state — 2026-12-20 (Wave105)
 
-- Exact-valid frontier: **124,199** across all 1,000 puzzles; final post-pilot Kaggle submission **60127383** is COMPLETE at the same score.
-- Public leader: `wata` at **119,490**, leaving a **4,709** gap. Top 1 is not reached.
-- Waves92–93 audited 22 unique refreshed public portfolios with zero strict updates. An MIT C++ constructor pilot on the 80 longest rows returned valid programs but no row shorter than the frontier; its panel averaged 10.35 instructions/target.
-- Evidence: `evals/live-refresh-20261219-wave92.json`, `evals/live-refresh-20261219-wave93.json`, `evals/constructor-pilot-20261219-wave93.json`, `evals/submission-60127383.json`, and `evals/leaderboard-refresh-20261219T1834Z.json`.
+- Exact-valid frontier: **124,178** across all 1,000 puzzles; Kaggle submission **60159598** is COMPLETE at the same score.
+- Public leader: `wata` at **119,366**, leaving a **4,812** gap. Top 1 is not reached.
+- Wave105 audited two unique portfolios from the refreshed Ishank dataset and a new GPU Pollard-Rho kernel; neither supplied a strict row update. The latest exact replay matches SHA-256 `22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590`.
+- Evidence: `evals/live-refresh-20261220-wave105.json`, `evals/replay-20261220-wave105.json`, `evals/submission-60159598.json`, and `evals/leaderboard-refresh-20261220T0930Z.json`.
 
 ### Next work
 

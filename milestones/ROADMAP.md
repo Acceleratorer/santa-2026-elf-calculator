@@ -1,17 +1,17 @@
-## Current status — 2026-12-20 08:48 UTC
+## Current status — 2026-12-20 09:30 UTC
 
-- Exact-valid frontier and latest Kaggle submission **60157798**: **124,178**, COMPLETE, matching replay across 1,000 puzzles.
-- Wave101 shortened `scored_0038` from 136 to 134. Wave100 and Wave102 found no further changes; the 23,721-program Ghazar pool supplied none.
+- Exact-valid frontier and latest Kaggle submission **60159598**: **124,178**, COMPLETE, matching exact replay across 1,000 puzzles.
+- Wave101 shortened `scored_0038` from 136 to 134. Waves100 and 102–105 found no further changes; the 23,721-program Ghazar pool supplied none.
 - The Kaggle CLI leader is `wata` at **119,366**, leaving **4,812** instructions to pass; top 1 is not reached.
-- Evidence: Wave100–102 refresh, Ghazar pool, replay, submission, and leaderboard records in `evals/`.
+- Evidence: Wave100–105 refresh, pool audit, replay, submission, and leaderboard records in `evals/`.
 
 ## M69 — Beat the public leader from the verified 124,178 frontier · active
 
-- Wave101's refreshed Ishankarnick portfolio shortened `scored_0038` (136→134), lowering the exact-valid frontier to **124,178**.
-- Wave100 audited eight unique CSVs with no update. The 23,721-program Ghazar pool had no shorter candidate. Wave102 audited nine recent kernel outputs and found eight unique portfolios with no further update.
-- Exact replay passed all 1,000 puzzles. Submission **60157798** is COMPLETE at **124,178** with matching hash.
-- The live leader `wata` is at **119,366**, leaving a **4,812-instruction** gap. Top 1 is not reached.
-- Evidence: `evals/live-refresh-20261220-wave100.json`, `evals/live-refresh-20261220-wave101.json`, `evals/ghazaros-pool-audit-20261220-wave101.json`, `evals/replay-20261220-wave101.json`, `evals/submission-60157798.json`, `evals/live-refresh-20261220-wave102.json`, and `evals/leaderboard-refresh-20261220T0846Z.json`.
+- Wave101's refreshed Ishankarnick portfolio shortened `scored_0038` (136→134), lowering the total from 124,180 to **124,178**.
+- Waves103–105 audited newer public datasets and kernels with no further strict updates. Wave105 checked the latest Ishank dataset and new GPU Pollard-Rho kernel artifact; its two unique CSVs did not beat the frontier.
+- Exact replay passed all 1,000 puzzles. Submission **60159598** is COMPLETE at **124,178** with matching hash.
+- The 09:30 UTC leaderboard has `wata` at **119,366**, leaving a **4,812-instruction** gap. Top 1 is not reached.
+- Evidence: Wave100–105 audit records, `evals/replay-20261220-wave105.json`, `evals/submission-60159598.json`, and `evals/leaderboard-refresh-20261220T0930Z.json`.
 
 ### Next direction
 

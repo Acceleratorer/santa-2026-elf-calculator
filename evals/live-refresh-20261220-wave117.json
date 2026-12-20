@@ -1,0 +1,48 @@
+{
+  "checked_at_utc": "2026-12-20T16:52:03Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "frontier_path": "work/wave116/merged-wave116.csv",
+  "frontier_score": 124175,
+  "candidate_files_unique": 2,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave117/kernels/cut-regrow/submission.csv",
+      "sha256": "26150e3b9493ebd6af6884c7b946e11846ffd4563c03d39ccf0f1a76f8de1aca"
+    },
+    {
+      "path": "work/wave117/kernels/polaris/submission.csv",
+      "sha256": "9651a2bacd2ce872c74402b0f2de25d455b35e5be25c94ecc44824dce7c57c91"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124175,
+  "valid": true,
+  "output_path": "work/wave117/merged-wave117.csv",
+  "output_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "changes": [],
+  "source_refs": [
+    {
+      "ref": "leoprovorov/cut-regrow-value-set-search-santa-2026",
+      "url": "https://www.kaggle.com/code/leoprovorov/cut-regrow-value-set-search-santa-2026",
+      "path": "work/wave117/kernels/cut-regrow/submission.csv"
+    },
+    {
+      "ref": "superduperspacezebra/santa-2026-polaris-gpu-surgeon-lb-124-175",
+      "url": "https://www.kaggle.com/code/superduperspacezebra/santa-2026-polaris-gpu-surgeon-lb-124-175",
+      "path": "work/wave117/kernels/polaris/submission.csv"
+    }
+  ],
+  "full_replay_count": 3,
+  "full_replay_valid": true,
+  "full_replay_score": 124175,
+  "full_replay_report": "evals/replay-20261220-waves117-119.json",
+  "submission_made": false,
+  "byte_identical_to_frontier": true,
+  "leaderboard_record": "evals/leaderboard-refresh-20261220T1702Z.json",
+  "top1_score": 119366,
+  "gap_to_top1": 4809
+}

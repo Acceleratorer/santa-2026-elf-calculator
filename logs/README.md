@@ -3,6 +3,7 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2026-12-20-wave120.md — native search and three refreshed public candidates found no strict row update; best-frontier submission 60176542 completed at 124,175.
 - 2026-12-20-waves117-119.md — fresh kernels and datasets had no strict row improvement; the exact-valid frontier stayed at 124,175.
 - 2026-12-20-wave116.md — five fresh fork CSVs were exact-valid at 124,175, with no strict row update or new submission.
 - 2026-12-20-wave115.md — waves113–114 added no strict updates; the unchanged 124,175 frontier was submitted twice and both submissions completed.

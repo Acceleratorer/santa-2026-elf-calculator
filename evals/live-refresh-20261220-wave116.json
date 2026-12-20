@@ -1,0 +1,75 @@
+{
+  "checked_at_utc": "2026-12-20T16:40:11Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "frontier_path": "work/wave114/merged-datasets.csv",
+  "frontier_score": 124175,
+  "candidate_files_unique": 5,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave116/kernels/sharad-boruikang/submission.csv",
+      "sha256": "ef19a72cd0e48a45a912289c5e5d21797170ff9dcab6a6a9618841a6e1bfe8d0"
+    },
+    {
+      "path": "work/wave116/kernels/sharad-gamerdsinghvi/submission.csv",
+      "sha256": "0819666d1294289162a466a08ad8ccd67b107a1631586aedfbc30505a09a6306"
+    },
+    {
+      "path": "work/wave116/kernels/sharad-hyperwalk/submission.csv",
+      "sha256": "a77e2955ca201b9a2e85e40fa5c713e8e5ac3e11507a219bc239ae01601876e8"
+    },
+    {
+      "path": "work/wave116/kernels/sharad-jinusun/submission.csv",
+      "sha256": "8bc938d993b4ffd7d18faff244881096cd924b17bdcaee07bae5bc26fb9b05f5"
+    },
+    {
+      "path": "work/wave116/kernels/sharad-ozertuu/submission.csv",
+      "sha256": "92607bd6c3c59012a65a2a58128b7a298b3af798b2b9014a6c0959281b4b5eda"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124175,
+  "valid": true,
+  "output_path": "work/wave116/merged-wave116.csv",
+  "output_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "changes": [],
+  "source_kernels": [
+    {
+      "ref": "sharad9369/santa-2026-v213-boruikang-fork",
+      "url": "https://www.kaggle.com/code/sharad9369/santa-2026-v213-boruikang-fork",
+      "path": "work/wave116/kernels/sharad-boruikang/submission.csv"
+    },
+    {
+      "ref": "sharad9369/santa-2026-v213-gamerdsinghvi-fork",
+      "url": "https://www.kaggle.com/code/sharad9369/santa-2026-v213-gamerdsinghvi-fork",
+      "path": "work/wave116/kernels/sharad-gamerdsinghvi/submission.csv"
+    },
+    {
+      "ref": "sharad9369/santa-2026-v213-hyperwalk-fork",
+      "url": "https://www.kaggle.com/code/sharad9369/santa-2026-v213-hyperwalk-fork",
+      "path": "work/wave116/kernels/sharad-hyperwalk/submission.csv"
+    },
+    {
+      "ref": "sharad9369/santa-2026-v213-jinusun-fork",
+      "url": "https://www.kaggle.com/code/sharad9369/santa-2026-v213-jinusun-fork",
+      "path": "work/wave116/kernels/sharad-jinusun/submission.csv"
+    },
+    {
+      "ref": "sharad9369/santa-2026-v213-ozertuu-fork",
+      "url": "https://www.kaggle.com/code/sharad9369/santa-2026-v213-ozertuu-fork",
+      "path": "work/wave116/kernels/sharad-ozertuu/submission.csv"
+    }
+  ],
+  "full_replay_count": 6,
+  "full_replay_valid": true,
+  "full_replay_score": 124175,
+  "full_replay_report": "evals/replay-20261220-wave116.json",
+  "leaderboard_record": "evals/leaderboard-refresh-20261220T1644Z.json",
+  "top1_score": 119366,
+  "gap_to_top1": 4809,
+  "submission_made": false,
+  "byte_identical_to_frontier": true
+}

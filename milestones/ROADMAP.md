@@ -1,4 +1,25 @@
-## Current status — 2026-12-20 16:24 UTC
+## Current status — 2026-12-20 16:44 UTC
+
+- Exact-valid frontier remains **124,175** instructions over 1,000 puzzles; hash `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`.
+- Wave116 audited five fresh CSVs from public forks. All were valid at 124,175; there were zero strict row updates and no new submission.
+- Latest Kaggle submission **60174474** remains COMPLETE at **124,175**.
+- The 16:44 UTC leaderboard leader is `wata` at **119,366**, leaving a **4,809-instruction** gap. At least 4,810 instructions must be removed to pass; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261220-wave116.json`, `evals/replay-20261220-wave116.json`, and `evals/leaderboard-refresh-20261220T1644Z.json`.
+
+## M72 — Audit fresh public fork outputs · complete; no score change
+
+- Five unique CSVs from the BoruiKang, Gamerd Singhvi, HyperWalk, Jinusun, and Ozertuu forks were checked against the 124,175 frontier.
+- All five candidates and the rebuilt portfolio passed exact replay over 1,000 puzzles. No candidate supplied a strict row improvement; the rebuilt output remained byte-identical.
+- No duplicate submission was made; **60174474** remains the best completed submission.
+- The public leader is still `wata` at **119,366**. Top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261220-wave116.json`, `evals/replay-20261220-wave116.json`, and `evals/leaderboard-refresh-20261220T1644Z.json`.
+
+### Next direction
+
+- The latest fork family reproduces the existing frontier. Search for a structurally different value-DAG construction or cross-target reuse method before scaling another local refresh.
+- Exact-replay any new candidate over all 1,000 scored puzzles before submission.
+
+## Previous status — 2026-12-20 16:24 UTC
 
 - Exact-valid frontier: **124,175** instructions over 1,000 puzzles; hash `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`.
 - Waves113–114 audited four unique complete CSVs and 23,721 Ghazaros pool programs, with zero strict row updates. Exact replay passed.

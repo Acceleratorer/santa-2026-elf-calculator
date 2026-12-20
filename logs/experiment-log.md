@@ -1,3 +1,12 @@
+# 2026-12-20 16:44 UTC — Wave116 fresh-fork negative audit
+
+- Five fresh CSV outputs from Sharad9369's BoruiKang, Gamerd Singhvi, HyperWalk, Jinusun, and Ozertuu forks were audited against the 124,175 frontier.
+- All five candidates and the rebuilt merge exact-replayed as valid across 1,000 puzzles at **124,175**. There were **0 strict row updates**; the merged output is byte-identical to the frontier.
+- No new submission was made. Kaggle submission **60174474** remains COMPLETE at **124,175**.
+- The 16:44 UTC leaderboard still has `wata` at **119,366**, leaving a **4,809-instruction** gap; top 1 is not reached.
+- Sources: [BoruiKang](https://www.kaggle.com/code/sharad9369/santa-2026-v213-boruikang-fork), [Gamerd Singhvi](https://www.kaggle.com/code/sharad9369/santa-2026-v213-gamerdsinghvi-fork), [HyperWalk](https://www.kaggle.com/code/sharad9369/santa-2026-v213-hyperwalk-fork), [Jinusun](https://www.kaggle.com/code/sharad9369/santa-2026-v213-jinusun-fork), and [Ozertuu](https://www.kaggle.com/code/sharad9369/santa-2026-v213-ozertuu-fork).
+- Evidence: `evals/live-refresh-20261220-wave116.json`, `evals/replay-20261220-wave116.json`, and `evals/leaderboard-refresh-20261220T1644Z.json`.
+
 # 2026-12-20 16:24 UTC — Wave115 best-frontier submissions
 
 - Waves113–114 found no strict row update over the exact-valid **124,175** frontier. Wave113 audited two unique complete CSVs; Wave114 audited two unique complete CSVs and length-prefiltered 23,721 Ghazaros pool programs.

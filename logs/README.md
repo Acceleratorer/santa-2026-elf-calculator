@@ -3,6 +3,8 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2026-12-20-wave108-111.md — Wave108 lowered the frontier to 124,175; later complete and partial artifact sweeps found no further row, and best submission 60170515 completed at 124,175.
+- 2026-12-20-wave112.md — refreshed Ishank and completed Alex register allocator outputs; no strict update, and resubmitted frontier 60171795 completed at 124,175.
 - 2026-12-20-wave100-102.md — one strict Wave101 row improvement, Ghazar pool audit, later negative kernel refresh, and submission 60157798 at 124,178.
 - 2026-12-20-wave105.md — refreshed Ishank dataset and GPU Pollard-Rho output; no new row, final best-frontier submission 60159598 at 124,178.
 - 2026-12-20-wave107.md — 14 unique refreshed candidates and 100 Leo variants; no strict update, exact replay and submission 60160738 at 124,178.

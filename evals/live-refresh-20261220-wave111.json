@@ -1,0 +1,244 @@
+{
+  "checked_at_utc": "2026-12-20T14:29:23Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "frontier_path": "work/refresh-20261220-live/wave110/merged-wave110.csv",
+  "frontier_score": 124175,
+  "candidate_files_unique": 22,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave111/leoprovorov/submission.csv",
+      "sha256": "26150e3b9493ebd6af6884c7b946e11846ffd4563c03d39ccf0f1a76f8de1aca"
+    },
+    {
+      "path": "work/wave111/datasets/goodpjw/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave111/datasets/goodpjw/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave111/datasets/goodpjw/our_programs.csv",
+      "sha256": "a77e2955ca201b9a2e85e40fa5c713e8e5ac3e11507a219bc239ae01601876e8"
+    },
+    {
+      "path": "work/wave111/datasets/ishan/submission.csv",
+      "sha256": "ef19a72cd0e48a45a912289c5e5d21797170ff9dcab6a6a9618841a6e1bfe8d0"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_anchor_v2.csv",
+      "sha256": "dec43a70903bd17c7fd0fd5118bbf9f15194fcf9735ee17c3abb59589a137d73"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_anchor_v3.csv",
+      "sha256": "17bf5add669325081c501dcfdd7164dc5346931290e875d48fe6c8ce98caf640"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_anchor_v4.csv",
+      "sha256": "d6f6596d9f3627e51f01a34ff0157012c2fc942a963228036a7db6d8f68a3cfc"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_scored_v10.csv",
+      "sha256": "adcdf3f64f0d999fc3409af5e98317c3262b026717d983b2b7324bbd239da99e"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_scored_v11.csv",
+      "sha256": "6519b4ee6d5ee56f6d223b591814a2c48d09df8b491cc4f73318e1f00dac5428"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_scored_v3.csv",
+      "sha256": "237dc869de1856e5d275e12ccd3dc9db423f3cc3ec4841b3a9e486d0acaa92e0"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_scored_v4.csv",
+      "sha256": "54ad2030ba70c09186fc602b111408e951c8e3ee3d837510c641323235e317fe"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_scored_v5.csv",
+      "sha256": "f5dd8cbcb17ae94687ae3a70df04ef0637da2edf47f02ac2d1c07ac51a892b97"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_scored_v6.csv",
+      "sha256": "ce274a00d9a15ee3a53cf8791754a7d320bc027eb0a408055c691df2e3e88460"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_scored_v7.csv",
+      "sha256": "87f6dfd82183c2ddfcc20604e68e7a49b766c4921d55fbab5fac76f3c02440cd"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_scored_v8.csv",
+      "sha256": "e862331144d65d911460a3c598b5097ae017eefb3a6c3f67513881a492f22c40"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_scored_v9.csv",
+      "sha256": "50bff227947bb2e28aceda4bb787fb1a973847e3b4dca0947fda8cd57e19683a"
+    },
+    {
+      "path": "work/wave111/datasets/ozertuu/best_programs.csv",
+      "sha256": "92607bd6c3c59012a65a2a58128b7a298b3af798b2b9014a6c0959281b4b5eda"
+    },
+    {
+      "path": "work/wave111/datasets/sefa/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/wave111/datasets/sefa/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/wave111/datasets/sefa/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/wave111/datasets/leo/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v10.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v11.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v12.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v13.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v14.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v15.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v20.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v21.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v22.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v23.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v24.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v25.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v26.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v27.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v28.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v29.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v30.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v31.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v32.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v33.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v34.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v35.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v36.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v37.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v38.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v39.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v40.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v40b.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v41.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v5.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v6.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v7.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v8.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v9.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    }
+  ],
+  "skipped_file_count": 34,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124175,
+  "valid": true,
+  "output_path": "work/wave111/merged-wave111.csv",
+  "output_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "changes": []
+}

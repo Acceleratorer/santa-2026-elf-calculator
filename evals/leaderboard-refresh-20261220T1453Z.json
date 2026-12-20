@@ -1,0 +1,95 @@
+{
+  "checked_at_utc": "2026-12-20T14:53:33Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI",
+  "command": "kaggle competitions leaderboard santa-2026 --show --page-size 5 --format json",
+  "rows": [
+    {
+      "teamId": 17386277,
+      "teamName": "wata",
+      "submissionDate": "2026-12-20T04:59:35.053000",
+      "score": "119366"
+    },
+    {
+      "teamId": 17432876,
+      "teamName": "67",
+      "submissionDate": "2026-12-20T04:54:25.253000",
+      "score": "119482"
+    },
+    {
+      "teamId": 17386520,
+      "teamName": "KaizaburoChubachi",
+      "submissionDate": "2026-12-14T23:03:01.796000",
+      "score": "120300"
+    },
+    {
+      "teamId": 17405703,
+      "teamName": "Los Santas",
+      "submissionDate": "2026-12-20T14:48:06.860000",
+      "score": "120621"
+    },
+    {
+      "teamId": 17385129,
+      "teamName": "Yash & Aneesh & PJ",
+      "submissionDate": "2026-12-20T12:55:50.363000",
+      "score": "120805"
+    }
+  ],
+  "top3": [
+    {
+      "team_name": "wata",
+      "score": 119366,
+      "team_id": 17386277,
+      "submission_date": "2026-12-20T04:59:35.053000"
+    },
+    {
+      "team_name": "67",
+      "score": 119482,
+      "team_id": 17432876,
+      "submission_date": "2026-12-20T04:54:25.253000"
+    },
+    {
+      "team_name": "KaizaburoChubachi",
+      "score": 120300,
+      "team_id": 17386520,
+      "submission_date": "2026-12-14T23:03:01.796000"
+    }
+  ],
+  "top5": [
+    {
+      "team_name": "wata",
+      "score": 119366,
+      "team_id": 17386277,
+      "submission_date": "2026-12-20T04:59:35.053000"
+    },
+    {
+      "team_name": "67",
+      "score": 119482,
+      "team_id": 17432876,
+      "submission_date": "2026-12-20T04:54:25.253000"
+    },
+    {
+      "team_name": "KaizaburoChubachi",
+      "score": 120300,
+      "team_id": 17386520,
+      "submission_date": "2026-12-14T23:03:01.796000"
+    },
+    {
+      "team_name": "Los Santas",
+      "score": 120621,
+      "team_id": 17405703,
+      "submission_date": "2026-12-20T14:48:06.860000"
+    },
+    {
+      "team_name": "Yash & Aneesh & PJ",
+      "score": 120805,
+      "team_id": 17385129,
+      "submission_date": "2026-12-20T12:55:50.363000"
+    }
+  ],
+  "best_score": 119366,
+  "best_team_name": "wata",
+  "submitted_score": 124175,
+  "gap_to_top1": 4809,
+  "top1_reached": false
+}

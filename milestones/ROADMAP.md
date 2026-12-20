@@ -1,11 +1,34 @@
-## Current status — 2026-12-20 12:17 UTC
+## Current status — 2026-12-20 15:07 UTC
+
+- Exact-valid frontier and latest Kaggle submission **60171795**: **124,175**, COMPLETE, matching exact replay across 1,000 puzzles.
+- Wave108 shortened two rows and saved three instructions. Waves109–112 found no further changes; Wave111 audited 22 complete CSVs plus 34 partial patch files, and Wave112 audited the refreshed Ishank dataset and Alex Chilton kernel.
+- The Kaggle CLI leader is wata at **119,366**, leaving **4,809** instructions; at least 4,810 more must be removed to pass. Top 1 is not reached.
+- Evidence: evals/live-refresh-20261220-wave108.json through evals/live-refresh-20261220-wave112.json, evals/lucifer-partial-audit-20261220-wave111.json, evals/replay-20261220-wave112.json, evals/submission-60171795.json, and evals/leaderboard-refresh-20261220T1507Z.json.
+
+## M70 — Beat the public leader from the verified 124,175 frontier · active
+
+- Wave108's register-pressure artifact shortened scored_0154 (143→141) and scored_0826 (186→185), lowering the total from 124,178 to **124,175**.
+- Waves109–112 checked refreshed portfolios and newer kernels with no further strict updates. Wave111 covered 22 unique complete CSVs and separately scanned 34 partial patch files with 2,826 rows. Wave112's two complete candidates were valid and added no shorter row.
+- Exact replay passed all 1,000 puzzles. Submission **60171795** is COMPLETE at **124,175** with matching hash.
+- The 15:07 UTC leaderboard has wata at **119,366**, leaving a **4,809-instruction** gap. Top 1 is not reached.
+- Evidence: Wave108–112 audit records, evals/lucifer-partial-audit-20261220-wave111.json, evals/replay-20261220-wave112.json, evals/submission-60171795.json, and evals/leaderboard-refresh-20261220T1507Z.json.
+
+### Next direction
+
+- Search a structurally different value-DAG construction basin; repeated refreshes and portfolio merges plateaued at 124,175, while 4,810 savings are needed to pass the leader.
+- Target cross-target reuse and construction methods that can lower many saturated rows, not another small rescan of the same public portfolios.
+- Exact-replay every candidate and submit the best complete portfolio.
+
+Wave112 negative-control details: 2026-12-20-wave112-negative.md.
+
+## Previous status — 2026-12-20 12:17 UTC
 
 - Exact-valid frontier and latest Kaggle submission **60160738**: **124,178**, COMPLETE, matching exact replay across 1,000 puzzles.
 - Wave101 shortened `scored_0038` from 136 to 134. Waves100 and 102–107 found no further changes; Wave107 audited 14 unique complete candidates and 100 Leo variants.
 - The Kaggle CLI leader is `wata` at **119,366**, leaving **4,812** instructions to pass; top 1 is not reached.
 - Evidence: `evals/live-refresh-20261220-wave107.json`, `evals/replay-20261220-wave107.json`, `evals/submission-60160738.json`, and `evals/leaderboard-refresh-20261220T1217Z.json`.
 
-## M69 — Beat the public leader from the verified 124,178 frontier · active
+## M69 — Beat the public leader from the verified 124,178 frontier · prior checkpoint
 
 - Wave101's refreshed Ishankarnick portfolio shortened `scored_0038` (136→134), lowering the total from 124,180 to **124,178**.
 - Waves103–107 audited newer public datasets and kernels with no further strict updates. Wave107 checked 14 unique complete candidates and 100 Leo variants.

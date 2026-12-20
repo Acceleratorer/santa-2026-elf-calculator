@@ -1,4 +1,10 @@
-## Latest verified submission — 2026-12-20 (Waves100–107)
+## Latest verified submission — 2026-12-20 (Waves108–112)
+
+Wave108 shortened scored_0154 from 143 to 141 and scored_0826 from 186 to 185, lowering the exact-valid frontier from **124,178** to **124,175**. Waves109–112 found no further strict updates. Wave111 audited 22 unique complete CSVs and a separate 34-file Lucifer partial set; Wave112 audited the refreshed Ishank portfolio and Alex Chilton's newly completed register allocator output. All accepted rows were valid, with no shorter rows. Exact replay passed all 1,000 puzzles. Kaggle submission **60171795** is COMPLETE at **124,175**, matching replay and SHA-256 5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f. The 15:07 UTC CLI leader wata is at **119,366**, leaving a **4,809** gap; 4,810 savings are needed to pass, so top 1 is not reached.
+
+Evidence: live-refresh-20261220-wave108.json, live-refresh-20261220-wave109.json, live-refresh-20261220-wave110.json, live-refresh-20261220-wave111.json, live-refresh-20261220-wave112.json, lucifer-partial-audit-20261220-wave111.json, replay-20261220-wave112.json, submission-60171795.json, leaderboard-refresh-20261220T1507Z.json, and current-baseline.json.
+
+## Previous verified submission — 2026-12-20 (Waves100–107)
 
 Wave101 shortened `scored_0038` from 136 to 134, lowering the exact-valid frontier from **124,180** to **124,178**. Waves100 and 102–107 found no further strict updates. Wave107 audited 14 unique complete CSVs from eight refreshed public datasets and kernel outputs; Leo's 100 byte-identical variants also replayed valid with no strict update. Exact replay passed all 1,000 puzzles. Kaggle submission **60160738** is COMPLETE at **124,178**, matching replay and SHA-256 `22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590`. The current leader `wata` is at **119,366**, leaving a **4,812** gap; top 1 is not reached.
 

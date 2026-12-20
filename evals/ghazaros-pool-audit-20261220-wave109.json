@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-20T14:20:13Z",
+  "competition": "santa-2026",
+  "source": "work/refresh-20261220-live/wave109/datasets/ghazarosbarseghyan91-santa-2026-program-pool/pool.json",
+  "source_sha256": "a43c2df2fc73918ac091f6ff68c31e6ad041678598db2c0a29ce4ab3bf5b4661",
+  "frontier_path": "work/refresh-20261220-live/wave110/merged-wave110.csv",
+  "frontier_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "frontier_score": 124175,
+  "pool_puzzles": 1000,
+  "known_puzzles": 1000,
+  "unknown_puzzles": 0,
+  "candidate_programs": 23721,
+  "shorter_rows_validated": 0,
+  "valid_shorter_rows": 0,
+  "invalid_shorter_rows": 0,
+  "strict_row_updates": 0,
+  "changes": [],
+  "score": 124175,
+  "valid": true,
+  "output_path": "work/refresh-20261220-live/wave110/merged-wave110-pool.csv",
+  "output_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f"
+}

@@ -1,0 +1,233 @@
+{
+  "checked_at_utc": "2026-12-20T12:51:36Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
+  "frontier_path": "work/refresh-20261220-live/wave107/merged-wave107.csv",
+  "frontier_score": 124178,
+  "candidate_files_unique": 45,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/avazaku-elf-calc-register-pressure-search/submission.csv",
+      "sha256": "a8584ddebcd13a85a08291093a7663aade445fa5c4d38023051d2d7a2945e643"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/boruikang-santa-2026-live-intel-frontier-lb-124-175/submission.csv",
+      "sha256": "ef19a72cd0e48a45a912289c5e5d21797170ff9dcab6a6a9618841a6e1bfe8d0"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/caseyjpn20261126-santa-2026-lb-124-178-verified-reproduction/submission.csv",
+      "sha256": "bfbea0c3b5c435e9f4bc8646542cac2faa4aeffa1dcb7f0dffa1198ea8111aa2"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/cosmorin-santa-2026-world-1-public-exact-124-175/submission.csv",
+      "sha256": "5d3a229d8afc2820f599f6775760f7e79d6257d7fa2d27f2ab9306b7d467bad2"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/dennis6886-santa-2026-elf-calculator-public-merge/submission.csv",
+      "sha256": "53c1caba40dfb1efa6935c0369ea23bdd13fa56ad9a70aa72382868ae3dc5b9e"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/gamerdsinghvi-santa-2026-triwalk-live-annealing-lb-124-175/submission.csv",
+      "sha256": "0819666d1294289162a466a08ad8ccd67b107a1631586aedfbc30505a09a6306"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/ghazarosbarseghyan91-santa-2026-error-chunk-merge/submission.csv",
+      "sha256": "7f31c5939fba93d951177bd256d8269c12d832884fb1eeb5392c69b513149af5"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/ghazarosbarseghyan91-santa-2026-strategy-02-mcts-egraph-construction/submission.csv",
+      "sha256": "391c2a95d57966ff03ddb01d5b241a5dba5c887964564df41fe941c0cc4dc118"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/goodpjw2008-santa-2026-gap-guided-gpu-rebuild-lb-124-175/submission.csv",
+      "sha256": "92607bd6c3c59012a65a2a58128b7a298b3af798b2b9014a6c0959281b4b5eda"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/goodpjw2008-santa-2026-gap-guided-gpu-rebuild-lb-124-175/submission_live_merge.csv",
+      "sha256": "a77e2955ca201b9a2e85e40fa5c713e8e5ac3e11507a219bc239ae01601876e8"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/hazard1919-124-175-in-santa-2026-verified-public-merge/submission.csv",
+      "sha256": "d17a2750cc827c0cf0ef91bdf2b2a074403cd98ac12ae3893928cb184683bc0f"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/jinusun-santa-2026-lb-124-175-register-wall-atlas/submission.csv",
+      "sha256": "8bc938d993b4ffd7d18faff244881096cd924b17bdcaee07bae5bc26fb9b05f5"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/leoprovorov-cut-regrow-value-set-search-santa-2026/submission.csv",
+      "sha256": "26150e3b9493ebd6af6884c7b946e11846ffd4563c03d39ccf0f1a76f8de1aca"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/submission.csv",
+      "sha256": "01dba3bac4eaae70ec4d619bab450a560387eb9b53a20f21919945d47f10b89f"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v12.csv",
+      "sha256": "418cf373b8d3641db23146392a37cb93b481fdfa701d899125f6c13902ba48b9"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v13.csv",
+      "sha256": "879d9b8016ecb3ffa36c5ad3f6ec2e21353e0746155ae44d5f093937b983c605"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v14.csv",
+      "sha256": "761794b03b1c64e683fd5ef4913fa1bf7ae4bb3ca4813c133252bf98e74e0aca"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v15.csv",
+      "sha256": "c3a9def0ab9c07db9531926adfc309e81be22de5e4af7441ef18c8da635e64c8"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v16.csv",
+      "sha256": "72be6fcce84a5dd56a12ac6bc1b132c3cdac7f4ddfa3eef0052f4598bf9fda06"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v17.csv",
+      "sha256": "9ee1721a80a86e3a7925b981d0a04cb08356f28dd3d28d1bd0aebf6af3f773f4"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v18.csv",
+      "sha256": "5f3deee5671bac9931fdc1a9557177395338796ae5e5729005d5702596a5c6bf"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v19.csv",
+      "sha256": "632b7b35f8f02ecc9020c6368cd740cf7a0c724139b47e0da4b61202835f8b0d"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v20.csv",
+      "sha256": "ff4fef13e2211ef9c7dd64cdac1f6110b16d4c715436b137e57921a98c5e3360"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v21.csv",
+      "sha256": "faa8202046133711ab3606c835e9ee07b8e15a837f6fdb8e886572d9be56acdd"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v22.csv",
+      "sha256": "82bc5cadffedd161e5b5518bf3513f603197ccedb83bd432916e4cae5b9f81fe"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v23.csv",
+      "sha256": "5f6200676d4c34b716e0e896f40ee4119af5ea951593eb6702c9c5997e729f1b"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v25.csv",
+      "sha256": "9a18543434fc4e88e1ba1a3fcaa996d7c09420efd2fc0bd6febeaabaf53b62ec"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v26.csv",
+      "sha256": "f312a50dbe3808ee5e4de7c35a5410884a93c3f639be8af15f8a88217103ad0c"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v27.csv",
+      "sha256": "6e058f46a9d5215667f8f8c6b8cc6703d7c4ba67a8cc81f8e63081505c734371"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v28.csv",
+      "sha256": "8fed9262d444127ef4fc67df17ffe840b09a46130aa111d2d283491ec9880969"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v29.csv",
+      "sha256": "1fd2aa752534ab3a6f94d9a69845d63025e740acfb2992e4f55c6db0dca7c59e"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v30.csv",
+      "sha256": "b4138f10296270af74931966018ef2518da81cf45ecef6492de9d87d9f45fee5"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v31.csv",
+      "sha256": "fa55e02390f81abea4a45463a6456b149ea1634faff8e18f216b843c656939cf"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v32.csv",
+      "sha256": "dc6d97a6f015e4532759383bdffda1bef5fa94d0ff164c3d1ed2d8868e808891"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v33.csv",
+      "sha256": "d1a60d769cd0db0acbac745507dd82efbf5523b692fdcef8beb9b762443ee1a0"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v34.csv",
+      "sha256": "dff779c56ef12e705f544bc6c274b000dc7a12582b63b0ebfe4b6651f8fc7fe3"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v35.csv",
+      "sha256": "8ea07e7ef339b7e32335ff1227a3fcc8e9e5e01cbcb21407bf87dc83778a6129"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v36.csv",
+      "sha256": "f5374f60bd2aa0ce41db1dc4482fb86ea6e52bebd67fb3e5d16fa603023f741f"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v37.csv",
+      "sha256": "ec9e496f9d77e35d66b3a6308eb505e381f645961bf5a01fed6ff452117bd0c9"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v38.csv",
+      "sha256": "620e36a843b79b191bd5e8d003b7c1ac88f62b4bae4517bef27cd401c64f1cb9"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v39.csv",
+      "sha256": "4020f7ca3e338fe994d8fd93cdd579fed3a6961a31bc314880d8674d4588fb17"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_anchor_v40.csv",
+      "sha256": "87b58eafc284e6eef82f7aad24cb561d086e0571b240376f26acb8559eeb27f9"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/prvsiyan-santa-is-not-happy/submission.csv",
+      "sha256": "6a5c07a12eedd48baba56548baf99e58a83bdc57fb5fdaff11739ad26f465c38"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/superduperspacezebra-santa-2026-polaris-gpu-surgeon-lb-124-175/submission.csv",
+      "sha256": "9651a2bacd2ce872c74402b0f2de25d455b35e5be25c94ecc44824dce7c57c91"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/prvsiyan-santa-is-not-happy/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/cone_resolve_programs.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_public_patch_v16.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_public_patch_v17.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_public_patch_v18.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave108/kernels/lucifer19-santa-2026-the-elf-calculator-x-ray/xray_public_patch_v19.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    }
+  ],
+  "skipped_file_count": 5,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 2,
+  "score": 124175,
+  "valid": true,
+  "output_path": "work/refresh-20261220-live/wave108/merged-wave108.csv",
+  "output_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "changes": [
+    {
+      "puzzle_id": "scored_0154",
+      "previous_instructions": 143,
+      "instructions": 141,
+      "source": "work/refresh-20261220-live/wave108/kernels/avazaku-elf-calc-register-pressure-search/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0826",
+      "previous_instructions": 186,
+      "instructions": 185,
+      "source": "work/refresh-20261220-live/wave108/kernels/avazaku-elf-calc-register-pressure-search/submission.csv"
+    }
+  ]
+}

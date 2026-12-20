@@ -1,3 +1,12 @@
+# 2026-12-20 16:24 UTC — Wave115 best-frontier submissions
+
+- Waves113–114 found no strict row update over the exact-valid **124,175** frontier. Wave113 audited two unique complete CSVs; Wave114 audited two unique complete CSVs and length-prefiltered 23,721 Ghazaros pool programs.
+- Replayed the Wave114 merged CSV across all 1,000 scored puzzles: valid, **124,175** instructions, SHA-256 `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`.
+- Two concurrent best-frontier submissions, **60174454** and **60174474**, both completed at **124,175**. The second is the latest Kaggle submission; both use identical bytes.
+- The 16:24 UTC CLI leaderboard leader is `wata` at **119,366**; the gap is **4,809** instructions, so at least 4,810 must be removed to pass. Top 1 remains unreached.
+- Official scoring: [Kaggle evaluation rules](https://www.kaggle.com/competitions/santa-2026/overview/evaluation); live source: [Kaggle leaderboard](https://www.kaggle.com/competitions/santa-2026/leaderboard).
+- Evidence: `evals/live-refresh-20261220-wave113.json`, `evals/live-refresh-20261220-wave114.json`, `evals/ghazaros-pool-audit-20261220-wave114.json`, `evals/replay-20261220-wave115.json`, both submission records, and `evals/leaderboard-refresh-20261220T1624Z.json`.
+
 # 2026-12-20 07:55 UTC — Wave96 frontier, Wave97 negative check, submission 60155747
 
 - Wave96 audited 13 distinct public CSV outputs and accepted 17 strict rows, lowering the verified frontier to **124,180**. Exact replay passed all 1,000 puzzles; SHA-256 `05f04585a89117d9a18d33acbfbac60f92e08ceb8e21da41a3ff1e6045e1877c`.

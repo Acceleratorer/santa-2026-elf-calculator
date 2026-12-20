@@ -1,4 +1,24 @@
-## Current status — 2026-12-20 15:07 UTC
+## Current status — 2026-12-20 16:24 UTC
+
+- Exact-valid frontier: **124,175** instructions over 1,000 puzzles; hash `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`.
+- Waves113–114 audited four unique complete CSVs and 23,721 Ghazaros pool programs, with zero strict row updates. Exact replay passed.
+- Kaggle submissions **60174454** and **60174474** both completed at **124,175**; 60174474 is the latest. Both contain the same verified file.
+- The 16:24 UTC leaderboard leader is `wata` at **119,366**, a **4,809-instruction** gap. At least 4,810 instructions must be removed to pass; top 1 remains unreached.
+- Evidence: wave113/114 audits, Wave115 replay and submission records, and the 16:24 UTC leaderboard snapshot.
+
+## M71 — Re-submit the best frontier after Waves113–114 · complete; no score change
+
+- Waves113–114 found no strict updates. The unchanged 124,175 frontier passed exact replay across all 1,000 scored puzzles.
+- Two concurrent submissions of the same verified CSV, **60174454** and **60174474**, both completed at **124,175**.
+- The public leader `wata` remains at **119,366**, leaving a **4,809-instruction** gap. Top 1 is not reached.
+- Evidence: `evals/live-refresh-20261220-wave113.json`, `evals/live-refresh-20261220-wave114.json`, `evals/ghazaros-pool-audit-20261220-wave114.json`, `evals/replay-20261220-wave115.json`, `evals/submission-60174454.json`, `evals/submission-60174474.json`, and `evals/leaderboard-refresh-20261220T1624Z.json`.
+
+### Next direction
+
+- Pursue a structurally different value-DAG construction or cross-target sharing method; another refresh of the same public portfolios is unlikely to close the 4,810-instruction pass threshold.
+- Validate any proposed frontier against the official 1,000-puzzle data and submit only after exact replay.
+
+## Previous status — 2026-12-20 15:07 UTC
 
 - Exact-valid frontier and latest Kaggle submission **60171795**: **124,175**, COMPLETE, matching exact replay across 1,000 puzzles.
 - Wave108 shortened two rows and saved three instructions. Waves109–112 found no further changes; Wave111 audited 22 complete CSVs plus 34 partial patch files, and Wave112 audited the refreshed Ishank dataset and Alex Chilton kernel.

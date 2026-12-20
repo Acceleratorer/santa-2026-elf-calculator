@@ -3,7 +3,13 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-20 (Waves108–112)
+## Current verified frontier — 2026-12-20 (Waves113–115)
+
+The best exact-valid portfolio remains **124,175 instructions** across all 1,000 scored puzzles. Waves113–114 audited four unique complete CSV candidates; the Ghazaros pool scan also checked 23,721 programs. None supplied a strict row update, and all replayed candidates were valid. Wave115 replayed the unchanged frontier and submitted it twice concurrently: Kaggle submissions **60174454** and **60174474** are both COMPLETE at **124,175**, matching SHA-256 `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`. The 16:24 UTC CLI leaderboard leader is `wata` at **119,366**, leaving a **4,809-instruction** gap; at least 4,810 more instructions must be removed to pass. Top 1 is not reached.
+
+Evidence: `evals/live-refresh-20261220-wave113.json`, `evals/live-refresh-20261220-wave114.json`, `evals/ghazaros-pool-audit-20261220-wave114.json`, `evals/replay-20261220-wave115.json`, `evals/submission-60174454.json`, `evals/submission-60174474.json`, `evals/leaderboard-refresh-20261220T1624Z.json`, and `evals/current-baseline.json`.
+
+## Previous verified frontier — 2026-12-20 (Waves108–112)
 
 The best exact-valid portfolio is **124,175 instructions** across all 1,000 scored puzzles. Wave108 shortened scored_0154 from 143 to 141 and scored_0826 from 186 to 185, saving three instructions. Waves109–112 found no further row updates. Wave111 audited 22 unique complete CSVs and 34 Lucifer partial patch files covering 2,826 rows. Wave112 checked the refreshed Ishank dataset and Alex Chilton's completed register allocator output: two unique complete candidates, zero invalid rows, and zero strict updates. Kaggle submission **60171795** is COMPLETE at **124,175**, matching exact replay and SHA-256 5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f. The 15:07 UTC CLI leader wata is at **119,366**, leaving a **4,809-instruction** gap; at least 4,810 more instructions must be removed to pass. Top 1 is not reached.
 

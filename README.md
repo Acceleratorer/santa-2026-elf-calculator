@@ -3,11 +3,11 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-20 (Waves100–105)
+## Current verified frontier — 2026-12-20 (Waves100–107)
 
-The best exact-valid portfolio is **124,178 instructions** across all 1,000 scored puzzles. Wave101 shortened `scored_0038` from 136 to 134. Waves100 and 102–105 found no further row updates; Wave105 checked a refreshed Ishank dataset and a new GPU Pollard-Rho kernel. Kaggle submission **60159598** is COMPLETE at **124,178**, matching exact replay and SHA-256 `22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590`. The current CLI leader `wata` is at **119,366**, leaving a **4,812-instruction** gap. Top 1 is not reached.
+The best exact-valid portfolio remains **124,178 instructions** across all 1,000 scored puzzles. Wave101 shortened `scored_0038` from 136 to 134. Waves100 and 102–107 found no further row updates. Wave107 audited 14 unique complete candidate CSVs from eight refreshed public datasets and kernel outputs; Leo's 100 register variants also replayed valid with no strict update. Kaggle submission **60160738** is COMPLETE at **124,178**, matching exact replay and SHA-256 `22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590`. The current CLI leader `wata` is at **119,366**, leaving a **4,812-instruction** gap. Top 1 is not reached.
 
-Evidence: `evals/live-refresh-20261220-wave105.json`, `evals/replay-20261220-wave105.json`, `evals/submission-60159598.json`, `evals/leaderboard-refresh-20261220T0930Z.json`, and `evals/current-baseline.json`.
+Evidence: `evals/live-refresh-20261220-wave107.json`, `evals/replay-20261220-wave107.json`, `evals/submission-60160738.json`, `evals/leaderboard-refresh-20261220T1217Z.json`, and `evals/current-baseline.json`.
 
 ## Previous verified checkpoints
 

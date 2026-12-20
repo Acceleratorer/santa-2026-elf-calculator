@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T09:30:44Z",
+  "checked_at_utc": "2026-12-20T12:17:24Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,35 +9,35 @@
   "verified_local_score": 124178,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261220-wave105.json",
+  "latest_refresh": "evals/live-refresh-20261220-wave107.json",
   "current_frontier": {
     "score": 124178,
-    "output_path": "work/refresh-20261220-live/wave105/merged-wave105.csv",
+    "output_path": "work/refresh-20261220-live/wave107/merged-wave107.csv",
     "output_sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
     "strict_improvements": 0,
     "changed_puzzles_count": 0,
-    "source_version": "2026-12-20 Wave101; Waves102\u2013105 checked newer public outputs with no further change",
+    "source_version": "2026-12-20 Wave101; Waves102-107 audited with no further row updates",
     "source_refs": [
       "evals/live-refresh-20261220-wave101.json",
       "evals/live-refresh-20261220-wave102.json",
       "evals/live-refresh-20261220-wave103.json",
       "evals/live-refresh-20261220-wave104.json",
       "evals/live-refresh-20261220-wave105.json",
-      "evals/replay-20261220-wave105.json"
+      "evals/live-refresh-20261220-wave107.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-20T09:30:44Z",
+    "checked_at_utc": "2026-12-20T12:17:24Z",
     "competition": "santa-2026",
-    "submission_ref": "60159598",
-    "file": "merged-wave105.csv",
+    "submission_ref": "60160738",
+    "file": "merged-wave107.csv",
     "status": "COMPLETE",
     "public_score": 124178,
     "local_score": 124178,
     "exact_replay_matches": true,
     "valid": true,
     "sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
-    "submitted_at_reported_by_kaggle": "2026-12-20T09:29:50.217000",
+    "submitted_at_reported_by_kaggle": "2026-12-20 10:04:44.527000",
     "top1": {
       "teamId": 17386277,
       "teamName": "wata",
@@ -45,21 +45,19 @@
     },
     "verified_gap_to_top1": 4812,
     "top1_reached": false,
-    "message": "Wave105 found no strict updates; exact-valid best 124178 submitted per user request",
-    "ref": "60159598",
-    "status_checked_at_utc": "2026-12-20T09:30:44Z",
-    "previous_best_submission": "60159037",
-    "audit_report": "evals/live-refresh-20261220-wave105.json",
-    "replay_report": "evals/replay-20261220-wave105.json",
-    "record": "evals/submission-60159598.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261220T0930Z.json"
+    "message": "Wave107 found no strict updates; submitted the best exact-valid portfolio per user request.",
+    "previous_best_submission": "60159598",
+    "audit_report": "evals/live-refresh-20261220-wave107.json",
+    "replay_report": "evals/replay-20261220-wave107.json",
+    "record": "evals/submission-60160738.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261220T1217Z.json"
   },
   "public_leader": {
     "team_name": "wata",
     "score": 119366,
     "verified_gap": 4812,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261220T0930Z.json"
+    "record": "evals/leaderboard-refresh-20261220T1217Z.json"
   },
   "public_candidate_replays": [
     {
@@ -4761,5 +4759,21 @@
     "top1_reached": false,
     "checked_at_utc": "2026-12-20T07:55:56Z"
   },
-  "latest_wave97": "evals/live-refresh-20261220-wave97.json"
+  "latest_wave97": "evals/live-refresh-20261220-wave97.json",
+  "latest_wave107": {
+    "audit": "evals/live-refresh-20261220-wave107.json",
+    "replay": "evals/replay-20261220-wave107.json",
+    "submission": "evals/submission-60160738.json",
+    "leaderboard": "evals/leaderboard-refresh-20261220T1217Z.json",
+    "candidate_files_unique": 14,
+    "variant_programs": 100,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "score": 124178,
+    "valid": true,
+    "output_sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
+    "submission_status": "COMPLETE",
+    "gap_to_top1": 4812,
+    "top1_reached": false
+  }
 }

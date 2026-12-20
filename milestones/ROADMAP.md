@@ -1,23 +1,25 @@
-## Current status — 2026-12-20 09:30 UTC
+## Current status — 2026-12-20 12:17 UTC
 
-- Exact-valid frontier and latest Kaggle submission **60159598**: **124,178**, COMPLETE, matching exact replay across 1,000 puzzles.
-- Wave101 shortened `scored_0038` from 136 to 134. Waves100 and 102–105 found no further changes; the 23,721-program Ghazar pool supplied none.
+- Exact-valid frontier and latest Kaggle submission **60160738**: **124,178**, COMPLETE, matching exact replay across 1,000 puzzles.
+- Wave101 shortened `scored_0038` from 136 to 134. Waves100 and 102–107 found no further changes; Wave107 audited 14 unique complete candidates and 100 Leo variants.
 - The Kaggle CLI leader is `wata` at **119,366**, leaving **4,812** instructions to pass; top 1 is not reached.
-- Evidence: Wave100–105 refresh, pool audit, replay, submission, and leaderboard records in `evals/`.
+- Evidence: `evals/live-refresh-20261220-wave107.json`, `evals/replay-20261220-wave107.json`, `evals/submission-60160738.json`, and `evals/leaderboard-refresh-20261220T1217Z.json`.
 
 ## M69 — Beat the public leader from the verified 124,178 frontier · active
 
 - Wave101's refreshed Ishankarnick portfolio shortened `scored_0038` (136→134), lowering the total from 124,180 to **124,178**.
-- Waves103–105 audited newer public datasets and kernels with no further strict updates. Wave105 checked the latest Ishank dataset and new GPU Pollard-Rho kernel artifact; its two unique CSVs did not beat the frontier.
-- Exact replay passed all 1,000 puzzles. Submission **60159598** is COMPLETE at **124,178** with matching hash.
-- The 09:30 UTC leaderboard has `wata` at **119,366**, leaving a **4,812-instruction** gap. Top 1 is not reached.
-- Evidence: Wave100–105 audit records, `evals/replay-20261220-wave105.json`, `evals/submission-60159598.json`, and `evals/leaderboard-refresh-20261220T0930Z.json`.
+- Waves103–107 audited newer public datasets and kernels with no further strict updates. Wave107 checked 14 unique complete candidates and 100 Leo variants.
+- Exact replay passed all 1,000 puzzles. Submission **60160738** is COMPLETE at **124,178** with matching hash.
+- The 12:17 UTC leaderboard has `wata` at **119,366**, leaving a **4,812-instruction** gap. Top 1 is not reached.
+- Evidence: Wave100–107 audit records, `evals/replay-20261220-wave107.json`, `evals/submission-60160738.json`, and `evals/leaderboard-refresh-20261220T1217Z.json`.
 
 ### Next direction
 
 - Continue checking newly completed public outputs against 124,178.
 - Prioritize a materially different target-value synthesis method; recent public refreshes reproduced the frontier and the remaining gap is much larger than incremental row merges have closed.
 - Exact-replay every candidate and submit the best complete portfolio.
+
+Wave107 negative-control details: [`2026-12-20-wave107-negative.md`](2026-12-20-wave107-negative.md).
 
 ## M68 — Refresh public kernel outputs and submit the best frontier · complete
 

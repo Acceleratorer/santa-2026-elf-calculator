@@ -5,6 +5,7 @@ records belong in evals; durable next steps belong in milestones.
 
 - 2026-12-20-wave100-102.md — one strict Wave101 row improvement, Ghazar pool audit, later negative kernel refresh, and submission 60157798 at 124,178.
 - 2026-12-20-wave105.md — refreshed Ishank dataset and GPU Pollard-Rho output; no new row, final best-frontier submission 60159598 at 124,178.
+- 2026-12-20-wave107.md — 14 unique refreshed candidates and 100 Leo variants; no strict update, exact replay and submission 60160738 at 124,178.
 - 2026-12-20-wave103-104.md — refreshed public datasets and kernels; no new row, best-frontier resubmission 60159037 at 124,178.
 - 2026-12-20-wave97.md — six more fresh public outputs; no change after Wave96, with two kernels still running.
 - 2026-12-20-wave96.md — 17 strict row reductions, exact replay, and submission 60155747 at 124,180.

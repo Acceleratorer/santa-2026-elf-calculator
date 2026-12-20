@@ -1,14 +1,23 @@
 # Research sources
 
-Last checked 2026-12-20 09:30 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/public-audit-inputs.json`, and the latest harvest records under `evals/`.
+Last checked 2026-12-20 12:17 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/public-audit-inputs.json`, and the latest harvest records under `evals/`.
 
-## 2026-12-20 Wave105 refresh (current)
+## 2026-12-20 Wave107 refresh (current)
+
+- Eight refreshed Kaggle datasets (Ishank, Ozertuu, Borui, Sefa, Georgy, Goodpjw, Ghazaros, and Leo) yielded 14 SHA-256-unique complete candidate CSVs. The audit found no invalid rows and no strict updates over **124,178**. Leo's four variant files were byte-identical to the Wave106 versions; all 100 reconstructed variants had already replayed valid and supplied no strict update.
+- Leo's latest Triwalk/value-set LNS kernel published a complete `submission.csv`, which replayed at 124,178. The public Katsudonchan kernel title says 124,171, but its available log validates 124,180 and 124,178 inputs and publishes no 124,171 CSV, so that claim remains unverified.
+- Kaggle's Models listing surfaced [Sefa's complexity predictor](https://www.kaggle.com/models/sefacicek46/santa-2026-elf-calculator-complexity-predictor) and [SansTVQX's difficulty model](https://www.kaggle.com/models/sanstvqx/elf-difficulty-model). Metadata was inspected; the CLI file-list call with a guessed sklearn variation failed with `MODEL_FRAMEWORK_SKLEARN`, so neither model artifact was loaded or used.
+- Kaggle's [official evaluation page](https://www.kaggle.com/competitions/santa-2026/overview/evaluation) confirms total instructions are minimized and there is no public/private leaderboard split. The [compute vs. algorithm discussion](https://www.kaggle.com/competitions/santa-2026/discussion/763764) argues for structurally different seeds and register-pressure attacks over repeated polishing; use it to steer future search.
+- Exact replay and submission **60160738** both returned **124,178**. The fresh CLI leader is `wata` at **119,366**, leaving a **4,812-instruction** gap. Top 1 is not reached.
+- Evidence: [`evals/live-refresh-20261220-wave107.json`](../evals/live-refresh-20261220-wave107.json), [`evals/replay-20261220-wave107.json`](../evals/replay-20261220-wave107.json), [`evals/submission-60160738.json`](../evals/submission-60160738.json), and [`evals/leaderboard-refresh-20261220T1217Z.json`](../evals/leaderboard-refresh-20261220T1217Z.json).
+
+## 2026-12-20 Wave105 refresh (previous)
 
 - The refreshed [Ishank frontier dataset](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs) and a new [GPU Pollard-Rho kernel](https://www.kaggle.com/code/superduperspacezebra/santa-2026-gpu-pollard-rho-surgeon-3-map-gap-a) were downloaded and audited. Their two unique CSV outputs supplied no strict row update over **124,178**.
 - Exact replay and Kaggle submission **60159598** both returned **124,178**. The live CLI leader is `wata` at **119,366**, leaving a **4,812** gap; top 1 is not reached.
 - Evidence: [`evals/live-refresh-20261220-wave105.json`](../evals/live-refresh-20261220-wave105.json), [`evals/replay-20261220-wave105.json`](../evals/replay-20261220-wave105.json), [`evals/submission-60159598.json`](../evals/submission-60159598.json), and [`evals/leaderboard-refresh-20261220T0930Z.json`](../evals/leaderboard-refresh-20261220T0930Z.json).
 
-## 2026-12-19 wave88 frontier (current)
+## 2026-12-19 wave88 frontier (previous)
 
 - [Dennis — Public Program Portfolio](https://www.kaggle.com/code/dennis6886/santa-2026-public-program-portfolio) supplied the strict `scored_0694` reduction (140→139); the merged portfolio is exact-valid at **124,203**.
 - The full audit covered 23 unique CSV artifacts. The refreshed HyperWalk output added no shorter row; the duplicate-ID Georgy bank was separately scanned and added no valid improvement.

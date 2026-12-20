@@ -1,0 +1,42 @@
+{
+  "checked_at_utc": "2026-12-20T17:27:29Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "puzzle_count": 1000,
+  "frontier": {
+    "path": "work/wave119/merged-wave119.csv",
+    "score": 124175,
+    "sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f"
+  },
+  "candidate_replays": [
+    {
+      "path": "work/wave120/datasets/ghazaros/best.csv",
+      "program_count": 1000,
+      "score": 124175,
+      "valid": true,
+      "sha256": "56d32db4013baf8ec5915a307c152fb25934e3bb181019bf5fcab51ada8fc9c5"
+    },
+    {
+      "path": "work/wave120/datasets/ishank/submission.csv",
+      "program_count": 1000,
+      "score": 124175,
+      "valid": true,
+      "sha256": "ef19a72cd0e48a45a912289c5e5d21797170ff9dcab6a6a9618841a6e1bfe8d0"
+    },
+    {
+      "path": "work/wave120/kernels/jakiduy/submission.csv",
+      "program_count": 1000,
+      "score": 124175,
+      "valid": true,
+      "sha256": "f66f1540f7f1535c10fa119e7e65204872cf4439ac0b8908eb4327646149c755"
+    }
+  ],
+  "exact_replay": {
+    "path": "work/wave120/merged-wave120.csv",
+    "score": 124175,
+    "valid": true,
+    "program_count": 1000,
+    "sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+    "byte_identical_to_frontier": true
+  }
+}

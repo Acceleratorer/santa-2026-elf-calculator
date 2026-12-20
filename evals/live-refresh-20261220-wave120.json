@@ -1,0 +1,104 @@
+{
+  "checked_at_utc": "2026-12-20T17:30:33Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "frontier_path": "work/wave119/merged-wave119.csv",
+  "frontier_score": 124175,
+  "candidate_files_unique": 3,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave120/datasets/ghazaros/best.csv",
+      "sha256": "56d32db4013baf8ec5915a307c152fb25934e3bb181019bf5fcab51ada8fc9c5"
+    },
+    {
+      "path": "work/wave120/datasets/ishank/submission.csv",
+      "sha256": "ef19a72cd0e48a45a912289c5e5d21797170ff9dcab6a6a9618841a6e1bfe8d0"
+    },
+    {
+      "path": "work/wave120/kernels/jakiduy/submission.csv",
+      "sha256": "f66f1540f7f1535c10fa119e7e65204872cf4439ac0b8908eb4327646149c755"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124175,
+  "valid": true,
+  "output_path": "work/wave120/merged-wave120.csv",
+  "output_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "changes": [],
+  "source_refs": [
+    {
+      "ref": "ishankarnick/santa-2026-frontier-programs",
+      "url": "https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs",
+      "updated_utc": "2026-12-20T17:11:28.253000"
+    },
+    {
+      "ref": "jakiduy/santa-2026-sota-portfolio-merge-lb-124-795",
+      "url": "https://www.kaggle.com/code/jakiduy/santa-2026-sota-portfolio-merge-lb-124-795",
+      "last_run_utc": "2026-12-20T17:10:20.843000"
+    },
+    {
+      "ref": "ghazarosbarseghyan91/santa-2026-program-pool",
+      "url": "https://www.kaggle.com/datasets/ghazarosbarseghyan91/santa-2026-program-pool",
+      "updated_utc": "2026-12-20T15:45:19.173000"
+    }
+  ],
+  "native_optimizer": {
+    "runner": "tools/native_optimize.py",
+    "binary": "work/native/elfopt-latest.exe",
+    "input_path": "work/wave119/merged-wave119.csv",
+    "output_path": "work/wave120/elfopt-latest-100x30.csv",
+    "target_count": 100,
+    "seconds_per_puzzle": 30,
+    "jobs": 8,
+    "strict_improvements": 0
+  },
+  "candidate_replays": [
+    {
+      "path": "work/wave120/datasets/ghazaros/best.csv",
+      "program_count": 1000,
+      "score": 124175,
+      "valid": true,
+      "sha256": "56d32db4013baf8ec5915a307c152fb25934e3bb181019bf5fcab51ada8fc9c5"
+    },
+    {
+      "path": "work/wave120/datasets/ishank/submission.csv",
+      "program_count": 1000,
+      "score": 124175,
+      "valid": true,
+      "sha256": "ef19a72cd0e48a45a912289c5e5d21797170ff9dcab6a6a9618841a6e1bfe8d0"
+    },
+    {
+      "path": "work/wave120/kernels/jakiduy/submission.csv",
+      "program_count": 1000,
+      "score": 124175,
+      "valid": true,
+      "sha256": "f66f1540f7f1535c10fa119e7e65204872cf4439ac0b8908eb4327646149c755"
+    }
+  ],
+  "full_replay": {
+    "path": "work/wave120/merged-wave120.csv",
+    "score": 124175,
+    "valid": true,
+    "program_count": 1000,
+    "sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+    "byte_identical_to_frontier": true
+  },
+  "submission": {
+    "ref": "60176542",
+    "status": "COMPLETE",
+    "public_score": 124175,
+    "submission_file": "elfopt-latest-100x30.csv",
+    "sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f"
+  },
+  "leaderboard": {
+    "checked_at_utc": "2026-12-20T17:32:25Z",
+    "source": "Kaggle CLI",
+    "top_team": "wata",
+    "top_score": 119366,
+    "gap": 4809,
+    "top1_reached": false
+  }
+}

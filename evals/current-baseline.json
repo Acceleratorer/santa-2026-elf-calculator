@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T17:02:23Z",
+  "checked_at_utc": "2026-12-20T17:32:25Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,14 +9,14 @@
   "verified_local_score": 124175,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261220-wave119.json",
+  "latest_refresh": "evals/live-refresh-20261220-wave120.json",
   "current_frontier": {
     "score": 124175,
-    "output_path": "work/wave119/merged-wave119.csv",
+    "output_path": "work/wave120/merged-wave120.csv",
     "output_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
     "strict_improvements": 0,
     "changed_puzzles_count": 0,
-    "source_version": "2026-12-20 Wave108; Waves109-119 audited with no further row updates",
+    "source_version": "2026-12-20 Wave108; Waves109-120 audited with no further row updates",
     "source_refs": [
       "evals/live-refresh-20261220-wave108.json",
       "evals/live-refresh-20261220-wave109.json",
@@ -28,21 +28,22 @@
       "evals/live-refresh-20261220-wave116.json",
       "evals/live-refresh-20261220-wave117.json",
       "evals/live-refresh-20261220-wave118.json",
-      "evals/live-refresh-20261220-wave119.json"
+      "evals/live-refresh-20261220-wave119.json",
+      "evals/live-refresh-20261220-wave120.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-20T17:02:23Z",
+    "checked_at_utc": "2026-12-20T17:30:33Z",
     "competition": "santa-2026",
-    "submission_ref": "60174474",
-    "file": "merged-datasets.csv",
+    "submission_ref": "60176542",
+    "file": "elfopt-latest-100x30.csv",
     "status": "COMPLETE",
     "public_score": 124175,
     "local_score": 124175,
     "exact_replay_matches": true,
     "valid": true,
     "sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
-    "submitted_at_reported_by_kaggle": "2026-12-20 16:17:36.653000",
+    "submitted_at_reported_by_kaggle": "2026-12-20 17:18:42.877000",
     "top1": {
       "teamId": 17386277,
       "teamName": "wata",
@@ -50,21 +51,21 @@
     },
     "verified_gap_to_top1": 4809,
     "top1_reached": false,
-    "message": "Waves117-119 audited fresh kernel and dataset candidates with no strict updates; submission 60174474 remains COMPLETE at 124175.",
-    "previous_best_submission": "60171795",
-    "audit_report": "evals/live-refresh-20261220-wave114.json",
-    "replay_report": "evals/replay-20261220-waves117-119.json",
-    "record": "evals/submission-60174474.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261220T1702Z.json",
-    "latest_audit_report": "evals/live-refresh-20261220-wave119.json"
+    "message": "Wave120 native search and three refreshed complete CSV candidates supplied no strict updates; authorized best-frontier submission 60176542 is COMPLETE at 124175.",
+    "previous_best_submission": "60174474",
+    "audit_report": "evals/live-refresh-20261220-wave120.json",
+    "replay_report": "evals/replay-20261220-wave120.json",
+    "record": "evals/submission-60176542.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261220T1732Z.json",
+    "latest_audit_report": "evals/live-refresh-20261220-wave120.json"
   },
   "public_leader": {
     "team_name": "wata",
     "score": 119366,
     "verified_gap": 4809,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261220T1702Z.json",
-    "checked_at_utc": "2026-12-20T17:02:23Z"
+    "record": "evals/leaderboard-refresh-20261220T1732Z.json",
+    "checked_at_utc": "2026-12-20T17:32:25Z"
   },
   "public_candidate_replays": [
     {

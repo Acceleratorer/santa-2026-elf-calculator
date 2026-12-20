@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-12-20T14:53:33Z",
+  "competition": "santa-2026",
+  "submission_id": 60170515,
+  "file": "merged-wave111.csv",
+  "path": "work/wave111/merged-wave111.csv",
+  "submitted_at_reported_by_kaggle": "2026-12-20 14:30:18.960000",
+  "description": "Wave111 best exact-valid frontier 124175; audited 22 unique candidates",
+  "status": "COMPLETE",
+  "public_score": 124175,
+  "local_score": 124175,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "top1": {
+    "team_id": 17386277,
+    "team_name": "wata",
+    "score": 119366
+  },
+  "verified_gap_to_top1": 4809,
+  "top1_reached": false,
+  "previous_best_submission": 60169949,
+  "audit_report": "evals/live-refresh-20261220-wave112.json",
+  "partial_audit_report": "evals/lucifer-partial-audit-20261220-wave111.json",
+  "replay_report": "evals/replay-20261220-wave112.json",
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20261220T1453Z.json",
+  "previous_audit_report": "evals/live-refresh-20261220-wave111.json"
+}

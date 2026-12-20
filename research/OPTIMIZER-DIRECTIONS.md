@@ -1,6 +1,21 @@
 # Optimizer directions
 
-## Current state — 2026-12-20 (Wave105)
+## Current state — 2026-12-20 (Waves108–112)
+
+- Exact-valid frontier: **124,175** across all 1,000 puzzles; Kaggle submission **60171795** is COMPLETE at the same score.
+- Public leader: wata at **119,366**, leaving a **4,809** gap; 4,810 instructions must be removed to pass.
+- Wave108's register-pressure output supplied two strict rows and three total instructions of savings. Waves109–112 found no more complete-portfolio improvements. Wave111 also row-audited 34 partial Lucifer patches (2,826 rows), with no shorter rows. Wave112's two full candidates from Ishank and Alex were valid and did not improve the frontier.
+- Alex Chilton's register allocator kernel uses backward two-step dictionary search and farthest-next-use register allocation. Its latest run's own solver totaled 1,479,926 instructions; the merged and polished public portfolio stayed at 124,175. Treat these as reusable construction ideas, not as a better artifact.
+- The Waves108–112 output hash is 5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f.
+- Evidence: evals/live-refresh-20261220-wave108.json through evals/live-refresh-20261220-wave112.json, evals/lucifer-partial-audit-20261220-wave111.json, evals/replay-20261220-wave112.json, evals/submission-60171795.json, and evals/leaderboard-refresh-20261220T1507Z.json.
+
+### Next work
+
+1. Search a structurally different value-DAG construction basin with explicit cross-target reuse; repeated public portfolio merges have plateaued at 124,175.
+2. Use a held-out hard panel before scaling. The gap requires 4,810 instructions of savings, so prioritize methods that can improve many rows rather than another small refresh.
+3. Exact-replay all 1,000 puzzles before submission. Preserve source attribution; Kaggle discussion 766518 raised prize-eligibility questions about reusing public instruction sequences, and eligibility is not settled here.
+
+## Previous state — 2026-12-20 (Wave105)
 
 - Exact-valid frontier: **124,178** across all 1,000 puzzles; Kaggle submission **60159598** is COMPLETE at the same score.
 - Public leader: `wata` at **119,366**, leaving a **4,812** gap. Top 1 is not reached.

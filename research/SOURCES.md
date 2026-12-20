@@ -1,8 +1,30 @@
 # Research sources
 
-Last checked 2026-12-20 12:17 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/public-audit-inputs.json`, and the latest harvest records under `evals/`.
+Last checked 2026-12-20 15:07 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/public-audit-inputs.json`, and the latest harvest records under `evals/`.
 
-## 2026-12-20 Wave107 refresh (current)
+## 2026-12-20 Wave112 refresh (current)
+
+- The Ishank Frontier Programs dataset updated at 14:35 UTC; its new submission CSV has the same SHA-256 as Wave111. Alex Chilton's [Rudolph register allocator kernel](https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator) completed at 14:51 UTC and published a full submission.
+- Wave112 exact-audited two unique candidates; both were valid and neither shortened the 124,175 frontier. The Alex run log reports 1,479,926 instructions for its own solver and 124,175 after public merge and polishing.
+- The exact-valid 124,175 frontier was resubmitted as Kaggle **60171795** and completed at **124,175**. Its CSV is SHA-identical to the replayed Wave112 output. The 15:07 UTC CLI leaderboard still has wata at **119,366**, a **4,809-instruction** gap.
+- Evidence: evals/live-refresh-20261220-wave112.json, evals/replay-20261220-wave112.json, evals/submission-60171795.json, and evals/leaderboard-refresh-20261220T1507Z.json.
+
+## 2026-12-20 Wave111 refresh (previous)
+
+- Refreshed [Ishank Frontier Programs](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs), [Lucifer X-Ray Programs](https://www.kaggle.com/datasets/lucifer19/elf-calculator-x-ray-programs), [Goodpjw DAG-LNS Programs](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs), [Ozertuu SOTA Portfolio Programs](https://www.kaggle.com/datasets/ozertuu/santa-2026-sota-portfolio-programs), [Sefa HyperWalk Programs](https://www.kaggle.com/datasets/sefacicek46/santa-2026-hyperwalk-programs-127988), and [Leo Ice and Fire Programs](https://www.kaggle.com/datasets/leoprovorov/santa-2026-ice-and-fire-programs), plus Leo's [Cut & Regrow kernel](https://www.kaggle.com/code/leoprovorov/cut-regrow-value-set-search-santa-2026). The full-portfolio audit covered 22 SHA-256-unique CSVs with zero invalid rows and zero strict updates at **124,175**.
+- Lucifer's 34 partial patch files were row-audited separately: 2,826 candidate rows, zero rows shorter than the current frontier. The merged output stayed byte-identical at SHA-256 5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f.
+- The [Katsudonchan 124,168 verifier notebook](https://www.kaggle.com/code/katsudonchan/124-168-santa-verified-public-lab) has no published merged submission CSV. Its available log checks two 124,175 inputs, so the 124,168 claim cannot be replayed from the public output artifact.
+- Submission **60170515** is COMPLETE at **124,175**. The fresh CLI leader is wata at **119,366**, leaving a **4,809-instruction** gap; top 1 is not reached.
+- Evidence: evals/live-refresh-20261220-wave111.json, evals/lucifer-partial-audit-20261220-wave111.json, evals/replay-20261220-wave111.json, evals/submission-60170515.json, and evals/leaderboard-refresh-20261220T1434Z.json.
+
+## 2026-12-20 Wave108–110 refresh (previous)
+
+- Wave108 audited 45 unique candidates from 38 kernels. Avazaku's register-pressure output shortened scored_0154 (143→141) and scored_0826 (186→185), lowering the frontier from **124,178** to **124,175**.
+- Waves109 and 110 found no further strict updates. Wave109's four complete CSVs and 23,721-program Ghazaros pool audit had no improvements; Wave110's three candidate CSVs also had none.
+- Submissions **60167076**, **60169620**, and **60169949** all completed at **124,175**.
+- Evidence: evals/live-refresh-20261220-wave108.json, evals/live-refresh-20261220-wave109.json, evals/ghazaros-pool-audit-20261220-wave109.json, and evals/live-refresh-20261220-wave110.json.
+
+## 2026-12-20 Wave107 refresh (previous)
 
 - Eight refreshed Kaggle datasets (Ishank, Ozertuu, Borui, Sefa, Georgy, Goodpjw, Ghazaros, and Leo) yielded 14 SHA-256-unique complete candidate CSVs. The audit found no invalid rows and no strict updates over **124,178**. Leo's four variant files were byte-identical to the Wave106 versions; all 100 reconstructed variants had already replayed valid and supplied no strict update.
 - Leo's latest Triwalk/value-set LNS kernel published a complete `submission.csv`, which replayed at 124,178. The public Katsudonchan kernel title says 124,171, but its available log validates 124,180 and 124,178 inputs and publishes no 124,171 CSV, so that claim remains unverified.

@@ -1,0 +1,190 @@
+{
+  "checked_at_utc": "2026-12-20T14:33:47Z",
+  "frontier_path": "work/refresh-20261220-live/wave110/merged-wave110.csv",
+  "frontier_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "frontier_score": 124175,
+  "source_dataset": "lucifer19/elf-calculator-x-ray-programs",
+  "source_url": "https://www.kaggle.com/datasets/lucifer19/elf-calculator-x-ray-programs",
+  "patch_files_unique": 34,
+  "candidate_rows_scanned": 2826,
+  "shorter_rows_examined": 0,
+  "invalid_shorter_rows": [],
+  "strict_row_updates": 0,
+  "score": 124175,
+  "valid": true,
+  "output_path": "work/wave111/merged-wave111-partial.csv",
+  "output_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "changes": [],
+  "candidate_artifacts": [
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v10.csv",
+      "sha256": "5e21fc01280f8a15d1908352e1b0845cbc11bf8eba7e91bc255f33f03c2bb672",
+      "rows": 41
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v11.csv",
+      "sha256": "69362a05d7a8bd951fba159bf7b5a9c18fa02533370ff8816944922262980fe3",
+      "rows": 223
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v12.csv",
+      "sha256": "8b0c99a7d3752e2785372ba1ed5eb0a864aba27c112a12923f876a79750f1e85",
+      "rows": 637
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v13.csv",
+      "sha256": "0d1a4f8e6b6cb4085daaf2cb49d27df1511b58d777a8ba8349719def421ad6ec",
+      "rows": 1
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v14.csv",
+      "sha256": "b59d190ecf4a296beb22ab5add77b883388bd77d59c5cff58d8427f104f11680",
+      "rows": 90
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v15.csv",
+      "sha256": "87edbe175963deef5b872716ea6e67529bc33ad10a87e3cfe34e18a03ca2b4e8",
+      "rows": 505
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v20.csv",
+      "sha256": "0a2587e419b1ead22d9a766cd6ebdb35d9f2fe270dd51619680613ba14b5983b",
+      "rows": 366
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v21.csv",
+      "sha256": "f480d615e5d47c0845160373bb02241cc4caa6e69d07643e45c5d4bf2eb6b3b6",
+      "rows": 11
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v22.csv",
+      "sha256": "c230a71c6966ba72356fa1de1aea3f591d986657635c23459dacff64fa952c05",
+      "rows": 11
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v23.csv",
+      "sha256": "fe2d896be0156413c23b5d40b96fed0e7199aede81a9d8436f61df8807805f4c",
+      "rows": 12
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v24.csv",
+      "sha256": "54bc9b72127613575891bd0e5a2a11b63464307f5e4223dfec9271107dd422a4",
+      "rows": 4
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v25.csv",
+      "sha256": "d6dd9635a8e10679c46807dc0deab769fd7258f4795b2c4c8a5d2317dbe2a3a5",
+      "rows": 18
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v26.csv",
+      "sha256": "7e02837bf964351b6a512ae8794dbc355b4f701c741b6da204680235e5b865e8",
+      "rows": 1
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v27.csv",
+      "sha256": "1be1da67d00c594200ab740b590034330d39df9da8edcd8408c253cde3b706ed",
+      "rows": 33
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v28.csv",
+      "sha256": "28a9738383b724751131982bf07ba5d11284ce59cf97ec98eab71b77e30017a4",
+      "rows": 4
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v29.csv",
+      "sha256": "64bdb5db9ee5ec937e3616ce2d82a496ff6b660c7457d0eb9d5a5571499ac3e7",
+      "rows": 26
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v30.csv",
+      "sha256": "71f04a13d0d50a29ffc448780635f68f4311107f5341ddf61f002e62d8bf10dd",
+      "rows": 57
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v31.csv",
+      "sha256": "3b06d97ed1be7f94b22f32bcb8c988d35f326720cd47ca13555bf4fb3c241cf4",
+      "rows": 7
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v32.csv",
+      "sha256": "f3eab7567c4e992676719a063b997830fbc74c448b8fe1ae914e9e097bbbdadc",
+      "rows": 10
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v33.csv",
+      "sha256": "7264eb187135bd26f0e1f6c0f5c478323c00bc16c1ff225b6344fd9713c4f28b",
+      "rows": 8
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v34.csv",
+      "sha256": "ffc8680094e7d6465ef2eb9877d95631bb17c9dfdd7c88371af1d40971f5d290",
+      "rows": 15
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v35.csv",
+      "sha256": "c8a4cb4084360e71489042d5c225640bda9a3a26d087190470ba1e761ca8ad85",
+      "rows": 105
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v36.csv",
+      "sha256": "93dee247911322c22412134765a7cc5eb14c913c4d125964fc7d2ae19803f54d",
+      "rows": 24
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v37.csv",
+      "sha256": "6e194ebe23af78e38d7d8d1cb7bee5c5cd42672dfeeb498d76fa667e5929661c",
+      "rows": 181
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v38.csv",
+      "sha256": "867c1d750b3852fc6ef0a207d09524ea952e51ea53a2c856e305a8f942cb1215",
+      "rows": 20
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v39.csv",
+      "sha256": "c7577d1045ab0dfdb2f67e7c59cd7ac9fb511088f6aad50d4858c3b467f9cba0",
+      "rows": 99
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v40.csv",
+      "sha256": "65632f342e25924782d6413a5c78fbffc491c468bcc4a12a4707fefe0e00cf01",
+      "rows": 60
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v40b.csv",
+      "sha256": "a752db77b8a6ce32fd5bb21ab57006c1eca3eeb6c99f4e2bbd9f364742f27118",
+      "rows": 61
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v41.csv",
+      "sha256": "59488724c84a31a658b706685281d6769f233bf2f82f2c945ba3fae90bde88a3",
+      "rows": 15
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v5.csv",
+      "sha256": "f4804e578ee8309a3af227521cbf4d105f395fd1ce9b33350d427744da53adf4",
+      "rows": 10
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v6.csv",
+      "sha256": "ab7ce24dc1654eac32394907eb02f123861c558a736c7366d26064972cd8bb95",
+      "rows": 30
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v7.csv",
+      "sha256": "c1e7f0abfb20697cff5efb5a90933e43c048c40b4cf03017239589210a5dd7d4",
+      "rows": 5
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v8.csv",
+      "sha256": "39a2ec4961c749c6ceab5fb711d535fec2ddded810afb4f8f3ccf405ccef0418",
+      "rows": 38
+    },
+    {
+      "path": "work/wave111/datasets/lucifer/xray_public_patch_v9.csv",
+      "sha256": "e1b1b6934bbfeb03dd32bcb9056617603a1a6190cae448bf2da85a49046db558",
+      "rows": 98
+    }
+  ]
+}

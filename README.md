@@ -3,11 +3,11 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-20 (Waves113–116)
+## Current verified frontier — 2026-12-20 (Waves113–119)
 
-The best exact-valid portfolio remains **124,175 instructions** across all 1,000 scored puzzles. Waves113–114 audited four unique complete CSV candidates; the Ghazaros pool scan also checked 23,721 programs. Wave116 audited five fresh fork CSVs; all five were valid at 124,175, with no strict row update. The merged output remains byte-identical to the verified frontier. Wave115 submitted the unchanged frontier twice concurrently: Kaggle submissions **60174454** and **60174474** are both COMPLETE at **124,175**, matching SHA-256 `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`; 60174474 remains the latest submission. The 16:44 UTC CLI leaderboard leader is `wata` at **119,366**, leaving a **4,809-instruction** gap; at least 4,810 more instructions must be removed to pass. Top 1 is not reached.
+The best exact-valid portfolio remains **124,175 instructions** across all 1,000 scored puzzles. Waves113–114 audited four unique complete CSV candidates; the Ghazaros pool scan also checked 23,721 programs. Wave116 audited five fresh fork CSVs, and Waves117–119 checked two kernel outputs, the refreshed Ishank dataset, and seven outputs from updated public datasets. The 13 Wave117–119 candidates and merges all replayed valid; none supplied a strict row update. The frontier hash remains `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`. Kaggle submissions **60174454** and **60174474** are both COMPLETE at **124,175**; 60174474 remains latest. The 17:02 UTC CLI leaderboard leader is `wata` at **119,366**, leaving a **4,809-instruction** gap; at least 4,810 more instructions must be removed to pass. Top 1 is not reached.
 
-Evidence: `evals/live-refresh-20261220-wave113.json`, `evals/live-refresh-20261220-wave114.json`, `evals/ghazaros-pool-audit-20261220-wave114.json`, `evals/live-refresh-20261220-wave116.json`, `evals/replay-20261220-wave115.json`, `evals/replay-20261220-wave116.json`, `evals/submission-60174454.json`, `evals/submission-60174474.json`, `evals/leaderboard-refresh-20261220T1644Z.json`, and `evals/current-baseline.json`.
+Evidence: `evals/live-refresh-20261220-wave113.json` through `evals/live-refresh-20261220-wave119.json` for the recorded waves, `evals/ghazaros-pool-audit-20261220-wave114.json`, `evals/replay-20261220-wave115.json`, `evals/replay-20261220-wave116.json`, `evals/replay-20261220-waves117-119.json`, both submission records, `evals/leaderboard-refresh-20261220T1702Z.json`, and `evals/current-baseline.json`.
 
 ## Previous verified frontier — 2026-12-20 (Waves108–112)
 

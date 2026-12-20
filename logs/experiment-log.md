@@ -1,3 +1,12 @@
+# 2026-12-20 17:02 UTC — Waves117–119 fresh-source negative audits
+
+- Wave117 checked the Cut & Regrow and POLARIS GPU Surgeon outputs. Wave118 checked Ishank's dataset updated at 16:36 UTC. Wave119 refreshed Alex, Georgy, Leo, and Borui datasets; seven unique complete CSVs were found, and Georgy's duplicate-ID bank was skipped.
+- All **13** candidate and merged CSVs exact-replayed as valid across 1,000 puzzles. Current complete portfolios remained at **124,175**; older Leo snapshots scored 125,024, 132,236, and 135,916. There were **0 strict row updates**.
+- No new submission was made. Kaggle submission **60174474** remains COMPLETE at 124,175.
+- The 17:02 UTC CLI leader is `wata` at **119,366**, leaving a **4,809-instruction** gap.
+- Sources: [Cut & Regrow](https://www.kaggle.com/code/leoprovorov/cut-regrow-value-set-search-santa-2026), [POLARIS GPU Surgeon](https://www.kaggle.com/code/superduperspacezebra/santa-2026-polaris-gpu-surgeon-lb-124-175), [Ishank programs](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs), [Alex Rudolph programs](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs), [Georgy lineages](https://www.kaggle.com/datasets/georgymamarin/santa-2026-two-program-lineages), [Leo Ice and Fire programs](https://www.kaggle.com/datasets/leoprovorov/santa-2026-ice-and-fire-programs), and [Borui live intel](https://www.kaggle.com/datasets/boruikang/santa-2026-leaderboard-and-baseline-intel).
+- Evidence: `evals/live-refresh-20261220-wave117.json`, `evals/live-refresh-20261220-wave118.json`, `evals/live-refresh-20261220-wave119.json`, `evals/replay-20261220-waves117-119.json`, and `evals/leaderboard-refresh-20261220T1702Z.json`.
+
 # 2026-12-20 16:44 UTC — Wave116 fresh-fork negative audit
 
 - Five fresh CSV outputs from Sharad9369's BoruiKang, Gamerd Singhvi, HyperWalk, Jinusun, and Ozertuu forks were audited against the 124,175 frontier.

@@ -1,4 +1,25 @@
-## Current status — 2026-12-20 16:44 UTC
+## Current status — 2026-12-20 17:02 UTC
+
+- Exact-valid frontier remains **124,175** instructions over 1,000 puzzles; hash `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`.
+- Waves117–119 checked two fresh kernel outputs, Ishank's newly refreshed dataset, and seven unique CSVs across Alex, Georgy, and Leo datasets. All 13 candidates and merged outputs replayed valid; there were zero strict row updates.
+- No new submission was made. Kaggle submission **60174474** remains COMPLETE at **124,175**.
+- The 17:02 UTC leaderboard leader is `wata` at **119,366**, leaving a **4,809-instruction** gap. At least 4,810 instructions must be removed to pass; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261220-wave117.json`, `evals/live-refresh-20261220-wave118.json`, `evals/live-refresh-20261220-wave119.json`, `evals/replay-20261220-waves117-119.json`, and `evals/leaderboard-refresh-20261220T1702Z.json`.
+
+## M73 — Refresh recent kernels and datasets · complete; no score change
+
+- Cut & Regrow and POLARIS outputs, the refreshed Ishank dataset, and updated Alex, Georgy, and Leo datasets supplied no strict improvement.
+- All 13 candidate and merged CSVs passed exact replay. The best complete portfolios remain at **124,175**; one Georgy bank file was skipped because it contains duplicate puzzle IDs.
+- Submission **60174474** remains the best completed submission; no new duplicate was sent.
+- The live leader `wata` is at **119,366**, a **4,809-instruction** gap.
+- Evidence: the Wave117–119 audits, combined exact replay, and 17:02 UTC leaderboard snapshot.
+
+### Next direction
+
+- These public sources reproduce or trail the current frontier. A further gain needs a new construction/search method or an artifact from a solver family that has not yet published a complete portfolio.
+- Exact-replay all 1,000 scored puzzles before submission.
+
+## Previous status — 2026-12-20 16:44 UTC
 
 - Exact-valid frontier remains **124,175** instructions over 1,000 puzzles; hash `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`.
 - Wave116 audited five fresh CSVs from public forks. All were valid at 124,175; there were zero strict row updates and no new submission.

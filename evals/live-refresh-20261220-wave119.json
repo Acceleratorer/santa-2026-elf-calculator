@@ -1,0 +1,85 @@
+{
+  "checked_at_utc": "2026-12-20T16:56:05Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "frontier_path": "work/wave118/merged-wave118.csv",
+  "frontier_score": 124175,
+  "candidate_files_unique": 7,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave119/datasets/alex/rudolph_programs.csv",
+      "sha256": "bc1fb0595c5c25ba1f07ba30e68aeb779e39ad6ef2108d8fc67b56e59c7d6bce"
+    },
+    {
+      "path": "work/wave119/datasets/georgy/best_programs.csv",
+      "sha256": "7e239f654295db9cdfc727587731eec54c3f5336471eb742f42c4a06d91137ac"
+    },
+    {
+      "path": "work/wave119/datasets/georgy/submission.csv",
+      "sha256": "4f0898ef83861d71337e5bba79b21c8c4bd9dfae3113c63bec3b466811479050"
+    },
+    {
+      "path": "work/wave119/datasets/leo/public_merge.csv",
+      "sha256": "26150e3b9493ebd6af6884c7b946e11846ffd4563c03d39ccf0f1a76f8de1aca"
+    },
+    {
+      "path": "work/wave119/datasets/leo/snapshots/2026-11-20.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave119/datasets/leo/snapshots/2026-11-22.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave119/datasets/leo/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/wave119/datasets/georgy/bank.csv",
+      "reason": "work\\wave119\\datasets\\georgy\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    }
+  ],
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124175,
+  "valid": true,
+  "output_path": "work/wave119/merged-wave119.csv",
+  "output_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "changes": [],
+  "source_refs": [
+    {
+      "ref": "alexchilton/santa-2026-rudolph-programs",
+      "url": "https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs",
+      "updated_utc": "2026-12-20T14:07:50.157000"
+    },
+    {
+      "ref": "georgymamarin/santa-2026-two-program-lineages",
+      "url": "https://www.kaggle.com/datasets/georgymamarin/santa-2026-two-program-lineages",
+      "updated_utc": "2026-12-20T13:36:46.857000"
+    },
+    {
+      "ref": "leoprovorov/santa-2026-ice-and-fire-programs",
+      "url": "https://www.kaggle.com/datasets/leoprovorov/santa-2026-ice-and-fire-programs",
+      "updated_utc": "2026-12-20T11:47:39.950000"
+    },
+    {
+      "ref": "boruikang/santa-2026-leaderboard-and-baseline-intel",
+      "url": "https://www.kaggle.com/datasets/boruikang/santa-2026-leaderboard-and-baseline-intel",
+      "updated_utc": "2026-12-20T16:02:47.443000",
+      "note": "no complete submission CSV in this dataset"
+    }
+  ],
+  "full_replay_count": 8,
+  "full_replay_valid": true,
+  "full_replay_score": 124175,
+  "full_replay_report": "evals/replay-20261220-waves117-119.json",
+  "submission_made": false,
+  "byte_identical_to_frontier": true,
+  "bank_skipped_due_to_duplicate_ids": true,
+  "leaderboard_record": "evals/leaderboard-refresh-20261220T1702Z.json",
+  "top1_score": 119366,
+  "gap_to_top1": 4809
+}

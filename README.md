@@ -3,22 +3,26 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-20 (Wave96)
+## Current verified frontier — 2026-12-20 (Waves100–102)
 
-The best exact-valid portfolio is **124,180 instructions** across all 1,000
-scored puzzles. Wave96 audited 13 unique outputs from fresh public kernels and
-accepted 17 strict, exact-valid row reductions. Wave97 checked six newer
-outputs and found no additional changes. Kaggle submission **60155747** is
-COMPLETE at **124,180**, matching exact replay. The current CLI leader `wata`
-is at **119,366**, leaving a **4,814-instruction** gap. Top 1 is not reached.
+The best exact-valid portfolio is **124,178 instructions** across all 1,000
+scored puzzles. Wave101 used the refreshed Ishank portfolio to shorten
+`scored_0038` from 136 to 134 instructions. Waves100 and 102 found no further
+changes; the 23,721-program Ghazar pool also supplied no shorter row. Kaggle
+submission **60157798** is COMPLETE at **124,178**, matching exact replay and
+SHA-256 `22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590`.
+The current CLI leader `wata` is at **119,366**, leaving a **4,812-instruction**
+gap. Top 1 is not reached.
 
-Evidence: [`evals/live-refresh-20261220-wave96.json`](evals/live-refresh-20261220-wave96.json),
-[`evals/replay-20261220-wave96.json`](evals/replay-20261220-wave96.json),
-[`evals/live-refresh-20261220-wave97.json`](evals/live-refresh-20261220-wave97.json),
-[`evals/submission-60155747.json`](evals/submission-60155747.json),
-[`evals/leaderboard-refresh-20261220T0755Z.json`](evals/leaderboard-refresh-20261220T0755Z.json),
+Evidence: [`evals/live-refresh-20261220-wave100.json`](evals/live-refresh-20261220-wave100.json),
+[`evals/live-refresh-20261220-wave101.json`](evals/live-refresh-20261220-wave101.json),
+[`evals/ghazaros-pool-audit-20261220-wave101.json`](evals/ghazaros-pool-audit-20261220-wave101.json),
+[`evals/replay-20261220-wave101.json`](evals/replay-20261220-wave101.json),
+[`evals/submission-60157798.json`](evals/submission-60157798.json),
+[`evals/live-refresh-20261220-wave102.json`](evals/live-refresh-20261220-wave102.json),
+[`evals/leaderboard-refresh-20261220T0846Z.json`](evals/leaderboard-refresh-20261220T0846Z.json),
 [`evals/current-baseline.json`](evals/current-baseline.json), and
-[`milestones/2026-12-20-wave96-frontier.md`](milestones/2026-12-20-wave96-frontier.md).
+[`milestones/2026-12-20-wave101-frontier.md`](milestones/2026-12-20-wave101-frontier.md).
 
 ## Previous verified checkpoints
 

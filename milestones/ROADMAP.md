@@ -1,9 +1,23 @@
-## Current status — 2026-12-20 07:55 UTC
+## Current status — 2026-12-20 08:48 UTC
 
-- Exact-valid frontier and latest Kaggle submission **60155747**: **124,180**, COMPLETE, matching replay across 1,000 puzzles.
-- Wave96 accepted 17 strict rows from 13 unique public CSV outputs, saving 18 instructions. Wave97 checked six newer outputs and found no further changes.
-- The Kaggle CLI leader is `wata` at **119,366**, leaving **4,814** instructions to pass; top 1 is not reached.
-- Evidence: the Wave96 refresh/replay/submission and Wave97 audit/leaderboard records in `evals/`.
+- Exact-valid frontier and latest Kaggle submission **60157798**: **124,178**, COMPLETE, matching replay across 1,000 puzzles.
+- Wave101 shortened `scored_0038` from 136 to 134. Wave100 and Wave102 found no further changes; the 23,721-program Ghazar pool supplied none.
+- The Kaggle CLI leader is `wata` at **119,366**, leaving **4,812** instructions to pass; top 1 is not reached.
+- Evidence: Wave100–102 refresh, Ghazar pool, replay, submission, and leaderboard records in `evals/`.
+
+## M69 — Beat the public leader from the verified 124,178 frontier · active
+
+- Wave101's refreshed Ishankarnick portfolio shortened `scored_0038` (136→134), lowering the exact-valid frontier to **124,178**.
+- Wave100 audited eight unique CSVs with no update. The 23,721-program Ghazar pool had no shorter candidate. Wave102 audited nine recent kernel outputs and found eight unique portfolios with no further update.
+- Exact replay passed all 1,000 puzzles. Submission **60157798** is COMPLETE at **124,178** with matching hash.
+- The live leader `wata` is at **119,366**, leaving a **4,812-instruction** gap. Top 1 is not reached.
+- Evidence: `evals/live-refresh-20261220-wave100.json`, `evals/live-refresh-20261220-wave101.json`, `evals/ghazaros-pool-audit-20261220-wave101.json`, `evals/replay-20261220-wave101.json`, `evals/submission-60157798.json`, `evals/live-refresh-20261220-wave102.json`, and `evals/leaderboard-refresh-20261220T0846Z.json`.
+
+### Next direction
+
+- Continue checking newly completed public outputs against 124,178.
+- Prioritize a materially different target-value synthesis method; recent public refreshes reproduced the frontier and the remaining gap is much larger than incremental row merges have closed.
+- Exact-replay every candidate and submit the best complete portfolio.
 
 ## M68 — Refresh public kernel outputs and submit the best frontier · complete
 

@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-20T08:37:19Z",
+  "pool_path": "work/refresh-20261220-live/wave101/ghazar/pool.json",
+  "pool_sha256": "a43c2df2fc73918ac091f6ff68c31e6ad041678598db2c0a29ce4ab3bf5b4661",
+  "pool_puzzles": 1000,
+  "known_puzzles": 1000,
+  "unknown_puzzles": 0,
+  "candidate_programs": 23721,
+  "valid_candidate_programs": 23721,
+  "invalid_candidate_programs": 0,
+  "strict_row_updates": 0,
+  "changes": [],
+  "score": 124180,
+  "valid": true,
+  "output_path": "work/refresh-20261220-live/wave101/ghazar/pool-shortest.csv",
+  "output_sha256": "05f04585a89117d9a18d33acbfbac60f92e08ceb8e21da41a3ff1e6045e1877c"
+}

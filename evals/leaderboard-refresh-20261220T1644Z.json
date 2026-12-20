@@ -1,0 +1,125 @@
+{
+  "checked_at_utc": "2026-12-20T16:44:54Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI",
+  "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
+  "rows": [
+    {
+      "teamId": 17386277,
+      "teamName": "wata",
+      "submissionDate": "2026-12-20T04:59:35.053000",
+      "score": "119366"
+    },
+    {
+      "teamId": 17432876,
+      "teamName": "67",
+      "submissionDate": "2026-12-20T04:54:25.253000",
+      "score": "119482"
+    },
+    {
+      "teamId": 17386520,
+      "teamName": "KaizaburoChubachi",
+      "submissionDate": "2026-12-14T23:03:01.796000",
+      "score": "120300"
+    },
+    {
+      "teamId": 17405703,
+      "teamName": "Los Santas",
+      "submissionDate": "2026-12-20T16:43:03.713000",
+      "score": "120613"
+    },
+    {
+      "teamId": 17385129,
+      "teamName": "Yash & Aneesh & PJ",
+      "submissionDate": "2026-12-20T12:55:50.363000",
+      "score": "120805"
+    },
+    {
+      "teamId": 17385187,
+      "teamName": "エメラルド🟢メダルくれチーム",
+      "submissionDate": "2026-12-20T12:33:02.786000",
+      "score": "121034"
+    },
+    {
+      "teamId": 17422830,
+      "teamName": "thoth",
+      "submissionDate": "2026-12-18T23:11:50.836000",
+      "score": "121052"
+    },
+    {
+      "teamId": 17514293,
+      "teamName": "Rauru",
+      "submissionDate": "2026-12-20T11:48:05.343000",
+      "score": "121143"
+    },
+    {
+      "teamId": 17392524,
+      "teamName": "Mateo Llallire Meza",
+      "submissionDate": "2026-12-20T16:10:34.870000",
+      "score": "121190"
+    },
+    {
+      "teamId": 17387314,
+      "teamName": "Elias & Luis & Steven",
+      "submissionDate": "2026-12-20T15:03:09.256000",
+      "score": "121300"
+    }
+  ],
+  "top3": [
+    {
+      "team_name": "wata",
+      "score": 119366,
+      "team_id": 17386277,
+      "submission_date": "2026-12-20T04:59:35.053000"
+    },
+    {
+      "team_name": "67",
+      "score": 119482,
+      "team_id": 17432876,
+      "submission_date": "2026-12-20T04:54:25.253000"
+    },
+    {
+      "team_name": "KaizaburoChubachi",
+      "score": 120300,
+      "team_id": 17386520,
+      "submission_date": "2026-12-14T23:03:01.796000"
+    }
+  ],
+  "top5": [
+    {
+      "team_name": "wata",
+      "score": 119366,
+      "team_id": 17386277,
+      "submission_date": "2026-12-20T04:59:35.053000"
+    },
+    {
+      "team_name": "67",
+      "score": 119482,
+      "team_id": 17432876,
+      "submission_date": "2026-12-20T04:54:25.253000"
+    },
+    {
+      "team_name": "KaizaburoChubachi",
+      "score": 120300,
+      "team_id": 17386520,
+      "submission_date": "2026-12-14T23:03:01.796000"
+    },
+    {
+      "team_name": "Los Santas",
+      "score": 120613,
+      "team_id": 17405703,
+      "submission_date": "2026-12-20T16:43:03.713000"
+    },
+    {
+      "team_name": "Yash & Aneesh & PJ",
+      "score": 120805,
+      "team_id": 17385129,
+      "submission_date": "2026-12-20T12:55:50.363000"
+    }
+  ],
+  "best_score": 119366,
+  "best_team_name": "wata",
+  "submitted_score": 124175,
+  "gap_to_top1": 4809,
+  "top1_reached": false
+}

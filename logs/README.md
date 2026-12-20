@@ -3,6 +3,7 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2026-12-20-wave116.md — five fresh fork CSVs were exact-valid at 124,175, with no strict row update or new submission.
 - 2026-12-20-wave115.md — waves113–114 added no strict updates; the unchanged 124,175 frontier was submitted twice and both submissions completed.
 - 2026-12-20-wave108-111.md — Wave108 lowered the frontier to 124,175; later complete and partial artifact sweeps found no further row, and best submission 60170515 completed at 124,175.
 - 2026-12-20-wave112.md — refreshed Ishank and completed Alex register allocator outputs; no strict update, and resubmitted frontier 60171795 completed at 124,175.

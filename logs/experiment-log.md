@@ -1,3 +1,19 @@
+# 2026-12-20 07:55 UTC — Wave96 frontier, Wave97 negative check, submission 60155747
+
+- Wave96 audited 13 distinct public CSV outputs and accepted 17 strict rows, lowering the verified frontier to **124,180**. Exact replay passed all 1,000 puzzles; SHA-256 `05f04585a89117d9a18d33acbfbac60f92e08ceb8e21da41a3ff1e6045e1877c`.
+- Kaggle submission **60155747** is COMPLETE at **124,180**, matching replay.
+- Wave97 checked six more fresh outputs and found no strict update. Two newest public kernels were still running.
+- The live leader `wata` is at **119,366**, a **4,814-instruction** gap; top 1 remains unreached.
+- Evidence: `evals/live-refresh-20261220-wave96.json`, `evals/replay-20261220-wave96.json`, `evals/live-refresh-20261220-wave97.json`, `evals/submission-60155747.json`, and `evals/leaderboard-refresh-20261220T0755Z.json`.
+
+# 2026-12-20 07:39 UTC — Wave95 frontier and submission 60129745
+
+- Six unique public CSV artifacts supplied one strict exact-valid update: `scored_0934` 132→131. The frontier reached **124,198**.
+- A 300-second native pass on the five rows named in the unreproduced 124,191 notebook found no strict improvements. Exact replay passed all 1,000 puzzles; the frontier hash is `85aac69a64d4e1535cc589c36756b4036f26dc2429b5e89aa428bf9ac29d051f`.
+- Kaggle submission **60129745** is COMPLETE at **124,198**, matching replay.
+- The refreshed CLI leader `wata` is at **119,366**, leaving a **4,832-instruction** gap; top 1 is not reached.
+- Evidence: `evals/live-refresh-20261220-wave95.json`, `evals/native-optimizer-20261220-wave95.json`, `evals/replay-20261220-wave95.json`, `evals/submission-60129745.json`, and `evals/leaderboard-refresh-20261220T0739Z.json`.
+
 ## 2026-12-19 19:16 UTC — wave94 Triwalk pilot and best resubmission 60128561
 
 - The MIT Triwalk engine was run on the 80 longest rows. The Windows debug build returned 80 valid candidates, but there were zero strict row updates; panel total stayed 18,839. Optimized MinGW builds crashed in `rebuild_single_target`, so they were not used for the full panel.

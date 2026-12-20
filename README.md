@@ -3,23 +3,22 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-19 (Wave94)
+## Current verified frontier — 2026-12-20 (Wave96)
 
-The best exact-valid portfolio is **124,199 instructions** across all 1,000
-scored puzzles. Kaggle submission **60128561** is COMPLETE at **124,199**,
-matching exact replay. Wave94 tested the MIT-licensed Triwalk annealing and
-cone-LNS engine on the 80 longest rows; all 80 candidates were valid, but none
-was strictly shorter. The optimized MinGW builds crashed, so further use of
-that engine is gated on a supported Linux run or a fix. The leaderboard still
-has `wata` at **119,490**, leaving a **4,709-instruction** gap. Top 1 is not
-reached.
+The best exact-valid portfolio is **124,180 instructions** across all 1,000
+scored puzzles. Wave96 audited 13 unique outputs from fresh public kernels and
+accepted 17 strict, exact-valid row reductions. Wave97 checked six newer
+outputs and found no additional changes. Kaggle submission **60155747** is
+COMPLETE at **124,180**, matching exact replay. The current CLI leader `wata`
+is at **119,366**, leaving a **4,814-instruction** gap. Top 1 is not reached.
 
-Evidence: [`evals/triwalk-pilot-20261219-wave94.json`](evals/triwalk-pilot-20261219-wave94.json),
-[`evals/replay-20261219-wave94.json`](evals/replay-20261219-wave94.json),
-[`evals/submission-60128561.json`](evals/submission-60128561.json),
-[`evals/leaderboard-refresh-20261219T1916Z.json`](evals/leaderboard-refresh-20261219T1916Z.json),
+Evidence: [`evals/live-refresh-20261220-wave96.json`](evals/live-refresh-20261220-wave96.json),
+[`evals/replay-20261220-wave96.json`](evals/replay-20261220-wave96.json),
+[`evals/live-refresh-20261220-wave97.json`](evals/live-refresh-20261220-wave97.json),
+[`evals/submission-60155747.json`](evals/submission-60155747.json),
+[`evals/leaderboard-refresh-20261220T0755Z.json`](evals/leaderboard-refresh-20261220T0755Z.json),
 [`evals/current-baseline.json`](evals/current-baseline.json), and
-[`milestones/2026-12-19-wave94-negative.md`](milestones/2026-12-19-wave94-negative.md).
+[`milestones/2026-12-20-wave96-frontier.md`](milestones/2026-12-20-wave96-frontier.md).
 
 ## Previous verified checkpoints
 

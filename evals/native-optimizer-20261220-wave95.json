@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-12-20T07:39:39Z",
+  "competition": "santa-2026",
+  "wave": 95,
+  "experiment": "Five-puzzle native optimizer rerun on the rows claimed by the unreproduced 124191 notebook",
+  "input_frontier": "work/refresh-20261219-live/wave95/merged-wave95.csv",
+  "input_score": 124198,
+  "input_sha256": "85aac69a64d4e1535cc589c36756b4036f26dc2429b5e89aa428bf9ac29d051f",
+  "puzzle_ids": [
+    "scored_0579",
+    "scored_0375",
+    "scored_0604",
+    "scored_0274",
+    "scored_0085"
+  ],
+  "binary": "work/native/elfopt-goodpjw16.exe",
+  "settings": {
+    "seconds_per_puzzle": 300,
+    "jobs": 5,
+    "extra": "--construct 3 --cmax 5 --crand 3 --kicks 2 --hall 1"
+  },
+  "optimized_puzzles": 5,
+  "strict_improvements": 0,
+  "valid": true,
+  "score": 124198,
+  "output_path": "work/refresh-20261219-live/wave95/native-five-300.csv",
+  "output_sha256": "85aac69a64d4e1535cc589c36756b4036f26dc2429b5e89aa428bf9ac29d051f",
+  "byte_identical_to_input": true,
+  "result": "No claimed row was reproduced; the exact-valid portfolio stayed at 124198."
+}

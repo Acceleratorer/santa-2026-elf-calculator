@@ -1,20 +1,20 @@
-## Latest verified submission — 2026-12-19 (Wave93)
+## Latest verified submission — 2026-12-20 (Wave96)
 
-Waves92–93 found no strict improvements over the exact-valid **124,199**
-frontier. Wave92 audited 18 unique public artifacts; Wave93 audited four
-unique refreshed portfolios and a different C++ constructor on the 80
-longest rows. The best file was resubmitted per user request as Kaggle
-**60127383**, COMPLETE at **124,199**, matching replay and SHA-256
-`0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8`.
-`wata` remains first at **119,490**, a **4,709** gap; top 1 is not reached.
+Wave96 audited 13 unique fresh public outputs and found 17 strict exact-valid
+row reductions, lowering the frontier from **124,198** to **124,180**.
+Wave97 checked six additional outputs with no further change. Exact replay
+passed all 1,000 puzzles. Kaggle submission **60155747** is COMPLETE at
+**124,180**, matching replay and SHA-256
+`05f04585a89117d9a18d33acbfbac60f92e08ceb8e21da41a3ff1e6045e1877c`.
+The current CLI leader `wata` is at **119,366**, a **4,814** gap; top 1 is not
+reached. Two public kernels were still running at the Wave97 status check.
 
-Evidence: [`live-refresh-20261219-wave92.json`](live-refresh-20261219-wave92.json),
-[`live-refresh-20261219-wave93.json`](live-refresh-20261219-wave93.json),
-[`constructor-pilot-20261219-wave93.json`](constructor-pilot-20261219-wave93.json),
-[`replay-20261219-wave93.json`](replay-20261219-wave93.json),
-[`submission-60126808.json`](submission-60126808.json),
-[`submission-60127383.json`](submission-60127383.json), and
-[`leaderboard-refresh-20261219T1834Z.json`](leaderboard-refresh-20261219T1834Z.json).
+Evidence: [`live-refresh-20261220-wave96.json`](live-refresh-20261220-wave96.json),
+[`replay-20261220-wave96.json`](replay-20261220-wave96.json),
+[`live-refresh-20261220-wave97.json`](live-refresh-20261220-wave97.json),
+[`submission-60155747.json`](submission-60155747.json),
+[`leaderboard-refresh-20261220T0755Z.json`](leaderboard-refresh-20261220T0755Z.json),
+and [`current-baseline.json`](current-baseline.json).
 
 ## Previous verified improvement — 2026-12-19 (Wave91)
 

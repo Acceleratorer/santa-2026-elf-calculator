@@ -1,0 +1,188 @@
+{
+  "checked_at_utc": "2026-12-20T07:53:38Z",
+  "competition": "santa-2026",
+  "wave": 96,
+  "frontier_path": "work/refresh-20261219-live/wave95/merged-wave95.csv",
+  "frontier_score": 124198,
+  "frontier_sha256": "85aac69a64d4e1535cc589c36756b4036f26dc2429b5e89aa428bf9ac29d051f",
+  "kernel_refs": [
+    "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-180",
+    "avazaku/elf-calc-register-pressure-search",
+    "prvsiyan/santa-is-not-happy",
+    "jinusun/santa-2026-lb-124-181-register-wall-atlas",
+    "cosmorin/santa-2026-world-1-public-exact-124-181",
+    "dennis6886/santa-2026-elf-calculator-public-merge",
+    "ozertuu/santa-2026-open-frontier-lb-124-181",
+    "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-181",
+    "leoprovorov/cut-regrow-value-set-search-santa-2026",
+    "akibshaikh07/santa-2026-124-182-every-instruction-counts",
+    "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-182"
+  ],
+  "candidate_files_unique": 13,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv",
+      "sha256": "6ec1039e38f684e254f3842f3da712d48ee1f14d9cc3098f91285a6b44b8e5be"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/avazaku/submission.csv",
+      "sha256": "1ff58a4bde6ece9a916c681454ec59c00fcff7d1b3f7b2ccf77865561ce0a8db"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/cosmorin/submission.csv",
+      "sha256": "67f1bcbdc5dbacffc641da2833520f8fc0a3778eee8265bb762fa2a36ac08ebc"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/dennis/submission.csv",
+      "sha256": "1756cfc3e9bc26e5d2e838968cf90b82495485c32bb06120ec3b58278c24babb"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/goodpjw/submission.csv",
+      "sha256": "fb1bd1c8ab70fbf0d6fc3169b736f7d02acf50e5629f6563470673347c46c0fe"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/goodpjw/submission_live_merge.csv",
+      "sha256": "5e6e56e2ecca8a14ee4209d5fe7e76a3eb53dd8914b01a9540e7a03987d553d4"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/hyperwalk/submission.csv",
+      "sha256": "231a29c0f8aa2d1146fda2fad8f5eb1dc304c915ef846007388ae5745c77dd8e"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/jinusun/submission.csv",
+      "sha256": "28ff2f36c43a99d7ad1244b69ce9a40ccc7a67f59788f337192e1009d5ea2a03"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/leoprovorov-cutregrow/submission.csv",
+      "sha256": "524a4b3942dc9cf8c404dbcd56a945f680b0fafa7157bb1dd9e03646eef9d535"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/ozertuu/submission.csv",
+      "sha256": "f4ca6fcfec47833d1cd2f47313d779176f42743d14e58bccbdb0a62ffa99f6ca"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/prvsiyan/submission.csv",
+      "sha256": "96e116852fa5414ee9a0a8ef9a9420dc57f2d32d2dd35470e001c2bb556d0760"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/triwalk/submission.csv",
+      "sha256": "aa63e969d30af949ae30d4a725c64e0b886df460c0636e08d158b471abc69c72"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave96/kernels/prvsiyan/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 17,
+  "changes": [
+    {
+      "puzzle_id": "scored_0012",
+      "previous_instructions": 168,
+      "instructions": 166,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0034",
+      "previous_instructions": 157,
+      "instructions": 156,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0085",
+      "previous_instructions": 85,
+      "instructions": 84,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0202",
+      "previous_instructions": 108,
+      "instructions": 107,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0206",
+      "previous_instructions": 139,
+      "instructions": 138,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0229",
+      "previous_instructions": 132,
+      "instructions": 131,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0287",
+      "previous_instructions": 173,
+      "instructions": 172,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0290",
+      "previous_instructions": 131,
+      "instructions": 130,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0341",
+      "previous_instructions": 112,
+      "instructions": 111,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0549",
+      "previous_instructions": 100,
+      "instructions": 99,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0673",
+      "previous_instructions": 152,
+      "instructions": 151,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0694",
+      "previous_instructions": 139,
+      "instructions": 138,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0739",
+      "previous_instructions": 135,
+      "instructions": 134,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0829",
+      "previous_instructions": 158,
+      "instructions": 157,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0934",
+      "previous_instructions": 131,
+      "instructions": 130,
+      "source": "work/refresh-20261220-live/wave96/kernels/akib/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0291",
+      "previous_instructions": 150,
+      "instructions": 149,
+      "source": "work/refresh-20261220-live/wave96/kernels/avazaku/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0544",
+      "previous_instructions": 161,
+      "instructions": 160,
+      "source": "work/refresh-20261220-live/wave96/kernels/dennis/submission.csv"
+    }
+  ],
+  "score": 124180,
+  "valid": true,
+  "output_path": "work/refresh-20261220-live/wave96/merged-wave96.csv",
+  "output_sha256": "05f04585a89117d9a18d33acbfbac60f92e08ceb8e21da41a3ff1e6045e1877c"
+}

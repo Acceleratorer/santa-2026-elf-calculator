@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2026-12-20T09:07:12Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
+  "frontier_path": "work/refresh-20261220-live/wave101/merged-final.csv",
+  "frontier_score": 124178,
+  "candidate_files_unique": 6,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261220-live/wave103/datasets/ghazar/best.csv",
+      "sha256": "ed84279ab5aa11f08e024778b55b70cc0df06d433b6a4f8689473abe12940849"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave103/datasets/ishan/submission.csv",
+      "sha256": "08bbedcfc8401abb511ff34a2b546e899e8a6fa0469828d52c159ea080e247b4"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave103/datasets/leo/public_merge.csv",
+      "sha256": "1c2d396cdf3c2111b2893741842e2d668c8e95aefbd00075dde7a282d811a6ca"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave103/datasets/goodpjw/frontier/public_frontier.csv",
+      "sha256": "bfbea0c3b5c435e9f4bc8646542cac2faa4aeffa1dcb7f0dffa1198ea8111aa2"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave103/kernels/fhjzwh/submission.csv",
+      "sha256": "52ae7db0ea42f6065ea051a0eccc566894601a431f3729b9593022ecabddcdbb"
+    },
+    {
+      "path": "work/refresh-20261220-live/wave103/kernels/jinusun/submission.csv",
+      "sha256": "5b04d2bc3a889cb26afc28857c7128034c2bed4b7d619eb2d522fd00c8c295e5"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124178,
+  "valid": true,
+  "output_path": "work/refresh-20261220-live/wave103/merged-wave103.csv",
+  "output_sha256": "22e367975d261c096b89e45652a310561642984b1b79ed7873d798aece8a5590",
+  "changes": [],
+  "unavailable_sources": [
+    {
+      "source_ref": "katsudonchan/124-171-santa-verified-public-lab",
+      "claimed_team_best": 124171,
+      "candidate_artifact_available": false,
+      "reason": "Kaggle exposed no kernel output files; the pulled notebook only verifies and diffs its inputs and does not generate or export a submission CSV."
+    }
+  ]
+}

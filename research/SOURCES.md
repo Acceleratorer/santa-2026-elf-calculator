@@ -1,6 +1,12 @@
 # Research sources
 
-Last checked 2026-12-19 14:44 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/public-audit-inputs.json`, and the latest harvest records under `evals/`.
+Last checked 2026-12-20 09:30 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/public-audit-inputs.json`, and the latest harvest records under `evals/`.
+
+## 2026-12-20 Wave105 refresh (current)
+
+- The refreshed [Ishank frontier dataset](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs) and a new [GPU Pollard-Rho kernel](https://www.kaggle.com/code/superduperspacezebra/santa-2026-gpu-pollard-rho-surgeon-3-map-gap-a) were downloaded and audited. Their two unique CSV outputs supplied no strict row update over **124,178**.
+- Exact replay and Kaggle submission **60159598** both returned **124,178**. The live CLI leader is `wata` at **119,366**, leaving a **4,812** gap; top 1 is not reached.
+- Evidence: [`evals/live-refresh-20261220-wave105.json`](../evals/live-refresh-20261220-wave105.json), [`evals/replay-20261220-wave105.json`](../evals/replay-20261220-wave105.json), [`evals/submission-60159598.json`](../evals/submission-60159598.json), and [`evals/leaderboard-refresh-20261220T0930Z.json`](../evals/leaderboard-refresh-20261220T0930Z.json).
 
 ## 2026-12-19 wave88 frontier (current)
 

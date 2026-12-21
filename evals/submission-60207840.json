@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-21T08:04:06Z",
+  "competition": "santa-2026",
+  "submission_id": "60207840",
+  "file": "merged-native.csv",
+  "path": "work/wave123/merged-native.csv",
+  "submitted_at_reported_by_kaggle": "2026-12-21 07:58:36.863000",
+  "description": "Wave123 authorized best exact-valid frontier 124165; replayed all 1000 puzzles; SHA256 36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069",
+  "status": "COMPLETE",
+  "public_score": 124165,
+  "local_score": 124165,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069",
+  "strict_row_updates": 0,
+  "previous_best_submission": "60206002",
+  "leaderboard_snapshot_checked_at_utc": "2026-12-21T08:02:13Z",
+  "top1": {
+    "teamId": 17386277,
+    "teamName": "wata",
+    "score": 119366
+  },
+  "verified_gap_to_top1": 4799,
+  "top1_reached": false,
+  "leaderboard_currently_verified": true,
+  "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
+  "audit_reports": [
+    "evals/wave123-audit.json",
+    "evals/wave123-native-audit.json"
+  ],
+  "replay_report": "evals/replay-20261221-wave123.json",
+  "leaderboard_record": "evals/leaderboard-refresh-20261221T0802Z.json",
+  "message": "Wave123 native and public candidate audits found no strict row improvements; the exact-valid 124165 best frontier was submitted per user authorization and Kaggle marked it COMPLETE.",
+  "record": "evals/submission-60207840.json",
+  "latest_audit_report": "evals/wave123-native-audit.json",
+  "top1_status_as_of_utc": "2026-12-21T08:02:13Z"
+}

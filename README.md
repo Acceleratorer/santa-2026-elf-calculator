@@ -3,13 +3,13 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-21 (Wave122)
+## Current verified frontier — 2026-12-21 (Wave123)
 
-The best exact-valid portfolio is **124,165 instructions** across all 1,000 scored puzzles. Wave122 found ten strict one-instruction row improvements in public candidate portfolios. Exact replay passed; the artifact hash is `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`. Kaggle submission **60206002** is COMPLETE at **124,165**, matching local replay. Kaggle's leaderboard API returned 403 during this wave; the latest available snapshot remains `evals/leaderboard-refresh-20261221T0644Z.json` and is not a fresh rank check.
+The best exact-valid portfolio is **124,165 instructions** across all 1,000 scored puzzles. Wave123 audited four refreshed public portfolios and three native search outputs, finding no further strict row updates. Exact replay passed; the artifact hash is `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`. Per the user's authorized resubmission policy, Kaggle submission **60207840** is COMPLETE at **124,165**, matching local replay. The latest CLI leaderboard snapshot at 08:02 UTC has `wata` first at **119,366**, leaving a **4,799-instruction** gap; top 1 is not reached.
 
 The candidate output came from [Akib Shaikh's public competition notebook](https://www.kaggle.com/code/akibshaikh07/santa-2026-124-165-every-instruction-counts). The Kaggle discussion about whether reusing public instruction sequences affects prize eligibility remains unresolved; the score and submission status are verified, but prize eligibility is not claimed.
 
-Evidence: `evals/wave122-kernels-audit.json`, `evals/wave122-ishank-audit.json`, `evals/replay-20261221-wave122.json`, `evals/submission-60206002.json`, and `evals/current-baseline.json`.
+Evidence: `evals/wave123-audit.json`, `evals/wave123-native-audit.json`, `evals/replay-20261221-wave123.json`, `evals/submission-60207840.json`, `evals/leaderboard-refresh-20261221T0802Z.json`, and `evals/current-baseline.json`.
 
 ## Previous verified frontier — 2026-12-21 (Wave121)
 

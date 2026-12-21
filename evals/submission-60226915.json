@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T15:38:21Z",
+  "checked_at_utc": "2026-12-21T15:48:58Z",
   "competition": "santa-2026",
   "submission_ref": "60226915",
   "file": "merged-wave130.csv",
@@ -16,7 +16,7 @@
     "team_name": "wata",
     "score": 119366
   },
-  "leaderboard_snapshot_checked_at_utc": "2026-12-21T15:38:21Z",
+  "leaderboard_snapshot_checked_at_utc": "2026-12-21T15:48:58Z",
   "verified_gap_to_top1": 4789,
   "top1_reached": false,
   "leaderboard_currently_verified": true,
@@ -27,9 +27,9 @@
     "evals/wave130-triwalk.json"
   ],
   "replay_report": "evals/replay-20261221-wave130.json",
-  "leaderboard_record": "evals/leaderboard-refresh-20261221T1538Z.json",
+  "leaderboard_record": "evals/leaderboard-refresh-20261221T1548Z.json",
   "message": "Wave130 reduced scored_0839 from 159 to 158, lowering the exact-valid portfolio from 124156 to 124155. Replay passed all 1000 puzzles; Kaggle marked submission 60226915 COMPLETE at the same score.",
   "record": "evals/submission-60226915.json",
   "latest_audit_report": "evals/wave130-public-audit.json",
-  "top1_status_as_of_utc": "2026-12-21T15:38:21Z"
+  "top1_status_as_of_utc": "2026-12-21T15:48:58Z"
 }

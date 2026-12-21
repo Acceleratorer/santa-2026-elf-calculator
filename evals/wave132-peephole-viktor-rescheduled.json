@@ -1,0 +1,15 @@
+{
+  "method": "exact DCE, duplicate live-value forwarding, and two-to-one live-register rewrite",
+  "puzzle_count": 1000,
+  "input_path": "work/wave132/datasets/viktor-valuegraph/rescheduled_programs.csv",
+  "input_sha256": "31daf11313ea0d917eec4264ef8dbd269a88bba810fa85c501929e0e8bb92301",
+  "baseline_score": 124155,
+  "score": 124155,
+  "valid": true,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "output_path": "work/wave132/peephole-viktor-rescheduled.csv",
+  "output_sha256": "b869f8c91fcaa82818da4e6ffda399cf314d4ca8b1a2e1586bdc88aaeffa063d",
+  "elapsed_seconds": 53.554
+}

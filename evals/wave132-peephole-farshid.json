@@ -1,0 +1,15 @@
+{
+  "method": "exact DCE, duplicate live-value forwarding, and two-to-one live-register rewrite",
+  "puzzle_count": 1000,
+  "input_path": "work/wave132/kernels/farshid/submission.csv",
+  "input_sha256": "acd24792301524234cd97c3a7cfeb715ea225a28508b25d12adb25e8f14928f8",
+  "baseline_score": 124155,
+  "score": 124155,
+  "valid": true,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "output_path": "work/wave132/peephole-farshid.csv",
+  "output_sha256": "ea959429de017715d8d109992d557f97272b8efb06fab53d75d4e881a4b0f78d",
+  "elapsed_seconds": 53.973
+}

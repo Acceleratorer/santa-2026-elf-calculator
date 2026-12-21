@@ -1,0 +1,15 @@
+{
+  "method": "exact DCE, duplicate live-value forwarding, and two-to-one live-register rewrite",
+  "puzzle_count": 1000,
+  "input_path": "work/wave132/kernels/ghazaros-merge/submission.csv",
+  "input_sha256": "fcb065c2e4f7c2a55a5219e146819d851eb39c47af5b09aa73908d7c8293f92b",
+  "baseline_score": 124156,
+  "score": 124156,
+  "valid": true,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "output_path": "work/wave132/peephole-ghazaros-merge.csv",
+  "output_sha256": "74ecd28a41df140431f7fda3caeb0fdb2a5695f7e0185b34713213dbee536c89",
+  "elapsed_seconds": 53.106
+}

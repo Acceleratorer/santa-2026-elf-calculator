@@ -1,16 +1,16 @@
 # Optimizer directions
 
-## Current state — 2026-12-21 (Wave127)
+## Current state — 2026-12-21 (Wave132)
 
-- Exact-valid frontier: **124,160**; Kaggle submission **60221630** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394`.
-- Five one-instruction row reductions came from three refreshed public artifacts: Cosmorin's exact kernel, Ozertuu's open-frontier kernel, and Ozertuu's SOTA portfolio dataset. Fourteen further public dataset CSVs and the native LNS panel supplied no more strict rows.
-- The 13:43 UTC Kaggle CLI snapshot has `wata` first at **119,366**, leaving a **4,794-instruction** gap. At least **4,795** more instructions must be saved to pass; top 1 is not reached.
+- Exact-valid frontier: **124,155**; Kaggle submission **60228918** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
+- Wave132 checked 24 complete portfolios, 16 recent kernel outputs, and 2,956 duplicate-bank rows without a strict update. A local exact DCE/CSE/two-to-one compactor shortened 21 bank candidates but did not beat the frontier.
+- The 16:43 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving a **5,036-instruction** gap. At least **5,037** more instructions must be saved to pass; top 1 is not reached.
 - Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved. Preserve source attribution and make no eligibility claim.
-- Evidence: `evals/wave127-summary.json`, `evals/wave127-public-data-audit.json`, `evals/wave127-optimizer-panel.json`, `evals/replay-20261221-wave127.json`, `evals/submission-60221630.json`, and `evals/leaderboard-refresh-20261221T1343Z.json`.
+- Evidence: `evals/wave132-summary.json`, `evals/wave132-public-audit.json`, `evals/wave132-georgy-compacted-bank-audit.json`, `evals/wave132-peephole.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1643Z.json`.
 
 ### Next work
 
-The small public row updates do not close the 4,795-instruction pass target. Prioritize a structurally different search that can share intermediate values across targets, and use a held-out hard panel before scaling. Keep refreshing public artifacts for newly published lineage, with exact replay over all 1,000 puzzles as the submission gate.
+Repeated public portfolio merges and local exact compaction have plateaued far above the 4,790-instruction pass target. Prioritize a structurally different value-generation or cross-target synthesis method, and use a held-out hard panel before scaling. Keep exact replay over all 1,000 puzzles as the submission gate.
 
 ## Previous state — 2026-12-21 (Wave122)
 

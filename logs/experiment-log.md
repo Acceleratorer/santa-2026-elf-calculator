@@ -1945,3 +1945,9 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - Kaggle CLI now places `Isaiah @ Tufa Labs` first at **119,119**. The verified local and submitted frontier remains **124,155**, a **5,036** gap; 5,037 further savings are needed to pass.
 - Submission **60228918** remains the latest completed best submission. No duplicate was needed because the frontier hash and score are unchanged.
 - Top 1 remains unreached. Evidence: `evals/leaderboard-refresh-20261221T1643Z.json` and `evals/submission-60228918.json`.
+
+## 2026-12-21 17:23 UTC — Submission and leaderboard confirmation
+
+- Kaggle still lists submission **60228918** as the latest completed submission at **124,155**.
+- The leader remains `Isaiah @ Tufa Labs` at **119,119**; the **5,036** gap is unchanged. Top 1 remains unreached.
+- Evidence: `evals/leaderboard-refresh-20261221T1723Z.json` and `evals/submission-60228918.json`.

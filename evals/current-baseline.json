@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T16:43:33Z",
+  "checked_at_utc": "2026-12-21T17:23:31Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -25,7 +25,7 @@
       "evals/wave132-peephole.json",
       "evals/replay-20261221-wave132.json",
       "evals/submission-60228918.json",
-      "evals/leaderboard-refresh-20261221T1643Z.json",
+      "evals/leaderboard-refresh-20261221T1723Z.json",
       "evals/wave132-peephole-royalacecat.json",
       "evals/wave132-peephole-viktor-rescheduled.json",
       "evals/wave132-peephole-sameer.json",
@@ -38,7 +38,7 @@
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-21T16:43:33Z",
+    "checked_at_utc": "2026-12-21T17:23:31Z",
     "competition": "santa-2026",
     "submission_ref": "60228918",
     "file": "merged-wave132.csv",
@@ -55,7 +55,7 @@
       "team_name": "Isaiah @ Tufa Labs",
       "score": 119119
     },
-    "leaderboard_snapshot_checked_at_utc": "2026-12-21T16:43:33Z",
+    "leaderboard_snapshot_checked_at_utc": "2026-12-21T17:23:31Z",
     "verified_gap_to_top1": 5036,
     "top1_reached": false,
     "leaderboard_currently_verified": true,
@@ -78,11 +78,11 @@
       "evals/wave132-peephole-ghazaros-merge.json"
     ],
     "replay_report": "evals/replay-20261221-wave132.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261221T1643Z.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261221T1723Z.json",
     "message": "Wave132 resubmitted the best exact-valid frontier; latest audits found no strict row updates.",
     "record": "evals/submission-60228918.json",
     "latest_audit_report": "evals/wave132-public-audit.json",
-    "top1_status_as_of_utc": "2026-12-21T16:43:33Z"
+    "top1_status_as_of_utc": "2026-12-21T17:23:31Z"
   },
   "public_leader": {
     "team_name": "Isaiah @ Tufa Labs",
@@ -90,9 +90,9 @@
     "verified_gap": 5036,
     "instructions_needed_to_pass": 5037,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1643Z.json",
-    "checked_at_utc": "2026-12-21T16:43:33Z",
-    "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-21T16:43:33Z."
+    "record": "evals/leaderboard-refresh-20261221T1723Z.json",
+    "checked_at_utc": "2026-12-21T17:23:31Z",
+    "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-21T17:23:31Z."
   },
   "public_candidate_replays": [
     {
@@ -2531,7 +2531,7 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-21T16:43:33Z",
+    "checked_at_utc": "2026-12-21T17:23:31Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
@@ -2576,7 +2576,7 @@
       {
         "team_id": 17405703,
         "team_name": "Los Santas",
-        "score": 120495
+        "score": 120493
       }
     ],
     "best_score": 119119,
@@ -2585,7 +2585,7 @@
     "gap_to_verified_local": 5036,
     "instructions_needed_to_pass": 5037,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1643Z.json"
+    "record": "evals/leaderboard-refresh-20261221T1723Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -3787,7 +3787,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-21T16:43:33Z",
+    "checked_at_utc": "2026-12-21T17:23:31Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
@@ -3832,7 +3832,7 @@
       {
         "team_id": 17405703,
         "team_name": "Los Santas",
-        "score": 120495
+        "score": 120493
       }
     ],
     "best_score": 119119,
@@ -3841,11 +3841,11 @@
     "gap_to_verified_local": 5036,
     "instructions_needed_to_pass": 5037,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1643Z.json"
+    "record": "evals/leaderboard-refresh-20261221T1723Z.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261221T1643Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261221T1723Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {

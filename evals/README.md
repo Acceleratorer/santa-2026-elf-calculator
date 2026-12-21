@@ -7,7 +7,7 @@ strict update. The local exact peephole compactor was tested on the 124,155
 frontier, the bank, and nine alternative portfolios, with zero frontier
 improvements. Full replay passed all 1,000 puzzles at **124,155**; SHA-256 is
 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
-Submission **60228918** is COMPLETE at 124,155. At the 16:43 UTC CLI snapshot,
+Submission **60228918** is COMPLETE at 124,155. At the 17:23 UTC CLI snapshot,
 `Isaiah @ Tufa Labs` is first at 119,119, a 5,036-instruction gap; 5,037 further
 savings are needed to pass. Top 1 is not reached.
 
@@ -18,7 +18,7 @@ Evidence: [`wave132-summary.json`](wave132-summary.json),
 [`wave132-peephole.json`](wave132-peephole.json),
 [`replay-20261221-wave132.json`](replay-20261221-wave132.json),
 [`submission-60228918.json`](submission-60228918.json), and
-[`leaderboard-refresh-20261221T1643Z.json`](leaderboard-refresh-20261221T1643Z.json).
+[`leaderboard-refresh-20261221T1723Z.json`](leaderboard-refresh-20261221T1723Z.json).
 
 ## Previous verified submission — 2026-12-21 (Wave127)
 

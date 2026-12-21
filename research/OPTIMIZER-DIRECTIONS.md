@@ -4,9 +4,9 @@
 
 - Exact-valid frontier: **124,155**; Kaggle submission **60228918** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
 - Wave132 checked 24 complete portfolios, 16 recent kernel outputs, and 2,956 duplicate-bank rows without a strict update. A local exact DCE/CSE/two-to-one compactor shortened 21 bank candidates but did not beat the frontier.
-- The 16:43 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving a **5,036-instruction** gap. At least **5,037** more instructions must be saved to pass; top 1 is not reached.
+- The 17:23 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving a **5,036-instruction** gap. At least **5,037** more instructions must be saved to pass; top 1 is not reached.
 - Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved. Preserve source attribution and make no eligibility claim.
-- Evidence: `evals/wave132-summary.json`, `evals/wave132-public-audit.json`, `evals/wave132-georgy-compacted-bank-audit.json`, `evals/wave132-peephole.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1643Z.json`.
+- Evidence: `evals/wave132-summary.json`, `evals/wave132-public-audit.json`, `evals/wave132-georgy-compacted-bank-audit.json`, `evals/wave132-peephole.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1723Z.json`.
 
 ### Next work
 

@@ -1,0 +1,34 @@
+{
+  "checked_at_utc": "2026-12-21T13:43:15Z",
+  "competition": "santa-2026",
+  "submission_id": "60221630",
+  "file": "merged-wave127-ozertuu-dataset.csv",
+  "path": "work/wave127/merged-wave127-ozertuu-dataset.csv",
+  "submitted_at_reported_by_kaggle": "2026-12-21T13:38:14.977000",
+  "description": "Wave127 verified best 124160; exact replay passed all 1000 puzzles; SHA256 1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394",
+  "status": "SubmissionStatus.COMPLETE",
+  "public_score": 124160,
+  "local_score": 124160,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394",
+  "previous_best_submission": "60207840",
+  "top1": {
+    "teamId": 17386277,
+    "teamName": "wata",
+    "score": 119366
+  },
+  "leaderboard_snapshot_checked_at_utc": "2026-12-21T13:43:15Z",
+  "verified_gap_to_top1": 4794,
+  "top1_reached": false,
+  "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
+  "audit_reports": [
+    "evals/wave127-cosmorin-audit.json",
+    "evals/wave127-ozertuu-kernel-audit.json",
+    "evals/wave127-ozertuu-dataset-audit.json",
+    "evals/wave127-public-data-audit.json"
+  ],
+  "replay_report": "evals/replay-20261221-wave127.json",
+  "leaderboard_record": "evals/leaderboard-refresh-20261221T1343Z.json",
+  "message": "Wave127 improved the exact-valid portfolio by five instructions to 124160. Full replay passed all 1000 puzzles; Kaggle marked submission 60221630 complete at the same score."
+}

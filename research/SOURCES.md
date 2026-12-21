@@ -1,8 +1,16 @@
 # Research sources
 
-Last checked 2026-12-20 15:07 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/public-audit-inputs.json`, and the latest harvest records under `evals/`.
+Last checked 2026-12-21 13:43 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/wave127-summary.json`, and the latest harvest records under `evals/`.
 
-## 2026-12-20 Wave112 refresh (current)
+## 2026-12-21 Wave127 refresh (current)
+
+- [Cosmorin's public exact kernel](https://www.kaggle.com/code/cosmorin/santa-2026-world-1-public-exact-124-162) supplied three strict, exact-valid one-instruction reductions. [Ozertuu's open-frontier kernel](https://www.kaggle.com/code/ozertuu/santa-2026-open-frontier-lb-124-161) supplied one more.
+- The refreshed [Ozertuu SOTA portfolio dataset](https://www.kaggle.com/datasets/ozertuu/santa-2026-sota-portfolio-programs) supplied the fifth reduction. Kaggle reports Apache-2.0 for the dataset; the downloaded dataset also includes its source credits. The final portfolio replayed at **124,160** and Kaggle submission **60221630** completed at the same score.
+- Fourteen candidate CSVs from refreshed public datasets were audited against 124,160 with zero further strict updates. The latest CLI leaderboard snapshot has `wata` at **119,366**, leaving a **4,794-instruction** gap; 4,795 savings are needed to pass.
+- Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public sequences unresolved. Record attribution and do not claim eligibility.
+- Evidence and hashes: `evals/wave127-summary.json`, `evals/wave127-public-data-audit.json`, `evals/replay-20261221-wave127.json`, `evals/submission-60221630.json`, and `evals/leaderboard-refresh-20261221T1343Z.json`.
+
+## 2026-12-20 Wave112 refresh (previous)
 
 - The Ishank Frontier Programs dataset updated at 14:35 UTC; its new submission CSV has the same SHA-256 as Wave111. Alex Chilton's [Rudolph register allocator kernel](https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator) completed at 14:51 UTC and published a full submission.
 - Wave112 exact-audited two unique candidates; both were valid and neither shortened the 124,175 frontier. The Alex run log reports 1,479,926 instructions for its own solver and 124,175 after public merge and polishing.

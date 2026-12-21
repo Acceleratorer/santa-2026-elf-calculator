@@ -1,16 +1,20 @@
 # Optimizer directions
 
-## Current state — 2026-12-21 (Wave122)
+## Current state — 2026-12-21 (Wave127)
 
-- Exact-valid frontier: **124,165**; Kaggle submission **60206002** is COMPLETE at the same score.
-- Wave122 audited four unique public-kernel CSVs and a refreshed Ishank frontier dataset. Ten strict row updates reduced the total by ten instructions. Full replay passed all 1,000 puzzles; artifact SHA-256 is `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`.
-- The candidate output came from [Akib Shaikh's public competition notebook](https://www.kaggle.com/code/akibshaikh07/santa-2026-124-165-every-instruction-counts), whose metadata lists five public source notebooks. Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) asks whether reusing public instruction sequences affects prize eligibility; that question remains unresolved. The submitted score is verified, but prize eligibility is not claimed.
-- The Kaggle leaderboard API returned 403. The latest available snapshot is the 06:44 UTC record with `wata` at **119,366**; against that snapshot, 124,165 trails by 4,799, and 4,800 savings would be required to pass if the leader is unchanged. Current rank is unverified.
-- Evidence: `evals/wave122-kernels-audit.json`, `evals/wave122-ishank-audit.json`, `evals/replay-20261221-wave122.json`, `evals/submission-60206002.json`, and `evals/leaderboard-refresh-20261221T0644Z.json`.
+- Exact-valid frontier: **124,160**; Kaggle submission **60221630** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394`.
+- Five one-instruction row reductions came from three refreshed public artifacts: Cosmorin's exact kernel, Ozertuu's open-frontier kernel, and Ozertuu's SOTA portfolio dataset. Fourteen further public dataset CSVs and the native LNS panel supplied no more strict rows.
+- The 13:43 UTC Kaggle CLI snapshot has `wata` first at **119,366**, leaving a **4,794-instruction** gap. At least **4,795** more instructions must be saved to pass; top 1 is not reached.
+- Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved. Preserve source attribution and make no eligibility claim.
+- Evidence: `evals/wave127-summary.json`, `evals/wave127-public-data-audit.json`, `evals/wave127-optimizer-panel.json`, `evals/replay-20261221-wave127.json`, `evals/submission-60221630.json`, and `evals/leaderboard-refresh-20261221T1343Z.json`.
 
 ### Next work
 
-The public portfolio merge produced a small gain but does not close the large gap to the last known leader. Continue with a genuinely different construction basin that can share new intermediate values across targets. Keep exact replay on all 1,000 puzzles as the submission gate and preserve source attribution.
+The small public row updates do not close the 4,795-instruction pass target. Prioritize a structurally different search that can share intermediate values across targets, and use a held-out hard panel before scaling. Keep refreshing public artifacts for newly published lineage, with exact replay over all 1,000 puzzles as the submission gate.
+
+## Previous state — 2026-12-21 (Wave122)
+
+Wave122 lowered the exact-valid frontier from 124,175 to 124,165 with ten one-instruction row reductions. Submission 60206002 completed at 124,165; see the Wave122 audit, replay, and submission records below.
 
 ## Previous state — 2026-12-20 (Waves108–112)
 

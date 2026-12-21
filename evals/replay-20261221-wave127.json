@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-12-21T13:43:15Z",
+  "competition": "santa-2026",
+  "path": "work/wave127/merged-wave127-ozertuu-dataset.csv",
+  "puzzles_path": "data/raw/puzzles.csv",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "puzzle_count": 1000,
+  "score": 124160,
+  "valid": true,
+  "invalid_programs": 0,
+  "missing_puzzles": 0,
+  "extra_programs": 0,
+  "sha256": "1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394",
+  "previous_score": 124165,
+  "strict_instruction_savings": 5
+}

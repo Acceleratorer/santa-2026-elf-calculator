@@ -1,0 +1,77 @@
+{
+  "checked_at_utc": "2026-12-21T13:43:15Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI public leaderboard",
+  "entries": [
+    {
+      "teamId": 17386277,
+      "teamName": "wata",
+      "submissionDate": "2026-12-20T04:59:35.053000",
+      "score": "119366"
+    },
+    {
+      "teamId": 17432876,
+      "teamName": "67",
+      "submissionDate": "2026-12-20T04:54:25.253000",
+      "score": "119482"
+    },
+    {
+      "teamId": 17386520,
+      "teamName": "KaizaburoChubachi",
+      "submissionDate": "2026-12-14T23:03:01.796000",
+      "score": "120300"
+    },
+    {
+      "teamId": 17405703,
+      "teamName": "Los Santas",
+      "submissionDate": "2026-12-21T13:34:39.450000",
+      "score": "120502"
+    },
+    {
+      "teamId": 17385129,
+      "teamName": "Yash & Aneesh & PJ",
+      "submissionDate": "2026-12-21T04:32:51.746000",
+      "score": "120705"
+    },
+    {
+      "teamId": 17385187,
+      "teamName": "エメラルド🟢メダルくれチーム",
+      "submissionDate": "2026-12-21T04:14:50.563000",
+      "score": "120706"
+    },
+    {
+      "teamId": 17422830,
+      "teamName": "thoth",
+      "submissionDate": "2026-12-21T03:52:16.756000",
+      "score": "121012"
+    },
+    {
+      "teamId": 17392524,
+      "teamName": "Mateo Llallire Meza",
+      "submissionDate": "2026-12-21T13:16:18.070000",
+      "score": "121036"
+    },
+    {
+      "teamId": 17514293,
+      "teamName": "Rauru",
+      "submissionDate": "2026-12-20T11:48:05.343000",
+      "score": "121143"
+    },
+    {
+      "teamId": 17400231,
+      "teamName": "Gnomes Alone",
+      "submissionDate": "2026-12-21T12:00:03.713000",
+      "score": "121210"
+    }
+  ],
+  "top1": {
+    "teamId": 17386277,
+    "teamName": "wata",
+    "submissionDate": "2026-12-20T04:59:35.053000",
+    "score": "119366"
+  },
+  "local_score": 124160,
+  "verified_gap_to_top1": 4794,
+  "instructions_needed_to_pass": 4795,
+  "top1_reached": false
+}

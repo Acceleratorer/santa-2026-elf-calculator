@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-21T13:47:11Z",
+  "experiment": "Diverse-seed native search on 250 puzzles, 30 seconds per puzzle",
+  "candidate_path": "work/wave124/native-optimized-250x30s.csv",
+  "candidate_sha256": "19a811e7111ec77e401ad4e988b4b2e74adffc8e679ade930137283eb73d8466",
+  "baseline_path": "work/wave122/merged-wave122.csv",
+  "baseline_score": 124165,
+  "candidate_score": 124241,
+  "puzzle_count": 1000,
+  "valid": true,
+  "invalid_programs": 0,
+  "strict_row_updates_merged": 0,
+  "conclusion": "Valid output, but its 124241 total does not improve the 124165 frontier."
+}

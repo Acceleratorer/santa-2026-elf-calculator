@@ -1,0 +1,44 @@
+{
+  "checked_at_utc": "2026-12-21T13:47:11Z",
+  "optimizer": "Amanatar elfopt.cpp native LNS",
+  "source_kernel": "amanatar/santa-2026-fast-validator-eda-sota-baseline",
+  "source_path": "work/wave124/kernels/amanatar-sota/elfopt.cpp",
+  "source_sha256": "16f12d4963acfe795f89f9632e941fb1aea9d8d8de55ac958a45b17a02881db2",
+  "binary_path": "work/wave127/elfopt.exe",
+  "binary_sha256": "9718c09956ecca74a98d8197ac366fa51c4541fbce6e16d882578db096273063",
+  "compiler": "g++ 16.1.0 (MinGW-W64 x86_64-ucrt-posix-seh)",
+  "build_command": "g++ -std=c++17 -O3 -march=native elfopt.cpp -o elfopt.exe",
+  "baseline_path": "work/wave122/merged-wave122.csv",
+  "baseline_score": 124165,
+  "runs": [
+    {
+      "name": "constructor pilot",
+      "puzzle_id": "scored_0183",
+      "parameters": "--construct 1 --cmax 5 --crand 3 --time 16; 60-second runner timeout",
+      "result": "Timed out before emitting a candidate; no output was merged."
+    },
+    {
+      "name": "single-puzzle LNS",
+      "puzzle_id": "scored_0183",
+      "seconds": 16,
+      "workers": 1,
+      "strict_updates": 0,
+      "score": 124165,
+      "valid": true,
+      "output_path": "work/wave127/pilot-0183-lns.csv",
+      "output_sha256": "36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069"
+    },
+    {
+      "name": "hard-panel LNS",
+      "panel_size": 64,
+      "seconds_per_puzzle": 16,
+      "workers": 8,
+      "strict_updates": 0,
+      "score": 124165,
+      "valid": true,
+      "output_path": "work/wave127/elfopt-lns-64x16s.csv",
+      "output_sha256": "36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069"
+    }
+  ],
+  "conclusion": "No native strict improvements; the independently validated public frontier remained best."
+}

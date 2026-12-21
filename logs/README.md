@@ -3,6 +3,9 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2026-12-21-wave127.md — five strict row improvements, exact replay, and submission 60221630 completed at 124,160; top 1 remains unreached.
+- 2026-12-21-waves124-126.md — public, synthesis, and native optimizer negative controls before Wave127.
+- 2026-12-21-wave123.md — public and native audit found no strict updates; submission 60207840 completed at 124,165.
 - 2026-12-21-wave122.md — ten strict one-step row improvements; exact replay and submission 60206002 completed at 124,165. Public-sequence prize eligibility remains unresolved.
 - 2026-12-20-wave120.md — native search and three refreshed public candidates found no strict row update; best-frontier submission 60176542 completed at 124,175.
 - 2026-12-20-waves117-119.md — fresh kernels and datasets had no strict row improvement; the exact-valid frontier stayed at 124,175.

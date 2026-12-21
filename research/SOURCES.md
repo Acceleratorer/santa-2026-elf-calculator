@@ -1,8 +1,16 @@
 # Research sources
 
-Last checked 2026-12-21 15:18 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/wave127-summary.json`, and the latest harvest records under `evals/`.
+Last checked 2026-12-21 15:38 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/wave130-summary.json`, and the latest harvest records under `evals/`.
 
-## 2026-12-21 Wave129 refresh (current)
+## 2026-12-21 Wave130 refresh (current)
+
+- [Alex Chilton's Rudolph programs dataset](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs) supplied one strict exact-valid reduction on `scored_0839` (159→158), bringing the portfolio to **124,155**. Alex's refreshed [Rudolph register allocator kernel](https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator) and refreshed Goodpjw, Omar, Sefa, Viktor, and Leo artifacts were audited; no other strict row update was selected.
+- Fourteen SHA-256-unique complete CSVs passed the public portfolio audit with zero invalid rows. A 30-second Triwalk run on the changed row found no further improvement.
+- Exact replay passed all 1,000 puzzles, and Kaggle submission **60226915** completed at 124,155. The 15:38 UTC leaderboard has `wata` at **119,366**, leaving a **4,789-instruction** gap.
+- Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public sequences unresolved; no eligibility claim is made.
+- Evidence: `evals/wave130-summary.json`, `evals/wave130-public-audit.json`, `evals/wave130-triwalk.json`, `evals/replay-20261221-wave130.json`, `evals/submission-60226915.json`, and `evals/leaderboard-refresh-20261221T1538Z.json`.
+
+## 2026-12-21 Wave129 refresh (previous)
 
 - [Goodpjw's DAG-LNS programs dataset](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs) supplied one strict exact-valid reduction on `scored_0708` (135→134), bringing the portfolio to **124,156**. [Ozertuu's refreshed open-frontier kernel](https://www.kaggle.com/code/ozertuu/santa-2026-open-frontier-lb-124-156) and other fresh portfolios were exact-audited but supplied no further row update.
 - The audit covered 20 SHA-256-unique complete CSVs with zero invalid candidate rows. Ghazaros's refreshed public pool was checked across 23,721 programs without a strict update; two 64-puzzle Triwalk hard-panel runs found none.
@@ -10,7 +18,7 @@ Last checked 2026-12-21 15:18 UTC. Kaggle pages and public artifacts change freq
 - Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public sequences unresolved; no eligibility claim is made.
 - Evidence: `evals/wave129-summary.json`, `evals/wave129-public-audit.json`, `evals/wave129-pool-audit.json`, `evals/wave129-triwalk.json`, `evals/replay-20261221-wave129.json`, `evals/submission-60226030.json`, and `evals/leaderboard-refresh-20261221T1518Z.json`.
 
-## 2026-12-21 Wave127 refresh (current)
+## 2026-12-21 Wave127 refresh (previous)
 
 - [Cosmorin's public exact kernel](https://www.kaggle.com/code/cosmorin/santa-2026-world-1-public-exact-124-162) supplied three strict, exact-valid one-instruction reductions. [Ozertuu's open-frontier kernel](https://www.kaggle.com/code/ozertuu/santa-2026-open-frontier-lb-124-161) supplied one more.
 - The refreshed [Ozertuu SOTA portfolio dataset](https://www.kaggle.com/datasets/ozertuu/santa-2026-sota-portfolio-programs) supplied the fifth reduction. Kaggle reports Apache-2.0 for the dataset; the downloaded dataset also includes its source credits. The final portfolio replayed at **124,160** and Kaggle submission **60221630** completed at the same score.

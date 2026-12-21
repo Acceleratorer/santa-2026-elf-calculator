@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-21T15:38:21Z",
+  "wave": 130,
+  "engine": "Goodpjw triwalk public C++ engine",
+  "engine_path": "work/wave128/bin/goodpjw-triwalk.exe",
+  "engine_sha256": "767142454023c7953aba69633d18808c2d835386549cf5a8f75754797c8e12af",
+  "tested_puzzle_id": "scored_0839",
+  "input_frontier_score": 124155,
+  "hard_panel_path": "work/wave127/hard64.txt",
+  "seconds": 30,
+  "jobs": 1,
+  "completed_runs": 1,
+  "invalid_returns": 0,
+  "errors": 0,
+  "strict_improvements": 0,
+  "result": "No strict improvement on the newly changed row."
+}

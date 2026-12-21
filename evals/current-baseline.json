@@ -1,78 +1,74 @@
 {
-  "checked_at_utc": "2026-12-21T15:18:36Z",
+  "checked_at_utc": "2026-12-21T15:38:21Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124156,
+  "verified_local_score": 124155,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave129-summary.json",
+  "latest_refresh": "evals/wave130-summary.json",
   "current_frontier": {
-    "score": 124156,
-    "output_path": "work/wave129/merged-wave129.csv",
-    "output_sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+    "score": 124155,
+    "output_path": "work/wave130/merged-wave130.csv",
+    "output_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
     "strict_improvements": 1,
     "changed_puzzles_count": 1,
-    "source_version": "2026-12-21 Wave129 public refresh, Ghazaros pool scan, Triwalk hard-panel check, exact replay and submission 60226030",
+    "source_version": "2026-12-21 Wave130 refreshed Alex Rudolph artifact, focused Triwalk check, exact replay and submission 60226915",
     "source_refs": [
-      "evals/wave128-public-audit.json",
-      "evals/wave129-public-audit.json",
-      "evals/wave129-pool-audit.json",
-      "evals/wave129-triwalk.json",
-      "evals/replay-20261221-wave129.json",
-      "evals/submission-60226030.json",
-      "evals/leaderboard-refresh-20261221T1518Z.json"
+      "evals/wave130-public-audit.json",
+      "evals/wave130-triwalk.json",
+      "evals/replay-20261221-wave130.json",
+      "evals/submission-60226915.json",
+      "evals/leaderboard-refresh-20261221T1538Z.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-21T15:18:36Z",
+    "checked_at_utc": "2026-12-21T15:38:21Z",
     "competition": "santa-2026",
-    "submission_ref": "60226030",
-    "file": "merged-wave129.csv",
-    "path": "work/wave129/merged-wave129.csv",
+    "submission_ref": "60226915",
+    "file": "merged-wave130.csv",
+    "path": "work/wave130/merged-wave130.csv",
     "status": "COMPLETE",
-    "public_score": 124156,
-    "local_score": 124156,
+    "public_score": 124155,
+    "local_score": 124155,
     "exact_replay_matches": true,
     "valid": true,
-    "sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
-    "submitted_at_reported_by_kaggle": "2026-12-21T15:14:57.657000",
+    "sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+    "submitted_at_reported_by_kaggle": "2026-12-21T15:35:00.967000",
     "top1": {
       "team_id": 17386277,
       "team_name": "wata",
       "score": 119366
     },
-    "leaderboard_snapshot_checked_at_utc": "2026-12-21T15:18:36Z",
-    "verified_gap_to_top1": 4790,
+    "leaderboard_snapshot_checked_at_utc": "2026-12-21T15:38:21Z",
+    "verified_gap_to_top1": 4789,
     "top1_reached": false,
     "leaderboard_currently_verified": true,
     "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
-    "previous_best_submission": "60221630",
+    "previous_best_submission": "60226030",
     "audit_reports": [
-      "evals/wave128-public-audit.json",
-      "evals/wave129-public-audit.json",
-      "evals/wave129-pool-audit.json",
-      "evals/wave129-triwalk.json"
+      "evals/wave130-public-audit.json",
+      "evals/wave130-triwalk.json"
     ],
-    "replay_report": "evals/replay-20261221-wave129.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261221T1518Z.json",
-    "message": "Wave129 reduced scored_0708 from 135 to 134, lowering the exact-valid portfolio from 124157 to 124156. Replay passed all 1000 puzzles; Kaggle marked submission 60226030 COMPLETE at the same score.",
-    "record": "evals/submission-60226030.json",
-    "latest_audit_report": "evals/wave129-public-audit.json",
-    "top1_status_as_of_utc": "2026-12-21T15:18:36Z"
+    "replay_report": "evals/replay-20261221-wave130.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261221T1538Z.json",
+    "message": "Wave130 reduced scored_0839 from 159 to 158, lowering the exact-valid portfolio from 124156 to 124155. Replay passed all 1000 puzzles; Kaggle marked submission 60226915 COMPLETE at the same score.",
+    "record": "evals/submission-60226915.json",
+    "latest_audit_report": "evals/wave130-public-audit.json",
+    "top1_status_as_of_utc": "2026-12-21T15:38:21Z"
   },
   "public_leader": {
     "team_name": "wata",
     "score": 119366,
-    "verified_gap": 4790,
-    "instructions_needed_to_pass": 4791,
+    "verified_gap": 4789,
+    "instructions_needed_to_pass": 4790,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1518Z.json",
-    "checked_at_utc": "2026-12-21T15:18:36Z",
-    "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-21T15:18:36Z."
+    "record": "evals/leaderboard-refresh-20261221T1538Z.json",
+    "checked_at_utc": "2026-12-21T15:38:21Z",
+    "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-21T15:38:21Z."
   },
   "public_candidate_replays": [
     {
@@ -2511,7 +2507,7 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-21T15:18:36Z",
+    "checked_at_utc": "2026-12-21T15:38:21Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
@@ -2577,16 +2573,33 @@
     ],
     "best_score": 119366,
     "best_team_name": "wata",
-    "verified_local_frontier": 124156,
-    "gap_to_verified_local": 4790,
-    "instructions_needed_to_pass": 4791,
+    "verified_local_frontier": 124155,
+    "gap_to_verified_local": 4789,
+    "instructions_needed_to_pass": 4790,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1518Z.json"
+    "record": "evals/leaderboard-refresh-20261221T1538Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "submissions": [
+    {
+      "checked_at_utc": "2026-12-21T15:38:21Z",
+      "competition": "santa-2026",
+      "submission_id": 60226915,
+      "file": "merged-wave130.csv",
+      "submitted_at_reported_by_kaggle": "2026-12-21T15:35:00.967000",
+      "description": "Wave130 best exact-valid frontier 124155; replayed all 1000 puzzles; SHA256 e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+      "status": "COMPLETE",
+      "public_score": 124155,
+      "local_score": 124155,
+      "valid": true,
+      "exact_replay_matches": true,
+      "sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+      "previous_best_submission": "60226030",
+      "leaderboard_snapshot": "evals/leaderboard-refresh-20261221T1538Z.json",
+      "record": "evals/submission-60226915.json"
+    },
     {
       "checked_at_utc": "2026-12-21T15:18:36Z",
       "competition": "santa-2026",
@@ -3725,7 +3738,7 @@
       "completed_at_utc": "2026-12-21T07:14:30Z"
     }
   ],
-  "local_gap_to_public_leader": 4790,
+  "local_gap_to_public_leader": 4789,
   "latest_harvest_audit": "evals/wave127-public-data-audit.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -3749,7 +3762,7 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-21T15:18:36Z",
+    "checked_at_utc": "2026-12-21T15:38:21Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
@@ -3815,15 +3828,15 @@
     ],
     "best_score": 119366,
     "best_team_name": "wata",
-    "verified_local_frontier": 124156,
-    "gap_to_verified_local": 4790,
-    "instructions_needed_to_pass": 4791,
+    "verified_local_frontier": 124155,
+    "gap_to_verified_local": 4789,
+    "instructions_needed_to_pass": 4790,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1518Z.json"
+    "record": "evals/leaderboard-refresh-20261221T1538Z.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261221T1518Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261221T1538Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -5190,6 +5203,25 @@
     "leaderboard_refresh_succeeded": true,
     "top1_reached": false,
     "verified_gap_to_top1": 4790,
+    "prize_eligibility": "Unresolved for reused public instruction sequences."
+  },
+  "latest_wave130": {
+    "summary": "evals/wave130-summary.json",
+    "public_audit": "evals/wave130-public-audit.json",
+    "triwalk": "evals/wave130-triwalk.json",
+    "replay": "evals/replay-20261221-wave130.json",
+    "submission": "evals/submission-60226915.json",
+    "leaderboard": "evals/leaderboard-refresh-20261221T1538Z.json",
+    "strict_row_updates": 1,
+    "score": 124155,
+    "valid": true,
+    "output_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+    "submission_id": "60226915",
+    "submission_status": "COMPLETE",
+    "submission_score": 124155,
+    "leaderboard_refresh_succeeded": true,
+    "top1_reached": false,
+    "verified_gap_to_top1": 4789,
     "prize_eligibility": "Unresolved for reused public instruction sequences."
   }
 }

@@ -3,21 +3,25 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-21 (Wave129)
+## Current verified frontier — 2026-12-21 (Wave130)
 
-The best exact-valid portfolio is **124,156 instructions** across all 1,000 scored puzzles. Wave128 lowered the 124,160 frontier to 124,157; Wave129 then shortened `scored_0708` from 135 to 134. Full exact replay passed, with SHA-256 `065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0`. Kaggle submission **60226030** is COMPLETE at **124,156**, matching the local replay.
+The best exact-valid portfolio is **124,155 instructions** across all 1,000 scored puzzles. Wave130 shortened `scored_0839` from 159 to 158 using Alex Chilton's refreshed Rudolph programs. Full exact replay passed, with SHA-256 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`. Kaggle submission **60226915** is COMPLETE at **124,155**, matching the local replay.
 
-The 15:18 UTC Kaggle CLI leaderboard snapshot has `wata` first at **119,366**, leaving a **4,790-instruction** gap; **4,791** savings are needed to pass, so top 1 is not reached. Wave129 audited 20 unique public CSVs with zero invalid rows and one strict update, scanned Ghazaros's 23,721-program pool with no additional shorter candidates, and ran two 64-puzzle Triwalk passes with zero improvements.
+The 15:38 UTC Kaggle CLI leaderboard snapshot has `wata` first at **119,366**, leaving a **4,789-instruction** gap; **4,790** savings are needed to pass, so top 1 is not reached. Wave130 audited 14 unique public CSVs with zero invalid rows and one strict update. A focused 30-second Triwalk search on the changed row found no further reduction.
 
-The accepted row came from [Goodpjw's DAG-LNS programs dataset](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs). Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved; score and submission are verified, but prize eligibility is not claimed.
+The accepted row came from [Alex Chilton's Rudolph programs dataset](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs). Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved; score and submission are verified, but prize eligibility is not claimed.
 
-Evidence: `evals/wave128-public-audit.json`, `evals/wave129-summary.json`, `evals/wave129-public-audit.json`, `evals/wave129-pool-audit.json`, `evals/wave129-triwalk.json`, `evals/replay-20261221-wave129.json`, `evals/submission-60226030.json`, `evals/leaderboard-refresh-20261221T1518Z.json`, and `evals/current-baseline.json`.
+Evidence: `evals/wave130-summary.json`, `evals/wave130-public-audit.json`, `evals/wave130-triwalk.json`, `evals/replay-20261221-wave130.json`, `evals/submission-60226915.json`, `evals/leaderboard-refresh-20261221T1538Z.json`, and `evals/current-baseline.json`.
 
-## Previous verified frontier — 2026-12-21 (Wave127)
+## Previous verified frontier — 2026-12-21 (Wave129)
 
-Wave127 accepted five strict public row reductions and reached **124,160**. Kaggle submission **60221630** completed at the same exact-replay score. Wave128 and Wave129 later reduced that frontier by four instructions.
+Wave129 reached **124,156** after one strict row reduction. Kaggle submission **60226030** completed at the replayed score. Wave130 later lowered it by one instruction.
 
-Evidence: `evals/wave127-summary.json`, `evals/replay-20261221-wave127.json`, and `evals/submission-60221630.json`.
+Evidence: `evals/wave129-summary.json`, `evals/replay-20261221-wave129.json`, and `evals/submission-60226030.json`.
+
+## Earlier verified frontier — 2026-12-21 (Wave127)
+
+Wave127 reached **124,160**. Wave128 and Wave129 later lowered that frontier by four instructions. See `evals/wave127-summary.json` and `evals/submission-60221630.json`.
 
 ## Previous verified frontier — 2026-12-21 (Wave123)
 

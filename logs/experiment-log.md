@@ -1912,3 +1912,13 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - Fresh 15:18 UTC Kaggle leaderboard: `wata` at **119,366**; gap **4,790**, so 4,791 further savings are needed to pass. Top 1 is not reached.
 - All 22 standard-library tests passed. Prize eligibility for reused public sequences remains unresolved.
 - Evidence: Wave128/129 audits, Triwalk, replay, submission, and leaderboard records under `evals/`.
+
+# 2026-12-21 15:38 UTC — Wave130 best submission 60226915
+
+- Fresh public Kaggle artifacts supplied one strict row improvement: `scored_0839` 159→158 from Alex Chilton's refreshed Rudolph programs. Fourteen unique complete CSVs were audited with zero invalid rows.
+- A focused 30-second Triwalk run on the changed row found no further strict update.
+- Exact replay passed all 1,000 puzzles at **124,155**, SHA-256 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
+- Kaggle submission **60226915** is COMPLETE at **124,155**, matching local replay.
+- Fresh 15:38 UTC Kaggle leaderboard: `wata` at **119,366**; gap **4,789**, so 4,790 further savings are needed to pass. Top 1 is not reached.
+- Prize eligibility for reused public sequences remains unresolved.
+- Evidence: Wave130 public audit, Triwalk report, replay, submission, and leaderboard records under `evals/`.

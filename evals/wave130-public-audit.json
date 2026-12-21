@@ -1,0 +1,82 @@
+{
+  "checked_at_utc": "2026-12-21T15:37:52Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+  "frontier_path": "work/wave129/merged-wave129.csv",
+  "frontier_score": 124156,
+  "candidate_files_unique": 14,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave130/datasets/alexchilton/rudolph_programs.csv",
+      "sha256": "d271a194870a1fdc9392c5c1dec3909e722078bfac2fbdae5bb5e3e3a28e525e"
+    },
+    {
+      "path": "work/wave130/datasets/ishank/submission.csv",
+      "sha256": "340e632febe45b962e3daf2ed33dd87e553a1f7a4f060bfe9cf423dde11fbea4"
+    },
+    {
+      "path": "work/wave130/datasets/leo/public_merge.csv",
+      "sha256": "0bff36f7bec1fd4b14e72f19917e26482f8f6f3ae51957d388320eeb1dd07356"
+    },
+    {
+      "path": "work/wave130/datasets/sefa/best_programs.csv",
+      "sha256": "acd24792301524234cd97c3a7cfeb715ea225a28508b25d12adb25e8f14928f8"
+    },
+    {
+      "path": "work/wave130/datasets/sefa/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/wave130/datasets/sefa/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/wave130/datasets/sefa/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/wave130/datasets/viktor/best_programs.csv",
+      "sha256": "31e2a6c5705b582c8d2dd8d6d52d6cfc2fccad59e4cf15a0f9bd365205d023f4"
+    },
+    {
+      "path": "work/wave130/datasets/leo/snapshots/2026-11-20.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave130/datasets/leo/snapshots/2026-11-22.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave130/datasets/leo/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    },
+    {
+      "path": "work/wave130/kernels/farshid/submission.csv",
+      "sha256": "c77e575c4e60780383042dfc83cba07b6a8913b9e9b686dfc7c1a85ae5d52512"
+    },
+    {
+      "path": "work/wave130/kernels/gamerd/submission.csv",
+      "sha256": "cd89f7b879d56039377c08664be41ad1127c2890b22085df78d93068f2eba19b"
+    },
+    {
+      "path": "work/wave130/kernels/royalacecat/submission.csv",
+      "sha256": "087aa2d9e761055074b4c67e7eceafc0d0ca3864ce534037a97088065c54fcd3"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 124155,
+  "valid": true,
+  "output_path": "work/wave130/merged-wave130.csv",
+  "output_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+  "changes": [
+    {
+      "puzzle_id": "scored_0839",
+      "previous_instructions": 159,
+      "instructions": 158,
+      "source": "work/wave130/datasets/alexchilton/rudolph_programs.csv"
+    }
+  ]
+}

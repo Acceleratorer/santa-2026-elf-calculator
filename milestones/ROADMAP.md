@@ -1,23 +1,27 @@
-## Current status — 2026-12-21 15:18 UTC
+## Current status — 2026-12-21 15:38 UTC
 
-- Exact-valid frontier: **124,156** instructions over 1,000 puzzles; SHA-256 `065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0`.
-- Wave128 and Wave129 accepted four strict row reductions since the 124,160 Wave127 submission. Wave129 shortened `scored_0708` from 135 to 134.
-- Kaggle submission **60226030** is COMPLETE at **124,156**, matching full replay.
-- The fresh CLI leaderboard has `wata` first at **119,366**, leaving a **4,790-instruction** gap; **4,791** savings are needed to pass. Top 1 is not reached.
-- Public CSV and program-pool audits plus two Triwalk hard-panel passes are recorded; prize eligibility for public instruction reuse remains unresolved.
-- Evidence: `evals/wave129-summary.json`, `evals/replay-20261221-wave129.json`, `evals/submission-60226030.json`, and `evals/leaderboard-refresh-20261221T1518Z.json`.
+- Exact-valid frontier: **124,155** instructions over 1,000 puzzles; SHA-256 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
+- Wave130 shortened `scored_0839` from 159 to 158. Kaggle submission **60226915** is COMPLETE at **124,155**, matching full replay.
+- The fresh CLI leaderboard has `wata` first at **119,366**, leaving a **4,789-instruction** gap; **4,790** savings are needed to pass. Top 1 is not reached.
+- Fourteen fresh public CSVs had one strict update and zero invalid rows. Focused Triwalk search on the changed row found no further reduction. Prize eligibility for public instruction reuse remains unresolved.
+- Evidence: `evals/wave130-summary.json`, `evals/replay-20261221-wave130.json`, `evals/submission-60226915.json`, and `evals/leaderboard-refresh-20261221T1538Z.json`.
 
-## M77 — Refresh public candidates and submit the best frontier · complete; four-instruction gain
+## M78 — Refresh public candidates and submit the best frontier · complete; one-instruction gain
 
-- Wave128's public audit lowered the 124,160 frontier to 124,157. Wave129 found one more exact-valid row reduction, reaching **124,156**.
-- Twenty unique public CSVs had one strict update and zero invalid rows. The 23,721-program Ghazaros pool scan and two Triwalk hard-panel passes found no additional improvement.
-- Exact replay passed all 1,000 puzzles. Kaggle submission **60226030** is COMPLETE at the same score.
-- `wata` remains first at **119,366**. The gap is **4,790**; at least **4,791** instructions must be saved to pass.
-- Evidence: Wave128/129 audit and pool reports, Triwalk report, replay, submission, and leaderboard records.
+- Alex Chilton's refreshed Rudolph programs supplied one strict exact-valid row reduction, lowering the frontier from **124,156** to **124,155**.
+- Fourteen unique public CSVs were audited; there were zero invalid candidate rows. Triwalk found no further improvement on the changed row.
+- Exact replay passed all 1,000 puzzles. Kaggle submission **60226915** is COMPLETE at the same score.
+- `wata` remains first at **119,366**. The gap is **4,789**; at least **4,790** instructions must be saved to pass.
+- Evidence: Wave130 audit, Triwalk, replay, submission, and leaderboard records.
 
 ### Next direction
 
-- The remaining gap needs a substantially stronger solver lineage or a cross-target synthesis method. Keep the new 124,156 portfolio as incumbent and exact-replay all 1,000 puzzles before another submission.
+- Incremental portfolio merges remain far from the 4,790-instruction pass target. Prioritize a new solver lineage or cross-target synthesis, while continuing exact replay over all 1,000 puzzles.
+
+## M77 — Wave129 public refresh · historical; one-instruction gain
+
+- Wave129 lowered the exact-valid frontier from 124,157 to **124,156** and submitted it as Kaggle **60226030**.
+- Evidence: `evals/wave129-summary.json`, `evals/replay-20261221-wave129.json`, and `evals/submission-60226030.json`.
 
 ## M76 — Refresh public candidates and submit the best frontier · complete; five-instruction gain
 

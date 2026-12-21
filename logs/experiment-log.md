@@ -1,3 +1,11 @@
+# 2026-12-21 07:14 UTC — Wave122 submission 60206002
+
+- Audited refreshed public portfolios against 124,175 and accepted ten strict one-instruction reductions. The final portfolio exact-replayed across all 1,000 puzzles at **124,165**; SHA-256 `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`.
+- Kaggle submission **60206002** is COMPLETE at **124,165**, matching local replay. Its candidate output came from Akib Shaikh's public competition notebook and lists five public source notebooks in metadata.
+- The eligibility of reusing public instruction sequences for prizes remains unresolved in Kaggle discussion 766518. The submitted score is verified; prize eligibility is not claimed.
+- Kaggle's leaderboard API returned 403, so this wave did not refresh the leaderboard.
+- Evidence: `evals/wave122-kernels-audit.json`, `evals/wave122-ishank-audit.json`, `evals/replay-20261221-wave122.json`, and `evals/submission-60206002.json`.
+
 # 2026-12-21 06:44 UTC — Wave121 full local search and submission 60204828
 
 - `hcub_synth` emitted a 14,045-instruction program for `scored_0183`, exceeding the 4,096 instruction limit. A separate 60-second local search on `scored_0150` found no update.

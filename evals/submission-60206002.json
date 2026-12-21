@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-21T07:14:30Z",
+  "competition": "santa-2026",
+  "submission_id": "60206002",
+  "file": "kernels-audited.csv",
+  "path": "work/wave122/kernels-audited.csv",
+  "submitted_at_reported_by_kaggle": "2026-12-21 07:14:30.683000",
+  "description": "Wave122 verified best 124165; 10 strict row improvements; exact replay passed all 1000; SHA256 36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069",
+  "status": "COMPLETE",
+  "public_score": 124165,
+  "local_score": 124165,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069",
+  "strict_row_updates": 10,
+  "previous_best_submission": "60204828",
+  "leaderboard_snapshot_checked_at_utc": "2026-12-21T06:44:50Z",
+  "leaderboard_currently_verified": false,
+  "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
+  "canonical_frontier_path": "work/wave122/merged-wave122.csv",
+  "replay_report": "evals/replay-20261221-wave122.json",
+  "audit_reports": [
+    "evals/wave122-ishank-audit.json",
+    "evals/wave122-kernels-audit.json"
+  ],
+  "candidate_kernel": "https://www.kaggle.com/code/akibshaikh07/santa-2026-124-165-every-instruction-counts"
+}

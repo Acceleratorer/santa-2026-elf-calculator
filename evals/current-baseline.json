@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-12-21T06:50:05Z",
+  "checked_at_utc": "2026-12-21T07:22:25Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124175,
+  "verified_local_score": 124165,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/live-refresh-20261221-wave121.json",
+  "latest_refresh": "evals/wave122-kernels-audit.json",
   "current_frontier": {
-    "score": 124175,
-    "output_path": "work/wave120/merged-wave120.csv",
-    "output_sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
-    "strict_improvements": 0,
-    "changed_puzzles_count": 0,
-    "source_version": "2026-12-20 Wave108 frontier; Wave121 full native search found no strict updates",
+    "score": 124165,
+    "output_path": "work/wave122/merged-wave122.csv",
+    "output_sha256": "36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069",
+    "strict_improvements": 10,
+    "changed_puzzles_count": 10,
+    "source_version": "2026-12-21 Wave122 public-frontier audit",
     "source_refs": [
       "evals/live-refresh-20261220-wave108.json",
       "evals/live-refresh-20261220-wave109.json",
@@ -33,44 +33,56 @@
       "evals/live-refresh-20261221-wave121.json",
       "evals/replay-20261221-wave121.json",
       "evals/submission-60204828.json",
-      "evals/leaderboard-refresh-20261221T0644Z.json"
+      "evals/leaderboard-refresh-20261221T0644Z.json",
+      "evals/wave122-kernels-audit.json",
+      "evals/wave122-ishank-audit.json",
+      "evals/replay-20261221-wave122.json",
+      "evals/submission-60206002.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-21T06:44:37Z",
+    "checked_at_utc": "2026-12-21T07:14:30Z",
     "competition": "santa-2026",
-    "submission_ref": "60204828",
-    "file": "merged-wave120.csv",
-    "path": "work/wave120/merged-wave120.csv",
+    "submission_ref": "60206002",
+    "file": "kernels-audited.csv",
+    "path": "work/wave122/kernels-audited.csv",
     "status": "COMPLETE",
-    "public_score": 124175,
-    "local_score": 124175,
+    "public_score": 124165,
+    "local_score": 124165,
     "exact_replay_matches": true,
     "valid": true,
-    "sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
-    "submitted_at_reported_by_kaggle": "2026-12-21 06:44:37.240000",
+    "sha256": "36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069",
+    "submitted_at_reported_by_kaggle": "2026-12-21 07:14:30.683000",
     "top1": {
       "teamId": 17386277,
       "teamName": "wata",
       "score": 119366
     },
-    "verified_gap_to_top1": 4809,
+    "leaderboard_snapshot_checked_at_utc": "2026-12-21T06:44:50Z",
+    "verified_gap_to_top1": 4799,
     "top1_reached": false,
-    "previous_best_submission": "60176542",
-    "audit_report": "evals/live-refresh-20261221-wave121.json",
-    "replay_report": "evals/replay-20261221-wave121.json",
+    "leaderboard_currently_verified": false,
+    "leaderboard_refresh_error": "Kaggle CLI GetLeaderboard returned 403 during Wave122.",
+    "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
+    "previous_best_submission": "60204828",
+    "audit_report": "evals/wave122-kernels-audit.json",
+    "ishank_audit_report": "evals/wave122-ishank-audit.json",
+    "replay_report": "evals/replay-20261221-wave122.json",
     "leaderboard_record": "evals/leaderboard-refresh-20261221T0644Z.json",
-    "message": "Wave121 full local search found no strict updates; authorized best-frontier submission 60204828 is COMPLETE at 124175.",
-    "record": "evals/submission-60204828.json",
-    "latest_audit_report": "evals/live-refresh-20261221-wave121.json"
+    "message": "Wave122 found ten strict row reductions; exact replay passed all 1000 puzzles and Kaggle marked submission 60206002 COMPLETE at 124165.",
+    "record": "evals/submission-60206002.json",
+    "latest_audit_report": "evals/wave122-kernels-audit.json",
+    "top1_status_as_of_utc": "2026-12-21T06:44:50Z"
   },
   "public_leader": {
     "team_name": "wata",
     "score": 119366,
-    "verified_gap": 4809,
+    "verified_gap": 4799,
     "top1_reached": false,
     "record": "evals/leaderboard-refresh-20261221T0644Z.json",
-    "checked_at_utc": "2026-12-21T06:44:50Z"
+    "checked_at_utc": "2026-12-21T06:44:50Z",
+    "refresh_status": "Last known snapshot; Wave122 leaderboard API refresh returned 403.",
+    "top1_status_as_of_utc": "2026-12-21T06:44:50Z"
   },
   "public_candidate_replays": [
     {
@@ -2458,6 +2470,20 @@
       "score": 125303,
       "valid": true,
       "checked_at_utc": "2026-12-01T18:42:00Z"
+    },
+    {
+      "path": "work/wave122/kernels/akib-124165/candidate.csv",
+      "rows": 1000,
+      "sha256": "6408e25fdd6b3e14dca35134e4ca95c55106aec753c16fe8a192901176b528b2",
+      "source_ref": "akibshaikh07/santa-2026-124-165-every-instruction-counts",
+      "source_url": "https://www.kaggle.com/code/akibshaikh07/santa-2026-124-165-every-instruction-counts",
+      "source_kind": "public_kernel_output",
+      "source_version": "Kaggle kernel run 2026-12-21T06:25:48.753Z",
+      "score": 124165,
+      "valid": true,
+      "submitted": true,
+      "submission_id": "60206002",
+      "checked_at_utc": "2026-12-21T07:22:25Z"
     }
   ],
   "leaderboard_snapshot": {
@@ -3617,10 +3643,23 @@
       "message": "Verified wave76 best frontier: 124214 instructions, exact replay valid across 1000 puzzles",
       "submitted_at_utc": "2026-12-19T07:46:40.620000Z",
       "completed_at_utc": "2026-12-19T07:54:20Z"
+    },
+    {
+      "ref": "60206002",
+      "file": "kernels-audited.csv",
+      "status": "COMPLETE",
+      "public_score": 124165,
+      "local_score": 124165,
+      "exact_replay_matches": true,
+      "valid": true,
+      "sha256": "36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069",
+      "message": "Wave122 verified best 124165; ten strict row improvements; exact replay passed all 1000.",
+      "submitted_at_utc": "2026-12-21T07:14:30.683000Z",
+      "completed_at_utc": "2026-12-21T07:14:30Z"
     }
   ],
-  "local_gap_to_public_leader": 4809,
-  "latest_harvest_audit": "evals/live-refresh-20261219-wave91.json",
+  "local_gap_to_public_leader": 4799,
+  "latest_harvest_audit": "evals/wave122-kernels-audit.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -5015,5 +5054,27 @@
     "top1_score": 119366,
     "gap_to_top1": 4809,
     "top1_reached": false
+  },
+  "leaderboard_currently_verified": false,
+  "leaderboard_refresh_error": "Kaggle CLI GetLeaderboard returned 403 during Wave122; the last known snapshot is from 2026-12-21T06:44:50Z.",
+  "latest_wave122": {
+    "kernel_audit": "evals/wave122-kernels-audit.json",
+    "ishank_audit": "evals/wave122-ishank-audit.json",
+    "replay": "evals/replay-20261221-wave122.json",
+    "submission": "evals/submission-60206002.json",
+    "candidate_files_unique": 4,
+    "invalid_candidate_rows": 0,
+    "skipped_file_count": 0,
+    "strict_row_updates": 10,
+    "score": 124165,
+    "valid": true,
+    "output_sha256": "36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069",
+    "submission_id": "60206002",
+    "submission_status": "COMPLETE",
+    "submission_score": 124165,
+    "source_ref": "akibshaikh07/santa-2026-124-165-every-instruction-counts",
+    "source_url": "https://www.kaggle.com/code/akibshaikh07/santa-2026-124-165-every-instruction-counts",
+    "prize_eligibility": "Unresolved for reused public instruction sequences.",
+    "leaderboard_refresh_succeeded": false
   }
 }

@@ -1,18 +1,18 @@
 # Optimizer directions
 
-## Current state — 2026-12-21 (Wave121)
+## Current state — 2026-12-21 (Wave122)
 
-- Exact-valid frontier: **124,175**; Kaggle submission **60204828** is COMPLETE at that score.
-- A full 1,000-puzzle, 30-second-per-row native search with 24 workers found **0** strict updates. The `hcub_synth` from-scratch pilot exceeded the 4,096-instruction limit; a targeted 60-second native search on `scored_0150` also found no update.
-- The current CLI leader `wata` is at **119,366**, leaving a **4,809** gap; 4,810 savings are needed to pass. Top 1 is not reached.
-- A fresh public Goodpjw kernel exact-replayed at 124,174 with one strict row update (`scored_0150`, 154→153). It remains a reference candidate rather than part of the submitted frontier while reuse eligibility is unresolved in the [competition discussion](https://www.kaggle.com/competitions/santa-2026/discussion).
-- Evidence: `evals/live-refresh-20261221-wave121.json`, `evals/replay-20261221-wave121.json`, `evals/submission-60204828.json`, and `evals/leaderboard-refresh-20261221T0644Z.json`.
+- Exact-valid frontier: **124,165**; Kaggle submission **60206002** is COMPLETE at the same score.
+- Wave122 audited four unique public-kernel CSVs and a refreshed Ishank frontier dataset. Ten strict row updates reduced the total by ten instructions. Full replay passed all 1,000 puzzles; artifact SHA-256 is `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`.
+- The candidate output came from [Akib Shaikh's public competition notebook](https://www.kaggle.com/code/akibshaikh07/santa-2026-124-165-every-instruction-counts), whose metadata lists five public source notebooks. Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) asks whether reusing public instruction sequences affects prize eligibility; that question remains unresolved. The submitted score is verified, but prize eligibility is not claimed.
+- The Kaggle leaderboard API returned 403. The latest available snapshot is the 06:44 UTC record with `wata` at **119,366**; against that snapshot, 124,165 trails by 4,799, and 4,800 savings would be required to pass if the leader is unchanged. Current rank is unverified.
+- Evidence: `evals/wave122-kernels-audit.json`, `evals/wave122-ishank-audit.json`, `evals/replay-20261221-wave122.json`, `evals/submission-60206002.json`, and `evals/leaderboard-refresh-20261221T0644Z.json`.
 
 ### Next work
 
-The full local incumbent-based search did not move the frontier. Continue with a genuinely different construction basin that can share new intermediate values across targets; keep exact replay on all 1,000 puzzles as the submission gate.
+The public portfolio merge produced a small gain but does not close the large gap to the last known leader. Continue with a genuinely different construction basin that can share new intermediate values across targets. Keep exact replay on all 1,000 puzzles as the submission gate and preserve source attribution.
 
-## Current state — 2026-12-20 (Waves108–112)
+## Previous state — 2026-12-20 (Waves108–112)
 
 - Exact-valid frontier: **124,175** across all 1,000 puzzles; Kaggle submission **60171795** is COMPLETE at the same score.
 - Public leader: wata at **119,366**, leaving a **4,809** gap; 4,810 instructions must be removed to pass.

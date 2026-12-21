@@ -27,14 +27,20 @@ def _display_path(path: Path) -> str:
         return str(path.resolve())
 
 
-def _files(paths: tuple[Path, ...], excluded: set[Path]):
+def _files(
+    paths: tuple[Path, ...], excluded: set[Path], skipped: list[dict[str, str]]
+):
     seen: set[str] = set()
     for path in paths:
         candidates = sorted(path.rglob("*.csv")) if path.is_dir() else [path]
         for candidate in candidates:
             if candidate.resolve() in excluded or not candidate.is_file():
                 continue
-            content = candidate.read_bytes()
+            try:
+                content = candidate.read_bytes()
+            except OSError as exc:
+                skipped.append({"path": _display_path(candidate), "reason": str(exc)})
+                continue
             digest = hashlib.sha256(content).hexdigest()
             if digest not in seen:
                 seen.add(digest)
@@ -62,7 +68,7 @@ def audit_rows(
     original_lengths = {puzzle_id: len(program) for puzzle_id, program in programs.items()}
 
     excluded = {frontier_path.resolve(), output_path.resolve()}
-    for path, content, digest in _files(candidates, excluded):
+    for path, content, digest in _files(candidates, excluded, skipped_files):
         try:
             handle = io.TextIOWrapper(io.BytesIO(content), encoding="utf-8-sig", newline="")
             reader = csv.DictReader(handle)

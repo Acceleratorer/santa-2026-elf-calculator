@@ -17,6 +17,13 @@ from elfcalc.evaluation import evaluate
 from elfcalc.optimizers import compact_live_register_peepholes
 
 
+def _display_path(path: Path) -> str:
+    try:
+        return path.resolve().relative_to(ROOT).as_posix()
+    except ValueError:
+        return str(path.resolve())
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--puzzles", type=Path, default=ROOT / "data/raw/puzzles.csv")
@@ -51,7 +58,7 @@ def main() -> int:
     report = {
         "method": "exact DCE, duplicate live-value forwarding, and two-to-one live-register rewrite",
         "puzzle_count": len(puzzles),
-        "input_path": args.input.resolve().relative_to(ROOT).as_posix(),
+        "input_path": _display_path(args.input),
         "input_sha256": hashlib.sha256(args.input.read_bytes()).hexdigest(),
         "baseline_score": before.total_instructions,
         "score": after.total_instructions,
@@ -59,7 +66,7 @@ def main() -> int:
         "strict_row_updates": len(changes),
         "instructions_saved": before.total_instructions - after.total_instructions,
         "changes": changes,
-        "output_path": args.output.resolve().relative_to(ROOT).as_posix(),
+        "output_path": _display_path(args.output),
         "output_sha256": hashlib.sha256(args.output.read_bytes()).hexdigest(),
         "elapsed_seconds": round(time.perf_counter() - started, 3),
     }

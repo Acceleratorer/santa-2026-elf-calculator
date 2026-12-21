@@ -25,7 +25,16 @@
       "evals/wave132-peephole.json",
       "evals/replay-20261221-wave132.json",
       "evals/submission-60228918.json",
-      "evals/leaderboard-refresh-20261221T1643Z.json"
+      "evals/leaderboard-refresh-20261221T1643Z.json",
+      "evals/wave132-peephole-royalacecat.json",
+      "evals/wave132-peephole-viktor-rescheduled.json",
+      "evals/wave132-peephole-sameer.json",
+      "evals/wave132-peephole-ghazaros.json",
+      "evals/wave132-peephole-hazard.json",
+      "evals/wave132-peephole-boruikang-live.json",
+      "evals/wave132-peephole-prvsiyan.json",
+      "evals/wave132-peephole-farshid.json",
+      "evals/wave132-peephole-ghazaros-merge.json"
     ]
   },
   "latest_submission": {
@@ -57,7 +66,16 @@
       "evals/wave132-latest-kernel-audit.json",
       "evals/wave132-georgy-bank-audit.json",
       "evals/wave132-georgy-compacted-bank-audit.json",
-      "evals/wave132-peephole.json"
+      "evals/wave132-peephole.json",
+      "evals/wave132-peephole-royalacecat.json",
+      "evals/wave132-peephole-viktor-rescheduled.json",
+      "evals/wave132-peephole-sameer.json",
+      "evals/wave132-peephole-ghazaros.json",
+      "evals/wave132-peephole-hazard.json",
+      "evals/wave132-peephole-boruikang-live.json",
+      "evals/wave132-peephole-prvsiyan.json",
+      "evals/wave132-peephole-farshid.json",
+      "evals/wave132-peephole-ghazaros-merge.json"
     ],
     "replay_report": "evals/replay-20261221-wave132.json",
     "leaderboard_record": "evals/leaderboard-refresh-20261221T1643Z.json",
@@ -5250,6 +5268,17 @@
     "submission_score": 124155,
     "leaderboard_refresh_succeeded": true,
     "top1_reached": false,
-    "verified_gap_to_top1": 4789
+    "verified_gap_to_top1": 4789,
+    "alternate_peephole_reports": [
+      "evals/wave132-peephole-royalacecat.json",
+      "evals/wave132-peephole-viktor-rescheduled.json",
+      "evals/wave132-peephole-sameer.json",
+      "evals/wave132-peephole-ghazaros.json",
+      "evals/wave132-peephole-hazard.json",
+      "evals/wave132-peephole-boruikang-live.json",
+      "evals/wave132-peephole-prvsiyan.json",
+      "evals/wave132-peephole-farshid.json",
+      "evals/wave132-peephole-ghazaros-merge.json"
+    ]
   }
 }

@@ -1,22 +1,30 @@
-## Latest verified submission — 2026-12-21 (Wave122)
+## Latest verified submission — 2026-12-21 (Wave127)
 
-Wave122 audited the refreshed Ishank frontier and four unique complete public
-kernel CSVs against **124,175**. Ten rows were strictly shortened by one
-instruction each, producing a **124,165** portfolio. Exact replay passed all
-1,000 puzzles; the maximum program length is 265. Kaggle submission
-**60206002** is COMPLETE at 124,165, matching the local replay. The artifact
-SHA-256 is
-`36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`.
-The leaderboard API returned 403 during this wave, so no current rank is
-recorded. The candidate came from public competition code; Kaggle discussion
-[766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518)
-leaves prize eligibility for reused instruction sequences unresolved. The
-score is verified, but no prize-eligibility claim is made.
+Wave127 reduced the 124,165 frontier by five instructions across five rows.
+The improvements came from three public artifacts: Cosmorin's kernel supplied
+three rows, Ozertuu's open-frontier kernel supplied one, and Ozertuu's SOTA
+portfolio dataset supplied one. A later sweep of 14 unique candidate CSVs
+found no more strict updates. Exact replay passed all 1,000 puzzles at
+**124,160**; SHA-256 is
+`1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394`.
+Submission **60221630** is COMPLETE at 124,160. At the 13:43 UTC CLI snapshot,
+`wata` remains first at 119,366, a 4,794-instruction gap; top 1 is not reached.
+The candidate uses public competition artifacts, and prize eligibility for
+reused sequences remains unresolved.
 
-Evidence: [`wave122-kernels-audit.json`](wave122-kernels-audit.json),
-[`wave122-ishank-audit.json`](wave122-ishank-audit.json),
-[`replay-20261221-wave122.json`](replay-20261221-wave122.json), and
-[`submission-60206002.json`](submission-60206002.json).
+Evidence: [`wave127-summary.json`](wave127-summary.json),
+[`wave127-public-data-audit.json`](wave127-public-data-audit.json),
+[`replay-20261221-wave127.json`](replay-20261221-wave127.json),
+[`submission-60221630.json`](submission-60221630.json), and
+[`leaderboard-refresh-20261221T1343Z.json`](leaderboard-refresh-20261221T1343Z.json).
+
+## Previous verified submission — 2026-12-21 (Wave123)
+
+Wave123 found no strict update and submitted the best exact-valid 124,165
+portfolio as Kaggle **60207840**. Waves124–126 tested refreshed public
+outputs, shared-value synthesis, and a native LNS optimizer without improving
+that frontier. See the Wave124–126 records and
+[`submission-60207840.json`](submission-60207840.json).
 
 ## Previous verified submission — 2026-12-21 (Wave121)
 

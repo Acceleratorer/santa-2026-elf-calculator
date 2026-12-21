@@ -1,0 +1,243 @@
+{
+  "checked_at_utc": "2026-12-21T09:42:29Z",
+  "optimizer": "Amanatar elf_frontier_breaker_v1.cpp, LNS mode",
+  "source_kernel": "amanatar/santa-2026-fast-validator-eda-sota-baseline",
+  "binary": "work/wave126/elf-breaker.exe",
+  "parameters": {
+    "seconds_per_puzzle": 30,
+    "workers": 8,
+    "mode": "lns",
+    "fresh_restarts": 0
+  },
+  "baseline_path": "work/wave122/merged-wave122.csv",
+  "baseline_score": 124165,
+  "panel_size": 64,
+  "training_size": 48,
+  "holdout_size": 16,
+  "panel_selection": "top 64 by incumbent length minus targets absent from starting registers",
+  "panel_ids": [
+    "scored_0183",
+    "scored_0218",
+    "scored_0051",
+    "scored_0069",
+    "scored_0729",
+    "scored_0321",
+    "scored_0744",
+    "scored_0774",
+    "scored_0258",
+    "scored_0405",
+    "scored_0255",
+    "scored_0269",
+    "scored_0450",
+    "scored_0168",
+    "scored_0982",
+    "scored_0129",
+    "scored_0610",
+    "scored_0762",
+    "scored_0370",
+    "scored_0638",
+    "scored_0067",
+    "scored_0058",
+    "scored_0682",
+    "scored_0146",
+    "scored_0690",
+    "scored_0306",
+    "scored_0279",
+    "scored_0612",
+    "scored_0780",
+    "scored_0992",
+    "scored_0844",
+    "scored_0771",
+    "scored_0075",
+    "scored_0655",
+    "scored_0060",
+    "scored_0249",
+    "scored_0470",
+    "scored_0728",
+    "scored_0581",
+    "scored_0719",
+    "scored_0163",
+    "scored_0848",
+    "scored_0094",
+    "scored_0636",
+    "scored_0031",
+    "scored_0312",
+    "scored_0446",
+    "scored_0808",
+    "scored_0087",
+    "scored_0107",
+    "scored_0331",
+    "scored_0536",
+    "scored_0167",
+    "scored_0002",
+    "scored_0020",
+    "scored_0444",
+    "scored_0511",
+    "scored_0165",
+    "scored_0781",
+    "scored_0786",
+    "scored_0865",
+    "scored_1000",
+    "scored_0104",
+    "scored_0593"
+  ],
+  "completed": 64,
+  "errors": [
+    {
+      "id": "scored_0051",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0774",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0729",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0405",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0450",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0610",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0129",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0269",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0370",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0058",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0690",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0844",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0306",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0279",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0771",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0655",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0249",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0060",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0719",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0581",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0094",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0031",
+      "error": "native optimizer exited 3221226356"
+    },
+    {
+      "id": "scored_0087",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0808",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0312",
+      "error": "native optimizer exited 3221226356"
+    },
+    {
+      "id": "scored_0331",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0020",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0167",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0536",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0444",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0165",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0593",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0002",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_1000",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0865",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0104",
+      "error": "native optimizer exited 3221225477"
+    },
+    {
+      "id": "scored_0781",
+      "error": "native optimizer exited 3221225477"
+    }
+  ],
+  "strict_updates": [],
+  "train_savings": 0,
+  "holdout_savings": 0,
+  "score": 124165,
+  "valid": true,
+  "output_path": "work\\wave126\\breaker-lns-panel64.csv",
+  "output_sha256": "36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069",
+  "elapsed_seconds": 218.203
+}

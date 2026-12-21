@@ -1887,3 +1887,18 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - Exact replay passed all 1,000 puzzles at 124,199, SHA-256 `0e0a39c780c469288363c73372529a2a5f141476337c5efe9694790d3af7afc8`. The best was first submitted as 60126808 after the audit, then finally resubmitted as 60127383 after the constructor pilot, per user request; both completed at the same score.
 - The latest CLI leader remains wata at 119,490; the gap is 4,709. Top 1 is not reached.
 - Evidence: the Wave93 audit, constructor pilot, replay, final submission 60127383, and 18:34 UTC leaderboard JSON records.
+
+## 2026-12-21 — Waves124–126 negative controls
+
+- Wave124's four public kernel portfolios supplied zero strict rows; the 250-puzzle native candidate replayed valid at 124,241 and did not improve 124,165.
+- Wave125 tested four shared-value synthesis modes on a 64-puzzle hard panel; all were valid and found zero strict updates.
+- Wave126's public breaker LNS panel had 37 Windows worker errors and zero strict updates; its merged output remained valid at 124,165.
+- Evidence: `evals/wave124-public-audit.json`, `evals/wave124-native-search.json`, `evals/wave125-shared-synthesis-panel.json`, and `evals/wave126-breaker-panel.json`.
+
+## 2026-12-21 13:43 UTC — Wave127 frontier and submission 60221630
+
+- Five public strict rows lowered the exact-valid frontier from 124,165 to **124,160**. Cosmorin supplied three, Ozertuu's kernel one, and Ozertuu's refreshed dataset one.
+- Fourteen later public CSVs and the native LNS hard panel supplied no further update. Exact replay passed all 1,000 puzzles at 124,160; the output hash is recorded in `evals/replay-20261221-wave127.json`.
+- Kaggle submission **60221630** completed at 124,160, matching local replay. `wata` remains first at 119,366; the gap is 4,794 and top 1 is not reached.
+- The documented README command (`PYTHONPATH=src`; `python -m unittest discover -s tests -v`) passed all 22 standard-library tests.
+- Evidence: Wave127 audit, replay, submission, and leaderboard records under `evals/`.

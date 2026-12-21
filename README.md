@@ -3,13 +3,19 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-21 (Wave123)
+## Current verified frontier — 2026-12-21 (Wave127)
 
-The best exact-valid portfolio is **124,165 instructions** across all 1,000 scored puzzles. Wave123 audited four refreshed public portfolios and three native search outputs, finding no further strict row updates. Exact replay passed; the artifact hash is `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`. Per the user's authorized resubmission policy, Kaggle submission **60207840** is COMPLETE at **124,165**, matching local replay. The latest CLI leaderboard snapshot at 08:02 UTC has `wata` first at **119,366**, leaving a **4,799-instruction** gap; top 1 is not reached.
+The best exact-valid portfolio is **124,160 instructions** across all 1,000 scored puzzles. Wave127 accepted five strict one-instruction reductions from refreshed public Kaggle artifacts. Full replay passed, with SHA-256 `1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394`. Kaggle submission **60221630** is COMPLETE at **124,160**, matching local replay. The 14:07 UTC CLI leaderboard snapshot has `wata` first at **119,366**, leaving a **4,794-instruction** gap; 4,795 savings are needed to pass, so top 1 is not reached.
 
-The candidate output came from [Akib Shaikh's public competition notebook](https://www.kaggle.com/code/akibshaikh07/santa-2026-124-165-every-instruction-counts). The Kaggle discussion about whether reusing public instruction sequences affects prize eligibility remains unresolved; the score and submission status are verified, but prize eligibility is not claimed.
+The accepted rows came from [Cosmorin's public kernel](https://www.kaggle.com/code/cosmorin/santa-2026-world-1-public-exact-124-162), [Ozertuu's open-frontier kernel](https://www.kaggle.com/code/ozertuu/santa-2026-open-frontier-lb-124-161), and [Ozertuu's SOTA portfolio dataset](https://www.kaggle.com/datasets/ozertuu/santa-2026-sota-portfolio-programs). Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved; score and submission are verified, but prize eligibility is not claimed.
 
-Evidence: `evals/wave123-audit.json`, `evals/wave123-native-audit.json`, `evals/replay-20261221-wave123.json`, `evals/submission-60207840.json`, `evals/leaderboard-refresh-20261221T0802Z.json`, and `evals/current-baseline.json`.
+Evidence: `evals/wave127-summary.json`, `evals/wave127-public-data-audit.json`, `evals/replay-20261221-wave127.json`, `evals/submission-60221630.json`, `evals/leaderboard-refresh-20261221T1407Z.json`, and `evals/current-baseline.json`.
+
+## Previous verified frontier — 2026-12-21 (Wave123)
+
+Wave123 audited four refreshed public portfolios and three native outputs without further strict row updates. The exact-valid frontier remained **124,165**; submission **60207840** completed at that score. Wave127 later improved it by five instructions.
+
+Evidence: `evals/wave123-audit.json`, `evals/wave123-native-audit.json`, and `evals/submission-60207840.json`.
 
 ## Previous verified frontier — 2026-12-21 (Wave121)
 

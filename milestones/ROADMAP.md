@@ -1,9 +1,27 @@
-## Current status — 2026-12-21 07:22 UTC
+## Current status — 2026-12-21 13:43 UTC
+
+- Exact-valid frontier: **124,160** instructions over 1,000 puzzles; SHA-256 `1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394`.
+- Wave127 accepted five strict one-instruction row reductions. Full replay passed; Kaggle submission **60221630** is COMPLETE at **124,160**.
+- The fresh CLI leaderboard places `wata` first at **119,366**, leaving a **4,794-instruction** gap; 4,795 savings are required to pass. Top 1 is not reached.
+- The winning rows came from public Kaggle artifacts. Prize eligibility for reused instruction sequences remains unresolved.
+- Evidence: `evals/wave127-summary.json`, `evals/replay-20261221-wave127.json`, `evals/submission-60221630.json`, and `evals/leaderboard-refresh-20261221T1343Z.json`.
+
+## M76 — Refresh public candidates and submit the best frontier · complete; five-instruction gain
+
+- Cosmorin and Ozertuu artifacts supplied five strict row reductions, lowering the exact-valid frontier from **124,165** to **124,160**.
+- A later sweep of 14 unique public CSVs and the native LNS panel found no further updates. Exact validation passed for all accepted rows and the final portfolio.
+- Submission **60221630** is COMPLETE at the replayed 124,160 score.
+- The best-known leader remains `wata` at 119,366; the gap is 4,794 and top 1 is not reached.
+- Evidence: Wave127 candidate audits, replay, submission, and leaderboard records.
+
+### Next direction
+
+- The 4,795-instruction pass target needs a solver that improves many rows or finds a substantially different cross-target DAG. Keep the verified 124,160 portfolio as the incumbent and use hard-panel validation before scaling.
+
+## Previous status — 2026-12-21 07:22 UTC (Wave122)
 
 - Exact-valid frontier: **124,165** instructions over 1,000 puzzles; SHA-256 `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`.
-- Wave122 accepted ten strict one-instruction row reductions. Full replay passed all 1,000 puzzles; Kaggle submission **60206002** is COMPLETE at **124,165**.
-- The last available leaderboard snapshot is from 06:44 UTC (`wata`, **119,366**); the Wave122 leaderboard API refresh returned 403. Against that snapshot, 124,165 trails by 4,799 and would need 4,800 savings to pass if unchanged. Current rank is unverified.
-- The candidate came from public competition code. Kaggle discussion 766518 leaves prize eligibility for reused public instruction sequences unresolved; preserve attribution and do not claim prize eligibility without host clarification.
+- Wave122 accepted ten strict one-instruction row reductions. Submission **60206002** is COMPLETE at **124,165**.
 - Evidence: `evals/wave122-kernels-audit.json`, `evals/wave122-ishank-audit.json`, `evals/replay-20261221-wave122.json`, and `evals/submission-60206002.json`.
 
 ## M75 — Audit public frontier and submit best · complete; ten-instruction gain

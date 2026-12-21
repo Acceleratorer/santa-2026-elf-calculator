@@ -1,17 +1,17 @@
-## Current status — 2026-12-21 16:43 UTC
+## Current status — 2026-12-21 17:23 UTC
 
 - Exact-valid frontier: **124,155** instructions over 1,000 puzzles; SHA-256 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
 - Wave132 audited 24 complete portfolios, 16 recent kernels, and 2,956 duplicate-bank rows. Exact compaction and nine alternate portfolios found no strict update.
 - Submission **60228918** is COMPLETE at **124,155**, matching full replay.
 - `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **5,036-instruction** gap; **5,037** savings are needed to pass. Top 1 is not reached.
-- Evidence: `evals/wave132-summary.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1643Z.json`.
+- Evidence: `evals/wave132-summary.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1723Z.json`.
 
 ## M80 — Refresh and compact current public lineages · complete; no score change
 
 - Audited 24 complete public portfolios and 16 recent kernel outputs, with zero invalid rows or strict improvements.
 - Exact-audited 2,956 duplicate-ID bank rows. The local compactor shortened 21 candidates, but none beat the 124,155 frontier.
 - Replayed all 1,000 puzzles and resubmitted the best file as **60228918**, COMPLETE at 124,155.
-- The 16:43 UTC refresh moved the public lead to **119,119**; 5,037 further savings are needed to pass. Top 1 is unreached.
+- The 17:23 UTC refresh keeps the public lead at **119,119**; 5,037 further savings are needed to pass. Top 1 is unreached.
 - Evidence: Wave132 audit, replay, submission, and leaderboard records under `evals/`.
 
 ### Next direction

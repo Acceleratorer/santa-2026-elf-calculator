@@ -1922,3 +1922,26 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - Fresh 15:38 UTC Kaggle leaderboard: `wata` at **119,366**; gap **4,789**, so 4,790 further savings are needed to pass. Top 1 is not reached.
 - Prize eligibility for reused public sequences remains unresolved.
 - Evidence: Wave130 public audit, Triwalk report, replay, submission, and leaderboard records under `evals/`.
+
+# 2026-12-21 15:48 UTC — Wave131 refreshed public candidates; no score change
+
+- Six SHA-256-unique complete CSVs from refreshed Kaggle kernels and datasets were audited against 124,155. All rows were valid; there were zero strict updates. The rebuilt output remained byte-identical to Wave130.
+- The new Ishank dataset listing returned HTTP 404 on download, so its refreshed artifact was unavailable for this pass.
+- Kaggle submission **60226915** remains COMPLETE at **124,155**.
+- Fresh leaderboard check: `wata` at **119,366**; gap **4,789**, with **4,790** more instructions required to pass. Top 1 remains unreached.
+- Evidence: Wave131 public audit, summary, submission status, and leaderboard records under `evals/`.
+
+## 2026-12-21 16:31 UTC — Wave132 public refresh and exact peephole search; no score change
+
+- Audited 24 unique complete public portfolios and 16 recent Kaggle kernel outputs against 124,155; there were zero invalid rows and zero strict updates.
+- Scanned 2,956 rows in Georgy's duplicate-ID program bank. The exact compactor shortened 21 bank candidates, but none beat the current row frontier.
+- Tested exact dead-code removal, duplicate live-value forwarding, and two-to-one live-register rewrites on the frontier and nine alternate public portfolios. All runs replayed valid and none shortened a portfolio.
+- Full replay passed all 1,000 puzzles at **124,155**, SHA-256 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`. Kaggle resubmission **60228918** is COMPLETE at the same score.
+- Fresh 16:31 UTC leaderboard: `wata` at **119,366**; gap **4,789**, with **4,790** further instructions needed to pass. Top 1 remains unreached.
+- Evidence: `evals/wave132-summary.json` and the Wave132 audit, replay, submission, and leaderboard records.
+
+## 2026-12-21 16:43 UTC — Leaderboard refresh; frontier unchanged
+
+- Kaggle CLI now places `Isaiah @ Tufa Labs` first at **119,119**. The verified local and submitted frontier remains **124,155**, a **5,036** gap; 5,037 further savings are needed to pass.
+- Submission **60228918** remains the latest completed best submission. No duplicate was needed because the frontier hash and score are unchanged.
+- Top 1 remains unreached. Evidence: `evals/leaderboard-refresh-20261221T1643Z.json` and `evals/submission-60228918.json`.

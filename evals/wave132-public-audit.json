@@ -1,0 +1,120 @@
+{
+  "checked_at_utc": "2026-12-21T16:00:11Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+  "frontier_path": "work/wave130/merged-wave130.csv",
+  "frontier_score": 124155,
+  "candidate_files_unique": 24,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave132/datasets/alex/rudolph_programs.csv",
+      "sha256": "d271a194870a1fdc9392c5c1dec3909e722078bfac2fbdae5bb5e3e3a28e525e"
+    },
+    {
+      "path": "work/wave132/datasets/georgy/best_programs.csv",
+      "sha256": "3f5890c75cff34688794f625d88e75eb6a8901a031e44f8598693afca82eb76e"
+    },
+    {
+      "path": "work/wave132/datasets/georgy/submission.csv",
+      "sha256": "26b81f3517b8b01a23c3fd16582823c6f6a2acd6dfd7e3c528d5988abd5f91a0"
+    },
+    {
+      "path": "work/wave132/datasets/ghazaros/best.csv",
+      "sha256": "45b5cee4239552c52799e4b99a50e9d9a7f05a466eafd071a030cde6c99c86aa"
+    },
+    {
+      "path": "work/wave132/datasets/goodpjw/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave132/datasets/goodpjw/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave132/datasets/goodpjw/our_programs.csv",
+      "sha256": "acd24792301524234cd97c3a7cfeb715ea225a28508b25d12adb25e8f14928f8"
+    },
+    {
+      "path": "work/wave132/datasets/ishank/submission.csv",
+      "sha256": "1ec638af11292f45d19b25964eec866eb01290925b85e270f7b797a78116e1a6"
+    },
+    {
+      "path": "work/wave132/datasets/leo/public_merge.csv",
+      "sha256": "0bff36f7bec1fd4b14e72f19917e26482f8f6f3ae51957d388320eeb1dd07356"
+    },
+    {
+      "path": "work/wave132/datasets/ozertuu/best_programs.csv",
+      "sha256": "cb051c17ad7988063f98296f9d78f55c23ae25b8cdc87728286ee3d58f33268f"
+    },
+    {
+      "path": "work/wave132/datasets/royalacecat/submission.csv",
+      "sha256": "087aa2d9e761055074b4c67e7eceafc0d0ca3864ce534037a97088065c54fcd3"
+    },
+    {
+      "path": "work/wave132/datasets/sefa/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/wave132/datasets/sefa/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/wave132/datasets/sefa/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/wave132/datasets/viktor-explained/best_programs.csv",
+      "sha256": "c7de9e2e7970d8fce88587451d6c849f07c262c64f95daba3fd4cf4bd52ab9ac"
+    },
+    {
+      "path": "work/wave132/datasets/viktor-valuegraph/rescheduled_programs.csv",
+      "sha256": "31daf11313ea0d917eec4264ef8dbd269a88bba810fa85c501929e0e8bb92301"
+    },
+    {
+      "path": "work/wave132/datasets/leo/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    },
+    {
+      "path": "work/wave132/kernels/dennis/submission.csv",
+      "sha256": "c4fbdcdd4bd04012d89a03b12a526777f15fa1bea47c5af1c669bbd743161257"
+    },
+    {
+      "path": "work/wave132/kernels/hazard/submission.csv",
+      "sha256": "28a75a98c5c518afc00654b64948f57fd01050f5194a9ab4c0ea6c7f6c7162a7"
+    },
+    {
+      "path": "work/wave132/kernels/open-frontier/submission.csv",
+      "sha256": "3cc2e690664cfd6c980bcb3369450f20bc3ba75bf90ea86e3bec1baa71ad395b"
+    },
+    {
+      "path": "work/wave132/kernels/sameer/submission.csv",
+      "sha256": "f8aa9a1f56e21d4227a521c5cf19d4e30bfeb6c35ed5efcba48a3dae0fd6e859"
+    },
+    {
+      "path": "work/wave132/kernels/sharad-v232/submission.csv",
+      "sha256": "0482a712d488f4bf0a706c1e4d2dfa8a95cb9efaf3a614d49fcfe2714190e6cb"
+    },
+    {
+      "path": "work/wave132/kernels/triwalk/submission.csv",
+      "sha256": "55ed3de1cf83e90c91675ddb85d71cc0ef9e63b25e56e603689fe485e964fc0a"
+    },
+    {
+      "path": "work/wave132/kernels/world1-124161/submission.csv",
+      "sha256": "dc9ff043d2bef176259f79ce40cc8e3039c517e0ccc0430532eb1128463ca395"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/wave132/datasets/georgy/bank.csv",
+      "reason": "work\\wave132\\datasets\\georgy\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    }
+  ],
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124155,
+  "valid": true,
+  "output_path": "work/wave132/merged-wave132.csv",
+  "output_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+  "changes": []
+}

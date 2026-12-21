@@ -1,0 +1,15 @@
+{
+  "method": "exact DCE, duplicate live-value forwarding, and two-to-one live-register rewrite",
+  "puzzle_count": 1000,
+  "input_path": "work/wave132/kernels/hazard/submission.csv",
+  "input_sha256": "28a75a98c5c518afc00654b64948f57fd01050f5194a9ab4c0ea6c7f6c7162a7",
+  "baseline_score": 124167,
+  "score": 124167,
+  "valid": true,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "output_path": "work/wave132/peephole-hazard.csv",
+  "output_sha256": "093170ed619b368e50e3ad6857fe50b7b79d758a6dcf4ee09ee71f5a53e7045c",
+  "elapsed_seconds": 55.25
+}

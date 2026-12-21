@@ -1,0 +1,15 @@
+{
+  "method": "exact DCE, duplicate live-value forwarding, and two-to-one live-register rewrite",
+  "puzzle_count": 1000,
+  "input_path": "work/wave132/kernels/sameer/submission.csv",
+  "input_sha256": "f8aa9a1f56e21d4227a521c5cf19d4e30bfeb6c35ed5efcba48a3dae0fd6e859",
+  "baseline_score": 124161,
+  "score": 124161,
+  "valid": true,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "output_path": "work/wave132/peephole-sameer.csv",
+  "output_sha256": "f8aa9a1f56e21d4227a521c5cf19d4e30bfeb6c35ed5efcba48a3dae0fd6e859",
+  "elapsed_seconds": 52.077
+}

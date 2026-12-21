@@ -1,0 +1,45 @@
+{
+  "checked_at_utc": "2026-12-21T15:48:58Z",
+  "wave": 131,
+  "previous_frontier_score": 124155,
+  "score": 124155,
+  "instructions_saved": 0,
+  "unchanged_from_previous_frontier": true,
+  "puzzle_count": 1000,
+  "valid": true,
+  "output_path": "work/wave131/merged-wave131.csv",
+  "output_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+  "previous_output_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+  "public_csv_audit": {
+    "unique_complete_candidates": 6,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "record": "evals/wave131-public-audit.json"
+  },
+  "refresh_errors": [
+    {
+      "resource": "ishankarnick/santa-2026-frontier-programs",
+      "error": "Kaggle API returned 404 while downloading the listing updated at 2026-12-21T15:42:17Z."
+    }
+  ],
+  "submission": {
+    "id": "60226915",
+    "status": "COMPLETE",
+    "score": 124155,
+    "new_submission_made": false,
+    "record": "evals/submission-60226915.json"
+  },
+  "public_leader": {
+    "name": "wata",
+    "score": 119366,
+    "gap": 4789,
+    "instructions_to_pass": 4790,
+    "top1_reached": false,
+    "record": "evals/leaderboard-refresh-20261221T1548Z.json"
+  },
+  "evidence": [
+    "evals/wave131-public-audit.json",
+    "evals/submission-60226915.json",
+    "evals/leaderboard-refresh-20261221T1548Z.json"
+  ]
+}

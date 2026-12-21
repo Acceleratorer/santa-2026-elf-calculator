@@ -1,6 +1,20 @@
 # Research sources
 
-Last checked 2026-12-21 15:38 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/wave130-summary.json`, and the latest harvest records under `evals/`.
+Last checked 2026-12-21 16:43 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json` and the latest wave records under `evals/`.
+
+## 2026-12-21 Wave132 refresh and compactor (negative)
+
+- Refreshed [Ishank's frontier programs](https://www.kaggle.com/datasets/ishankarnick/santa-2026-frontier-programs), [Goodpjw's DAG-LNS programs](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs), [Viktor's value-graph programs](https://www.kaggle.com/datasets/viktorbarbarich/santa-2026-value-graph-lns-programs), [Royalacecat's fusion frontier](https://www.kaggle.com/datasets/royalacecat/santa-2026-fusion-frontier-data), and other recently updated Kaggle datasets and kernels. The complete-portfolio audit checked 24 unique candidates, and the latest-kernel audit checked 16; both found zero strict updates over 124,155.
+- The refreshed [Georgy public frontier bank](https://www.kaggle.com/datasets/georgymamarin/santa-2026-two-program-lineages) contained duplicate IDs, so 2,956 rows were audited individually. The exact compactor shortened 21 bank rows, but no result beat the current frontier.
+- Implemented an exact DCE/CSE/two-to-one local compactor after reviewing [Santiago Zazo's Apache-2.0 SSA DAG compactor notebook](https://www.kaggle.com/code/santiagozazo/santa-2026-exact-ssa-dag-peephole-compactor). This implementation was tested on the frontier and nine alternate portfolios; it found no strict total reduction. It does not import or execute the notebook code.
+- Full replay and Kaggle submission **60228918** both report **124,155**. At 16:43 UTC, `Isaiah @ Tufa Labs` leads at **119,119**; top 1 is not reached. Reuse eligibility is unresolved.
+- Evidence: `evals/wave132-summary.json`, `evals/wave132-public-audit.json`, `evals/wave132-latest-kernel-audit.json`, `evals/wave132-georgy-compacted-bank-audit.json`, `evals/wave132-peephole.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1643Z.json`.
+
+## 2026-12-21 Wave131 refresh (negative)
+
+- Six unique complete CSVs from refreshed [Goodpjw](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs), [Viktor's value-graph programs](https://www.kaggle.com/datasets/viktorbarbarich/santa-2026-value-graph-lns-programs), and recent Dennis, Prvsiyan, and Viktor kernel outputs exact-audited with zero strict updates over 124,155. The rebuilt output hash remained `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
+- The newly updated Ishank dataset listing returned HTTP 404 on download. Submission **60226915** remains COMPLETE. The 15:48 UTC leaderboard still has `wata` at **119,366**.
+- Evidence: `evals/wave131-summary.json`, `evals/wave131-public-audit.json`, and `evals/leaderboard-refresh-20261221T1548Z.json`.
 
 ## 2026-12-21 Wave130 refresh (current)
 

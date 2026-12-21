@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T15:38:21Z",
+  "checked_at_utc": "2026-12-21T16:43:33Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,66 +9,72 @@
   "verified_local_score": 124155,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave130-summary.json",
+  "latest_refresh": "evals/wave132-summary.json",
   "current_frontier": {
     "score": 124155,
-    "output_path": "work/wave130/merged-wave130.csv",
+    "output_path": "work/wave132/merged-wave132.csv",
     "output_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
-    "strict_improvements": 1,
-    "changed_puzzles_count": 1,
-    "source_version": "2026-12-21 Wave130 refreshed Alex Rudolph artifact, focused Triwalk check, exact replay and submission 60226915",
+    "strict_improvements": 0,
+    "changed_puzzles_count": 0,
+    "source_version": "2026-12-21 Wave132 refreshed public artifacts and exact local peephole search; no score change",
     "source_refs": [
-      "evals/wave130-public-audit.json",
-      "evals/wave130-triwalk.json",
-      "evals/replay-20261221-wave130.json",
-      "evals/submission-60226915.json",
-      "evals/leaderboard-refresh-20261221T1538Z.json"
+      "evals/wave132-public-audit.json",
+      "evals/wave132-latest-kernel-audit.json",
+      "evals/wave132-georgy-bank-audit.json",
+      "evals/wave132-georgy-compacted-bank-audit.json",
+      "evals/wave132-peephole.json",
+      "evals/replay-20261221-wave132.json",
+      "evals/submission-60228918.json",
+      "evals/leaderboard-refresh-20261221T1643Z.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-21T15:38:21Z",
+    "checked_at_utc": "2026-12-21T16:43:33Z",
     "competition": "santa-2026",
-    "submission_ref": "60226915",
-    "file": "merged-wave130.csv",
-    "path": "work/wave130/merged-wave130.csv",
+    "submission_ref": "60228918",
+    "file": "merged-wave132.csv",
+    "path": "work/wave132/merged-wave132.csv",
     "status": "COMPLETE",
     "public_score": 124155,
     "local_score": 124155,
     "exact_replay_matches": true,
     "valid": true,
     "sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
-    "submitted_at_reported_by_kaggle": "2026-12-21T15:35:00.967000",
+    "submitted_at_reported_by_kaggle": "2026-12-21T16:29:07.757000",
     "top1": {
-      "team_id": 17386277,
-      "team_name": "wata",
-      "score": 119366
+      "team_id": 17399636,
+      "team_name": "Isaiah @ Tufa Labs",
+      "score": 119119
     },
-    "leaderboard_snapshot_checked_at_utc": "2026-12-21T15:38:21Z",
-    "verified_gap_to_top1": 4789,
+    "leaderboard_snapshot_checked_at_utc": "2026-12-21T16:43:33Z",
+    "verified_gap_to_top1": 5036,
     "top1_reached": false,
     "leaderboard_currently_verified": true,
     "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
-    "previous_best_submission": "60226030",
+    "previous_best_submission": "60226915",
     "audit_reports": [
-      "evals/wave130-public-audit.json",
-      "evals/wave130-triwalk.json"
+      "evals/wave132-public-audit.json",
+      "evals/wave132-latest-kernel-audit.json",
+      "evals/wave132-georgy-bank-audit.json",
+      "evals/wave132-georgy-compacted-bank-audit.json",
+      "evals/wave132-peephole.json"
     ],
-    "replay_report": "evals/replay-20261221-wave130.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261221T1538Z.json",
-    "message": "Wave130 reduced scored_0839 from 159 to 158, lowering the exact-valid portfolio from 124156 to 124155. Replay passed all 1000 puzzles; Kaggle marked submission 60226915 COMPLETE at the same score.",
-    "record": "evals/submission-60226915.json",
-    "latest_audit_report": "evals/wave130-public-audit.json",
-    "top1_status_as_of_utc": "2026-12-21T15:38:21Z"
+    "replay_report": "evals/replay-20261221-wave132.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261221T1643Z.json",
+    "message": "Wave132 resubmitted the best exact-valid frontier; latest audits found no strict row updates.",
+    "record": "evals/submission-60228918.json",
+    "latest_audit_report": "evals/wave132-public-audit.json",
+    "top1_status_as_of_utc": "2026-12-21T16:43:33Z"
   },
   "public_leader": {
-    "team_name": "wata",
-    "score": 119366,
-    "verified_gap": 4789,
-    "instructions_needed_to_pass": 4790,
+    "team_name": "Isaiah @ Tufa Labs",
+    "score": 119119,
+    "verified_gap": 5036,
+    "instructions_needed_to_pass": 5037,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1538Z.json",
-    "checked_at_utc": "2026-12-21T15:38:21Z",
-    "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-21T15:38:21Z."
+    "record": "evals/leaderboard-refresh-20261221T1643Z.json",
+    "checked_at_utc": "2026-12-21T16:43:33Z",
+    "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-21T16:43:33Z."
   },
   "public_candidate_replays": [
     {
@@ -2507,84 +2513,85 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-21T15:38:21Z",
+    "checked_at_utc": "2026-12-21T16:43:33Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
     "top3": [
       {
-        "rank": 1,
+        "team_id": 17399636,
+        "team_name": "Isaiah @ Tufa Labs",
+        "score": 119119
+      },
+      {
         "team_id": 17386277,
         "team_name": "wata",
-        "score": 119366,
-        "submission_date": "2026-12-20T04:59:35.053000"
+        "score": 119366
       },
       {
-        "rank": 2,
         "team_id": 17432876,
         "team_name": "67",
-        "score": 119482,
-        "submission_date": "2026-12-20T04:54:25.253000"
-      },
-      {
-        "rank": 3,
-        "team_id": 17386520,
-        "team_name": "KaizaburoChubachi",
-        "score": 120300,
-        "submission_date": "2026-12-14T23:03:01.796000"
+        "score": 119482
       }
     ],
     "top5": [
       {
-        "rank": 1,
+        "team_id": 17399636,
+        "team_name": "Isaiah @ Tufa Labs",
+        "score": 119119
+      },
+      {
         "team_id": 17386277,
         "team_name": "wata",
-        "score": 119366,
-        "submission_date": "2026-12-20T04:59:35.053000"
+        "score": 119366
       },
       {
-        "rank": 2,
         "team_id": 17432876,
         "team_name": "67",
-        "score": 119482,
-        "submission_date": "2026-12-20T04:54:25.253000"
+        "score": 119482
       },
       {
-        "rank": 3,
         "team_id": 17386520,
         "team_name": "KaizaburoChubachi",
-        "score": 120300,
-        "submission_date": "2026-12-14T23:03:01.796000"
+        "score": 120300
       },
       {
-        "rank": 4,
         "team_id": 17405703,
         "team_name": "Los Santas",
-        "score": 120498,
-        "submission_date": "2026-12-21T14:51:31.423000"
-      },
-      {
-        "rank": 5,
-        "team_id": 17385129,
-        "team_name": "Yash & Aneesh & PJ",
-        "score": 120705,
-        "submission_date": "2026-12-21T04:32:51.746000"
+        "score": 120495
       }
     ],
-    "best_score": 119366,
-    "best_team_name": "wata",
+    "best_score": 119119,
+    "best_team_name": "Isaiah @ Tufa Labs",
     "verified_local_frontier": 124155,
-    "gap_to_verified_local": 4789,
-    "instructions_needed_to_pass": 4790,
+    "gap_to_verified_local": 5036,
+    "instructions_needed_to_pass": 5037,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1538Z.json"
+    "record": "evals/leaderboard-refresh-20261221T1643Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "submissions": [
     {
-      "checked_at_utc": "2026-12-21T15:38:21Z",
+      "checked_at_utc": "2026-12-21T16:31:09Z",
+      "competition": "santa-2026",
+      "submission_id": 60228918,
+      "file": "merged-wave132.csv",
+      "submitted_at_reported_by_kaggle": "2026-12-21T16:29:07.757000",
+      "description": "Wave132 best exact-valid frontier 124155; full replay valid across 1000 puzzles; SHA256 e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+      "status": "COMPLETE",
+      "public_score": 124155,
+      "local_score": 124155,
+      "valid": true,
+      "exact_replay_matches": true,
+      "sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+      "previous_best_submission": "60226915",
+      "leaderboard_snapshot": "evals/leaderboard-refresh-20261221T1631Z.json",
+      "record": "evals/submission-60228918.json"
+    },
+    {
+      "checked_at_utc": "2026-12-21T15:48:58Z",
       "competition": "santa-2026",
       "submission_id": 60226915,
       "file": "merged-wave130.csv",
@@ -2597,7 +2604,7 @@
       "exact_replay_matches": true,
       "sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
       "previous_best_submission": "60226030",
-      "leaderboard_snapshot": "evals/leaderboard-refresh-20261221T1538Z.json",
+      "leaderboard_snapshot": "evals/leaderboard-refresh-20261221T1548Z.json",
       "record": "evals/submission-60226915.json"
     },
     {
@@ -3738,8 +3745,8 @@
       "completed_at_utc": "2026-12-21T07:14:30Z"
     }
   ],
-  "local_gap_to_public_leader": 4789,
-  "latest_harvest_audit": "evals/wave127-public-data-audit.json",
+  "local_gap_to_public_leader": 5036,
+  "latest_harvest_audit": "evals/wave132-public-audit.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -3762,81 +3769,65 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-21T15:38:21Z",
+    "checked_at_utc": "2026-12-21T16:43:33Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
     "top3": [
       {
-        "rank": 1,
+        "team_id": 17399636,
+        "team_name": "Isaiah @ Tufa Labs",
+        "score": 119119
+      },
+      {
         "team_id": 17386277,
         "team_name": "wata",
-        "score": 119366,
-        "submission_date": "2026-12-20T04:59:35.053000"
+        "score": 119366
       },
       {
-        "rank": 2,
         "team_id": 17432876,
         "team_name": "67",
-        "score": 119482,
-        "submission_date": "2026-12-20T04:54:25.253000"
-      },
-      {
-        "rank": 3,
-        "team_id": 17386520,
-        "team_name": "KaizaburoChubachi",
-        "score": 120300,
-        "submission_date": "2026-12-14T23:03:01.796000"
+        "score": 119482
       }
     ],
     "top5": [
       {
-        "rank": 1,
+        "team_id": 17399636,
+        "team_name": "Isaiah @ Tufa Labs",
+        "score": 119119
+      },
+      {
         "team_id": 17386277,
         "team_name": "wata",
-        "score": 119366,
-        "submission_date": "2026-12-20T04:59:35.053000"
+        "score": 119366
       },
       {
-        "rank": 2,
         "team_id": 17432876,
         "team_name": "67",
-        "score": 119482,
-        "submission_date": "2026-12-20T04:54:25.253000"
+        "score": 119482
       },
       {
-        "rank": 3,
         "team_id": 17386520,
         "team_name": "KaizaburoChubachi",
-        "score": 120300,
-        "submission_date": "2026-12-14T23:03:01.796000"
+        "score": 120300
       },
       {
-        "rank": 4,
         "team_id": 17405703,
         "team_name": "Los Santas",
-        "score": 120498,
-        "submission_date": "2026-12-21T14:51:31.423000"
-      },
-      {
-        "rank": 5,
-        "team_id": 17385129,
-        "team_name": "Yash & Aneesh & PJ",
-        "score": 120705,
-        "submission_date": "2026-12-21T04:32:51.746000"
+        "score": 120495
       }
     ],
-    "best_score": 119366,
-    "best_team_name": "wata",
+    "best_score": 119119,
+    "best_team_name": "Isaiah @ Tufa Labs",
     "verified_local_frontier": 124155,
-    "gap_to_verified_local": 4789,
-    "instructions_needed_to_pass": 4790,
+    "gap_to_verified_local": 5036,
+    "instructions_needed_to_pass": 5037,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1538Z.json"
+    "record": "evals/leaderboard-refresh-20261221T1643Z.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261221T1538Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261221T1643Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -5223,5 +5214,42 @@
     "top1_reached": false,
     "verified_gap_to_top1": 4789,
     "prize_eligibility": "Unresolved for reused public instruction sequences."
+  },
+  "latest_wave131": {
+    "summary": "evals/wave131-summary.json",
+    "public_audit": "evals/wave131-public-audit.json",
+    "submission": "evals/submission-60226915.json",
+    "leaderboard": "evals/leaderboard-refresh-20261221T1548Z.json",
+    "strict_row_updates": 0,
+    "score": 124155,
+    "valid": true,
+    "output_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+    "submission_id": "60226915",
+    "submission_status": "COMPLETE",
+    "submission_score": 124155,
+    "leaderboard_refresh_succeeded": true,
+    "top1_reached": false,
+    "verified_gap_to_top1": 4789,
+    "download_errors": 1
+  },
+  "latest_wave132": {
+    "summary": "evals/wave132-summary.json",
+    "public_audit": "evals/wave132-public-audit.json",
+    "latest_kernel_audit": "evals/wave132-latest-kernel-audit.json",
+    "duplicate_bank_audit": "evals/wave132-georgy-compacted-bank-audit.json",
+    "peephole_audit": "evals/wave132-peephole.json",
+    "replay": "evals/replay-20261221-wave132.json",
+    "submission": "evals/submission-60228918.json",
+    "leaderboard": "evals/leaderboard-refresh-20261221T1631Z.json",
+    "strict_row_updates": 0,
+    "score": 124155,
+    "valid": true,
+    "output_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+    "submission_id": "60228918",
+    "submission_status": "COMPLETE",
+    "submission_score": 124155,
+    "leaderboard_refresh_succeeded": true,
+    "top1_reached": false,
+    "verified_gap_to_top1": 4789
   }
 }

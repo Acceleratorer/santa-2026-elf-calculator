@@ -1,22 +1,36 @@
-## Current status — 2026-12-21 15:38 UTC
+## Current status — 2026-12-21 16:43 UTC
 
 - Exact-valid frontier: **124,155** instructions over 1,000 puzzles; SHA-256 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
-- Wave130 shortened `scored_0839` from 159 to 158. Kaggle submission **60226915** is COMPLETE at **124,155**, matching full replay.
-- The fresh CLI leaderboard has `wata` first at **119,366**, leaving a **4,789-instruction** gap; **4,790** savings are needed to pass. Top 1 is not reached.
-- Fourteen fresh public CSVs had one strict update and zero invalid rows. Focused Triwalk search on the changed row found no further reduction. Prize eligibility for public instruction reuse remains unresolved.
-- Evidence: `evals/wave130-summary.json`, `evals/replay-20261221-wave130.json`, `evals/submission-60226915.json`, and `evals/leaderboard-refresh-20261221T1538Z.json`.
+- Wave132 audited 24 complete portfolios, 16 recent kernels, and 2,956 duplicate-bank rows. Exact compaction and nine alternate portfolios found no strict update.
+- Submission **60228918** is COMPLETE at **124,155**, matching full replay.
+- `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **5,036-instruction** gap; **5,037** savings are needed to pass. Top 1 is not reached.
+- Evidence: `evals/wave132-summary.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1643Z.json`.
 
-## M78 — Refresh public candidates and submit the best frontier · complete; one-instruction gain
+## M80 — Refresh and compact current public lineages · complete; no score change
 
-- Alex Chilton's refreshed Rudolph programs supplied one strict exact-valid row reduction, lowering the frontier from **124,156** to **124,155**.
-- Fourteen unique public CSVs were audited; there were zero invalid candidate rows. Triwalk found no further improvement on the changed row.
-- Exact replay passed all 1,000 puzzles. Kaggle submission **60226915** is COMPLETE at the same score.
-- `wata` remains first at **119,366**. The gap is **4,789**; at least **4,790** instructions must be saved to pass.
-- Evidence: Wave130 audit, Triwalk, replay, submission, and leaderboard records.
+- Audited 24 complete public portfolios and 16 recent kernel outputs, with zero invalid rows or strict improvements.
+- Exact-audited 2,956 duplicate-ID bank rows. The local compactor shortened 21 candidates, but none beat the 124,155 frontier.
+- Replayed all 1,000 puzzles and resubmitted the best file as **60228918**, COMPLETE at 124,155.
+- The 16:43 UTC refresh moved the public lead to **119,119**; 5,037 further savings are needed to pass. Top 1 is unreached.
+- Evidence: Wave132 audit, replay, submission, and leaderboard records under `evals/`.
 
 ### Next direction
 
-- Incremental portfolio merges remain far from the 4,790-instruction pass target. Prioritize a new solver lineage or cross-target synthesis, while continuing exact replay over all 1,000 puzzles.
+- Prioritize a new value-generation or cross-target synthesis basin; repeated public merges and local exact peephole compaction have plateaued.
+- Freeze a held-out hard panel before tuning, then replay all 1,000 puzzles before submitting any strict frontier.
+
+## M79 — Refresh public candidates after Wave130 · complete; no score change
+
+- Six complete public CSV artifacts were audited against 124,155; all were valid and none supplied a strict reduction.
+- The latest Ishank dataset could not be retrieved because Kaggle returned HTTP 404.
+- Submission **60226915** remains COMPLETE; no duplicate submission was made.
+- The leader is `wata` at **119,366**, 4,789 instructions below the current score.
+- Evidence: `evals/wave131-public-audit.json`, `evals/wave131-summary.json`, and `evals/leaderboard-refresh-20261221T1548Z.json`.
+
+## M78 — Wave130 public refresh · historical; one-instruction gain
+
+- Alex Chilton's refreshed Rudolph programs supplied one strict exact-valid row reduction, lowering the frontier from **124,156** to **124,155**.
+- Submission **60226915** completed at the full-replay score. See `evals/wave130-summary.json` and its replay/submission records.
 
 ## M77 — Wave129 public refresh · historical; one-instruction gain
 

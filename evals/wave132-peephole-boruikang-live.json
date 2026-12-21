@@ -1,0 +1,15 @@
+{
+  "method": "exact DCE, duplicate live-value forwarding, and two-to-one live-register rewrite",
+  "puzzle_count": 1000,
+  "input_path": "work/wave132/kernels/boruikang-live/submission.csv",
+  "input_sha256": "1ec638af11292f45d19b25964eec866eb01290925b85e270f7b797a78116e1a6",
+  "baseline_score": 124155,
+  "score": 124155,
+  "valid": true,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "output_path": "work/wave132/peephole-boruikang-live.csv",
+  "output_sha256": "a2e9fedeeba5d44760339e7a0f3d42c7110d3905fa02177576b2fe7317303a04",
+  "elapsed_seconds": 56.444
+}

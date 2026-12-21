@@ -1,0 +1,83 @@
+{
+  "checked_at_utc": "2026-12-21T16:23:39Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+  "frontier_path": "work/wave132/merged-wave132.csv",
+  "frontier_score": 124155,
+  "candidate_files_unique": 16,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave132/kernels/alex-current/submission.csv",
+      "sha256": "c2b10545a055d42e280a64c3ddaa6fa24eba5eb06e2397ef3a13b4b1b5d2a1ce"
+    },
+    {
+      "path": "work/wave132/kernels/boruikang-live/submission.csv",
+      "sha256": "1ec638af11292f45d19b25964eec866eb01290925b85e270f7b797a78116e1a6"
+    },
+    {
+      "path": "work/wave132/kernels/dennis/submission.csv",
+      "sha256": "c4fbdcdd4bd04012d89a03b12a526777f15fa1bea47c5af1c669bbd743161257"
+    },
+    {
+      "path": "work/wave132/kernels/farshid/submission.csv",
+      "sha256": "acd24792301524234cd97c3a7cfeb715ea225a28508b25d12adb25e8f14928f8"
+    },
+    {
+      "path": "work/wave132/kernels/gamerd/submission.csv",
+      "sha256": "cd89f7b879d56039377c08664be41ad1127c2890b22085df78d93068f2eba19b"
+    },
+    {
+      "path": "work/wave132/kernels/ghazaros-merge/submission.csv",
+      "sha256": "fcb065c2e4f7c2a55a5219e146819d851eb39c47af5b09aa73908d7c8293f92b"
+    },
+    {
+      "path": "work/wave132/kernels/goodpjw-current/submission.csv",
+      "sha256": "0f886280caff1ce7adf813ac6a6d3ba7f68a2dd6a2a6924178393f99165ba6db"
+    },
+    {
+      "path": "work/wave132/kernels/goodpjw-current/submission_live_merge.csv",
+      "sha256": "c7de9e2e7970d8fce88587451d6c849f07c262c64f95daba3fd4cf4bd52ab9ac"
+    },
+    {
+      "path": "work/wave132/kernels/hazard/submission.csv",
+      "sha256": "28a75a98c5c518afc00654b64948f57fd01050f5194a9ab4c0ea6c7f6c7162a7"
+    },
+    {
+      "path": "work/wave132/kernels/open-frontier/submission.csv",
+      "sha256": "3cc2e690664cfd6c980bcb3369450f20bc3ba75bf90ea86e3bec1baa71ad395b"
+    },
+    {
+      "path": "work/wave132/kernels/prvsiyan/submission.csv",
+      "sha256": "118a1183597eecdb93cf264caad66606651298aacd254f21ed9ee89503f9bd10"
+    },
+    {
+      "path": "work/wave132/kernels/sameer/submission.csv",
+      "sha256": "f8aa9a1f56e21d4227a521c5cf19d4e30bfeb6c35ed5efcba48a3dae0fd6e859"
+    },
+    {
+      "path": "work/wave132/kernels/sharad-v232/submission.csv",
+      "sha256": "0482a712d488f4bf0a706c1e4d2dfa8a95cb9efaf3a614d49fcfe2714190e6cb"
+    },
+    {
+      "path": "work/wave132/kernels/triwalk/submission.csv",
+      "sha256": "55ed3de1cf83e90c91675ddb85d71cc0ef9e63b25e56e603689fe485e964fc0a"
+    },
+    {
+      "path": "work/wave132/kernels/world1-124161/submission.csv",
+      "sha256": "dc9ff043d2bef176259f79ce40cc8e3039c517e0ccc0430532eb1128463ca395"
+    },
+    {
+      "path": "work/wave132/kernels/prvsiyan/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124155,
+  "valid": true,
+  "output_path": "work/wave132/latest-kernel-merge.csv",
+  "output_sha256": "e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b",
+  "changes": []
+}

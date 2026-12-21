@@ -3,15 +3,15 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-21 (Wave130)
+## Current verified frontier — 2026-12-21 (Wave132)
 
 The best exact-valid portfolio is **124,155 instructions** across all 1,000 scored puzzles. Wave130 shortened `scored_0839` from 159 to 158 using Alex Chilton's refreshed Rudolph programs. Full exact replay passed, with SHA-256 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`. Kaggle submission **60226915** is COMPLETE at **124,155**, matching the local replay.
 
-The 15:38 UTC Kaggle CLI leaderboard snapshot has `wata` first at **119,366**, leaving a **4,789-instruction** gap; **4,790** savings are needed to pass, so top 1 is not reached. Wave130 audited 14 unique public CSVs with zero invalid rows and one strict update. A focused 30-second Triwalk search on the changed row found no further reduction.
+Wave132 audited 24 complete public portfolios, 16 recent kernel outputs, and 2,956 rows from a duplicate-ID program bank. It also tested an exact DCE/CSE/two-to-one peephole compactor on the frontier and nine alternate portfolios. None beat **124,155**. The full replay remains valid and byte-identical at SHA-256 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
 
-The accepted row came from [Alex Chilton's Rudolph programs dataset](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs). Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved; score and submission are verified, but prize eligibility is not claimed.
+Kaggle submission **60228918** is COMPLETE at **124,155**, matching the replay. The 16:43 UTC leaderboard snapshot has `Isaiah @ Tufa Labs` first at **119,119**: the gap is **5,036**, and **5,037** savings are needed to pass. Top 1 is not reached. Prize eligibility for reused public instruction sequences remains unresolved.
 
-Evidence: `evals/wave130-summary.json`, `evals/wave130-public-audit.json`, `evals/wave130-triwalk.json`, `evals/replay-20261221-wave130.json`, `evals/submission-60226915.json`, `evals/leaderboard-refresh-20261221T1538Z.json`, and `evals/current-baseline.json`.
+Evidence: `evals/wave132-summary.json`, the Wave132 audits, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, `evals/leaderboard-refresh-20261221T1643Z.json`, and `evals/current-baseline.json`.
 
 ## Previous verified frontier — 2026-12-21 (Wave129)
 

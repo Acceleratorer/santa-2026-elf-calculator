@@ -1,15 +1,31 @@
-## Latest verified submission — 2026-12-21 (Wave121)
+## Latest verified submission — 2026-12-21 (Wave122)
+
+Wave122 audited the refreshed Ishank frontier and four unique complete public
+kernel CSVs against **124,175**. Ten rows were strictly shortened by one
+instruction each, producing a **124,165** portfolio. Exact replay passed all
+1,000 puzzles; the maximum program length is 265. Kaggle submission
+**60206002** is COMPLETE at 124,165, matching the local replay. The artifact
+SHA-256 is
+`36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`.
+The leaderboard API returned 403 during this wave, so no current rank is
+recorded. The candidate came from public competition code; Kaggle discussion
+[766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518)
+leaves prize eligibility for reused instruction sequences unresolved. The
+score is verified, but no prize-eligibility claim is made.
+
+Evidence: [`wave122-kernels-audit.json`](wave122-kernels-audit.json),
+[`wave122-ishank-audit.json`](wave122-ishank-audit.json),
+[`replay-20261221-wave122.json`](replay-20261221-wave122.json), and
+[`submission-60206002.json`](submission-60206002.json).
+
+## Previous verified submission — 2026-12-21 (Wave121)
 
 The 1,000-row native search (30 seconds per puzzle, 24 workers) found no
 strict update. The from-scratch `hcub_synth` pilot on `scored_0183` emitted a
-14,045-instruction program, above the 4,096 limit. A public Goodpjw kernel
-replayed at 124,174 with one strict row update, but that row was not included
-while the competition discussion about eligibility for reused public
-instruction sequences remains unresolved. The submitted frontier exact-replays
-valid at **124,175**, SHA-256
-`5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`.
-Kaggle submission **60204828** is COMPLETE at 124,175. The CLI leader `wata`
-is at **119,366**, leaving a **4,809-instruction** gap; top 1 is not reached.
+14,045-instruction program, above the 4,096 limit. Wave121 submitted the
+124,175 frontier as Kaggle **60204828**, marked COMPLETE. The public Goodpjw
+124,174 output was not incorporated in Wave121; Wave122 later used a separate
+public candidate portfolio that independently passed exact replay at 124,165.
 
 Evidence: [`live-refresh-20261221-wave121.json`](live-refresh-20261221-wave121.json),
 [`replay-20261221-wave121.json`](replay-20261221-wave121.json),

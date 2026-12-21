@@ -1,4 +1,24 @@
-## Current status — 2026-12-20 17:32 UTC
+## Current status — 2026-12-21 07:22 UTC
+
+- Exact-valid frontier: **124,165** instructions over 1,000 puzzles; SHA-256 `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`.
+- Wave122 accepted ten strict one-instruction row reductions. Full replay passed all 1,000 puzzles; Kaggle submission **60206002** is COMPLETE at **124,165**.
+- The last available leaderboard snapshot is from 06:44 UTC (`wata`, **119,366**); the Wave122 leaderboard API refresh returned 403. Against that snapshot, 124,165 trails by 4,799 and would need 4,800 savings to pass if unchanged. Current rank is unverified.
+- The candidate came from public competition code. Kaggle discussion 766518 leaves prize eligibility for reused public instruction sequences unresolved; preserve attribution and do not claim prize eligibility without host clarification.
+- Evidence: `evals/wave122-kernels-audit.json`, `evals/wave122-ishank-audit.json`, `evals/replay-20261221-wave122.json`, and `evals/submission-60206002.json`.
+
+## M75 — Audit public frontier and submit best · complete; ten-instruction gain
+
+- Wave122 found ten strict row reductions, lowering the exact-valid frontier from **124,175** to **124,165**.
+- Full replay passed. Kaggle submission **60206002** is COMPLETE at **124,165**, matching the local score and artifact hash.
+- Public-sequence prize eligibility remains unresolved; record source attribution and avoid eligibility claims.
+- Evidence: the Wave122 candidate audits, exact replay, submission record, and Akib Shaikh public kernel metadata.
+
+### Next direction
+
+- Refresh the leaderboard through an accessible route, then continue with a new construction lineage or cross-target reuse method. The last known leader snapshot is 4,799 instructions ahead.
+- Exact-replay all 1,000 scored puzzles before any further submission.
+
+## Previous status — 2026-12-20 17:32 UTC
 
 - Exact-valid frontier remains **124,175** instructions over 1,000 puzzles; hash `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`.
 - Wave120 ran a bounded native search (100 longest rows, 30 seconds per puzzle, 8 workers) and audited three complete CSVs from refreshed Ishank and Ghazaros datasets and a new Jakiduy kernel. All four candidate outputs replayed valid at **124,175**; there were zero strict row updates.

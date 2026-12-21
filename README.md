@@ -3,11 +3,17 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-20 (Waves113–120)
+## Current verified frontier — 2026-12-21 (Wave122)
 
-The best exact-valid portfolio remains **124,175 instructions** across all 1,000 scored puzzles. Wave120 ran the native optimizer on the 100 longest rows (30 seconds per puzzle, 8 workers) and audited three complete CSVs from refreshed Ishank and Ghazaros datasets and a new Jakiduy kernel. All candidates replayed valid at 124,175 and supplied zero strict row updates. The frontier hash remains `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`. Kaggle submission **60176542** is COMPLETE at **124,175**, matching exact replay. The 17:32 UTC CLI leaderboard leader is `wata` at **119,366**, leaving a **4,809-instruction** gap; at least 4,810 more instructions must be removed to pass. Top 1 is not reached.
+The best exact-valid portfolio is **124,165 instructions** across all 1,000 scored puzzles. Wave122 found ten strict one-instruction row improvements in public candidate portfolios. Exact replay passed; the artifact hash is `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`. Kaggle submission **60206002** is COMPLETE at **124,165**, matching local replay. Kaggle's leaderboard API returned 403 during this wave; the latest available snapshot remains `evals/leaderboard-refresh-20261221T0644Z.json` and is not a fresh rank check.
 
-Evidence: `evals/live-refresh-20261220-wave113.json` through `evals/live-refresh-20261220-wave120.json`, `evals/replay-20261220-wave120.json`, `evals/submission-60176542.json`, `evals/leaderboard-refresh-20261220T1732Z.json`, and `evals/current-baseline.json`.
+The candidate output came from [Akib Shaikh's public competition notebook](https://www.kaggle.com/code/akibshaikh07/santa-2026-124-165-every-instruction-counts). The Kaggle discussion about whether reusing public instruction sequences affects prize eligibility remains unresolved; the score and submission status are verified, but prize eligibility is not claimed.
+
+Evidence: `evals/wave122-kernels-audit.json`, `evals/wave122-ishank-audit.json`, `evals/replay-20261221-wave122.json`, `evals/submission-60206002.json`, and `evals/current-baseline.json`.
+
+## Previous verified frontier — 2026-12-21 (Wave121)
+
+Wave121 completed the full local search without a strict update and submitted the 124,175 frontier as Kaggle **60204828**. Its record is retained in `logs/2026-12-21-wave121.md` and the corresponding Wave121 evaluation files.
 
 ## Previous verified frontier — 2026-12-20 (Waves108–112)
 

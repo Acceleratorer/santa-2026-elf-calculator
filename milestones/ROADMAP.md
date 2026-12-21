@@ -19,6 +19,13 @@
 
 - The remaining gap needs a substantially stronger solver lineage or a cross-target synthesis method. Keep the new 124,156 portfolio as incumbent and exact-replay all 1,000 puzzles before another submission.
 
+## M76 — Refresh public candidates and submit the best frontier · complete; five-instruction gain
+
+- Cosmorin and Ozertuu artifacts supplied five strict row reductions, lowering the exact-valid frontier from **124,165** to **124,160**.
+- A later sweep of 14 unique public CSVs and the native LNS panel found no further updates. Exact validation passed for all accepted rows and the final portfolio.
+- Submission **60221630** completed at 124,160. Wave128 and Wave129 later lowered the frontier to 124,156.
+- Evidence: Wave127 candidate audits, replay, submission, and leaderboard records.
+
 ## Previous status — 2026-12-21 07:22 UTC (Wave122)
 
 - Exact-valid frontier: **124,165** instructions over 1,000 puzzles; SHA-256 `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`.

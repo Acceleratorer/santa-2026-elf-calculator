@@ -1,6 +1,6 @@
 # Research sources
 
-Last checked 2026-12-21 15:38 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/wave127-summary.json`, and the latest harvest records under `evals/`.
+Last checked 2026-12-21 15:38 UTC. Kaggle pages and public artifacts change frequently; current retrieval times, exact replay scores, and hashes are in `evals/current-baseline.json`, `evals/wave130-summary.json`, and the latest harvest records under `evals/`.
 
 ## 2026-12-21 Wave130 refresh (current)
 
@@ -18,7 +18,7 @@ Last checked 2026-12-21 15:38 UTC. Kaggle pages and public artifacts change freq
 - Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public sequences unresolved; no eligibility claim is made.
 - Evidence: `evals/wave129-summary.json`, `evals/wave129-public-audit.json`, `evals/wave129-pool-audit.json`, `evals/wave129-triwalk.json`, `evals/replay-20261221-wave129.json`, `evals/submission-60226030.json`, and `evals/leaderboard-refresh-20261221T1518Z.json`.
 
-## 2026-12-21 Wave127 refresh (current)
+## 2026-12-21 Wave127 refresh (previous)
 
 - [Cosmorin's public exact kernel](https://www.kaggle.com/code/cosmorin/santa-2026-world-1-public-exact-124-162) supplied three strict, exact-valid one-instruction reductions. [Ozertuu's open-frontier kernel](https://www.kaggle.com/code/ozertuu/santa-2026-open-frontier-lb-124-161) supplied one more.
 - The refreshed [Ozertuu SOTA portfolio dataset](https://www.kaggle.com/datasets/ozertuu/santa-2026-sota-portfolio-programs) supplied the fifth reduction. Kaggle reports Apache-2.0 for the dataset; the downloaded dataset also includes its source credits. The final portfolio replayed at **124,160** and Kaggle submission **60221630** completed at the same score.

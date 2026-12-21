@@ -1,3 +1,10 @@
+# 2026-12-21 08:02 UTC — Wave123 verified best-frontier submission 60207840
+
+- Wave123 checked four refreshed public portfolios and three native search outputs; neither audit supplied a strict row improvement over 124,165.
+- Exact replay passed all 1,000 puzzles at **124,165**, SHA-256 `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`.
+- User-authorized Kaggle submission **60207840** is COMPLETE at **124,165**, matching local replay. Current CLI leader `wata` is at **119,366**, a **4,799-instruction** gap; top 1 remains unreached.
+- Evidence: `evals/wave123-audit.json`, `evals/wave123-native-audit.json`, `evals/replay-20261221-wave123.json`, `evals/submission-60207840.json`, and `evals/leaderboard-refresh-20261221T0802Z.json`.
+
 # 2026-12-21 07:14 UTC — Wave122 submission 60206002
 
 - Audited refreshed public portfolios against 124,175 and accepted ten strict one-instruction reductions. The final portfolio exact-replayed across all 1,000 puzzles at **124,165**; SHA-256 `36659d478756df43aa94b48e6a3b86202a74ee0e826af09f84c448f9e7c8d069`.

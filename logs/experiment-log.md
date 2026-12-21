@@ -1902,3 +1902,13 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - Kaggle submission **60221630** completed at 124,160, matching local replay. `wata` remains first at 119,366; the gap is 4,794 and top 1 is not reached.
 - The documented README command (`PYTHONPATH=src`; `python -m unittest discover -s tests -v`) passed all 22 standard-library tests.
 - Evidence: Wave127 audit, replay, submission, and leaderboard records under `evals/`.
+
+# 2026-12-21 15:18 UTC — Wave129 best submission 60226030
+
+- Refreshed public Kaggle kernels and datasets after Wave128. The 20 unique complete CSVs supplied one strict row improvement: `scored_0708` 135→134 from Goodpjw's DAG-LNS programs. No invalid candidate rows were accepted.
+- Scanned Ghazaros's public pool: 23,721 programs, zero shorter valid rows. Triwalk's two 64-puzzle hard-panel passes each ran 16 seconds per puzzle and found zero strict updates.
+- Exact replay passed all 1,000 puzzles at **124,156**, SHA-256 `065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0`.
+- Kaggle submission **60226030** is COMPLETE at **124,156**, matching local replay.
+- Fresh 15:18 UTC Kaggle leaderboard: `wata` at **119,366**; gap **4,790**, so 4,791 further savings are needed to pass. Top 1 is not reached.
+- All 22 standard-library tests passed. Prize eligibility for reused public sequences remains unresolved.
+- Evidence: Wave128/129 audits, Triwalk, replay, submission, and leaderboard records under `evals/`.

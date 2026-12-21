@@ -1,0 +1,41 @@
+{
+  "checked_at_utc": "2026-12-21T15:18:36Z",
+  "wave": 129,
+  "engine": "Goodpjw triwalk public C++ engine",
+  "engine_path": "work/wave128/bin/goodpjw-triwalk.exe",
+  "engine_sha256": "767142454023c7953aba69633d18808c2d835386549cf5a8f75754797c8e12af",
+  "hard_panel_path": "work/wave127/hard64.txt",
+  "hard_panel_size": 64,
+  "hard_panel_sha256": "e1e97785a973778aed00ca0df83dc7cbecfe91749889f906019024f706043791",
+  "isolated_sandbox": "work/wave128/triwalk-run-20261221",
+  "settings": {
+    "seconds_per_puzzle": 16,
+    "jobs": 16,
+    "mode": "best",
+    "configurations": "six documented presets selected at random"
+  },
+  "runs": [
+    {
+      "tag": "wave128-hard64",
+      "input_frontier_score": 124157,
+      "puzzles": 64,
+      "completed_runs": 64,
+      "invalid_returns": 0,
+      "errors": 0,
+      "strict_improvements": 0
+    },
+    {
+      "tag": "wave129-hard64",
+      "input_frontier_score": 124156,
+      "puzzles": 64,
+      "completed_runs": 64,
+      "invalid_returns": 0,
+      "errors": 0,
+      "strict_improvements": 0
+    }
+  ],
+  "total_runs": 128,
+  "strict_improvements": 0,
+  "final_frontier_score": 124156,
+  "result": "The public triwalk engine found no strict improvements on either hard-panel pass."
+}

@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-12-21T15:09:37Z",
+  "source": "ghazarosbarseghyan91/santa-2026-program-pool",
+  "source_path": "work/wave129/datasets/ghazaros-pool/pool.json",
+  "source_sha256": "500f44035bd07e78cbe667610d969fd67601291914c229d03d05862a8b4f7125",
+  "source_puzzle_ids": 1000,
+  "programs_checked": 23721,
+  "valid_strict_candidates": 0,
+  "invalid_strict_candidates": 0,
+  "frontier_path": "work/wave129/merged-wave129.csv",
+  "frontier_score": 124156,
+  "strict_row_updates": 0,
+  "score": 124156,
+  "valid": true,
+  "output_path": "work/wave129/merged-wave129-pool.csv",
+  "output_sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+  "changes": []
+}

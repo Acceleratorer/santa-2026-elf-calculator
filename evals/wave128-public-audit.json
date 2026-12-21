@@ -1,0 +1,106 @@
+{
+  "checked_at_utc": "2026-12-21T14:34:24Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394",
+  "frontier_path": "work/wave127/merged-wave127-ozertuu-dataset.csv",
+  "frontier_score": 124160,
+  "candidate_files_unique": 17,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave128/datasets/ghazaros/best.csv",
+      "sha256": "57b24f21d11b26a9d98f093f65df72308bd6bb1f45fd00515492bc5dd62967bc"
+    },
+    {
+      "path": "work/wave128/datasets/goodpjw/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave128/datasets/goodpjw/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave128/datasets/goodpjw/our_programs.csv",
+      "sha256": "f18fe912d57fea965d54c5e49b95ff7a372aac8ba88b6c6631a664d569573bf7"
+    },
+    {
+      "path": "work/wave128/datasets/goodpjw/public_frontier.csv",
+      "sha256": "283f7e7813d5cfe4e5e8d874993d8a6349cb8a7240330491db9f807d602e7199"
+    },
+    {
+      "path": "work/wave128/datasets/ishank/submission.csv",
+      "sha256": "4570451ada97ccb9b3ad18464d0298bb74bc08ef3df377bd3e1070ac7ebc47be"
+    },
+    {
+      "path": "work/wave128/datasets/leo/public_merge.csv",
+      "sha256": "900e84ea2ce545e9e23334c726a3ca681ada7f64ed5ecab57382a9e020fee07d"
+    },
+    {
+      "path": "work/wave128/datasets/ozertuu/best_programs.csv",
+      "sha256": "3cc2e690664cfd6c980bcb3369450f20bc3ba75bf90ea86e3bec1baa71ad395b"
+    },
+    {
+      "path": "work/wave128/datasets/sefa/best_programs.csv",
+      "sha256": "cba906f32f9201f71b877e15214b2b845209804f21fdd1433841fc88fd2dd013"
+    },
+    {
+      "path": "work/wave128/datasets/sefa/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/wave128/datasets/sefa/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/wave128/datasets/sefa/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/wave128/datasets/viktor-explained/best_programs.csv",
+      "sha256": "5bb855686e1840194d70321c02d65d626ed97a6eab2618eab1ccd849336c20c5"
+    },
+    {
+      "path": "work/wave128/datasets/viktor-valuegraph/rescheduled_programs.csv",
+      "sha256": "56101fa6c6f107d1b13bccde0c2a2da9b6927b3a51d72d26177b0e463f34aaef"
+    },
+    {
+      "path": "work/wave128/datasets/leo/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    },
+    {
+      "path": "work/wave128/kernels/farshid/submission.csv",
+      "sha256": "ec9647bfea7b77aa00765eec9915cac73908cc7c6df233a7b6c6ec991307beac"
+    },
+    {
+      "path": "work/wave128/kernels/gamerd-triwalk/submission.csv",
+      "sha256": "0a4291da39de930a9e2936fdd6302e81d28c1008ba73b44cedccaee5815ee1e5"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 3,
+  "score": 124157,
+  "valid": true,
+  "output_path": "work/wave128/merged-wave128-public.csv",
+  "output_sha256": "8e30c6804efa77ea7d3cccd55344b03f352e474a0021bb6a4f023c0c3a97bc26",
+  "changes": [
+    {
+      "puzzle_id": "scored_0040",
+      "previous_instructions": 159,
+      "instructions": 158,
+      "source": "work/wave128/datasets/goodpjw/our_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0468",
+      "previous_instructions": 143,
+      "instructions": 142,
+      "source": "work/wave128/datasets/goodpjw/our_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0708",
+      "previous_instructions": 136,
+      "instructions": 135,
+      "source": "work/wave128/datasets/ozertuu/best_programs.csv"
+    }
+  ]
+}

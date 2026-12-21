@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-21T15:18:36Z",
+  "competition": "santa-2026",
+  "submission_ref": "60226030",
+  "file": "merged-wave129.csv",
+  "path": "work/wave129/merged-wave129.csv",
+  "status": "COMPLETE",
+  "public_score": 124156,
+  "local_score": 124156,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+  "submitted_at_reported_by_kaggle": "2026-12-21T15:14:57.657000",
+  "top1": {
+    "team_id": 17386277,
+    "team_name": "wata",
+    "score": 119366
+  },
+  "leaderboard_snapshot_checked_at_utc": "2026-12-21T15:18:36Z",
+  "verified_gap_to_top1": 4790,
+  "top1_reached": false,
+  "leaderboard_currently_verified": true,
+  "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
+  "previous_best_submission": "60221630",
+  "audit_reports": [
+    "evals/wave128-public-audit.json",
+    "evals/wave129-public-audit.json",
+    "evals/wave129-pool-audit.json",
+    "evals/wave129-triwalk.json"
+  ],
+  "replay_report": "evals/replay-20261221-wave129.json",
+  "leaderboard_record": "evals/leaderboard-refresh-20261221T1518Z.json",
+  "message": "Wave129 reduced scored_0708 from 135 to 134, lowering the exact-valid portfolio from 124157 to 124156. Replay passed all 1000 puzzles; Kaggle marked submission 60226030 COMPLETE at the same score.",
+  "record": "evals/submission-60226030.json",
+  "latest_audit_report": "evals/wave129-public-audit.json",
+  "top1_status_as_of_utc": "2026-12-21T15:18:36Z"
+}

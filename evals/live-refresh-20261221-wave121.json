@@ -1,0 +1,60 @@
+{
+  "checked_at_utc": "2026-12-21T06:44:40Z",
+  "competition": "santa-2026",
+  "frontier": {
+    "path": "work/wave120/merged-wave120.csv",
+    "score": 124175,
+    "valid": true,
+    "sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f"
+  },
+  "searches": [
+    {
+      "name": "hcub_synth from-scratch pilot",
+      "puzzles": ["scored_0183"],
+      "trials": 10,
+      "elapsed_seconds": 36.02,
+      "emitted_programs": 1,
+      "best_instructions": 14045,
+      "valid_under_4096_instruction_limit": false,
+      "strict_updates": 0
+    },
+    {
+      "name": "native elfopt-latest full portfolio",
+      "puzzles": 1000,
+      "seconds_per_puzzle": 30,
+      "workers": 24,
+      "elapsed_seconds": 1148.1,
+      "strict_updates": 0,
+      "errors": 0,
+      "score_after_search": 124175
+    },
+    {
+      "name": "native elfopt-latest independent reproduction",
+      "puzzles": ["scored_0150"],
+      "seconds_per_puzzle": 60,
+      "strict_updates": 0
+    }
+  ],
+  "public_reference_candidate": {
+    "source": "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-174",
+    "source_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-174",
+    "path": "work/wave121/kernels/goodpjw-gap-guided/submission_live_merge.csv",
+    "score": 124174,
+    "valid": true,
+    "sha256": "c3524b7e82aded72d8e42c28a71625d968606c472d52a7c65c014746a15d905f",
+    "strict_better_rows": [
+      {"id": "scored_0150", "from": 154, "to": 153}
+    ],
+    "worse_rows": 0,
+    "submitted": false,
+    "reason": "Kaggle discussion about reusing public instruction sequences leaves medal eligibility unclear; the update was not incorporated into this submission."
+  },
+  "submission_id": "60204828",
+  "public_leader": {
+    "team_id": 17386277,
+    "team_name": "wata",
+    "score": 119366
+  },
+  "gap_to_public_leader": 4809,
+  "top1_reached": false
+}

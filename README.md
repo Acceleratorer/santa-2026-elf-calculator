@@ -3,13 +3,21 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-21 (Wave127)
+## Current verified frontier — 2026-12-21 (Wave129)
 
-The best exact-valid portfolio is **124,160 instructions** across all 1,000 scored puzzles. Wave127 accepted five strict one-instruction reductions from refreshed public Kaggle artifacts. Full replay passed, with SHA-256 `1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394`. Kaggle submission **60221630** is COMPLETE at **124,160**, matching local replay. The 14:07 UTC CLI leaderboard snapshot has `wata` first at **119,366**, leaving a **4,794-instruction** gap; 4,795 savings are needed to pass, so top 1 is not reached.
+The best exact-valid portfolio is **124,156 instructions** across all 1,000 scored puzzles. Wave128 lowered the 124,160 frontier to 124,157; Wave129 then shortened `scored_0708` from 135 to 134. Full exact replay passed, with SHA-256 `065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0`. Kaggle submission **60226030** is COMPLETE at **124,156**, matching the local replay.
 
-The accepted rows came from [Cosmorin's public kernel](https://www.kaggle.com/code/cosmorin/santa-2026-world-1-public-exact-124-162), [Ozertuu's open-frontier kernel](https://www.kaggle.com/code/ozertuu/santa-2026-open-frontier-lb-124-161), and [Ozertuu's SOTA portfolio dataset](https://www.kaggle.com/datasets/ozertuu/santa-2026-sota-portfolio-programs). Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved; score and submission are verified, but prize eligibility is not claimed.
+The 15:18 UTC Kaggle CLI leaderboard snapshot has `wata` first at **119,366**, leaving a **4,790-instruction** gap; **4,791** savings are needed to pass, so top 1 is not reached. Wave129 audited 20 unique public CSVs with zero invalid rows and one strict update, scanned Ghazaros's 23,721-program pool with no additional shorter candidates, and ran two 64-puzzle Triwalk passes with zero improvements.
 
-Evidence: `evals/wave127-summary.json`, `evals/wave127-public-data-audit.json`, `evals/replay-20261221-wave127.json`, `evals/submission-60221630.json`, `evals/leaderboard-refresh-20261221T1407Z.json`, and `evals/current-baseline.json`.
+The accepted row came from [Goodpjw's DAG-LNS programs dataset](https://www.kaggle.com/datasets/goodpjw2008/santa-2026-dag-lns-programs). Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved; score and submission are verified, but prize eligibility is not claimed.
+
+Evidence: `evals/wave128-public-audit.json`, `evals/wave129-summary.json`, `evals/wave129-public-audit.json`, `evals/wave129-pool-audit.json`, `evals/wave129-triwalk.json`, `evals/replay-20261221-wave129.json`, `evals/submission-60226030.json`, `evals/leaderboard-refresh-20261221T1518Z.json`, and `evals/current-baseline.json`.
+
+## Previous verified frontier — 2026-12-21 (Wave127)
+
+Wave127 accepted five strict public row reductions and reached **124,160**. Kaggle submission **60221630** completed at the same exact-replay score. Wave128 and Wave129 later reduced that frontier by four instructions.
+
+Evidence: `evals/wave127-summary.json`, `evals/replay-20261221-wave127.json`, and `evals/submission-60221630.json`.
 
 ## Previous verified frontier — 2026-12-21 (Wave123)
 

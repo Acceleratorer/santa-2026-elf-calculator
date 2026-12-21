@@ -1,0 +1,111 @@
+{
+  "checked_at_utc": "2026-12-21T15:13:54Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "8e30c6804efa77ea7d3cccd55344b03f352e474a0021bb6a4f023c0c3a97bc26",
+  "frontier_path": "work/wave128/merged-wave128-public.csv",
+  "frontier_score": 124157,
+  "candidate_files_unique": 20,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave129/datasets/alexchilton/rudolph_programs.csv",
+      "sha256": "213b08d4a03dcb4d5d775bef50f0965bacfa3c001b7b68e003de4982c43f4f24"
+    },
+    {
+      "path": "work/wave129/datasets/georgy-lineages/best_programs.csv",
+      "sha256": "649f3baaa3b814302cc4d6c5ae1eb143b123943dbd518e2889889b20cfd0052e"
+    },
+    {
+      "path": "work/wave129/datasets/georgy-lineages/submission.csv",
+      "sha256": "3bfebf6681171d0ca6352db2cf38ea26482e91f74b6606f83799bae7189df971"
+    },
+    {
+      "path": "work/wave129/datasets/ghazaros-kg/best.csv",
+      "sha256": "45b5cee4239552c52799e4b99a50e9d9a7f05a466eafd071a030cde6c99c86aa"
+    },
+    {
+      "path": "work/wave129/datasets/goodpjw-1510/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave129/datasets/goodpjw-1510/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave129/datasets/goodpjw-1510/our_programs.csv",
+      "sha256": "c77e575c4e60780383042dfc83cba07b6a8913b9e9b686dfc7c1a85ae5d52512"
+    },
+    {
+      "path": "work/wave129/datasets/goodpjw-1510/public_frontier.csv",
+      "sha256": "4918aa9d6d4ec5c4e2ac68e0be5be0258b12a84a526beef5e565fb74459ffece"
+    },
+    {
+      "path": "work/wave129/datasets/ishank/submission.csv",
+      "sha256": "904c64d4c2d1d4ad9ee1933e1a8343db33290c66fd6675cacf3ee35bcf2324df"
+    },
+    {
+      "path": "work/wave129/datasets/viktor/best_programs.csv",
+      "sha256": "54074ec272cf3a35764377c060adf6762c102a7315afac4514836de32e069fb4"
+    },
+    {
+      "path": "work/wave129/datasets/viktor-valuegraph/rescheduled_programs.csv",
+      "sha256": "e65d140ae4896a1248a8e8243b6abf957c9842632f890dbd83877973310209e2"
+    },
+    {
+      "path": "work/wave129/kernels/dennis/submission.csv",
+      "sha256": "455b4bcc8e7a56f1c474aba0661e6c29fa1a27e6e919536c3a20349ca9802cd3"
+    },
+    {
+      "path": "work/wave129/kernels/farshidamira/submission.csv",
+      "sha256": "cba906f32f9201f71b877e15214b2b845209804f21fdd1433841fc88fd2dd013"
+    },
+    {
+      "path": "work/wave129/kernels/fhjzwh/submission.csv",
+      "sha256": "3cc2e690664cfd6c980bcb3369450f20bc3ba75bf90ea86e3bec1baa71ad395b"
+    },
+    {
+      "path": "work/wave129/kernels/gamerd/submission.csv",
+      "sha256": "0a4291da39de930a9e2936fdd6302e81d28c1008ba73b44cedccaee5815ee1e5"
+    },
+    {
+      "path": "work/wave129/kernels/ghazaros-verified/submission.csv",
+      "sha256": "6c34eb5f2cbfce977c6c9ac8d3a295881846f3950f0539c1ddcfba3695262e3e"
+    },
+    {
+      "path": "work/wave129/kernels/goodpjw/submission.csv",
+      "sha256": "38a91f0c9e2c94e549830cfbf96435e15c6efccff5272157f36650dc49b8f9de"
+    },
+    {
+      "path": "work/wave129/kernels/goodpjw/submission_live_merge.csv",
+      "sha256": "31e2a6c5705b582c8d2dd8d6d52d6cfc2fccad59e4cf15a0f9bd365205d023f4"
+    },
+    {
+      "path": "work/wave129/kernels/ozertuu-1512/submission.csv",
+      "sha256": "cb051c17ad7988063f98296f9d78f55c23ae25b8cdc87728286ee3d58f33268f"
+    },
+    {
+      "path": "work/wave129/kernels/prvsiyan/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/wave129/datasets/georgy-lineages/bank.csv",
+      "reason": "work\\wave129\\datasets\\georgy-lineages\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    }
+  ],
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 124156,
+  "valid": true,
+  "output_path": "work/wave129/merged-wave129.csv",
+  "output_sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+  "changes": [
+    {
+      "puzzle_id": "scored_0708",
+      "previous_instructions": 135,
+      "instructions": 134,
+      "source": "work/wave129/datasets/goodpjw-1510/our_programs.csv"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "checked_at_utc": "2026-12-21T15:18:36Z",
+  "wave": 129,
+  "previous_submitted_score": 124160,
+  "previous_frontier_score": 124157,
+  "score": 124156,
+  "total_instructions_saved_since_previous_submission": 4,
+  "instructions_saved_in_wave129": 1,
+  "puzzle_count": 1000,
+  "valid": true,
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "output_path": "work/wave129/merged-wave129.csv",
+  "output_sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+  "strict_row_updates": [
+    {
+      "puzzle_id": "scored_0708",
+      "previous_instructions": 135,
+      "instructions": 134,
+      "source": "work/wave129/datasets/goodpjw-1510/our_programs.csv"
+    }
+  ],
+  "public_csv_audit": {
+    "unique_complete_candidates": 20,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 1,
+    "record": "evals/wave129-public-audit.json"
+  },
+  "public_pool_audit": {
+    "programs_checked": 23721,
+    "valid_strict_candidates": 0,
+    "invalid_strict_candidates": 0,
+    "strict_row_updates": 0,
+    "record": "evals/wave129-pool-audit.json"
+  },
+  "triwalk_record": "evals/wave129-triwalk.json",
+  "replay_record": "evals/replay-20261221-wave129.json",
+  "submission": {
+    "id": "60226030",
+    "status": "COMPLETE",
+    "score": 124156,
+    "record": "evals/submission-60226030.json"
+  },
+  "public_leader": {
+    "name": "wata",
+    "score": 119366,
+    "gap": 4790,
+    "instructions_to_pass": 4791,
+    "top1_reached": false,
+    "record": "evals/leaderboard-refresh-20261221T1518Z.json"
+  },
+  "prize_eligibility": "Unresolved for reused public instruction sequences; no eligibility claim is made.",
+  "evidence": [
+    "evals/wave128-public-audit.json",
+    "evals/wave129-public-audit.json",
+    "evals/wave129-pool-audit.json",
+    "evals/wave129-triwalk.json",
+    "evals/replay-20261221-wave129.json",
+    "evals/submission-60226030.json",
+    "evals/leaderboard-refresh-20261221T1518Z.json"
+  ]
+}

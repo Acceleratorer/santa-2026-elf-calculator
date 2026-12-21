@@ -1,84 +1,78 @@
 {
-  "checked_at_utc": "2026-12-21T14:07:41Z",
+  "checked_at_utc": "2026-12-21T15:18:36Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124160,
+  "verified_local_score": 124156,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave127-summary.json",
+  "latest_refresh": "evals/wave129-summary.json",
   "current_frontier": {
-    "score": 124160,
-    "output_path": "work/wave127/merged-wave127-ozertuu-dataset.csv",
-    "output_sha256": "1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394",
-    "strict_improvements": 5,
-    "changed_puzzles_count": 5,
-    "source_version": "2026-12-21 Wave127 refreshed public kernels and datasets; exact replay and submission 60221630",
+    "score": 124156,
+    "output_path": "work/wave129/merged-wave129.csv",
+    "output_sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+    "strict_improvements": 1,
+    "changed_puzzles_count": 1,
+    "source_version": "2026-12-21 Wave129 public refresh, Ghazaros pool scan, Triwalk hard-panel check, exact replay and submission 60226030",
     "source_refs": [
-      "evals/wave124-public-audit.json",
-      "evals/wave124-native-search.json",
-      "evals/wave125-shared-synthesis-panel.json",
-      "evals/wave126-breaker-panel.json",
-      "evals/wave127-cosmorin-audit.json",
-      "evals/wave127-ozertuu-kernel-audit.json",
-      "evals/wave127-ozertuu-dataset-audit.json",
-      "evals/wave127-public-data-audit.json",
-      "evals/wave127-optimizer-panel.json",
-      "evals/wave127-summary.json",
-      "evals/replay-20261221-wave127.json",
-      "evals/submission-60221630.json",
-      "evals/leaderboard-refresh-20261221T1407Z.json"
+      "evals/wave128-public-audit.json",
+      "evals/wave129-public-audit.json",
+      "evals/wave129-pool-audit.json",
+      "evals/wave129-triwalk.json",
+      "evals/replay-20261221-wave129.json",
+      "evals/submission-60226030.json",
+      "evals/leaderboard-refresh-20261221T1518Z.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-21T13:43:15Z",
+    "checked_at_utc": "2026-12-21T15:18:36Z",
     "competition": "santa-2026",
-    "submission_ref": "60221630",
-    "file": "merged-wave127-ozertuu-dataset.csv",
-    "path": "work/wave127/merged-wave127-ozertuu-dataset.csv",
+    "submission_ref": "60226030",
+    "file": "merged-wave129.csv",
+    "path": "work/wave129/merged-wave129.csv",
     "status": "COMPLETE",
-    "public_score": 124160,
-    "local_score": 124160,
+    "public_score": 124156,
+    "local_score": 124156,
     "exact_replay_matches": true,
     "valid": true,
-    "sha256": "1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394",
-    "submitted_at_reported_by_kaggle": "2026-12-21T13:38:14.977000",
+    "sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+    "submitted_at_reported_by_kaggle": "2026-12-21T15:14:57.657000",
     "top1": {
-      "teamId": 17386277,
-      "teamName": "wata",
+      "team_id": 17386277,
+      "team_name": "wata",
       "score": 119366
     },
-    "leaderboard_snapshot_checked_at_utc": "2026-12-21T13:43:15Z",
-    "verified_gap_to_top1": 4794,
+    "leaderboard_snapshot_checked_at_utc": "2026-12-21T15:18:36Z",
+    "verified_gap_to_top1": 4790,
     "top1_reached": false,
     "leaderboard_currently_verified": true,
     "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
-    "previous_best_submission": "60207840",
+    "previous_best_submission": "60221630",
     "audit_reports": [
-      "evals/wave127-cosmorin-audit.json",
-      "evals/wave127-ozertuu-kernel-audit.json",
-      "evals/wave127-ozertuu-dataset-audit.json",
-      "evals/wave127-public-data-audit.json"
+      "evals/wave128-public-audit.json",
+      "evals/wave129-public-audit.json",
+      "evals/wave129-pool-audit.json",
+      "evals/wave129-triwalk.json"
     ],
-    "replay_report": "evals/replay-20261221-wave127.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261221T1343Z.json",
-    "message": "Wave127 improved five rows from 124165 to 124160. Exact replay passed all 1000 puzzles; Kaggle marked 60221630 COMPLETE at the same score.",
-    "record": "evals/submission-60221630.json",
-    "latest_audit_report": "evals/wave127-public-data-audit.json",
-    "top1_status_as_of_utc": "2026-12-21T13:43:15Z"
+    "replay_report": "evals/replay-20261221-wave129.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261221T1518Z.json",
+    "message": "Wave129 reduced scored_0708 from 135 to 134, lowering the exact-valid portfolio from 124157 to 124156. Replay passed all 1000 puzzles; Kaggle marked submission 60226030 COMPLETE at the same score.",
+    "record": "evals/submission-60226030.json",
+    "latest_audit_report": "evals/wave129-public-audit.json",
+    "top1_status_as_of_utc": "2026-12-21T15:18:36Z"
   },
   "public_leader": {
     "team_name": "wata",
     "score": 119366,
-    "verified_gap": 4794,
-    "instructions_needed_to_pass": 4795,
+    "verified_gap": 4790,
+    "instructions_needed_to_pass": 4791,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1407Z.json",
-    "checked_at_utc": "2026-12-21T14:07:41Z",
-      "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-21T14:07:41Z."
+    "record": "evals/leaderboard-refresh-20261221T1518Z.json",
+    "checked_at_utc": "2026-12-21T15:18:36Z",
+    "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-21T15:18:36Z."
   },
   "public_candidate_replays": [
     {
@@ -2517,74 +2511,99 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-21T14:07:41Z",
+    "checked_at_utc": "2026-12-21T15:18:36Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
     "top3": [
       {
+        "rank": 1,
+        "team_id": 17386277,
         "team_name": "wata",
         "score": 119366,
-        "team_id": 17386277,
         "submission_date": "2026-12-20T04:59:35.053000"
       },
       {
+        "rank": 2,
+        "team_id": 17432876,
         "team_name": "67",
         "score": 119482,
-        "team_id": 17432876,
         "submission_date": "2026-12-20T04:54:25.253000"
       },
       {
+        "rank": 3,
+        "team_id": 17386520,
         "team_name": "KaizaburoChubachi",
         "score": 120300,
-        "team_id": 17386520,
         "submission_date": "2026-12-14T23:03:01.796000"
       }
     ],
     "top5": [
       {
+        "rank": 1,
+        "team_id": 17386277,
         "team_name": "wata",
         "score": 119366,
-        "team_id": 17386277,
         "submission_date": "2026-12-20T04:59:35.053000"
       },
       {
+        "rank": 2,
+        "team_id": 17432876,
         "team_name": "67",
         "score": 119482,
-        "team_id": 17432876,
         "submission_date": "2026-12-20T04:54:25.253000"
       },
       {
+        "rank": 3,
+        "team_id": 17386520,
         "team_name": "KaizaburoChubachi",
         "score": 120300,
-        "team_id": 17386520,
         "submission_date": "2026-12-14T23:03:01.796000"
       },
       {
-        "team_name": "Los Santas",
-        "score": 120502,
+        "rank": 4,
         "team_id": 17405703,
-        "submission_date": "2026-12-21T13:34:39.450000"
+        "team_name": "Los Santas",
+        "score": 120498,
+        "submission_date": "2026-12-21T14:51:31.423000"
       },
       {
+        "rank": 5,
+        "team_id": 17385129,
         "team_name": "Yash & Aneesh & PJ",
         "score": 120705,
-        "team_id": 17385129,
         "submission_date": "2026-12-21T04:32:51.746000"
       }
     ],
     "best_score": 119366,
     "best_team_name": "wata",
-    "verified_local_frontier": 124160,
-    "gap_to_verified_local": 4794,
-    "instructions_needed_to_pass": 4795,
+    "verified_local_frontier": 124156,
+    "gap_to_verified_local": 4790,
+    "instructions_needed_to_pass": 4791,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1407Z.json"
+    "record": "evals/leaderboard-refresh-20261221T1518Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
   "submission_made": true,
   "submissions": [
+    {
+      "checked_at_utc": "2026-12-21T15:18:36Z",
+      "competition": "santa-2026",
+      "submission_id": 60226030,
+      "file": "merged-wave129.csv",
+      "submitted_at_reported_by_kaggle": "2026-12-21T15:14:57.657000",
+      "description": "Wave129 best exact-valid frontier 124156; replayed all 1000 puzzles; SHA256 065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+      "status": "COMPLETE",
+      "public_score": 124156,
+      "local_score": 124156,
+      "valid": true,
+      "exact_replay_matches": true,
+      "sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+      "previous_best_submission": "60221630",
+      "leaderboard_snapshot": "evals/leaderboard-refresh-20261221T1518Z.json",
+      "record": "evals/submission-60226030.json"
+    },
     {
       "checked_at_utc": "2026-12-21T13:43:15Z",
       "competition": "santa-2026",
@@ -3281,7 +3300,7 @@
       "public_score": 125096,
       "local_score": 125096,
       "exact_replay_matches": true,
-      "message": "Avazaku supplied scored_0154 148→147 and scored_0531 174→173 after the 125098 frontier."
+      "message": "Avazaku supplied scored_0154 148\u2192147 and scored_0531 174\u2192173 after the 125098 frontier."
     },
     {
       "ref": "59458570",
@@ -3706,7 +3725,7 @@
       "completed_at_utc": "2026-12-21T07:14:30Z"
     }
   ],
-  "local_gap_to_public_leader": 4794,
+  "local_gap_to_public_leader": 4790,
   "latest_harvest_audit": "evals/wave127-public-data-audit.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -3730,73 +3749,81 @@
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
   "latest_cli_leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-21T14:07:41Z",
+    "checked_at_utc": "2026-12-21T15:18:36Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI",
     "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
     "top3": [
       {
+        "rank": 1,
+        "team_id": 17386277,
         "team_name": "wata",
         "score": 119366,
-        "team_id": 17386277,
         "submission_date": "2026-12-20T04:59:35.053000"
       },
       {
+        "rank": 2,
+        "team_id": 17432876,
         "team_name": "67",
         "score": 119482,
-        "team_id": 17432876,
         "submission_date": "2026-12-20T04:54:25.253000"
       },
       {
+        "rank": 3,
+        "team_id": 17386520,
         "team_name": "KaizaburoChubachi",
         "score": 120300,
-        "team_id": 17386520,
         "submission_date": "2026-12-14T23:03:01.796000"
       }
     ],
     "top5": [
       {
+        "rank": 1,
+        "team_id": 17386277,
         "team_name": "wata",
         "score": 119366,
-        "team_id": 17386277,
         "submission_date": "2026-12-20T04:59:35.053000"
       },
       {
+        "rank": 2,
+        "team_id": 17432876,
         "team_name": "67",
         "score": 119482,
-        "team_id": 17432876,
         "submission_date": "2026-12-20T04:54:25.253000"
       },
       {
+        "rank": 3,
+        "team_id": 17386520,
         "team_name": "KaizaburoChubachi",
         "score": 120300,
-        "team_id": 17386520,
         "submission_date": "2026-12-14T23:03:01.796000"
       },
       {
-        "team_name": "Los Santas",
-        "score": 120502,
+        "rank": 4,
         "team_id": 17405703,
-        "submission_date": "2026-12-21T13:34:39.450000"
+        "team_name": "Los Santas",
+        "score": 120498,
+        "submission_date": "2026-12-21T14:51:31.423000"
       },
       {
+        "rank": 5,
+        "team_id": 17385129,
         "team_name": "Yash & Aneesh & PJ",
         "score": 120705,
-        "team_id": 17385129,
         "submission_date": "2026-12-21T04:32:51.746000"
       }
     ],
     "best_score": 119366,
     "best_team_name": "wata",
-    "verified_local_frontier": 124160,
-    "gap_to_verified_local": 4794,
-    "instructions_needed_to_pass": 4795,
+    "verified_local_frontier": 124156,
+    "gap_to_verified_local": 4790,
+    "instructions_needed_to_pass": 4791,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261221T1407Z.json"
+    "record": "evals/leaderboard-refresh-20261221T1518Z.json"
   },
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261221T1407Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261221T1518Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -5143,6 +5170,26 @@
     "leaderboard_refresh_succeeded": true,
     "top1_reached": false,
     "verified_gap_to_top1": 4794,
+    "prize_eligibility": "Unresolved for reused public instruction sequences."
+  },
+  "latest_wave129": {
+    "summary": "evals/wave129-summary.json",
+    "public_audit": "evals/wave129-public-audit.json",
+    "pool_audit": "evals/wave129-pool-audit.json",
+    "triwalk": "evals/wave129-triwalk.json",
+    "replay": "evals/replay-20261221-wave129.json",
+    "submission": "evals/submission-60226030.json",
+    "leaderboard": "evals/leaderboard-refresh-20261221T1518Z.json",
+    "strict_row_updates": 1,
+    "score": 124156,
+    "valid": true,
+    "output_sha256": "065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0",
+    "submission_id": "60226030",
+    "submission_status": "COMPLETE",
+    "submission_score": 124156,
+    "leaderboard_refresh_succeeded": true,
+    "top1_reached": false,
+    "verified_gap_to_top1": 4790,
     "prize_eligibility": "Unresolved for reused public instruction sequences."
   }
 }

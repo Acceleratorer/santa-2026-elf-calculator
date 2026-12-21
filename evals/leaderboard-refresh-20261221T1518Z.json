@@ -1,0 +1,73 @@
+{
+  "checked_at_utc": "2026-12-21T15:18:36Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI",
+  "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
+  "top3": [
+    {
+      "rank": 1,
+      "team_id": 17386277,
+      "team_name": "wata",
+      "score": 119366,
+      "submission_date": "2026-12-20T04:59:35.053000"
+    },
+    {
+      "rank": 2,
+      "team_id": 17432876,
+      "team_name": "67",
+      "score": 119482,
+      "submission_date": "2026-12-20T04:54:25.253000"
+    },
+    {
+      "rank": 3,
+      "team_id": 17386520,
+      "team_name": "KaizaburoChubachi",
+      "score": 120300,
+      "submission_date": "2026-12-14T23:03:01.796000"
+    }
+  ],
+  "top5": [
+    {
+      "rank": 1,
+      "team_id": 17386277,
+      "team_name": "wata",
+      "score": 119366,
+      "submission_date": "2026-12-20T04:59:35.053000"
+    },
+    {
+      "rank": 2,
+      "team_id": 17432876,
+      "team_name": "67",
+      "score": 119482,
+      "submission_date": "2026-12-20T04:54:25.253000"
+    },
+    {
+      "rank": 3,
+      "team_id": 17386520,
+      "team_name": "KaizaburoChubachi",
+      "score": 120300,
+      "submission_date": "2026-12-14T23:03:01.796000"
+    },
+    {
+      "rank": 4,
+      "team_id": 17405703,
+      "team_name": "Los Santas",
+      "score": 120498,
+      "submission_date": "2026-12-21T14:51:31.423000"
+    },
+    {
+      "rank": 5,
+      "team_id": 17385129,
+      "team_name": "Yash & Aneesh & PJ",
+      "score": 120705,
+      "submission_date": "2026-12-21T04:32:51.746000"
+    }
+  ],
+  "best_score": 119366,
+  "best_team_name": "wata",
+  "verified_local_frontier": 124156,
+  "gap_to_verified_local": 4790,
+  "instructions_needed_to_pass": 4791,
+  "top1_reached": false,
+  "record": "evals/leaderboard-refresh-20261221T1518Z.json"
+}

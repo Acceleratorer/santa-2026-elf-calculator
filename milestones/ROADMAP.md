@@ -1,22 +1,23 @@
-## Current status — 2026-12-21 13:43 UTC
+## Current status — 2026-12-21 15:18 UTC
 
-- Exact-valid frontier: **124,160** instructions over 1,000 puzzles; SHA-256 `1ba0f9b0174f4f25f2ea27edaa8c54a339cfcbc61afea43da303957f125a2394`.
-- Wave127 accepted five strict one-instruction row reductions. Full replay passed; Kaggle submission **60221630** is COMPLETE at **124,160**.
-- The fresh CLI leaderboard places `wata` first at **119,366**, leaving a **4,794-instruction** gap; 4,795 savings are required to pass. Top 1 is not reached.
-- The winning rows came from public Kaggle artifacts. Prize eligibility for reused instruction sequences remains unresolved.
-- Evidence: `evals/wave127-summary.json`, `evals/replay-20261221-wave127.json`, `evals/submission-60221630.json`, and `evals/leaderboard-refresh-20261221T1343Z.json`.
+- Exact-valid frontier: **124,156** instructions over 1,000 puzzles; SHA-256 `065d5ba0abf41c1c0141447dda096786bfa35bc9a4d781cb861c73342b9f1ce0`.
+- Wave128 and Wave129 accepted four strict row reductions since the 124,160 Wave127 submission. Wave129 shortened `scored_0708` from 135 to 134.
+- Kaggle submission **60226030** is COMPLETE at **124,156**, matching full replay.
+- The fresh CLI leaderboard has `wata` first at **119,366**, leaving a **4,790-instruction** gap; **4,791** savings are needed to pass. Top 1 is not reached.
+- Public CSV and program-pool audits plus two Triwalk hard-panel passes are recorded; prize eligibility for public instruction reuse remains unresolved.
+- Evidence: `evals/wave129-summary.json`, `evals/replay-20261221-wave129.json`, `evals/submission-60226030.json`, and `evals/leaderboard-refresh-20261221T1518Z.json`.
 
-## M76 — Refresh public candidates and submit the best frontier · complete; five-instruction gain
+## M77 — Refresh public candidates and submit the best frontier · complete; four-instruction gain
 
-- Cosmorin and Ozertuu artifacts supplied five strict row reductions, lowering the exact-valid frontier from **124,165** to **124,160**.
-- A later sweep of 14 unique public CSVs and the native LNS panel found no further updates. Exact validation passed for all accepted rows and the final portfolio.
-- Submission **60221630** is COMPLETE at the replayed 124,160 score.
-- The best-known leader remains `wata` at 119,366; the gap is 4,794 and top 1 is not reached.
-- Evidence: Wave127 candidate audits, replay, submission, and leaderboard records.
+- Wave128's public audit lowered the 124,160 frontier to 124,157. Wave129 found one more exact-valid row reduction, reaching **124,156**.
+- Twenty unique public CSVs had one strict update and zero invalid rows. The 23,721-program Ghazaros pool scan and two Triwalk hard-panel passes found no additional improvement.
+- Exact replay passed all 1,000 puzzles. Kaggle submission **60226030** is COMPLETE at the same score.
+- `wata` remains first at **119,366**. The gap is **4,790**; at least **4,791** instructions must be saved to pass.
+- Evidence: Wave128/129 audit and pool reports, Triwalk report, replay, submission, and leaderboard records.
 
 ### Next direction
 
-- The 4,795-instruction pass target needs a solver that improves many rows or finds a substantially different cross-target DAG. Keep the verified 124,160 portfolio as the incumbent and use hard-panel validation before scaling.
+- The remaining gap needs a substantially stronger solver lineage or a cross-target synthesis method. Keep the new 124,156 portfolio as incumbent and exact-replay all 1,000 puzzles before another submission.
 
 ## Previous status — 2026-12-21 07:22 UTC (Wave122)
 

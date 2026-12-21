@@ -1,0 +1,26 @@
+{
+  "checked_at_utc": "2026-12-21T06:44:37Z",
+  "competition": "santa-2026",
+  "submission_id": "60204828",
+  "file": "merged-wave120.csv",
+  "path": "work/wave120/merged-wave120.csv",
+  "submitted_at_reported_by_kaggle": "2026-12-21 06:44:37.240000",
+  "description": "Wave121 verified best portfolio 124175; full local 1000-puzzle search found no strict updates; SHA256 5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "status": "COMPLETE",
+  "public_score": 124175,
+  "local_score": 124175,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f",
+  "top1": {
+    "team_id": 17386277,
+    "team_name": "wata",
+    "score": 119366
+  },
+  "verified_gap_to_top1": 4809,
+  "top1_reached": false,
+  "previous_best_submission": "60176542",
+  "audit_report": "evals/live-refresh-20261221-wave121.json",
+  "replay_report": "evals/replay-20261221-wave121.json",
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20261221T0644Z.json"
+}

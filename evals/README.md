@@ -1,4 +1,23 @@
-## Latest verified submission — 2026-12-20 (Waves108–112)
+## Latest verified submission — 2026-12-21 (Wave121)
+
+The 1,000-row native search (30 seconds per puzzle, 24 workers) found no
+strict update. The from-scratch `hcub_synth` pilot on `scored_0183` emitted a
+14,045-instruction program, above the 4,096 limit. A public Goodpjw kernel
+replayed at 124,174 with one strict row update, but that row was not included
+while the competition discussion about eligibility for reused public
+instruction sequences remains unresolved. The submitted frontier exact-replays
+valid at **124,175**, SHA-256
+`5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`.
+Kaggle submission **60204828** is COMPLETE at 124,175. The CLI leader `wata`
+is at **119,366**, leaving a **4,809-instruction** gap; top 1 is not reached.
+
+Evidence: [`live-refresh-20261221-wave121.json`](live-refresh-20261221-wave121.json),
+[`replay-20261221-wave121.json`](replay-20261221-wave121.json),
+[`submission-60204828.json`](submission-60204828.json),
+[`leaderboard-refresh-20261221T0644Z.json`](leaderboard-refresh-20261221T0644Z.json),
+and [`current-baseline.json`](current-baseline.json).
+
+## Previous verified submission — 2026-12-20 (Waves108–112)
 
 Wave108 shortened scored_0154 from 143 to 141 and scored_0826 from 186 to 185, lowering the exact-valid frontier from **124,178** to **124,175**. Waves109–112 found no further strict updates. Wave111 audited 22 unique complete CSVs and a separate 34-file Lucifer partial set; Wave112 audited the refreshed Ishank portfolio and Alex Chilton's newly completed register allocator output. All accepted rows were valid, with no shorter rows. Exact replay passed all 1,000 puzzles. Kaggle submission **60171795** is COMPLETE at **124,175**, matching replay and SHA-256 5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f. The 15:07 UTC CLI leader wata is at **119,366**, leaving a **4,809** gap; 4,810 savings are needed to pass, so top 1 is not reached.
 

@@ -1,3 +1,12 @@
+# 2026-12-21 06:44 UTC — Wave121 full local search and submission 60204828
+
+- `hcub_synth` emitted a 14,045-instruction program for `scored_0183`, exceeding the 4,096 instruction limit. A separate 60-second local search on `scored_0150` found no update.
+- A checkpointed full portfolio pass ran `elfopt-latest.exe` on all 1,000 puzzles with 30 seconds per puzzle and 24 workers. It completed in 1,148.1 seconds, with zero errors and zero strict updates.
+- The refreshed public Goodpjw kernel replayed at 124,174 and shortened `scored_0150` from 154 to 153. It was not included while a Kaggle discussion about eligibility for reusing public instruction sequences remains unresolved.
+- Exact replay passed all 1,000 puzzles at **124,175**, SHA-256 `5aec2d9945234264d90935afb7ac759aaa5b031aa2e0a03def46814245d4ab0f`. Submission **60204828** is COMPLETE at the same public score.
+- The 06:44 UTC CLI leaderboard has `wata` first at **119,366**, leaving a **4,809-instruction** gap; top 1 is not reached.
+- Evidence: `evals/live-refresh-20261221-wave121.json`, `evals/replay-20261221-wave121.json`, `evals/submission-60204828.json`, and `evals/leaderboard-refresh-20261221T0644Z.json`.
+
 # 2026-12-20 17:02 UTC — Waves117–119 fresh-source negative audits
 
 - Wave117 checked the Cut & Regrow and POLARIS GPU Surgeon outputs. Wave118 checked Ishank's dataset updated at 16:36 UTC. Wave119 refreshed Alex, Georgy, Leo, and Borui datasets; seven unique complete CSVs were found, and Georgy's duplicate-ID bank was skipped.

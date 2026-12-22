@@ -1,0 +1,63 @@
+{
+  "checked_at_utc": "2026-12-22T03:07:28Z",
+  "wave": 133,
+  "previous_frontier_score": 124155,
+  "score": 124145,
+  "instructions_saved": 10,
+  "strict_row_updates": 8,
+  "puzzle_count": 1000,
+  "valid": true,
+  "output_path": "work/wave133/compacted-124145.csv",
+  "output_sha256": "35918fe160bf178d422a5094126ef5feae6fa5c6a8cb3cc0f484f4c65f4cf403",
+  "audits": {
+    "public_portfolios": {
+      "unique_candidates": 89,
+      "rows_scanned": 52129,
+      "invalid_rows": 0,
+      "strict_row_updates": 0,
+      "record": "evals/wave133-audit.json"
+    },
+    "bytetraveller_portfolio": {
+      "valid": true,
+      "strict_row_updates": 8,
+      "score": 124145,
+      "record": "evals/wave133-bytetraveller-audit.json"
+    },
+    "exact_peephole_compactor": {
+      "baseline_score": 124145,
+      "score": 124145,
+      "strict_row_updates": 0,
+      "record": "evals/wave133-bytetraveller-peephole.json"
+    },
+    "lns_variants": {
+      "rows_scanned": 176,
+      "strict_row_updates": 0,
+      "record": "evals/wave133-lns-variant-audit.json"
+    }
+  },
+  "replay": "evals/replay-20261222-wave133.json",
+  "submission": {
+    "id": "60251812",
+    "status": "COMPLETE",
+    "score": 124145,
+    "new_submission_made": true,
+    "record": "evals/submission-60251812.json"
+  },
+  "public_leader": {
+    "name": "Isaiah @ Tufa Labs",
+    "score": 119119,
+    "gap": 5026,
+    "instructions_to_pass": 5027,
+    "top1_reached": false,
+    "record": "evals/leaderboard-refresh-20261222T0307Z.json"
+  },
+  "evidence": [
+    "evals/wave133-audit.json",
+    "evals/wave133-bytetraveller-audit.json",
+    "evals/wave133-bytetraveller-peephole.json",
+    "evals/wave133-lns-variant-audit.json",
+    "evals/replay-20261222-wave133.json",
+    "evals/submission-60251812.json",
+    "evals/leaderboard-refresh-20261222T0307Z.json"
+  ]
+}

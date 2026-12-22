@@ -24,8 +24,11 @@
   "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
   "previous_best_submission": "60255258",
   "audit_reports": [
+    "evals/wave134-public-kernel-124135.json",
     "evals/wave135-followup-audit.json",
-    "evals/wave135-followup2-audit.json"
+    "evals/wave135-followup2-audit.json",
+    "evals/wave135-followup3-audit.json",
+    "evals/wave136-lns-rebase-audit.json"
   ],
   "replay_report": "evals/replay-20261222-wave136.json",
   "leaderboard_record": "evals/leaderboard-refresh-20261222T0440Z.json",

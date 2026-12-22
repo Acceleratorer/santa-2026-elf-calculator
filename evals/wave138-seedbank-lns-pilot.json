@@ -1,0 +1,66 @@
+{
+  "source_kernel": "sidhaarthshree/santa-2026-built-from-scratch-synthesizer",
+  "source_notebook": "work/research-frontier/sidhaarth/santa-2026-built-from-scratch-synthesizer.ipynb",
+  "solver_source": "work/research-frontier/sidhaarth/elf_solver.cpp",
+  "solver_source_sha256": "fd01edb220530abd26b979b49a2a2eea096caf57add7f0e0deee0ff13e2a991b",
+  "solver_binary_sha256": "0fb5b31b1ffd64395a38db9228b7f784c24b2d886ee7ca7c932389bdbad369d2",
+  "baseline": "work\\wave137\\staging\\santa-2026-wave137-124134.csv",
+  "baseline_sha256": "9c4cc4e297998cddd8590b399969dafcc5eeae4769106555168f41a36420451e",
+  "candidate_tsv": "work\\research-frontier\\sidhaarth\\pilot-all.tsv",
+  "candidate_sha256": "10bdfcfce768ebce876b12fd589809dca33a5105d79b380f7752491e01bf3b23",
+  "candidate_rows": 15,
+  "unique_candidate_ids": 15,
+  "invalid_rows": [],
+  "strict_updates": [],
+  "instructions_saved": 0,
+  "checkpoints": [
+    {
+      "file": "pilot-0-5.tsv",
+      "runtime_seconds": 244.8,
+      "candidate_count": 5,
+      "sha256": "00fe9136cf7b14eaec9663aabb846b62cfcbf2505bb7df8329fb6de058fe9dec"
+    },
+    {
+      "file": "pilot-5-10.tsv",
+      "runtime_seconds": 264.1,
+      "candidate_count": 5,
+      "sha256": "566b4b801e8e8734a66e88a7a74af405c96a54e055dcf455f4db8fb86f56cc31"
+    },
+    {
+      "file": "pilot-10-15.tsv",
+      "runtime_seconds": 559.0,
+      "candidate_count": 5,
+      "sha256": "d62022d6157940e3bc251a889135d777ecad7ae7d60d9be765bf4fee5c91d581"
+    }
+  ],
+  "total_solver_runtime_seconds": 1067.9,
+  "full_1000_puzzle_replay_valid": true,
+  "full_replay_score": 124134,
+  "merged_csv": "work\\research-frontier\\sidhaarth\\merged-124134.csv",
+  "merged_sha256": "9c4cc4e297998cddd8590b399969dafcc5eeae4769106555168f41a36420451e",
+  "result": "complete_no_update",
+  "submission_made": false,
+  "config": {
+    "threads_per_checkpoint": 5,
+    "range_sizes": [
+      5,
+      5,
+      5
+    ],
+    "rr_iterations": 0,
+    "d2factors": 1,
+    "d2_factor_bits": 20,
+    "alpha": 0.17,
+    "finTop": 200,
+    "leafCap": 96,
+    "allocator_tries": 8,
+    "allocator_climb": 80,
+    "lns_iterations_per_configuration": 24,
+    "lns_group_size": 6,
+    "configs": [
+      "0,11,96,24,0.17",
+      "1,23,96,32,0.20",
+      "4,37,96,40,0.16"
+    ]
+  }
+}

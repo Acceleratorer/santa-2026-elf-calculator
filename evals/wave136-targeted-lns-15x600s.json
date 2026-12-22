@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-22T05:24:28Z",
+  "status": "complete_no_update",
+  "baseline_score": 124135,
+  "baseline_path": "work/wave136/staging/santa-2026-wave136-124135.csv",
+  "baseline_sha256": "b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c",
+  "candidate_count": 15,
+  "seconds_per_candidate": 600,
+  "row_seconds_budget": 9000,
+  "jobs": 12,
+  "resumed_candidates": ["scored_0740", "scored_0505", "scored_0051"],
+  "strict_improvements": 0,
+  "invalid_candidates": 0,
+  "valid": true,
+  "score": 124135,
+  "output_path": "work/wave136/staging/santa-2026-wave136-targeted-unfinished.csv",
+  "output_sha256": "b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c",
+  "engine": "work/native/elfopt.exe",
+  "engine_sha256": "50231372b995f8a39ad639f086bd9177f98c191d77d9c52c266b4ae04e46b49e",
+  "checkpoint_evidence": "evals/lns-runs/wave136-targeted-lns-15x600s/",
+  "replay_command": "PYTHONPATH=src py -3.14 -m elfcalc evaluate work/wave136/staging/santa-2026-wave136-targeted-unfinished.csv"
+}

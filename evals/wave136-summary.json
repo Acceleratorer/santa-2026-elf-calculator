@@ -17,9 +17,25 @@
   "instructions_needed_to_pass": 5017,
   "top1_reached": false,
   "candidate_audit": "evals/wave135-followup-audit.json",
+  "expanded_public_kernel_audit": "evals/wave134-public-kernel-124135.json",
   "negative_refresh_audit": "evals/wave135-followup2-audit.json",
+  "no_new_public_artifacts_audit": "evals/wave135-followup3-audit.json",
   "replay": "evals/replay-20261222-wave136.json",
   "submission": "evals/submission-60256174.json",
   "leaderboard": "evals/leaderboard-refresh-20261222T0440Z.json",
+  "full_native_search": "evals/wave134-native-search-all1000.json",
+  "full_native_rebase_audit": "evals/wave136-lns-rebase-audit.json",
+  "full_native_replay": "evals/replay-20261222-wave136-lns-rebase.json",
+  "targeted_native_search": {
+    "status": "completed_no_update",
+    "candidate_count": 15,
+    "seconds_per_candidate": 600,
+    "jobs": 12,
+    "frontier_score": 124135,
+    "strict_improvements": 0,
+    "valid": true,
+    "output_path": "work/wave136/staging/santa-2026-wave136-targeted-unfinished.csv",
+    "report_path": "evals/wave136-targeted-lns-15x600s.json"
+  },
   "prize_eligibility": "Unresolved for reused public instruction sequences."
 }

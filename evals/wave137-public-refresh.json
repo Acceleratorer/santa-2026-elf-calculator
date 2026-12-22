@@ -1,0 +1,132 @@
+{
+  "checked_at_utc": "2026-12-22T05:28:15Z",
+  "baseline_score": 124135,
+  "baseline_sha256": "b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c",
+  "candidate_files": 9,
+  "unique_candidate_sha256": 5,
+  "candidate_rows": 9000,
+  "invalid_rows": 0,
+  "strict_row_updates": 0,
+  "merged_score": 124135,
+  "valid": true,
+  "artifacts": [
+    {
+      "type": "dataset",
+      "ref": "ishankarnick/santa-2026-frontier-programs",
+      "updated_at_utc": "2026-12-22T05:12:15Z",
+      "score": 124135,
+      "sha256": "bc0c19b7b35b08de413ac99bcd591184c9c8828c16afa16dc9baf48ea7c243ba"
+    },
+    {
+      "type": "kernel",
+      "ref": "banany338/santa-2026-124-424-explained-triwalk-anneal",
+      "run_at_utc": "2026-12-22T05:08:53Z",
+      "score": 124135,
+      "sha256": "2622706db0b39265b3466615a1aa22ead364a16165afffb730d358162eea314a"
+    },
+    {
+      "type": "kernel",
+      "ref": "jakiduy/santa-2026-sota-portfolio-merge-lb-124-795",
+      "run_at_utc": "2026-12-22T05:04:58Z",
+      "score": 124135,
+      "sha256": "83b00885b1888dbaed77326aaeca1e82cbad605635a4a10bc66cd41ecff26797"
+    },
+    {
+      "type": "kernel",
+      "ref": "boruikang/santa-2026-live-intel-frontier-lb-124-135",
+      "run_at_utc": "2026-12-22T05:03:24Z",
+      "score": 124135,
+      "sha256": "bc0c19b7b35b08de413ac99bcd591184c9c8828c16afa16dc9baf48ea7c243ba"
+    },
+    {
+      "type": "kernel",
+      "ref": "proamari/the-elf-calculator-drawn-santa-2026",
+      "run_at_utc": "2026-12-22T05:02:11Z",
+      "score": 124135,
+      "sha256": "c6ece18dda97e4ecf8169ad7362094b6f6c207394f1e0063555b589e0500fd1a"
+    },
+    {
+      "type": "kernel",
+      "ref": "viktorbarbarich/search-animated-in-3blue1brown-style-124-135",
+      "run_at_utc": "2026-12-22T04:49:33Z",
+      "score": 124135,
+      "sha256": "c6ece18dda97e4ecf8169ad7362094b6f6c207394f1e0063555b589e0500fd1a"
+    },
+    {
+      "type": "kernel",
+      "ref": "viktorbarbarich/100k-is-probably-out-of-reach-trying-to-prove-it",
+      "run_at_utc": "2026-12-22T04:47:03Z",
+      "score": 124135,
+      "sha256": "c6ece18dda97e4ecf8169ad7362094b6f6c207394f1e0063555b589e0500fd1a"
+    },
+    {
+      "type": "dataset_programs",
+      "ref": "viktorbarbarich/santa-2026-best-programs-explained",
+      "updated_at_utc": "2026-12-22T04:49:12Z",
+      "file": "best_programs.csv",
+      "score": 124135,
+      "sha256": "c6ece18dda97e4ecf8169ad7362094b6f6c207394f1e0063555b589e0500fd1a"
+    },
+    {
+      "type": "dataset_programs",
+      "ref": "viktorbarbarich/santa-2026-value-graph-lns-programs",
+      "updated_at_utc": "2026-12-22T04:46:42Z",
+      "file": "rescheduled_programs.csv",
+      "score": 124135,
+      "sha256": "a161ef88f9d862914e35abbdf0557161a5e97cdfbe3b493a295e5d30b8c67a4e"
+    }
+  ],
+  "length_only_artifacts": [
+    {
+      "ref": "tuncaymamedov/santa-2026-lengths-tuncaymamedov",
+      "updated_at_utc": "2026-12-22T04:56:05Z",
+      "rows": 1000,
+      "rows_below_incumbent": 0,
+      "sha256": "6ee10f2446b8a77748cfe8680e57373828f8069d0f7a1149f942d4babefd2b7d"
+    }
+  ],
+  "data_only_artifacts": [
+    "boruikang/santa-2026-leaderboard-and-baseline-intel (05:02:54Z; no full program CSV beyond its audited kernel output)"
+  ],
+  "models_checked": [
+    "sanstvqx/elf-difficulty-model (799162; difficulty predictor)",
+    "sefacicek46/santa-2026-elf-calculator-complexity-predictor (797606; difficulty predictor)"
+  ],
+  "solver_relevant_new_models": 0,
+  "solver_relevant_new_discussions": 0,
+  "late_kernel_refresh": {
+    "report": "evals/wave137-late-kernel-audit.json",
+    "candidate_files": 5,
+    "unique_candidate_sha256": 4,
+    "candidate_rows": 5000,
+    "invalid_rows": 0,
+    "strict_row_updates": 1,
+    "frontier_score": 124135,
+    "score": 124134,
+    "valid": true,
+    "output_path": "work/wave137/staging/santa-2026-wave137-124134.csv",
+    "output_sha256": "9c4cc4e297998cddd8590b399969dafcc5eeae4769106555168f41a36420451e",
+    "changed_puzzle": "scored_0900",
+    "previous_instructions": 146,
+    "instructions": 145,
+    "equivalent_best_sources": [
+      "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-134",
+      "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-134",
+      "avazaku/elf-calc-register-pressure-search",
+      "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-134"
+    ],
+    "distinct_short_row_programs": 2,
+    "row_program_sha256": [
+      "7149dc0f876c14b60143577c6152c758886bf33dbfd5c155cf9913f50d1146f6",
+      "dd713ae56df068c54c007f181c904b6cbecd5832d4de0e623b49951c1dea7027"
+    ],
+    "stale_outputs": [
+      "ghazarosbarseghyan91/santa-2026-verified-merge (latest CSV from 04:18 UTC)",
+      "leoprovorov/engine-race-triwalk-vs-value-set-lns (latest CSV from 04:13 UTC)",
+      "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-134 (latest CSV from 2026-12-13)"
+    ]
+  },
+  "public_refresh_root": "work/wave137/",
+  "audit_method": "Every complete candidate portfolio was exact-evaluated on all 1,000 puzzles and rowwise merged only when a valid candidate was strictly shorter than the 124135 incumbent.",
+  "top1_reached": false
+}

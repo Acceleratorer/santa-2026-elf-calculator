@@ -443,3 +443,9 @@ Across the 14:24–14:55 refreshes, 25 new candidate paths contained 17 new uniq
 - [Alex Chilton — Santa 2026 Rudolph programs](https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs) — later refreshes supplied `scored_0303` 190→189 and `scored_0328` 197→196.
 - [Evgen Dvorkin — Santa 2026 Arithmetic Program Atlas](https://www.kaggle.com/datasets/evgendvorkin/santa-2026-arithmetic-program-atlas) and [Raunak Dey — Santa 2026 Solver](https://www.kaggle.com/datasets/raunakdey07/santa-2026-solver) were included in the post-frontier audit; the 406-file wave yielded no strict update beyond 125,048.
 - The exact-valid merges, three Kaggle submissions, and the negative control are recorded in [`evals/live-refresh-20261208-final.json`](../evals/live-refresh-20261208-final.json); raw downloads stay outside Git under `work/`.
+
+## 2026-12-22 Wave137–138
+
+- [Alex Chilton — Rudolph the Red-Nosed Register Allocator](https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator) — refreshed public output exact-audited in Wave138; nine strict one-instruction rows contributed to the 124,125 portfolio. Local output and hash evidence are in `evals/wave138-public-kernel-audit.json`.
+- [Sidhaarth Shree — Santa 2026 Built From Scratch Synthesizer](https://www.kaggle.com/code/sidhaarthshree/santa-2026-built-from-scratch-synthesizer) — public warm-start/seedbank solver source recovered for a local 15-row LNS pilot. The Wave138 checkpoints are kept outside Git under `work/research-frontier/sidhaarth/`; the pilot's results are recorded in the Wave138 evaluation files.
+- [Kaggle discussion — Engines dry up on the polished frontier](https://www.kaggle.com/competitions/santa-2026/discussion/763764) — reference for trying alternate starting trajectories and treating the 48-register boundary as a remaining search direction.

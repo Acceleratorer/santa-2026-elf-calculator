@@ -1,19 +1,19 @@
 # Optimizer directions
 
-## Current state — 2026-12-22 (Wave136)
+## Current state — 2026-12-22 (Wave138)
 
-- Exact-valid frontier: **124,135**; Kaggle submission **60256174** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c`.
-- Wave136's fresh Gamerd Triwalk artifact saved one instruction on `scored_0989`. The following seven-file/7,000-row public refresh found no additional strict row; keep Wave136 as the current frontier.
-- The 04:40 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving **5,016** instructions between the local frontier and first place. At least **5,017** more must be saved to pass; top 1 is not reached.
-- A 1,000-row native cut-regrow run is active with 12 workers, 30 seconds per row, from the 124,139 base. Rebase its output against 124,136 and exact-replay all 1,000 rows before accepting updates.
+- Exact-valid frontier: **124,125**; Kaggle submission **60284027** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2`.
+- Wave138 exact-audited 21 unique portfolios (18 new outputs plus three prior controls) and accepted nine valid one-instruction reductions from Alex Chilton's register allocator.
+- The 16:06 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving **5,006** instructions between the local frontier and first place. At least **5,007** more must be saved to pass; top 1 is not reached.
+- The 15-row Sidhaarth seedbank/LNS pilot completed three configurations in 1,067.9 seconds with zero strict updates; its full replay remained byte-identical at its 124,134 input. Wave139 is testing a different constructor with register-pressure-aware compilation. Preserve source attribution if public candidates are used.
 - Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved. Preserve source attribution and make no eligibility claim.
-- Evidence: `evals/wave136-summary.json`, `evals/wave135-followup-audit.json`, `evals/wave135-followup2-audit.json`, `evals/replay-20261222-wave136.json`, `evals/submission-60256174.json`, and `evals/leaderboard-refresh-20261222T0440Z.json`.
+- Evidence: `evals/wave138-summary.json`, `evals/wave138-public-kernel-audit.json`, `evals/wave138-seedbank-lns-pilot.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, and `evals/leaderboard-refresh-20261222T1603Z.json`.
 
 ### Next work
 
-1. Finish and rebase the active full-native search against the 124,136 frontier; keep any strict candidate only after exact replay.
-2. Continue refreshing newly published public kernels, datasets, models, and discussions. Repeated refreshes have reproduced the 124,136 frontier, so require new artifact versions or program bytes before repeating them.
-3. Prioritize a structurally different value-generation or cross-target synthesis method, including target-group sharing and register-pressure-aware scheduling. Use a held-out hard panel before scaling.
+1. Continue the Wave139 standalone allocator and fresh-public-output audits; validate every accepted row against 124,125 and replay the full portfolio before submission.
+2. Prioritize a structurally different value-generation or cross-target synthesis method, including target-group sharing and register-pressure-aware scheduling. Use a held-out hard panel before scaling.
+3. Require new run timestamps or program bytes before repeating public audits.
 4. Refresh the live leaderboard before each submission decision. Keep exact replay over all 1,000 puzzles as the submission gate.
 
 ## Previous state — 2026-12-21 (Wave122)

@@ -1,0 +1,63 @@
+{
+  "wave": 137,
+  "checked_at_utc": "2026-12-22T05:49:15Z",
+  "previous_score": 124135,
+  "score": 124134,
+  "strict_row_updates": 1,
+  "instructions_saved": 1,
+  "valid": true,
+  "output_path": "work/wave137/staging/santa-2026-wave137-124134.csv",
+  "output_sha256": "9c4cc4e297998cddd8590b399969dafcc5eeae4769106555168f41a36420451e",
+  "changed_puzzles": [
+    {
+      "id": "scored_0900",
+      "previous_instructions": 146,
+      "instructions": 145,
+      "sources": [
+        "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-134",
+        "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-134",
+        "avazaku/elf-calc-register-pressure-search",
+        "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-134"
+      ]
+    }
+  ],
+  "public_refresh": "evals/wave137-public-refresh.json",
+  "late_kernel_audit": "evals/wave137-late-kernel-audit.json",
+  "replay": "evals/replay-20261222-wave137.json",
+  "submission": "evals/submission-60258732.json",
+  "leaderboard": "evals/leaderboard-refresh-20261222T0547Z.json",
+  "submission_id": "60258732",
+  "submission_status": "COMPLETE",
+  "submission_score": 124134,
+  "leaderboard_score": 119119,
+  "leaderboard_team": "Isaiah @ Tufa Labs",
+  "verified_gap_to_top1": 5015,
+  "instructions_needed_to_pass": 5016,
+  "top1_reached": false,
+  "completed_searches": [
+    {
+      "method": "native cut-regrow",
+      "candidates": 15,
+      "seconds_per_candidate": 600,
+      "strict_updates": 0,
+      "report": "evals/wave136-targeted-lns-15x600s.json"
+    },
+    {
+      "method": "fresh public portfolios",
+      "candidate_portfolios": 14,
+      "strict_updates": 1,
+      "report": "evals/wave137-late-kernel-audit.json"
+    }
+  ],
+  "seedbank_lns_pilot": {
+    "status": "completed_no_update",
+    "source": "Sidhaarth Shree elf_solver.cpp (Apache-2.0; bundled in public Kaggle lineage artifacts)",
+    "candidate_count": 15,
+    "configurations": 3,
+    "base_score": 124134,
+    "strict_updates": 0,
+    "runtime_seconds": 1067.9,
+    "result_report": "evals/wave138-seedbank-lns-pilot.json"
+  },
+  "prize_eligibility": "Unresolved for reused public instruction sequences."
+}

@@ -3,13 +3,13 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-22 (Wave136)
+## Current verified frontier — 2026-12-22 (Wave138)
 
-The best exact-valid portfolio is **124,135 instructions** across all 1,000 scored puzzles. Wave134 and Wave135's public refreshes saved nine instructions; Wave136's fresh Triwalk kernel found one more strict row improvement. Full exact replay passed; SHA-256 is `b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c`. A broader 1,000-puzzle native search remains active and will be rebased against this frontier.
+The best exact-valid portfolio is **124,125 instructions** across all 1,000 scored puzzles. Wave138's fresh public-kernel audit shortened nine rows by one instruction each, all from Alex Chilton's register-allocator output. Full exact replay passed at SHA-256 `3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2`. Kaggle submission **60284027** is COMPLETE at **124,125**, matching the replay.
 
-Kaggle submission **60256174** is COMPLETE at **124,135**, matching the replay. The 04:40 UTC leaderboard snapshot has `Isaiah @ Tufa Labs` first at **119,119**: the gap is **5,016**, and **5,017** savings are needed to pass. Top 1 is not reached. Prize eligibility for reused public instruction sequences remains unresolved.
+The 16:06 UTC leaderboard snapshot has `Isaiah @ Tufa Labs` first at **119,119**: the gap is **5,006**, and **5,007** savings are needed to pass. Top 1 is not reached. A separate Sidhaarth seedbank/LNS search exact-checked all 15 hard-panel rows with no strict update in 1,067.9 seconds. Prize eligibility for reused public instruction sequences remains unresolved.
 
-Evidence: `evals/wave136-summary.json`, `evals/wave135-followup-audit.json`, `evals/replay-20261222-wave136.json`, `evals/submission-60256174.json`, `evals/leaderboard-refresh-20261222T0440Z.json`, and `evals/current-baseline.json`.
+Evidence: `evals/wave138-summary.json`, `evals/wave138-public-kernel-audit.json`, `evals/wave138-seedbank-lns-pilot.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, `evals/leaderboard-refresh-20261222T1603Z.json`, and `evals/current-baseline.json`.
 
 ## Previous verified frontier — 2026-12-21 (Wave129)
 

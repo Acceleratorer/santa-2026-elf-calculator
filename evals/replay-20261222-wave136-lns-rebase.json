@@ -1,0 +1,10 @@
+{
+  "checked_at_utc": "2026-12-22T04:52:53Z",
+  "command": "PYTHONPATH=src py -3.14 -m elfcalc evaluate work/wave136/staging/santa-2026-wave136-lns-rebased.csv",
+  "competition": "santa-2026",
+  "puzzle_count": 1000,
+  "valid": true,
+  "total_instructions": 124135,
+  "output_path": "work/wave136/staging/santa-2026-wave136-lns-rebased.csv",
+  "output_sha256": "b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c"
+}

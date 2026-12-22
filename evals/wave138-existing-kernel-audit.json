@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-12-22T15:34:26Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "9c4cc4e297998cddd8590b399969dafcc5eeae4769106555168f41a36420451e",
+  "frontier_path": "work/wave137/staging/santa-2026-wave137-124134.csv",
+  "frontier_score": 124134,
+  "candidate_files_unique": 3,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave137/kernels-newest/prvsiyan-0546/submission.csv",
+      "sha256": "48f640582c4d6759c4dba7655cd1f0fe1be3c9b6a3bad495ab617db55cb2bc82"
+    },
+    {
+      "path": "work/wave137/kernels-newest/viktor-search-0543/submission.csv",
+      "sha256": "2d23718c3a2544d59b31541a2baa8c882af6f83204234674934f6cc665700ec2"
+    },
+    {
+      "path": "work/wave137/kernels-newest/prvsiyan-0546/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124134,
+  "valid": true,
+  "output_path": "work/wave138/staging/santa-2026-wave138-existing-kernels.csv",
+  "output_sha256": "9c4cc4e297998cddd8590b399969dafcc5eeae4769106555168f41a36420451e",
+  "changes": []
+}

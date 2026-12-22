@@ -1,23 +1,38 @@
-## Current status — 2026-12-22 04:40 UTC
+## Current status — 2026-12-22 16:06 UTC
 
-- Exact-valid frontier: **124,135** instructions over 1,000 puzzles; SHA-256 `b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c`.
-- Wave136 found one strict row and lowered the Wave135 frontier from 124,136 to 124,135. Submission **60256174** is COMPLETE at 124,135, matching full replay.
-- `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **5,016-instruction** gap; **5,017** savings are needed to pass. Top 1 is not reached.
-- A 1,000-row native cut-regrow pass is still running from the 124,139 input; rebase its output against 124,135 before accepting any rows.
-- Evidence: `evals/wave136-summary.json`, `evals/replay-20261222-wave136.json`, `evals/submission-60256174.json`, and `evals/leaderboard-refresh-20261222T0440Z.json`.
+- Exact-valid frontier: **124,125** instructions over 1,000 puzzles; SHA-256 `3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2`.
+- Wave138 shortened nine rows by one instruction each. Submission **60284027** is COMPLETE at 124,125, matching full replay.
+- `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **5,006-instruction** gap; **5,007** savings are needed to pass. Top 1 is not reached.
+- The Sidhaarth seedbank/LNS pilot exact-checked all 15 hard-panel rows in 1,067.9 seconds with no strict update.
+- Evidence: `evals/wave138-summary.json`, `evals/wave138-public-kernel-audit.json`, `evals/wave138-seedbank-lns-pilot.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, and `evals/leaderboard-refresh-20261222T1603Z.json`.
+
+## M85 — Wave138 public frontier and submission · complete; nine-instruction gain
+
+- An exact audit of 21 unique portfolios (18 new outputs and three controls) found nine one-instruction reductions in Alex Chilton's allocator output, lowering 124,134 to **124,125**.
+- Full replay passed all 1,000 puzzles. Submission **60284027** completed at 124,125.
+- The 15:53 UTC leader is at 119,119; 5,006 instructions separate the frontier and first place, so 5,007 savings are needed to pass.
+- The Sidhaarth seedbank/LNS pilot exact-checked all 15 rows in 1,067.9 seconds and found no strict update.
+- Evidence: Wave138 audit, replay, submission, and leaderboard records under `evals/`.
+
+## M84 — Wave137 fresh public update and submission · complete; one-instruction gain
+
+- Fresh Goodpjw, Omralinov, Avazaku, and Sefa kernels converged on a strict exact-valid reduction on `scored_0900` (146→145), lowering the frontier from **124,135** to **124,134**.
+- Fourteen fresh portfolio CSVs were audited across the early and late refreshes. Submission **60258732** completed at 124,134 after full exact replay.
+- The 05:48 UTC leader is at 119,119; 5,015 instructions separate the frontier and first place, so 5,016 savings are needed to pass.
+- Evidence: Wave137 public and late-kernel audits, exact replay, submission record, and leaderboard refresh under `evals/`.
 
 ## M83 — Wave136 fresh Triwalk update and submission · complete; one-instruction gain
 
 - Gamerd Singhvi's fresh Triwalk kernel shortened `scored_0989` from 75 to 74 instructions, lowering the exact-valid frontier from 124,136 to **124,135**.
 - Submission **60256174** completed at 124,135. The current gap to the 119,119 leader is **5,016**; 5,017 more instructions must be saved to pass.
-- The broader native search is ongoing. Rebase its final output against 124,135 and exact-replay all 1,000 puzzles before accepting updates.
+- The broad native search, its 124,135 rebase, and targeted 15-row search found no update. The targeted search used 600 seconds per row.
 - Evidence: Wave136 audit, replay, submission, and leaderboard records under `evals/`.
 
 ## M82 — Wave135 public refresh and submission · complete; three-instruction gain
 
 - Two exact-valid row improvements lowered the Wave134 frontier from 124,139 to **124,136**. A public CSV sweep of 64 files/31,843 rows and an independent 16-file/16,000-row kernel refresh reproduced the same rows.
 - Submission **60255258** completed at 124,136; the current gap to the 119,119 leader is **5,017** instructions. Top 1 is not reached.
-- The 1,000-row native search remains in progress; rebase against 124,136 and replay all rows before accepting any result.
+- The broad 1,000-row native pass found no update; a targeted follow-up is running. Exact-replay any result against the current 124,135 frontier.
 - Evidence: Wave135 summary, audit, replay, submission, and leaderboard records under `evals/`.
 
 ## M81 — Wave134 public refresh and submission · complete; six-instruction gain

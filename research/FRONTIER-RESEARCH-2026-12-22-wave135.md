@@ -21,6 +21,18 @@ Kaggle CLI at 04:19 UTC showed `Isaiah @ Tufa Labs` first at **119,119**. The
 current gap is **5,017** instructions; at least **5,018** more must be saved to
 pass. The latest submission is not at top 1.
 
+## Leader artifact search
+
+The first-party [Kaggle profile for `pressman1`](https://www.kaggle.com/pressman1)
+is named Isaiah Pressman/IsaiahP and lists Tufa Labs in its bio. This is a
+likely match for the `Isaiah @ Tufa Labs` leaderboard team, but the CLI does not
+expose a team roster, so the identity link is not confirmed. Kaggle CLI queries
+for kernels, datasets, and models under `pressman1` returned `Not found`, `No
+datasets found`, and `No models found`; the profile page itself lists Code and
+Datasets, so those query results are not proof that the account has no public
+artifacts. They only show that the queried listing endpoints did not surface a
+Santa solver artifact. Raw query outputs remain under ignored `work/wave134/`.
+
 ## Search in progress
 
 A native cut-regrow pass is searching all 1,000 rows for 30 seconds per row
@@ -32,5 +44,5 @@ both 120×120-second and 160×60-second runs produced zero improvements.
 The Wave134 refreshed-public audit found two rows after its initial harvest,
 so future work should refresh new dataset or kernel versions and exact-audit
 their program bytes before spending more time on the same search neighborhood.
-Leader artifact availability remains unconfirmed; the current best public
-submission belongs to Isaiah @ Tufa Labs.
+No leader solver artifact has been found through the current public-index
+queries. Treat that as an unresolved search rather than proof of absence.

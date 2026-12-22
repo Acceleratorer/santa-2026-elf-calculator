@@ -1,0 +1,165 @@
+{
+  "checked_at_utc": "2026-12-22T15:46:37Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "9c4cc4e297998cddd8590b399969dafcc5eeae4769106555168f41a36420451e",
+  "frontier_path": "work/wave137/staging/santa-2026-wave137-124134.csv",
+  "frontier_score": 124134,
+  "candidate_files_unique": 21,
+  "new_candidate_files": 18,
+  "historical_control_files": 3,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave137/kernels-newest/prvsiyan-0546/submission.csv",
+      "sha256": "48f640582c4d6759c4dba7655cd1f0fe1be3c9b6a3bad495ab617db55cb2bc82"
+    },
+    {
+      "path": "work/wave137/kernels-newest/viktor-search-0543/submission.csv",
+      "sha256": "2d23718c3a2544d59b31541a2baa8c882af6f83204234674934f6cc665700ec2"
+    },
+    {
+      "path": "work/wave137/kernels-newest/prvsiyan-0546/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/akibshaikh07__santa-2026-124-137-every-instruction-counts/submission.csv",
+      "sha256": "6e4025fecf7c478df44e4f43d3e3055daa3b6c0674b066008ea66b281d6170ac"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/alexchilton__rudolph-the-red-nosed-register-allocator/submission.csv",
+      "sha256": "9b23a5ea3cebea79c20309a920234338d5b6cf69f95523ca6fc25d91795ebe5c"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/boruikang__santa-2026-live-intel-frontier-lb-124-125/submission.csv",
+      "sha256": "25a6e96e1d48132f8408a2e73f2c3d7026165838ccc81e1e4fefa12a2219f58c"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/caseyjpn20261126__santa-2026-lb-124-132-verified-reproduction/submission.csv",
+      "sha256": "1bdad302a21f667cd2e05765e6d22dbc8c72c9e4041f2d7f911d310f906d9763"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/dennis6886__santa-2026-elf-calculator-public-merge/submission.csv",
+      "sha256": "706d655b0675a6e6d6c019f1d48af6e0e4a3061d32fc0d74ed20751dbba97141"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/evgendvorkin__santa-2026-inside-the-elf-s-calculator/submission.csv",
+      "sha256": "c89e00fd3ad0b7231895e0a16e2bfc43ada0192a88111e49f5f40922c7e22a0f"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/farshidamira__opprime-six-public-programs-in-1-place/submission.csv",
+      "sha256": "44112c79499ad84e0462be18831d256928f5c733e774b594937d8e03ad72aea3"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/gamerdsinghvi__santa-2026-triwalk-live-annealing-lb-124-125/submission.csv",
+      "sha256": "31d4b9a37d442c629ecd5a6ecd6248b072b31b5e82807ac8fa35e096d64ccae0"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/ghazarosbarseghyan91__santa-2026-error-chunk-merge/submission.csv",
+      "sha256": "0783aa7dae695cf0d27e5932f09b389bd5db476c4c8d4979d6bfcbaf036de724"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/goodpjw2008__santa-2026-gap-guided-gpu-rebuild-lb-124-125/submission_live_merge.csv",
+      "sha256": "c033e178520cafde98df987f456e2f3eee6f79facb44007d57dc5641697c950b"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/jinusun__santa-2026-lb-124-125-register-wall-atlas/submission.csv",
+      "sha256": "c86302acb10f48d6b59eed3967c4ae8788463360972595e1b73584c6ab24f870"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/leoprovorov__cut-regrow-value-set-search-santa-2026/submission.csv",
+      "sha256": "e05dca187b34ab937ad769a159ee4ac0f27b0f0f85295bf17f040779c9b1d709"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/leoprovorov__engine-race-triwalk-vs-value-set-lns/submission.csv",
+      "sha256": "db2db64f162bdd9a019baf8597c2fa18d85045c9f0f4f2e87a6a51edaca9e91f"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/lucifer19__santa-2026-the-elf-calculator-x-ray/submission.csv",
+      "sha256": "89a94e32ea2368edf5bc1d807187c16895ab42601200dc10b9df4846e3fdacd1"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/proamari__the-elf-calculator-drawn-santa-2026/submission.csv",
+      "sha256": "b100d595fe186d49fcc535393bd314d42f0bc9dd7d6bd7a0ea1dc5e10367cbdc"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/prvsiyan__santa-is-not-happy/submission.csv",
+      "sha256": "3b4e7249b61d0b188d538c90057fc3b56a25ae3330522ad3b471b4778fd533ed"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/ramprasadatluri__santa-2026-parallel-triwalk-lns-optimizer/submission.csv",
+      "sha256": "9869a8886055ad24c874527bf3e7789f4f583fa538252c6da0a895b60ce97d6c"
+    },
+    {
+      "path": "work/wave138/agent-audit-kernels/sefacicek46__santa-2026-hyperwalk-pollard-rho-lb-124-125/submission.csv",
+      "sha256": "9760275963287693d391831369252243a4e7f7dfa80eca9efd0779ccbe11ab60"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/wave138/agent-audit-kernels/lucifer19__santa-2026-the-elf-calculator-x-ray/cone_resolve_programs.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    }
+  ],
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 9,
+  "score": 124125,
+  "valid": true,
+  "output_path": "work/wave138/staging/santa-2026-wave138-public-audit.csv",
+  "output_sha256": "3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2",
+  "changes": [
+    {
+      "puzzle_id": "scored_0081",
+      "previous_instructions": 110,
+      "instructions": 109,
+      "source": "work/wave138/agent-audit-kernels/alexchilton__rudolph-the-red-nosed-register-allocator/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0176",
+      "previous_instructions": 97,
+      "instructions": 96,
+      "source": "work/wave138/agent-audit-kernels/alexchilton__rudolph-the-red-nosed-register-allocator/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0224",
+      "previous_instructions": 167,
+      "instructions": 166,
+      "source": "work/wave138/agent-audit-kernels/alexchilton__rudolph-the-red-nosed-register-allocator/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0299",
+      "previous_instructions": 87,
+      "instructions": 86,
+      "source": "work/wave138/agent-audit-kernels/alexchilton__rudolph-the-red-nosed-register-allocator/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0502",
+      "previous_instructions": 150,
+      "instructions": 149,
+      "source": "work/wave138/agent-audit-kernels/alexchilton__rudolph-the-red-nosed-register-allocator/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0504",
+      "previous_instructions": 163,
+      "instructions": 162,
+      "source": "work/wave138/agent-audit-kernels/alexchilton__rudolph-the-red-nosed-register-allocator/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0660",
+      "previous_instructions": 159,
+      "instructions": 158,
+      "source": "work/wave138/agent-audit-kernels/alexchilton__rudolph-the-red-nosed-register-allocator/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0839",
+      "previous_instructions": 158,
+      "instructions": 157,
+      "source": "work/wave138/agent-audit-kernels/alexchilton__rudolph-the-red-nosed-register-allocator/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0861",
+      "previous_instructions": 146,
+      "instructions": 145,
+      "source": "work/wave138/agent-audit-kernels/alexchilton__rudolph-the-red-nosed-register-allocator/submission.csv"
+    }
+  ]
+}

@@ -14,4 +14,4 @@ The public [Sidhaarth Shree synthesizer kernel](https://www.kaggle.com/code/sidh
 
 ## Frontier direction
 
-The Kaggle discussion [“Engines dry up on the polished frontier — what actually moves you below it?”](https://www.kaggle.com/competitions/santa-2026/discussion/763764) highlights a shift from polishing the shared program skeleton toward distinct starting trajectories and the 48-register allocation boundary. The tested seedbank basin has now plateaued; Wave139 explores a different constructor and register-pressure repair route.
+The community discussion [Santa 2026 discussion 766739](https://www.kaggle.com/competitions/santa-2026/discussion/766739) reports that longer LNS, public-value CP-SAT recombination, and large portfolio merges did not beat the frontier. It points to selecting different intermediate values as an open direction; it does not provide a reproducible winning solver. Wave139 tests a standalone allocator polish route, then records whether it finds anything beyond 124,125.

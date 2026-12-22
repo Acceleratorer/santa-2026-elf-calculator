@@ -1,18 +1,18 @@
 # Optimizer directions
 
-## Current state — 2026-12-22 (Wave138)
+## Current state — 2026-12-22 (Wave139)
 
 - Exact-valid frontier: **124,125**; Kaggle submission **60284027** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2`.
 - Wave138 exact-audited 21 unique portfolios (18 new outputs plus three prior controls) and accepted nine valid one-instruction reductions from Alex Chilton's register allocator.
-- The 16:06 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving **5,006** instructions between the local frontier and first place. At least **5,007** more must be saved to pass; top 1 is not reached.
-- The 15-row Sidhaarth seedbank/LNS pilot completed three configurations in 1,067.9 seconds with zero strict updates; its full replay remained byte-identical at its 124,134 input. Wave139 is testing a different constructor with register-pressure-aware compilation. Preserve source attribution if public candidates are used.
+- The 16:25 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving **5,006** instructions between the local frontier and first place. At least **5,007** more must be saved to pass; top 1 is not reached.
+- Wave138's 15-row Sidhaarth seedbank/LNS pilot and Wave139's 15-row standalone register-polish pilot both found zero strict updates. Wave139 also audited two new complete public portfolios; neither improved 124,125. The leader's CSV is inaccessible (403), and no reproducible solver artifact was found.
 - Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved. Preserve source attribution and make no eligibility claim.
-- Evidence: `evals/wave138-summary.json`, `evals/wave138-public-kernel-audit.json`, `evals/wave138-seedbank-lns-pilot.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, and `evals/leaderboard-refresh-20261222T1603Z.json`.
+- Evidence: `evals/wave139-summary.json`, `evals/wave139-public-kernel-audit.json`, `evals/wave139-register-polish-pilot.json`, `evals/wave139-leader-trace.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, and `evals/leaderboard-refresh-20261222T1623Z.json`.
 
 ### Next work
 
-1. Continue the Wave139 standalone allocator and fresh-public-output audits; validate every accepted row against 124,125 and replay the full portfolio before submission.
-2. Prioritize a structurally different value-generation or cross-target synthesis method, including target-group sharing and register-pressure-aware scheduling. Use a held-out hard panel before scaling.
+1. Change the constructed intermediate-value set or whole-program starting trajectory; do not repeat the completed seedbank settings or standalone incumbent polish.
+2. Use a held-out hard panel to test distinct value-generation methods and cross-target sharing before scaling.
 3. Require new run timestamps or program bytes before repeating public audits.
 4. Refresh the live leaderboard before each submission decision. Keep exact replay over all 1,000 puzzles as the submission gate.
 

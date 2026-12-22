@@ -7,9 +7,9 @@ portfolios, and rebuilding the shortest valid program for each puzzle.
 
 The best exact-valid portfolio is **124,125 instructions** across all 1,000 scored puzzles. Wave138's fresh public-kernel audit shortened nine rows by one instruction each, all from Alex Chilton's register-allocator output. Full exact replay passed at SHA-256 `3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2`. Kaggle submission **60284027** is COMPLETE at **124,125**, matching the replay.
 
-The 16:06 UTC leaderboard snapshot has `Isaiah @ Tufa Labs` first at **119,119**: the gap is **5,006**, and **5,007** savings are needed to pass. Top 1 is not reached. A separate Sidhaarth seedbank/LNS search exact-checked all 15 hard-panel rows with no strict update in 1,067.9 seconds. Prize eligibility for reused public instruction sequences remains unresolved.
+The 16:25 UTC leaderboard snapshot has `Isaiah @ Tufa Labs` first at **119,119**: the gap is **5,006**, and **5,007** savings are needed to pass. Top 1 is not reached. Wave139's public audit and 15-row register-polish pilot found no strict updates; the merged portfolio still exactly replays at 124,125. Prize eligibility for reused public instruction sequences remains unresolved.
 
-Evidence: `evals/wave138-summary.json`, `evals/wave138-public-kernel-audit.json`, `evals/wave138-seedbank-lns-pilot.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, `evals/leaderboard-refresh-20261222T1603Z.json`, and `evals/current-baseline.json`.
+Evidence: `evals/wave138-summary.json`, `evals/wave138-public-kernel-audit.json`, `evals/wave138-seedbank-lns-pilot.json`, `evals/wave139-summary.json`, `evals/wave139-public-kernel-audit.json`, `evals/wave139-register-polish-pilot.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, `evals/leaderboard-refresh-20261222T1623Z.json`, and `evals/current-baseline.json`.
 
 ## Previous verified frontier — 2026-12-21 (Wave129)
 

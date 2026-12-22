@@ -1,10 +1,18 @@
-## Current status — 2026-12-22 16:06 UTC
+## Current status — 2026-12-22 16:25 UTC
 
 - Exact-valid frontier: **124,125** instructions over 1,000 puzzles; SHA-256 `3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2`.
 - Wave138 shortened nine rows by one instruction each. Submission **60284027** is COMPLETE at 124,125, matching full replay.
 - `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **5,006-instruction** gap; **5,007** savings are needed to pass. Top 1 is not reached.
 - The Sidhaarth seedbank/LNS pilot exact-checked all 15 hard-panel rows in 1,067.9 seconds with no strict update.
-- Evidence: `evals/wave138-summary.json`, `evals/wave138-public-kernel-audit.json`, `evals/wave138-seedbank-lns-pilot.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, and `evals/leaderboard-refresh-20261222T1603Z.json`.
+- Wave139's fresh public audit and 15-row standalone register-polish pilot also found no strict update; exact full replay remained 124,125.
+- Evidence: `evals/wave138-summary.json`, `evals/wave138-public-kernel-audit.json`, `evals/wave138-seedbank-lns-pilot.json`, `evals/wave139-summary.json`, `evals/wave139-public-kernel-audit.json`, `evals/wave139-register-polish-pilot.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, and `evals/leaderboard-refresh-20261222T1623Z.json`.
+
+## M86 — Wave139 public refresh and allocator pilot · complete; no score change
+
+- Two fresh complete public portfolios and 15 standalone allocator-polish candidates were valid and found no strict reduction from 124,125.
+- The merged output replayed all 1,000 puzzles at 124,125 with the same hash. No new submission was made; **60284027** remains the best submitted portfolio.
+- The current leader remains at 119,119, leaving a 5,006-instruction gap and requiring 5,007 savings to pass. Its submission CSV returned 403 and no public solver artifact was found.
+- Evidence: Wave139 public audit, allocator pilot, leader trace, and leaderboard snapshot in `evals/`.
 
 ## M85 — Wave138 public frontier and submission · complete; nine-instruction gain
 

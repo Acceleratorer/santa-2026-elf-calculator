@@ -35,11 +35,12 @@ The 124,139 result closes only six points of the current 5,020-point gap.
 
 ## Research implications
 
-The [community discussion on compute and algorithm choice](https://www.kaggle.com/competitions/santa-2026/discussion/763764)
-argues that repeatedly annealing the same starting skeleton plateaus. It
-recommends cold/high-headroom puzzles, structurally different seeds, and
-register-pressure repair; contributors report that breaking a shared
-dependency hub can sometimes remove 4–8 instructions at once. Treat these as
+In the comments on [Ehan Mallick's compute-and-algorithm discussion](https://www.kaggle.com/competitions/santa-2026/discussion/763764),
+Hillside Collective argues that repeatedly annealing the same starting
+skeleton plateaus. The comment recommends cold/high-headroom puzzles,
+structurally different seeds, and register-pressure repair; it reports that
+breaking a shared dependency hub can sometimes remove 4–8 instructions at
+once. Treat these as
 hypotheses to test, not guaranteed gains.
 
 Name searches for team 17399636 / `Isaiah @ Tufa Labs`, `119119`, `Isaiah`, and

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T16:06:25Z",
+  "checked_at_utc": "2026-12-22T16:25:12Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 124125,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave138-summary.json",
+  "latest_refresh": "evals/wave139-summary.json",
   "current_frontier": {
     "score": 124125,
     "output_path": "work/wave138/staging/santa-2026-wave138-public-audit.csv",
@@ -22,7 +22,9 @@
       "evals/replay-20261222-wave138.json",
       "evals/submission-60284027.json",
       "evals/leaderboard-refresh-20261222T1550Z.json",
-      "evals/wave138-summary.json"
+      "evals/wave138-summary.json",
+      "evals/wave139-summary.json",
+      "evals/wave139-public-kernel-audit.json"
     ]
   },
   "latest_submission": {
@@ -64,9 +66,9 @@
     "verified_gap": 5006,
     "instructions_needed_to_pass": 5007,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261222T1603Z.json",
-    "checked_at_utc": "2026-12-22T16:06:25Z",
-    "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-22T16:06 UTC."
+    "record": "evals/leaderboard-refresh-20261222T1623Z.json",
+    "checked_at_utc": "2026-12-22T16:25:12Z",
+    "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-22T16:25 UTC."
   },
   "public_candidate_replays": [
     {
@@ -2505,7 +2507,7 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-22T16:06:25Z",
+    "checked_at_utc": "2026-12-22T16:25:12Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI 2.2.5",
     "top5": [
@@ -2541,7 +2543,7 @@
     "gap_to_verified_local": 5006,
     "instructions_needed_to_pass": 5007,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261222T1603Z.json"
+    "record": "evals/leaderboard-refresh-20261222T1623Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -3802,10 +3804,10 @@
     "noncsv_programs": "evals/noncsv-program-audit-20261202.json",
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
-  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261222T1603Z.json",
+  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261222T1623Z.json",
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261222T1603Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261222T1623Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -5358,5 +5360,17 @@
     "seedbank_pilot_status": "15 rows exact-checked; completed with no strict update",
     "seedbank_pilot": "evals/wave138-seedbank-lns-pilot.json",
     "top1_reached": false
+  },
+  "latest_wave139": {
+    "summary": "evals/wave139-summary.json",
+    "public_audit": "evals/wave139-public-kernel-audit.json",
+    "register_polish_pilot": "evals/wave139-register-polish-pilot.json",
+    "leader_trace": "evals/wave139-leader-trace.json",
+    "leaderboard": "evals/leaderboard-refresh-20261222T1623Z.json",
+    "score": 124125,
+    "strict_row_updates": 0,
+    "top1_reached": false,
+    "current_best_submission": "60284027",
+    "new_submission_made": false
   }
 }

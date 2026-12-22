@@ -1,0 +1,32 @@
+{
+  "wave": 139,
+  "checked_at_utc": "2026-12-22T16:25:12Z",
+  "previous_score": 124125,
+  "score": 124125,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "valid": true,
+  "output_sha256": "3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2",
+  "public_audit": "evals/wave139-public-kernel-audit.json",
+  "register_polish_pilot": {
+    "method": "Alex Chilton standalone value-DAG rebuild, ruin/recreate, and farthest-next-use allocation",
+    "candidate_count": 15,
+    "strict_updates": 0,
+    "runtime_seconds": 302.976,
+    "report": "evals/wave139-register-polish-pilot.json",
+    "full_replay_valid": true,
+    "full_replay_score": 124125,
+    "full_replay_sha256": "3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2"
+  },
+  "leader_trace": "evals/wave139-leader-trace.json",
+  "leaderboard": "evals/leaderboard-refresh-20261222T1623Z.json",
+  "leaderboard_score": 119119,
+  "leaderboard_team": "Isaiah @ Tufa Labs",
+  "verified_gap_to_top1": 5006,
+  "instructions_needed_to_pass": 5007,
+  "top1_reached": false,
+  "current_best_submission": "60284027",
+  "new_submission_made": false,
+  "reason_no_submission": "The current best portfolio was already submitted as 60284027; Wave139 found no stricter candidate.",
+  "prize_eligibility": "Unresolved for reused public instruction sequences."
+}

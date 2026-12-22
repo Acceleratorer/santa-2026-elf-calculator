@@ -20,6 +20,21 @@ Evidence: [`wave138-summary.json`](wave138-summary.json),
 [`submission-60284027.json`](submission-60284027.json), and
 [`leaderboard-refresh-20261222T1603Z.json`](leaderboard-refresh-20261222T1603Z.json).
 
+## Latest search — 2026-12-22 (Wave139)
+
+Wave139 exact-audited two newly completed public portfolios and 15 standalone
+register-polish candidates against 124,125. All candidates were valid; none
+strictly improved the frontier. The register-polish run took 302.976 seconds
+and replayed byte-identically at 124,125. The leader's public submission CSV
+was inaccessible (403), and no reproducible solver artifact was found. The
+current best submission remains **60284027**; no duplicate was made.
+
+Evidence: [`wave139-summary.json`](wave139-summary.json),
+[`wave139-public-kernel-audit.json`](wave139-public-kernel-audit.json),
+[`wave139-register-polish-pilot.json`](wave139-register-polish-pilot.json),
+[`wave139-leader-trace.json`](wave139-leader-trace.json), and
+[`leaderboard-refresh-20261222T1623Z.json`](leaderboard-refresh-20261222T1623Z.json).
+
 ## Previous verified submission — 2026-12-22 (Wave137)
 
 Wave137 lowered the exact-valid frontier from 124,135 to **124,134** on

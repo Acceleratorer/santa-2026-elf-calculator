@@ -1,0 +1,19 @@
+{
+  "baseline": "work\\wave138\\staging\\santa-2026-wave138-public-audit.csv",
+  "checkpoints": [
+    "work\\wave139\\polish-0-5.tsv",
+    "work\\wave139\\polish-5-10.tsv",
+    "work\\wave139\\polish-10-15.tsv"
+  ],
+  "validated_candidate_rows": 15,
+  "strict_updates": [],
+  "total_strict_savings": 0,
+  "replay_valid": true,
+  "puzzles": 1000,
+  "total_instructions": 124125,
+  "missing": 0,
+  "extra": 0,
+  "invalid": {},
+  "merged_sha256": "3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2",
+  "output": "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\work\\wave139\\santa-2026-wave139-pilot-merged.csv"
+}

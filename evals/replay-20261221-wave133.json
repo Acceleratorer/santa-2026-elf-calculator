@@ -1,0 +1,63 @@
+{
+  "checked_at_utc": "2026-12-22T03:04:20Z",
+  "competition": "santa-2026",
+  "wave": 133,
+  "puzzle_count": 1000,
+  "source_frontier_score": 124155,
+  "score": 124145,
+  "valid": true,
+  "strict_row_updates": 8,
+  "output_path": "work/wave133/compacted-124145.csv",
+  "output_sha256": "35918fe160bf178d422a5094126ef5feae6fa5c6a8cb3cc0f484f4c65f4cf403",
+  "source_ref": "bytetraveller/santa-2026-124145-verified-frontier",
+  "changes": [
+    {
+      "puzzle_id": "scored_0257",
+      "previous_instructions": 171,
+      "instructions": 170,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0660",
+      "previous_instructions": 161,
+      "instructions": 159,
+      "saved": 2
+    },
+    {
+      "puzzle_id": "scored_0860",
+      "previous_instructions": 130,
+      "instructions": 128,
+      "saved": 2
+    },
+    {
+      "puzzle_id": "scored_0875",
+      "previous_instructions": 152,
+      "instructions": 151,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0878",
+      "previous_instructions": 139,
+      "instructions": 138,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0885",
+      "previous_instructions": 144,
+      "instructions": 143,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0900",
+      "previous_instructions": 147,
+      "instructions": 146,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0940",
+      "previous_instructions": 112,
+      "instructions": 111,
+      "saved": 1
+    }
+  ]
+}

@@ -1,3 +1,11 @@
+# 2026-12-22 03:07 UTC — Wave133 best submission 60251812
+
+- ByteTraveller's public verified portfolio supplied eight strict exact-valid row updates, saving 10 instructions and lowering the frontier from **124,155** to **124,145**.
+- The exact peephole compactor found no further improvement. Full replay passed all 1,000 puzzles; SHA-256 `35918fe160bf178d422a5094126ef5feae6fa5c6a8cb3cc0f484f4c65f4cf403`.
+- Kaggle submission **60251812** is COMPLETE at **124,145**, matching local replay. The 03:07 UTC leader `Isaiah @ Tufa Labs` is at **119,119**; the gap is **5,026** and 5,027 further instructions are needed to pass.
+- Top 1 is not reached. Prize eligibility for reused public instruction sequences remains unresolved.
+- Evidence: `evals/wave133-summary.json`, Wave133 audit reports, `evals/replay-20261221-wave133.json`, `evals/submission-60251812.json`, and `evals/leaderboard-refresh-20261222T0307Z.json`.
+
 # 2026-12-21 08:02 UTC — Wave123 verified best-frontier submission 60207840
 
 - Wave123 checked four refreshed public portfolios and three native search outputs; neither audit supplied a strict row improvement over 124,165.

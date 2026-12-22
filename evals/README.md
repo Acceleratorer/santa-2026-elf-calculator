@@ -1,24 +1,23 @@
-## Latest verified submission — 2026-12-21 (Wave132)
+## Latest verified submission — 2026-12-22 (Wave133)
 
-Wave132 refreshed 24 complete public portfolios and 16 current Kaggle kernel
-outputs; neither audit supplied a shorter exact-valid row. A duplicate-ID
-Georgy program bank added 2,956 row candidates; exact row validation found no
-strict update. The local exact peephole compactor was tested on the 124,155
-frontier, the bank, and nine alternative portfolios, with zero frontier
-improvements. Full replay passed all 1,000 puzzles at **124,155**; SHA-256 is
-`e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
-Submission **60228918** is COMPLETE at 124,155. At the 17:23 UTC CLI snapshot,
-`Isaiah @ Tufa Labs` is first at 119,119, a 5,036-instruction gap; 5,037 further
+Wave133 audited 89 unique complete public portfolios and 52,129 rows without
+further updates, then merged eight strict exact-valid row improvements from
+ByteTraveller's 124,145 portfolio into the 124,155 frontier. That saved 10
+instructions. The exact peephole compactor and LNS variants found no further
+updates. Full replay passed all 1,000 puzzles at **124,145**; SHA-256 is
+`35918fe160bf178d422a5094126ef5feae6fa5c6a8cb3cc0f484f4c65f4cf403`.
+Submission **60251812** is COMPLETE at 124,145. At the 03:07 UTC CLI snapshot,
+`Isaiah @ Tufa Labs` is first at 119,119, a 5,026-instruction gap; 5,027 further
 savings are needed to pass. Top 1 is not reached.
 
-Evidence: [`wave132-summary.json`](wave132-summary.json),
-[`wave132-public-audit.json`](wave132-public-audit.json),
-[`wave132-latest-kernel-audit.json`](wave132-latest-kernel-audit.json),
-[`wave132-georgy-compacted-bank-audit.json`](wave132-georgy-compacted-bank-audit.json),
-[`wave132-peephole.json`](wave132-peephole.json),
-[`replay-20261221-wave132.json`](replay-20261221-wave132.json),
-[`submission-60228918.json`](submission-60228918.json), and
-[`leaderboard-refresh-20261221T1723Z.json`](leaderboard-refresh-20261221T1723Z.json).
+Evidence: [`wave133-summary.json`](wave133-summary.json),
+[`wave133-audit.json`](wave133-audit.json),
+[`wave133-bytetraveller-audit.json`](wave133-bytetraveller-audit.json),
+[`wave133-bytetraveller-peephole.json`](wave133-bytetraveller-peephole.json),
+[`wave133-lns-variant-audit.json`](wave133-lns-variant-audit.json),
+[`replay-20261221-wave133.json`](replay-20261221-wave133.json),
+[`submission-60251812.json`](submission-60251812.json), and
+[`leaderboard-refresh-20261222T0307Z.json`](leaderboard-refresh-20261222T0307Z.json).
 
 ## Previous verified submission — 2026-12-21 (Wave127)
 

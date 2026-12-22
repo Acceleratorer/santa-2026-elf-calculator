@@ -3,13 +3,13 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-22 (Wave133)
+## Current verified frontier — 2026-12-22 (Wave135)
 
-The best exact-valid portfolio is **124,145 instructions** across all 1,000 scored puzzles. Wave133 merged eight strict row improvements from ByteTraveller's public verified portfolio, saving 10 instructions from the 124,155 frontier. Full exact replay passed; SHA-256 is `35918fe160bf178d422a5094126ef5feae6fa5c6a8cb3cc0f484f4c65f4cf403`. The local peephole compactor found no further improvements.
+The best exact-valid portfolio is **124,136 instructions** across all 1,000 scored puzzles. Wave134 saved 6 instructions from refreshed public programs; Wave135's audit of 64 unique CSVs and 31,843 rows found two more strict row improvements, saving 3. Full exact replay passed; SHA-256 is `3d8f28781bed4540457b2f0ec549fdfab6c4d8de6fbf2c31792f46db96e45634`. A broader 1,000-puzzle native search remains active and will be rebased against this frontier.
 
-Kaggle submission **60251812** is COMPLETE at **124,145**, matching the replay. The 03:07 UTC leaderboard snapshot has `Isaiah @ Tufa Labs` first at **119,119**: the gap is **5,026**, and **5,027** savings are needed to pass. Top 1 is not reached. Prize eligibility for reused public instruction sequences remains unresolved.
+Kaggle submission **60255258** is COMPLETE at **124,136**, matching the replay. The 04:19 UTC leaderboard snapshot has `Isaiah @ Tufa Labs` first at **119,119**: the gap is **5,017**, and **5,018** savings are needed to pass. Top 1 is not reached. Prize eligibility for reused public instruction sequences remains unresolved.
 
-Evidence: `evals/wave133-summary.json`, the Wave133 audits, `evals/replay-20261222-wave133.json`, `evals/submission-60251812.json`, `evals/leaderboard-refresh-20261222T0307Z.json`, and `evals/current-baseline.json`.
+Evidence: `evals/wave135-summary.json`, `evals/wave134-public-refresh-0414.json`, `evals/replay-20261222-wave135.json`, `evals/submission-60255258.json`, `evals/leaderboard-refresh-20261222T0419Z.json`, and `evals/current-baseline.json`.
 
 ## Previous verified frontier — 2026-12-21 (Wave129)
 

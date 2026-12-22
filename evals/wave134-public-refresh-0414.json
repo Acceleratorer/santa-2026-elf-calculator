@@ -1,0 +1,386 @@
+{
+  "checked_at_utc": "2026-12-22T04:22:44Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/wave134/fresh-public/compacted-124139.csv",
+  "frontier_sha256": "b96c0c13636c357aa70893d5cad1a53a437de0fe620c690161ef1294d1c9d69a",
+  "frontier_score": 124139,
+  "candidate_files_unique": 64,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave134/latest-public-0406/datasets/alexchilton__rudolph/rudolph_programs.csv",
+      "sha256": "a1a6d728b7f0a9b73d4af7b74d90dd8ded5a43705f18eaee0192307b0288d8c5"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/ghazaros__pool/best.csv",
+      "sha256": "171c6631f1dd03ade4fa78790a539ab1455e5df7ff44f420261f50f20fe37268"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/our_programs.csv",
+      "sha256": "4f404def4d8d791fba2fbe41fbddbfd5b838759f8316300ec8528eb67419629a"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/public_frontier.csv",
+      "sha256": "265b30f01e66f8210f4a5ae8f375df855299da42d604fb0f998843c59e20ebef"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/ishankarnick__frontier/submission.csv",
+      "sha256": "60a67c3be21c0dd098dbefe7c2d6376cceb503d629b0a3d05ac9068122a3804f"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/leoprovorov__ice-fire-0412/public_merge.csv",
+      "sha256": "1570203dad74046290da5d1e0fa300648b10f5d6923fabf239d1901aa450932d"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/leoprovorov__ice-fire-0412/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_anchor_v2.csv",
+      "sha256": "dec43a70903bd17c7fd0fd5118bbf9f15194fcf9735ee17c3abb59589a137d73"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_anchor_v3.csv",
+      "sha256": "17bf5add669325081c501dcfdd7164dc5346931290e875d48fe6c8ce98caf640"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_anchor_v4.csv",
+      "sha256": "d6f6596d9f3627e51f01a34ff0157012c2fc942a963228036a7db6d8f68a3cfc"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v10.csv",
+      "sha256": "5e21fc01280f8a15d1908352e1b0845cbc11bf8eba7e91bc255f33f03c2bb672"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v11.csv",
+      "sha256": "69362a05d7a8bd951fba159bf7b5a9c18fa02533370ff8816944922262980fe3"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v12.csv",
+      "sha256": "8b0c99a7d3752e2785372ba1ed5eb0a864aba27c112a12923f876a79750f1e85"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v13.csv",
+      "sha256": "0d1a4f8e6b6cb4085daaf2cb49d27df1511b58d777a8ba8349719def421ad6ec"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v14.csv",
+      "sha256": "b59d190ecf4a296beb22ab5add77b883388bd77d59c5cff58d8427f104f11680"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v15.csv",
+      "sha256": "87edbe175963deef5b872716ea6e67529bc33ad10a87e3cfe34e18a03ca2b4e8"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v20.csv",
+      "sha256": "0a2587e419b1ead22d9a766cd6ebdb35d9f2fe270dd51619680613ba14b5983b"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v21.csv",
+      "sha256": "f480d615e5d47c0845160373bb02241cc4caa6e69d07643e45c5d4bf2eb6b3b6"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v22.csv",
+      "sha256": "c230a71c6966ba72356fa1de1aea3f591d986657635c23459dacff64fa952c05"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v23.csv",
+      "sha256": "fe2d896be0156413c23b5d40b96fed0e7199aede81a9d8436f61df8807805f4c"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v24.csv",
+      "sha256": "54bc9b72127613575891bd0e5a2a11b63464307f5e4223dfec9271107dd422a4"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v25.csv",
+      "sha256": "d6dd9635a8e10679c46807dc0deab769fd7258f4795b2c4c8a5d2317dbe2a3a5"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v26.csv",
+      "sha256": "7e02837bf964351b6a512ae8794dbc355b4f701c741b6da204680235e5b865e8"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v27.csv",
+      "sha256": "1be1da67d00c594200ab740b590034330d39df9da8edcd8408c253cde3b706ed"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v28.csv",
+      "sha256": "28a9738383b724751131982bf07ba5d11284ce59cf97ec98eab71b77e30017a4"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v29.csv",
+      "sha256": "64bdb5db9ee5ec937e3616ce2d82a496ff6b660c7457d0eb9d5a5571499ac3e7"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v30.csv",
+      "sha256": "71f04a13d0d50a29ffc448780635f68f4311107f5341ddf61f002e62d8bf10dd"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v31.csv",
+      "sha256": "3b06d97ed1be7f94b22f32bcb8c988d35f326720cd47ca13555bf4fb3c241cf4"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v32.csv",
+      "sha256": "f3eab7567c4e992676719a063b997830fbc74c448b8fe1ae914e9e097bbbdadc"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v33.csv",
+      "sha256": "7264eb187135bd26f0e1f6c0f5c478323c00bc16c1ff225b6344fd9713c4f28b"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v34.csv",
+      "sha256": "ffc8680094e7d6465ef2eb9877d95631bb17c9dfdd7c88371af1d40971f5d290"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v35.csv",
+      "sha256": "c8a4cb4084360e71489042d5c225640bda9a3a26d087190470ba1e761ca8ad85"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v36.csv",
+      "sha256": "93dee247911322c22412134765a7cc5eb14c913c4d125964fc7d2ae19803f54d"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v37.csv",
+      "sha256": "6e194ebe23af78e38d7d8d1cb7bee5c5cd42672dfeeb498d76fa667e5929661c"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v38.csv",
+      "sha256": "867c1d750b3852fc6ef0a207d09524ea952e51ea53a2c856e305a8f942cb1215"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v39.csv",
+      "sha256": "c7577d1045ab0dfdb2f67e7c59cd7ac9fb511088f6aad50d4858c3b467f9cba0"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v40.csv",
+      "sha256": "65632f342e25924782d6413a5c78fbffc491c468bcc4a12a4707fefe0e00cf01"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v40b.csv",
+      "sha256": "a752db77b8a6ce32fd5bb21ab57006c1eca3eeb6c99f4e2bbd9f364742f27118"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v41.csv",
+      "sha256": "59488724c84a31a658b706685281d6769f233bf2f82f2c945ba3fae90bde88a3"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v43.csv",
+      "sha256": "9e495defeff644f434ee5c52d7ce3355015feb3d44f63eb92feb3a79f7b274d3"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v5.csv",
+      "sha256": "f4804e578ee8309a3af227521cbf4d105f395fd1ce9b33350d427744da53adf4"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v6.csv",
+      "sha256": "ab7ce24dc1654eac32394907eb02f123861c558a736c7366d26064972cd8bb95"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v7.csv",
+      "sha256": "c1e7f0abfb20697cff5efb5a90933e43c048c40b4cf03017239589210a5dd7d4"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v8.csv",
+      "sha256": "39a2ec4961c749c6ceab5fb711d535fec2ddded810afb4f8f3ccf405ccef0418"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_public_patch_v9.csv",
+      "sha256": "e1b1b6934bbfeb03dd32bcb9056617603a1a6190cae448bf2da85a49046db558"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_scored_v10.csv",
+      "sha256": "adcdf3f64f0d999fc3409af5e98317c3262b026717d983b2b7324bbd239da99e"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_scored_v11.csv",
+      "sha256": "6519b4ee6d5ee56f6d223b591814a2c48d09df8b491cc4f73318e1f00dac5428"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_scored_v3.csv",
+      "sha256": "237dc869de1856e5d275e12ccd3dc9db423f3cc3ec4841b3a9e486d0acaa92e0"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_scored_v4.csv",
+      "sha256": "54ad2030ba70c09186fc602b111408e951c8e3ee3d837510c641323235e317fe"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_scored_v5.csv",
+      "sha256": "f5dd8cbcb17ae94687ae3a70df04ef0637da2edf47f02ac2d1c07ac51a892b97"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_scored_v6.csv",
+      "sha256": "ce274a00d9a15ee3a53cf8791754a7d320bc027eb0a408055c691df2e3e88460"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_scored_v7.csv",
+      "sha256": "87f6dfd82183c2ddfcc20604e68e7a49b766c4921d55fbab5fac76f3c02440cd"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_scored_v8.csv",
+      "sha256": "e862331144d65d911460a3c598b5097ae017eefb3a6c3f67513881a492f22c40"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_scored_v9.csv",
+      "sha256": "50bff227947bb2e28aceda4bb787fb1a973847e3b4dca0947fda8cd57e19683a"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/sefacicek46__hyperwalk/best_programs.csv",
+      "sha256": "662ed5587ea6341787f33c71b705d4879d93a72dcff7fc03a6470adbc204b357"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/sefacicek46__hyperwalk/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/sefacicek46__hyperwalk/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/sefacicek46__hyperwalk/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/viktorbarbarich__best-explained/best_programs.csv",
+      "sha256": "d1f1695f4a4770f1ead6b5e71b92ade8d4dbc33171e557122aa34aaa76e815ad"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/viktorbarbarich__value-graph-lns/rescheduled_programs.csv",
+      "sha256": "491337efdb92f91c5e5fe09563160d133f219334512acac178db9efeb359e548"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/kernel-outputs/goodpjw2008__gpu-rebuild/submission.csv",
+      "sha256": "8abef68920920b5d8eb50159c7e08cf7e785d8ed4f8d2a819afef67b111352f1"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/kernel-outputs/goodpjw2008__gpu-rebuild/submission_live_merge.csv",
+      "sha256": "b2a052f02bccc8ed7d92450a711f58270ec726e48962fd70207774904e9c23d6"
+    }
+  ],
+  "rows_scanned": 31843,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 2,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 2,
+  "score": 124136,
+  "valid": true,
+  "changes": [
+    {
+      "puzzle_id": "scored_0257",
+      "previous_instructions": 170,
+      "instructions": 168,
+      "saved": 2
+    },
+    {
+      "puzzle_id": "scored_0860",
+      "previous_instructions": 128,
+      "instructions": 127,
+      "saved": 1
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/wave134/latest-public-0406/datasets/boruikang__intel/public_algorithms_benchmark.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/ghazaros__pool/arms.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/ghazaros__pool/chunk_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/ghazaros__pool/cuts.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/ghazaros__pool/lens_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/ghazaros__pool/own_cpu.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/anneal_by_size.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/families.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/our_notebooks_lb.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/public_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/public_history_ts.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/race.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/regcheck.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/goodpjw2008__dag-lns/search_stats.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/ishankarnick__frontier/sources.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/lucifer19__xray/xray_v15_sources.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/sefacicek46__hyperwalk/forensic_1000.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/zacplischka__history/latest.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/zacplischka__history/program_changes.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/zacplischka__history/puzzle_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/zacplischka__history/schedule_lookup.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave134/latest-public-0406/datasets/zacplischka__history/snapshots.csv",
+      "reason": "missing id/program columns"
+    }
+  ],
+  "output_path": "work/wave134/latest-public-0406/merged-final.csv",
+  "output_sha256": "3d8f28781bed4540457b2f0ec549fdfab6c4d8de6fbf2c31792f46db96e45634"
+}

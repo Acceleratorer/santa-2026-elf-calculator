@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-12-22T04:19:05Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI",
+  "command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
+  "top3": [
+    {
+      "team_id": 17399636,
+      "team_name": "Isaiah @ Tufa Labs",
+      "score": 119119
+    },
+    {
+      "team_id": 17386277,
+      "team_name": "wata",
+      "score": 119366
+    },
+    {
+      "team_id": 17432876,
+      "team_name": "67",
+      "score": 119482
+    }
+  ],
+  "top5": [
+    {
+      "team_id": 17399636,
+      "team_name": "Isaiah @ Tufa Labs",
+      "score": 119119
+    },
+    {
+      "team_id": 17386277,
+      "team_name": "wata",
+      "score": 119366
+    },
+    {
+      "team_id": 17432876,
+      "team_name": "67",
+      "score": 119482
+    },
+    {
+      "team_id": 17386520,
+      "team_name": "KaizaburoChubachi",
+      "score": 120300
+    },
+    {
+      "team_id": 17405703,
+      "team_name": "Los Santas",
+      "score": 120447
+    }
+  ],
+  "best_score": 119119,
+  "best_team_name": "Isaiah @ Tufa Labs",
+  "verified_local_frontier": 124136,
+  "gap_to_verified_local": 5017,
+  "instructions_needed_to_pass": 5018,
+  "top1_reached": false
+}

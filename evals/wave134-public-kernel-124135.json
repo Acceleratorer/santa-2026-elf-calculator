@@ -1,0 +1,55 @@
+{
+  "checked_at_utc": "2026-12-22T04:43:07Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/wave134/fresh-public/compacted-124139.csv",
+  "frontier_sha256": "b96c0c13636c357aa70893d5cad1a53a437de0fe620c690161ef1294d1c9d69a",
+  "frontier_score": 124139,
+  "candidate_files_unique": 3,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave134/public-124135-0438/kernels/gamerdsinghvi__triwalk-124135/submission.csv",
+      "sha256": "4fba25abbfd65354c23bb0e4ed27586fdb51a773b459d68113dca31a383a6d34"
+    },
+    {
+      "path": "work/wave134/public-124135-0438/kernels/goodpjw2008__gpu-rebuild-124135/submission.csv",
+      "sha256": "2622706db0b39265b3466615a1aa22ead364a16165afffb730d358162eea314a"
+    },
+    {
+      "path": "work/wave134/public-124135-0438/kernels/goodpjw2008__gpu-rebuild-124135/submission_live_merge.csv",
+      "sha256": "c6ece18dda97e4ecf8169ad7362094b6f6c207394f1e0063555b589e0500fd1a"
+    }
+  ],
+  "rows_scanned": 3000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 3,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 3,
+  "score": 124135,
+  "valid": true,
+  "changes": [
+    {
+      "puzzle_id": "scored_0257",
+      "previous_instructions": 170,
+      "instructions": 168,
+      "saved": 2
+    },
+    {
+      "puzzle_id": "scored_0860",
+      "previous_instructions": 128,
+      "instructions": 127,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0989",
+      "previous_instructions": 75,
+      "instructions": 74,
+      "saved": 1
+    }
+  ],
+  "skipped_files": [],
+  "output_path": "work/wave134/public-124135-0438/merged-kernels.csv",
+  "output_sha256": "b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c"
+}

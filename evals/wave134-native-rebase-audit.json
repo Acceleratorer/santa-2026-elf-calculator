@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-22T04:02:45Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "b96c0c13636c357aa70893d5cad1a53a437de0fe620c690161ef1294d1c9d69a",
+  "frontier_path": "work/wave134/fresh-public/compacted-124139.csv",
+  "frontier_score": 124139,
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave134/native-search/cut-regrow-120x120s.csv",
+      "sha256": "35918fe160bf178d422a5094126ef5feae6fa5c6a8cb3cc0f484f4c65f4cf403"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124139,
+  "valid": true,
+  "output_path": "work/wave134/native-search/rebased-124139.csv",
+  "output_sha256": "b96c0c13636c357aa70893d5cad1a53a437de0fe620c690161ef1294d1c9d69a",
+  "changes": []
+}

@@ -1,0 +1,156 @@
+{
+  "checked_at_utc": "2026-12-22T03:46:32Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "35918fe160bf178d422a5094126ef5feae6fa5c6a8cb3cc0f484f4c65f4cf403",
+  "frontier_path": "work/wave133/compacted-124145.csv",
+  "frontier_score": 124145,
+  "candidate_files_unique": 25,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave134/fresh-public/datasets/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv",
+      "sha256": "d67e6785560e26fef544a6890da97d4153783c8cbe8a04022e8c16bcd1899cfb"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/ghazarosbarseghyan91__santa-2026-kg-state/best.csv",
+      "sha256": "171c6631f1dd03ade4fa78790a539ab1455e5df7ff44f420261f50f20fe37268"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/ghazarosbarseghyan91__santa-2026-program-pool/best.csv",
+      "sha256": "824feeec46f02741999e0ffa681567aaab2777d915beab0753fc4164c7511c1c"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/goodpjw2008__santa-2026-dag-lns-programs/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/goodpjw2008__santa-2026-dag-lns-programs/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/goodpjw2008__santa-2026-dag-lns-programs/our_programs.csv",
+      "sha256": "703ae311f913f0f84863d51b68ba31004e08ba8c8701268b4c4d177088e88020"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/goodpjw2008__santa-2026-dag-lns-programs/public_frontier.csv",
+      "sha256": "bd50ab2f10885005fc33074355c3e8ef48d818422963efcbbc3ce9d818f012fd"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/ishankarnick__santa-2026-frontier-programs/submission.csv",
+      "sha256": "0e71af468efe782bdc979acb729ac0d4d0ef106f48583ef8a494a4e0dae84a50"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/leoprovorov__santa-2026-ice-and-fire-programs/public_merge.csv",
+      "sha256": "fd80da25a6c9431c4b59a93a33ca4aaac7a4e494ed0e23f998202415d886df0a"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/sefacicek46__santa-2026-hyperwalk-programs-127988/best_programs.csv",
+      "sha256": "4f639e06236e8ecfa356462297a944fa170ab2c5111948c4fe83c09321d628ed"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/sefacicek46__santa-2026-hyperwalk-programs-127988/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/sefacicek46__santa-2026-hyperwalk-programs-127988/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/sefacicek46__santa-2026-hyperwalk-programs-127988/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/viktorbarbarich__santa-2026-best-programs-explained/best_programs.csv",
+      "sha256": "2134eec8593af9cce4c0ac6e9d7fc21150c5456c163eaa2831e6b2fedcf79f80"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/viktorbarbarich__santa-2026-value-graph-lns-programs/rescheduled_programs.csv",
+      "sha256": "3064e3ea7c719b789d3167b503151b4604f3c1ac18a43bf8a953422982187baa"
+    },
+    {
+      "path": "work/wave134/fresh-public/datasets/leoprovorov__santa-2026-ice-and-fire-programs/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    },
+    {
+      "path": "work/wave134/fresh-public/kernels/avazaku__elf-calc-register-pressure-search/submission.csv",
+      "sha256": "d428a063c800e7d7813df3c71cf877b8deca2cb09a9dbd5953727419fa702f35"
+    },
+    {
+      "path": "work/wave134/fresh-public/kernels/boruikang__santa-2026-live-intel-frontier-lb-124-144/submission.csv",
+      "sha256": "d50b4a32b3fd838ace7508faba0935d3a15cda0ab09fa40fb5364a5204ec4be1"
+    },
+    {
+      "path": "work/wave134/fresh-public/kernels/dennis6886__santa-2026-elf-calculator-public-merge/submission.csv",
+      "sha256": "cc8cde925ffcf86aa772fe86cb7a2f1d2db5d549ba9d2862f18aa65a19a83284"
+    },
+    {
+      "path": "work/wave134/fresh-public/kernels/gamerdsinghvi__santa-2026-triwalk-live-annealing-lb-124-140/submission.csv",
+      "sha256": "3542544f9cb81960662fad1c79cb2dc895ee4cae09c27b9a9bb3108347930663"
+    },
+    {
+      "path": "work/wave134/fresh-public/kernels/ghazarosbarseghyan91__santa-2026-verified-merge/submission.csv",
+      "sha256": "43d43242728e579fd6a4f24a5722cd8a789b41db68d844ab6ddd1b95b131d535"
+    },
+    {
+      "path": "work/wave134/fresh-public/kernels/goodpjw2008__santa-2026-gap-guided-gpu-rebuild-lb-124-139/submission_live_merge.csv",
+      "sha256": "bf77a428639ee1d599aa57fad5de78b4c399a73ceaae3aa6939a9aed6ef73482"
+    },
+    {
+      "path": "work/wave134/fresh-public/kernels/ozertuu__santa-2026-public-frontier-lb-124-143/submission.csv",
+      "sha256": "1b3e08480ba00aa99248cf6deacd4a53fdd76435aca961acd8281722212462d1"
+    },
+    {
+      "path": "work/wave134/fresh-public/kernels/prvsiyan__santa-is-not-happy/submission.csv",
+      "sha256": "ba4cc0d1dcea4064b00fbafd16fab19315958198ba05396049364d7afbaffe84"
+    },
+    {
+      "path": "work/wave134/fresh-public/kernels/prvsiyan__santa-is-not-happy/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 6,
+  "score": 124139,
+  "valid": true,
+  "output_path": "work/wave134/fresh-public/merged.csv",
+  "output_sha256": "b96c0c13636c357aa70893d5cad1a53a437de0fe620c690161ef1294d1c9d69a",
+  "changes": [
+    {
+      "puzzle_id": "scored_0098",
+      "previous_instructions": 174,
+      "instructions": 173,
+      "source": "work/wave134/fresh-public/datasets/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0154",
+      "previous_instructions": 141,
+      "instructions": 140,
+      "source": "work/wave134/fresh-public/datasets/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0299",
+      "previous_instructions": 88,
+      "instructions": 87,
+      "source": "work/wave134/fresh-public/datasets/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0829",
+      "previous_instructions": 157,
+      "instructions": 156,
+      "source": "work/wave134/fresh-public/datasets/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0898",
+      "previous_instructions": 74,
+      "instructions": 73,
+      "source": "work/wave134/fresh-public/datasets/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0224",
+      "previous_instructions": 168,
+      "instructions": 167,
+      "source": "work/wave134/fresh-public/datasets/goodpjw2008__santa-2026-dag-lns-programs/our_programs.csv"
+    }
+  ]
+}

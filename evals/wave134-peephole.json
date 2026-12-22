@@ -1,0 +1,15 @@
+{
+  "method": "exact DCE, duplicate live-value forwarding, and two-to-one live-register rewrite",
+  "puzzle_count": 1000,
+  "input_path": "work/wave134/fresh-public/merged.csv",
+  "input_sha256": "b96c0c13636c357aa70893d5cad1a53a437de0fe620c690161ef1294d1c9d69a",
+  "baseline_score": 124139,
+  "score": 124139,
+  "valid": true,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "output_path": "work/wave134/fresh-public/compacted-124139.csv",
+  "output_sha256": "b96c0c13636c357aa70893d5cad1a53a437de0fe620c690161ef1294d1c9d69a",
+  "elapsed_seconds": 215.038
+}

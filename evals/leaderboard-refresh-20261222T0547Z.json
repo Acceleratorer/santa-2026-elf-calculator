@@ -1,0 +1,135 @@
+{
+  "checked_at_utc": "2026-12-22T05:48:17Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI 2.2.5",
+  "entry_count": 20,
+  "leader_team_id": 17399636,
+  "leader_team_name": "Isaiah @ Tufa Labs",
+  "leader_score": 119119,
+  "top1_reached": false,
+  "local_score": 124134,
+  "verified_gap_to_top1": 5015,
+  "instructions_needed_to_pass": 5016,
+  "leaderboard": [
+    {
+      "teamId": 17399636,
+      "teamName": "Isaiah @ Tufa Labs",
+      "submissionDate": "2026-12-21T16:34:05.76",
+      "score": "119119"
+    },
+    {
+      "teamId": 17386277,
+      "teamName": "wata",
+      "submissionDate": "2026-12-20T04:59:35.053",
+      "score": "119366"
+    },
+    {
+      "teamId": 17432876,
+      "teamName": "67",
+      "submissionDate": "2026-12-20T04:54:25.253",
+      "score": "119482"
+    },
+    {
+      "teamId": 17386520,
+      "teamName": "KaizaburoChubachi",
+      "submissionDate": "2026-12-14T23:03:01.796",
+      "score": "120300"
+    },
+    {
+      "teamId": 17405703,
+      "teamName": "Los Santas",
+      "submissionDate": "2026-12-22T05:26:57.266",
+      "score": "120441"
+    },
+    {
+      "teamId": 17385129,
+      "teamName": "Yash & Aneesh & PJ",
+      "submissionDate": "2026-12-21T04:32:51.746",
+      "score": "120705"
+    },
+    {
+      "teamId": 17385187,
+      "teamName": "エメラルド🟢メダルくれチーム",
+      "submissionDate": "2026-12-21T04:14:50.563",
+      "score": "120706"
+    },
+    {
+      "teamId": 17392524,
+      "teamName": "Mateo Llallire Meza",
+      "submissionDate": "2026-12-22T01:35:53.986",
+      "score": "120973"
+    },
+    {
+      "teamId": 17400231,
+      "teamName": "Gnomes Alone",
+      "submissionDate": "2026-12-22T01:00:50.06",
+      "score": "120988"
+    },
+    {
+      "teamId": 17422830,
+      "teamName": "thoth",
+      "submissionDate": "2026-12-21T03:52:16.756",
+      "score": "121012"
+    },
+    {
+      "teamId": 17514293,
+      "teamName": "Rauru",
+      "submissionDate": "2026-12-20T11:48:05.343",
+      "score": "121143"
+    },
+    {
+      "teamId": 17387314,
+      "teamName": "Elias & Luis & Steven",
+      "submissionDate": "2026-12-21T17:54:18.793",
+      "score": "121212"
+    },
+    {
+      "teamId": 17384923,
+      "teamName": "Santa's TOY",
+      "submissionDate": "2026-12-22T02:15:15.943",
+      "score": "121227"
+    },
+    {
+      "teamId": 17398383,
+      "teamName": "Egor Trushin",
+      "submissionDate": "2026-12-21T07:50:43.67",
+      "score": "121356"
+    },
+    {
+      "teamId": 17392575,
+      "teamName": "吃肥鱼的大白饭",
+      "submissionDate": "2026-12-20T11:31:04.32",
+      "score": "121437"
+    },
+    {
+      "teamId": 17387986,
+      "teamName": "kanra824",
+      "submissionDate": "2026-12-22T05:41:08.673",
+      "score": "121468"
+    },
+    {
+      "teamId": 17582793,
+      "teamName": "一切都是为了女皇大人",
+      "submissionDate": "2026-12-20T09:22:20.873",
+      "score": "121600"
+    },
+    {
+      "teamId": 17384736,
+      "teamName": "Singular Cat",
+      "submissionDate": "2026-12-20T17:47:32.476",
+      "score": "121650"
+    },
+    {
+      "teamId": 17384541,
+      "teamName": "Shun_PI",
+      "submissionDate": "2026-12-20T14:45:47.793",
+      "score": "121666"
+    },
+    {
+      "teamId": 17385000,
+      "teamName": "Boredom",
+      "submissionDate": "2026-12-22T05:27:57.463",
+      "score": "121714"
+    }
+  ]
+}

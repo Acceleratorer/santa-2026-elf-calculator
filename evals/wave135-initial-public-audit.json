@@ -1,0 +1,170 @@
+{
+  "checked_at_utc": "2026-12-22T04:27:17Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/wave134/fresh-public/compacted-124139.csv",
+  "frontier_sha256": "b96c0c13636c357aa70893d5cad1a53a437de0fe620c690161ef1294d1c9d69a",
+  "frontier_score": 124139,
+  "candidate_files_unique": 16,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave135/datasets/d0/best_programs.csv",
+      "sha256": "b2a052f02bccc8ed7d92450a711f58270ec726e48962fd70207774904e9c23d6"
+    },
+    {
+      "path": "work/wave135/datasets/d1/rescheduled_programs.csv",
+      "sha256": "1ac621231c8f68f699e9dac292ba72bfcc9d5580808904239a873cc520c54e73"
+    },
+    {
+      "path": "work/wave135/datasets/d2/public_merge.csv",
+      "sha256": "1570203dad74046290da5d1e0fa300648b10f5d6923fabf239d1901aa450932d"
+    },
+    {
+      "path": "work/wave135/datasets/d2/snapshots/2026-11-20.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave135/datasets/d2/snapshots/2026-11-22.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave135/datasets/d2/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    },
+    {
+      "path": "work/wave135/datasets/d3/best_programs.csv",
+      "sha256": "4f404def4d8d791fba2fbe41fbddbfd5b838759f8316300ec8528eb67419629a"
+    },
+    {
+      "path": "work/wave135/datasets/d4/best_programs.csv",
+      "sha256": "662ed5587ea6341787f33c71b705d4879d93a72dcff7fc03a6470adbc204b357"
+    },
+    {
+      "path": "work/wave135/datasets/d4/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/wave135/datasets/d4/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/wave135/datasets/d4/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/wave135/datasets/d5/public_frontier.csv",
+      "sha256": "265b30f01e66f8210f4a5ae8f375df855299da42d604fb0f998843c59e20ebef"
+    },
+    {
+      "path": "work/wave135/datasets/d6/submission.csv",
+      "sha256": "52e622bbbc343926a525658dfcb53be239c2a1806575fc2db4d71ea99f663846"
+    },
+    {
+      "path": "work/wave135/datasets/d7/best.csv",
+      "sha256": "171c6631f1dd03ade4fa78790a539ab1455e5df7ff44f420261f50f20fe37268"
+    },
+    {
+      "path": "work/wave135/datasets/d8/rudolph_programs.csv",
+      "sha256": "a1a6d728b7f0a9b73d4af7b74d90dd8ded5a43705f18eaee0192307b0288d8c5"
+    },
+    {
+      "path": "work/wave135/kernels/k3/submission.csv",
+      "sha256": "8abef68920920b5d8eb50159c7e08cf7e785d8ed4f8d2a819afef67b111352f1"
+    }
+  ],
+  "rows_scanned": 16000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 2,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 2,
+  "score": 124136,
+  "valid": true,
+  "changes": [
+    {
+      "puzzle_id": "scored_0257",
+      "previous_instructions": 170,
+      "instructions": 168,
+      "saved": 2
+    },
+    {
+      "puzzle_id": "scored_0860",
+      "previous_instructions": 128,
+      "instructions": 127,
+      "saved": 1
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/wave135/datasets/d4/forensic_1000.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d5/anneal_by_size.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d5/families.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d5/history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d5/our_notebooks_lb.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d5/public_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d5/public_history_ts.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d5/race.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d5/regcheck.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d5/search_stats.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d6/sources.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d7/arms.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d7/chunk_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d7/cuts.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d7/lens_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/datasets/d7/own_cpu.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/wave135/kernels/k8/registers.csv",
+      "reason": "missing id/program columns"
+    }
+  ],
+  "output_path": "work/wave135/merged.csv",
+  "output_sha256": "3d8f28781bed4540457b2f0ec549fdfab6c4d8de6fbf2c31792f46db96e45634"
+}

@@ -1,0 +1,65 @@
+{
+  "wave": 138,
+  "checked_at_utc": "2026-12-22T15:53:33Z",
+  "previous_score": 124134,
+  "score": 124125,
+  "strict_row_updates": 9,
+  "instructions_saved": 9,
+  "valid": true,
+  "output_path": "work/wave138/staging/santa-2026-wave138-public-audit.csv",
+  "output_sha256": "3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2",
+  "changed_puzzles": [
+    "scored_0081",
+    "scored_0176",
+    "scored_0224",
+    "scored_0299",
+    "scored_0502",
+    "scored_0504",
+    "scored_0660",
+    "scored_0839",
+    "scored_0861"
+  ],
+  "public_audit": "evals/wave138-public-kernel-audit.json",
+  "replay": "evals/replay-20261222-wave138.json",
+  "submission": "evals/submission-60284027.json",
+  "leaderboard": "evals/leaderboard-refresh-20261222T1603Z.json",
+  "submission_id": "60284027",
+  "submission_status": "COMPLETE",
+  "submission_score": 124125,
+  "leaderboard_score": 119119,
+  "leaderboard_team": "Isaiah @ Tufa Labs",
+  "verified_gap_to_top1": 5006,
+  "instructions_needed_to_pass": 5007,
+  "top1_reached": false,
+  "completed_searches": [
+    {
+      "method": "fresh public Kaggle portfolio audit",
+      "candidate_portfolios": 21,
+      "new_candidate_portfolios": 18,
+      "historical_controls": 3,
+      "strict_updates": 9,
+      "report": "evals/wave138-public-kernel-audit.json"
+    },
+    {
+      "method": "Sidhaarth seedbank/LNS hard-panel pilot",
+      "baseline_score": 124134,
+      "candidate_count": 15,
+      "completed_candidates": 15,
+      "checkpoint_ranges_completed": [
+        "0-5",
+        "5-10",
+        "10-15"
+      ],
+      "strict_updates": 0,
+      "runtime_seconds": 1067.9,
+      "status": "completed_no_update",
+      "report": "evals/wave138-seedbank-lns-pilot.json",
+      "result_reports": [
+        "work/research-frontier/sidhaarth/pilot-0-5-audit.json",
+        "work/research-frontier/sidhaarth/pilot-5-10-audit.json",
+        "work/research-frontier/sidhaarth/pilot-10-15-audit.json"
+      ]
+    }
+  ],
+  "prize_eligibility": "Unresolved for reused public instruction sequences."
+}

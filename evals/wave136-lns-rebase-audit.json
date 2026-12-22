@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-22T04:51:23Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c",
+  "frontier_path": "work/wave136/staging/santa-2026-wave136-124135.csv",
+  "frontier_score": 124135,
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave136/rebase-input/cut-regrow-all1000x30s-124139.csv",
+      "sha256": "b96c0c13636c357aa70893d5cad1a53a437de0fe620c690161ef1294d1c9d69a"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124135,
+  "valid": true,
+  "output_path": "work/wave136/staging/santa-2026-wave136-lns-rebased.csv",
+  "output_sha256": "b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c",
+  "changes": []
+}

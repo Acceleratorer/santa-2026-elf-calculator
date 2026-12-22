@@ -1,23 +1,116 @@
-## Latest verified submission — 2026-12-22 (Wave133)
+## Latest verified submission — 2026-12-22 (Wave138)
 
-Wave133 audited 89 unique complete public portfolios and 52,129 rows without
-further updates, then merged eight strict exact-valid row improvements from
-ByteTraveller's 124,145 portfolio into the 124,155 frontier. That saved 10
-instructions. The exact peephole compactor and LNS variants found no further
-updates. Full replay passed all 1,000 puzzles at **124,145**; SHA-256 is
-`35918fe160bf178d422a5094126ef5feae6fa5c6a8cb3cc0f484f4c65f4cf403`.
-Submission **60251812** is COMPLETE at 124,145. At the 03:07 UTC CLI snapshot,
-`Isaiah @ Tufa Labs` is first at 119,119, a 5,026-instruction gap; 5,027 further
+Wave138 exact-audited 21 unique Kaggle portfolios against 124,134: 18 new
+candidate outputs and three prior controls. It accepted nine strict
+one-instruction reductions from Alex Chilton's register allocator
+output: `scored_0081`, `0176`, `0224`, `0299`, `0502`, `0504`, `0660`, `0839`,
+and `0861`. Exact replay passed all 1,000 puzzles at **124,125**; SHA-256 is
+`3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2`.
+Submission **60284027** is COMPLETE at the same score.
+
+At the 16:06 UTC Kaggle CLI snapshot, `Isaiah @ Tufa Labs` remains first at
+**119,119**, a 5,006-instruction gap; 5,007 additional savings are needed to
+pass. Top 1 is not reached. The Sidhaarth seedbank/LNS pilot exact-checked all
+15 hard-panel rows in 1,067.9 seconds with no strict update.
+
+Evidence: [`wave138-summary.json`](wave138-summary.json),
+[`wave138-public-kernel-audit.json`](wave138-public-kernel-audit.json),
+[`wave138-seedbank-lns-pilot.json`](wave138-seedbank-lns-pilot.json),
+[`replay-20261222-wave138.json`](replay-20261222-wave138.json),
+[`submission-60284027.json`](submission-60284027.json), and
+[`leaderboard-refresh-20261222T1603Z.json`](leaderboard-refresh-20261222T1603Z.json).
+
+## Latest search — 2026-12-22 (Wave139)
+
+Wave139 exact-audited two newly completed public portfolios and 15 standalone
+register-polish candidates against 124,125. All candidates were valid; none
+strictly improved the frontier. The register-polish run took 302.976 seconds
+and replayed byte-identically at 124,125. The leader's public submission CSV
+was inaccessible (403), and no reproducible solver artifact was found. The
+current best submission remains **60284027**; no duplicate was made.
+
+Evidence: [`wave139-summary.json`](wave139-summary.json),
+[`wave139-public-kernel-audit.json`](wave139-public-kernel-audit.json),
+[`wave139-register-polish-pilot.json`](wave139-register-polish-pilot.json),
+[`wave139-leader-trace.json`](wave139-leader-trace.json), and
+[`leaderboard-refresh-20261222T1623Z.json`](leaderboard-refresh-20261222T1623Z.json).
+
+## Previous verified submission — 2026-12-22 (Wave137)
+
+Wave137 lowered the exact-valid frontier from 124,135 to **124,134** on
+`scored_0900` (146→145). Fourteen fresh public portfolio CSVs were audited
+across the early and late refreshes; the late five-file audit found one strict
+row update, and all accepted rows replayed valid. Full replay passed all 1,000
+puzzles at 124,134; SHA-256 is
+`9c4cc4e297998cddd8590b399969dafcc5eeae4769106555168f41a36420451e`.
+Submission **60258732** is COMPLETE at the same score.
+
+At the 05:48 UTC Kaggle CLI snapshot, `Isaiah @ Tufa Labs` remains first at
+**119,119**, a 5,015-instruction gap; 5,016 additional savings are needed to
+pass. Top 1 is not reached. The later Wave138 seedbank/LNS continuation
+completed with no strict update; see
+[`wave138-seedbank-lns-pilot.json`](wave138-seedbank-lns-pilot.json).
+
+Evidence: [`wave137-summary.json`](wave137-summary.json),
+[`wave137-public-refresh.json`](wave137-public-refresh.json),
+[`wave137-late-kernel-audit.json`](wave137-late-kernel-audit.json),
+[`replay-20261222-wave137.json`](replay-20261222-wave137.json),
+[`submission-60258732.json`](submission-60258732.json), and
+[`leaderboard-refresh-20261222T0547Z.json`](leaderboard-refresh-20261222T0547Z.json).
+
+## Previous verified submission — 2026-12-22 (Wave136)
+
+Wave136 exact-audited six fresh candidate files and 6,000 rows, finding one
+strict reduction on `scored_0989` (75→74). Full replay passed all 1,000 puzzles
+at **124,135**; SHA-256 is
+`b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c`.
+Submission **60256174** is COMPLETE at 124,135. At the 04:40 UTC CLI snapshot,
+`Isaiah @ Tufa Labs` is first at 119,119, a 5,016-instruction gap; 5,017 further
+savings are needed to pass. Top 1 is not reached. The full 1,000-row native
+pass and the completed 15-row, 600-second-per-row search found no further
+updates. See [`wave136-targeted-lns-15x600s.json`](wave136-targeted-lns-15x600s.json).
+
+Evidence: [`wave136-summary.json`](wave136-summary.json),
+[`wave135-followup-audit.json`](wave135-followup-audit.json),
+[`wave134-public-kernel-124135.json`](wave134-public-kernel-124135.json),
+[`replay-20261222-wave136.json`](replay-20261222-wave136.json),
+[`submission-60256174.json`](submission-60256174.json), and
+[`leaderboard-refresh-20261222T0440Z.json`](leaderboard-refresh-20261222T0440Z.json).
+
+## Previous verified submission — 2026-12-22 (Wave135)
+
+Wave135 audited 64 unique public program CSVs and 31,843 rows against the
+124,139 frontier, finding two strict improvements: `scored_0257` (170→168) and
+`scored_0860` (128→127). An independent 16-file/16,000-row kernel refresh
+reproduced those rows. Full replay passed all 1,000 puzzles at **124,136**;
+SHA-256 is
+`3d8f28781bed4540457b2f0ec549fdfab6c4d8de6fbf2c31792f46db96e45634`.
+Submission **60255258** is COMPLETE at 124,136. At the 04:19 UTC CLI snapshot,
+`Isaiah @ Tufa Labs` is first at 119,119, a 5,017-instruction gap; 5,018 further
 savings are needed to pass. Top 1 is not reached.
 
-Evidence: [`wave133-summary.json`](wave133-summary.json),
-[`wave133-audit.json`](wave133-audit.json),
-[`wave133-bytetraveller-audit.json`](wave133-bytetraveller-audit.json),
-[`wave133-bytetraveller-peephole.json`](wave133-bytetraveller-peephole.json),
-[`wave133-lns-variant-audit.json`](wave133-lns-variant-audit.json),
-[`replay-20261222-wave133.json`](replay-20261222-wave133.json),
-[`submission-60251812.json`](submission-60251812.json), and
-[`leaderboard-refresh-20261222T0307Z.json`](leaderboard-refresh-20261222T0307Z.json).
+Evidence: [`wave135-summary.json`](wave135-summary.json),
+[`wave134-public-refresh-0414.json`](wave134-public-refresh-0414.json),
+[`wave135-initial-public-audit.json`](wave135-initial-public-audit.json),
+[`replay-20261222-wave135.json`](replay-20261222-wave135.json),
+[`submission-60255258.json`](submission-60255258.json), and
+[`leaderboard-refresh-20261222T0419Z.json`](leaderboard-refresh-20261222T0419Z.json).
+
+## Previous verified submission — 2026-12-22 (Wave134)
+
+Wave134 merged six strict exact-valid row improvements from refreshed Alex
+Rudolph and Goodpjw DAG-LNS portfolios, saving 6 instructions from 124,145 to
+**124,139**. Full replay passed all 1,000 puzzles, and submission **60254003**
+is COMPLETE at 124,139. At the 04:11 UTC CLI snapshot, the verified gap to the
+119,119 leader was 5,020 instructions.
+
+Evidence: [`wave134-summary.json`](wave134-summary.json),
+[`wave134-public-audit.json`](wave134-public-audit.json),
+[`replay-20261222-wave134.json`](replay-20261222-wave134.json),
+[`submission-60254003.json`](submission-60254003.json), and
+[`leaderboard-refresh-20261222T0411Z.json`](leaderboard-refresh-20261222T0411Z.json).
+
+## Previous verified submission — 2026-12-22 (Wave133)
 
 ## Previous verified submission — 2026-12-21 (Wave127)
 

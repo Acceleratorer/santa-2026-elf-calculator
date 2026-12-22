@@ -12,7 +12,7 @@ The exact-valid frontier remains **124,175** instructions across 1,000 puzzles. 
 
 ## Search direction
 
-The [community discussion on compute versus algorithmic search](https://www.kaggle.com/competitions/santa-2026/discussion/763764) recommends exploring structurally different seeds and register-pressure fixes. This is useful as a hypothesis, not evidence that either approach will improve this frontier. The repeated null merges above support testing a new construction basin before spending more time polishing the same programs.
+In the comments on [Ehan Mallick's compute-versus-algorithm discussion](https://www.kaggle.com/competitions/santa-2026/discussion/763764), Hillside Collective recommends exploring structurally different seeds and register-pressure fixes. This is useful as a hypothesis, not evidence that either approach will improve this frontier. The repeated null merges above support testing a new construction basin before spending more time polishing the same programs.
 
 ### Next experiment: shared-hub construction with orthogonal seeds
 

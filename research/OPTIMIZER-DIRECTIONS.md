@@ -1,16 +1,20 @@
 # Optimizer directions
 
-## Current state — 2026-12-21 (Wave132)
+## Current state — 2026-12-22 (Wave139)
 
-- Exact-valid frontier: **124,155**; Kaggle submission **60228918** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
-- Wave132 checked 24 complete portfolios, 16 recent kernel outputs, and 2,956 duplicate-bank rows without a strict update. A local exact DCE/CSE/two-to-one compactor shortened 21 bank candidates but did not beat the frontier.
-- The 17:23 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving a **5,036-instruction** gap. At least **5,037** more instructions must be saved to pass; top 1 is not reached.
+- Exact-valid frontier: **124,125**; Kaggle submission **60284027** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2`.
+- Wave138 exact-audited 21 unique portfolios (18 new outputs plus three prior controls) and accepted nine valid one-instruction reductions from Alex Chilton's register allocator.
+- The 16:25 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving **5,006** instructions between the local frontier and first place. At least **5,007** more must be saved to pass; top 1 is not reached.
+- Wave138's 15-row Sidhaarth seedbank/LNS pilot and Wave139's 15-row standalone register-polish pilot both found zero strict updates. Wave139 also audited two new complete public portfolios; neither improved 124,125. The leader's CSV is inaccessible (403), and no reproducible solver artifact was found.
 - Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved. Preserve source attribution and make no eligibility claim.
-- Evidence: `evals/wave132-summary.json`, `evals/wave132-public-audit.json`, `evals/wave132-georgy-compacted-bank-audit.json`, `evals/wave132-peephole.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1723Z.json`.
+- Evidence: `evals/wave139-summary.json`, `evals/wave139-public-kernel-audit.json`, `evals/wave139-register-polish-pilot.json`, `evals/wave139-leader-trace.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, and `evals/leaderboard-refresh-20261222T1623Z.json`.
 
 ### Next work
 
-Repeated public portfolio merges and local exact compaction have plateaued far above the 4,790-instruction pass target. Prioritize a structurally different value-generation or cross-target synthesis method, and use a held-out hard panel before scaling. Keep exact replay over all 1,000 puzzles as the submission gate.
+1. Change the constructed intermediate-value set or whole-program starting trajectory; do not repeat the completed seedbank settings or standalone incumbent polish.
+2. Use a held-out hard panel to test distinct value-generation methods and cross-target sharing before scaling.
+3. Require new run timestamps or program bytes before repeating public audits.
+4. Refresh the live leaderboard before each submission decision. Keep exact replay over all 1,000 puzzles as the submission gate.
 
 ## Previous state — 2026-12-21 (Wave122)
 

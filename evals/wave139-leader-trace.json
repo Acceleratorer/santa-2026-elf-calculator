@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-12-22T16:23:37Z",
+  "competition": "santa-2026",
+  "leader": {
+    "team_id": 17399636,
+    "team_name": "Isaiah @ Tufa Labs",
+    "public_score": 119119,
+    "latest_public_submission_id": 60229076,
+    "submitted_at_utc": "2026-12-21T16:34:05.760000Z"
+  },
+  "submission_artifact_access": {
+    "status": "403_FORBIDDEN",
+    "command": "kaggle competitions submission 60229076",
+    "csv_retrievable": false
+  },
+  "public_artifact_search": {
+    "result": "no reproducible Santa 2026 solver or dataset found for the leader or likely associated account",
+    "account_to_team_link_confirmed": false
+  },
+  "community_context": {
+    "discussion_url": "https://www.kaggle.com/competitions/santa-2026/discussion/766739",
+    "takeaway": "The discussion reports that longer LNS, public-value CP-SAT recombination, and large portfolio merges did not beat the public frontier; it points to choosing different intermediate values as the unsolved direction.",
+    "reproducible_solver_provided": false
+  }
+}

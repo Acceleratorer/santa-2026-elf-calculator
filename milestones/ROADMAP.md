@@ -1,10 +1,53 @@
-## Current status — 2026-12-21 17:23 UTC
+## Current status — 2026-12-22 16:25 UTC
 
-- Exact-valid frontier: **124,155** instructions over 1,000 puzzles; SHA-256 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
-- Wave132 audited 24 complete portfolios, 16 recent kernels, and 2,956 duplicate-bank rows. Exact compaction and nine alternate portfolios found no strict update.
-- Submission **60228918** is COMPLETE at **124,155**, matching full replay.
-- `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **5,036-instruction** gap; **5,037** savings are needed to pass. Top 1 is not reached.
-- Evidence: `evals/wave132-summary.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1723Z.json`.
+- Exact-valid frontier: **124,125** instructions over 1,000 puzzles; SHA-256 `3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2`.
+- Wave138 shortened nine rows by one instruction each. Submission **60284027** is COMPLETE at 124,125, matching full replay.
+- `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **5,006-instruction** gap; **5,007** savings are needed to pass. Top 1 is not reached.
+- The Sidhaarth seedbank/LNS pilot exact-checked all 15 hard-panel rows in 1,067.9 seconds with no strict update.
+- Wave139's fresh public audit and 15-row standalone register-polish pilot also found no strict update; exact full replay remained 124,125.
+- Evidence: `evals/wave138-summary.json`, `evals/wave138-public-kernel-audit.json`, `evals/wave138-seedbank-lns-pilot.json`, `evals/wave139-summary.json`, `evals/wave139-public-kernel-audit.json`, `evals/wave139-register-polish-pilot.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, and `evals/leaderboard-refresh-20261222T1623Z.json`.
+
+## M86 — Wave139 public refresh and allocator pilot · complete; no score change
+
+- Two fresh complete public portfolios and 15 standalone allocator-polish candidates were valid and found no strict reduction from 124,125.
+- The merged output replayed all 1,000 puzzles at 124,125 with the same hash. No new submission was made; **60284027** remains the best submitted portfolio.
+- The current leader remains at 119,119, leaving a 5,006-instruction gap and requiring 5,007 savings to pass. Its submission CSV returned 403 and no public solver artifact was found.
+- Evidence: Wave139 public audit, allocator pilot, leader trace, and leaderboard snapshot in `evals/`.
+
+## M85 — Wave138 public frontier and submission · complete; nine-instruction gain
+
+- An exact audit of 21 unique portfolios (18 new outputs and three controls) found nine one-instruction reductions in Alex Chilton's allocator output, lowering 124,134 to **124,125**.
+- Full replay passed all 1,000 puzzles. Submission **60284027** completed at 124,125.
+- The 15:53 UTC leader is at 119,119; 5,006 instructions separate the frontier and first place, so 5,007 savings are needed to pass.
+- The Sidhaarth seedbank/LNS pilot exact-checked all 15 rows in 1,067.9 seconds and found no strict update.
+- Evidence: Wave138 audit, replay, submission, and leaderboard records under `evals/`.
+
+## M84 — Wave137 fresh public update and submission · complete; one-instruction gain
+
+- Fresh Goodpjw, Omralinov, Avazaku, and Sefa kernels converged on a strict exact-valid reduction on `scored_0900` (146→145), lowering the frontier from **124,135** to **124,134**.
+- Fourteen fresh portfolio CSVs were audited across the early and late refreshes. Submission **60258732** completed at 124,134 after full exact replay.
+- The 05:48 UTC leader is at 119,119; 5,015 instructions separate the frontier and first place, so 5,016 savings are needed to pass.
+- Evidence: Wave137 public and late-kernel audits, exact replay, submission record, and leaderboard refresh under `evals/`.
+
+## M83 — Wave136 fresh Triwalk update and submission · complete; one-instruction gain
+
+- Gamerd Singhvi's fresh Triwalk kernel shortened `scored_0989` from 75 to 74 instructions, lowering the exact-valid frontier from 124,136 to **124,135**.
+- Submission **60256174** completed at 124,135. The current gap to the 119,119 leader is **5,016**; 5,017 more instructions must be saved to pass.
+- The broad native search, its 124,135 rebase, and targeted 15-row search found no update. The targeted search used 600 seconds per row.
+- Evidence: Wave136 audit, replay, submission, and leaderboard records under `evals/`.
+
+## M82 — Wave135 public refresh and submission · complete; three-instruction gain
+
+- Two exact-valid row improvements lowered the Wave134 frontier from 124,139 to **124,136**. A public CSV sweep of 64 files/31,843 rows and an independent 16-file/16,000-row kernel refresh reproduced the same rows.
+- Submission **60255258** completed at 124,136; the current gap to the 119,119 leader is **5,017** instructions. Top 1 is not reached.
+- The broad 1,000-row native pass found no update; a targeted follow-up is running. Exact-replay any result against the current 124,135 frontier.
+- Evidence: Wave135 summary, audit, replay, submission, and leaderboard records under `evals/`.
+
+## M81 — Wave134 public refresh and submission · complete; six-instruction gain
+
+- Six exact-valid public row improvements lowered the Wave133 frontier from 124,145 to **124,139**.
+- Submission **60254003** completed at 124,139; the 04:11 UTC snapshot showed the leader at 119,119, a 5,020-instruction gap.
+- Evidence: Wave134 summary, audits, replay, submission, and leaderboard records under `evals/`.
 
 ## M80 — Refresh and compact current public lineages · complete; no score change
 

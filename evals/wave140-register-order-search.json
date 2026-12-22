@@ -1,0 +1,19 @@
+{
+  "experiment": "wave140-register-target-order-search",
+  "new_frontier": "work\\wave140\\staging\\santa-2026-wave140-public-124111.csv",
+  "new_frontier_sha256": "4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054",
+  "new_frontier_score": 124111,
+  "candidate_file_sha256": "e0d819b3a75b4b24918da911ac001c1bbf8ac64ff54d29abdd2bfdc3dad9d4e3",
+  "candidate_rows_exact_validated": 15,
+  "candidate_rows_strict_updates": [],
+  "strict_savings": 0,
+  "merged_replay_valid": true,
+  "merged_score": 124111,
+  "merged_sha256": "4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054",
+  "merged_output": "work\\wave140\\register\\merged-124111.csv",
+  "search_budget_per_row": {
+    "shuffled_target_orders": 512,
+    "swap_trials": 1024
+  },
+  "source_frontier": "work/wave138/staging/santa-2026-wave138-public-audit.csv"
+}

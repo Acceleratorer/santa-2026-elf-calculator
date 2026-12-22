@@ -1,0 +1,63 @@
+{
+  "wave": 140,
+  "checked_at_utc": "2026-12-22T17:04:15Z",
+  "previous_score": 124125,
+  "score": 124111,
+  "strict_row_updates": 12,
+  "instructions_saved": 14,
+  "valid": true,
+  "output_path": "work/wave140/staging/santa-2026-wave140-public-124111.csv",
+  "output_sha256": "4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054",
+  "public_audit": "evals/wave140-public-kernel-audit.json",
+  "replay": "evals/replay-20261222-wave140.json",
+  "submission": "evals/submission-60286676.json",
+  "leaderboard": "evals/leaderboard-refresh-20261222T1703Z.json",
+  "submission_id": "60286676",
+  "submission_status": "COMPLETE",
+  "submission_score": 124111,
+  "leaderboard_score": 119119,
+  "leaderboard_team": "Isaiah @ Tufa Labs",
+  "verified_gap_to_top1": 4992,
+  "instructions_needed_to_pass": 4993,
+  "top1_reached": false,
+  "additional_searches": [
+    {
+      "method": "recent public kernel refresh",
+      "candidate_files_unique": 11,
+      "strict_updates": 0,
+      "score": 124111,
+      "report": "evals/wave140-public-kernel-audit2.json"
+    },
+    {
+      "method": "fresh public dataset refresh",
+      "candidate_files_unique": 7,
+      "strict_updates": 0,
+      "score": 124111,
+      "report": "evals/wave140-public-dataset-audit.json"
+    },
+    {
+      "method": "register order search",
+      "candidate_rows": 15,
+      "shuffled_target_orders_per_row": 512,
+      "swap_trials_per_row": 1024,
+      "strict_updates": 0,
+      "report": "evals/wave140-register-order-search.json"
+    },
+    {
+      "method": "from-scratch target-DAG constructor",
+      "hard_panel_rows": 15,
+      "complete_candidates": 0,
+      "strict_updates": 0,
+      "runtime_seconds": 0.231,
+      "details": "work/wave140/constructive/result.json"
+    },
+    {
+      "method": "depth-3 to depth-5 value closure",
+      "hard_panel_rows": 15,
+      "complete_candidates": 0,
+      "strict_updates": 0,
+      "details": "work/wave140/value-set/experiment-summary.json"
+    }
+  ],
+  "prize_eligibility": "Unresolved for reused public instruction sequences."
+}

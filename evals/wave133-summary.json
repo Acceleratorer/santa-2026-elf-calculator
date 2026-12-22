@@ -35,7 +35,7 @@
       "record": "evals/wave133-lns-variant-audit.json"
     }
   },
-  "replay": "evals/replay-20261221-wave133.json",
+  "replay": "evals/replay-20261222-wave133.json",
   "submission": {
     "id": "60251812",
     "status": "COMPLETE",
@@ -56,7 +56,7 @@
     "evals/wave133-bytetraveller-audit.json",
     "evals/wave133-bytetraveller-peephole.json",
     "evals/wave133-lns-variant-audit.json",
-    "evals/replay-20261221-wave133.json",
+    "evals/replay-20261222-wave133.json",
     "evals/submission-60251812.json",
     "evals/leaderboard-refresh-20261222T0307Z.json"
   ]

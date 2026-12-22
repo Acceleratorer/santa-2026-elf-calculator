@@ -15,7 +15,7 @@ Evidence: [`wave133-summary.json`](wave133-summary.json),
 [`wave133-bytetraveller-audit.json`](wave133-bytetraveller-audit.json),
 [`wave133-bytetraveller-peephole.json`](wave133-bytetraveller-peephole.json),
 [`wave133-lns-variant-audit.json`](wave133-lns-variant-audit.json),
-[`replay-20261221-wave133.json`](replay-20261221-wave133.json),
+[`replay-20261222-wave133.json`](replay-20261222-wave133.json),
 [`submission-60251812.json`](submission-60251812.json), and
 [`leaderboard-refresh-20261222T0307Z.json`](leaderboard-refresh-20261222T0307Z.json).
 

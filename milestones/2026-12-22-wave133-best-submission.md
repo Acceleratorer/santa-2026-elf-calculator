@@ -29,6 +29,6 @@ sequences remains unresolved.
 - [`wave133-bytetraveller-audit.json`](../evals/wave133-bytetraveller-audit.json)
 - [`wave133-bytetraveller-peephole.json`](../evals/wave133-bytetraveller-peephole.json)
 - [`wave133-lns-variant-audit.json`](../evals/wave133-lns-variant-audit.json)
-- [`replay-20261221-wave133.json`](../evals/replay-20261221-wave133.json)
+- [`replay-20261222-wave133.json`](../evals/replay-20261222-wave133.json)
 - [`submission-60251812.json`](../evals/submission-60251812.json)
 - [`leaderboard-refresh-20261222T0307Z.json`](../evals/leaderboard-refresh-20261222T0307Z.json)

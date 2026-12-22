@@ -22,7 +22,7 @@
       "evals/wave133-bytetraveller-audit.json",
       "evals/wave133-bytetraveller-peephole.json",
       "evals/wave133-lns-variant-audit.json",
-      "evals/replay-20261221-wave133.json",
+      "evals/replay-20261222-wave133.json",
       "evals/submission-60251812.json",
       "evals/leaderboard-refresh-20261222T0307Z.json"
     ]
@@ -57,7 +57,7 @@
       "evals/wave133-bytetraveller-peephole.json",
       "evals/wave133-lns-variant-audit.json"
     ],
-    "replay_report": "evals/replay-20261221-wave133.json",
+    "replay_report": "evals/replay-20261222-wave133.json",
     "leaderboard_record": "evals/leaderboard-refresh-20261222T0307Z.json",
     "message": "Wave133 submitted the best exact-valid portfolio after eight strict row improvements; Kaggle marked it COMPLETE at 124145.",
     "record": "evals/submission-60251812.json",
@@ -5267,7 +5267,7 @@
     "bytetraveller_audit": "evals/wave133-bytetraveller-audit.json",
     "peephole_audit": "evals/wave133-bytetraveller-peephole.json",
     "lns_audit": "evals/wave133-lns-variant-audit.json",
-    "replay": "evals/replay-20261221-wave133.json",
+    "replay": "evals/replay-20261222-wave133.json",
     "submission": "evals/submission-60251812.json",
     "leaderboard": "evals/leaderboard-refresh-20261222T0307Z.json",
     "strict_row_updates": 8,

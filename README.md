@@ -9,7 +9,7 @@ The best exact-valid portfolio is **124,145 instructions** across all 1,000 scor
 
 Kaggle submission **60251812** is COMPLETE at **124,145**, matching the replay. The 03:07 UTC leaderboard snapshot has `Isaiah @ Tufa Labs` first at **119,119**: the gap is **5,026**, and **5,027** savings are needed to pass. Top 1 is not reached. Prize eligibility for reused public instruction sequences remains unresolved.
 
-Evidence: `evals/wave133-summary.json`, the Wave133 audits, `evals/replay-20261221-wave133.json`, `evals/submission-60251812.json`, `evals/leaderboard-refresh-20261222T0307Z.json`, and `evals/current-baseline.json`.
+Evidence: `evals/wave133-summary.json`, the Wave133 audits, `evals/replay-20261222-wave133.json`, `evals/submission-60251812.json`, `evals/leaderboard-refresh-20261222T0307Z.json`, and `evals/current-baseline.json`.
 
 ## Previous verified frontier — 2026-12-21 (Wave129)
 

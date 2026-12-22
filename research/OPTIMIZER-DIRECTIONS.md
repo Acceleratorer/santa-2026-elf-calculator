@@ -1,16 +1,20 @@
 # Optimizer directions
 
-## Current state — 2026-12-21 (Wave132)
+## Current state — 2026-12-22 (Wave136)
 
-- Exact-valid frontier: **124,155**; Kaggle submission **60228918** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
-- Wave132 checked 24 complete portfolios, 16 recent kernel outputs, and 2,956 duplicate-bank rows without a strict update. A local exact DCE/CSE/two-to-one compactor shortened 21 bank candidates but did not beat the frontier.
-- The 17:23 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving a **5,036-instruction** gap. At least **5,037** more instructions must be saved to pass; top 1 is not reached.
+- Exact-valid frontier: **124,135**; Kaggle submission **60256174** is COMPLETE at the same score. Full replay passed all 1,000 puzzles; SHA-256 is `b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c`.
+- Wave136's fresh Gamerd Triwalk artifact saved one instruction on `scored_0989`. The following seven-file/7,000-row public refresh found no additional strict row; keep Wave136 as the current frontier.
+- The 04:40 UTC Kaggle CLI snapshot has `Isaiah @ Tufa Labs` first at **119,119**, leaving **5,016** instructions between the local frontier and first place. At least **5,017** more must be saved to pass; top 1 is not reached.
+- A 1,000-row native cut-regrow run is active with 12 workers, 30 seconds per row, from the 124,139 base. Rebase its output against 124,136 and exact-replay all 1,000 rows before accepting updates.
 - Kaggle discussion [766518](https://www.kaggle.com/competitions/santa-2026/discussion/766518) leaves prize eligibility for reused public instruction sequences unresolved. Preserve source attribution and make no eligibility claim.
-- Evidence: `evals/wave132-summary.json`, `evals/wave132-public-audit.json`, `evals/wave132-georgy-compacted-bank-audit.json`, `evals/wave132-peephole.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1723Z.json`.
+- Evidence: `evals/wave136-summary.json`, `evals/wave135-followup-audit.json`, `evals/wave135-followup2-audit.json`, `evals/replay-20261222-wave136.json`, `evals/submission-60256174.json`, and `evals/leaderboard-refresh-20261222T0440Z.json`.
 
 ### Next work
 
-Repeated public portfolio merges and local exact compaction have plateaued far above the 4,790-instruction pass target. Prioritize a structurally different value-generation or cross-target synthesis method, and use a held-out hard panel before scaling. Keep exact replay over all 1,000 puzzles as the submission gate.
+1. Finish and rebase the active full-native search against the 124,136 frontier; keep any strict candidate only after exact replay.
+2. Continue refreshing newly published public kernels, datasets, models, and discussions. Repeated refreshes have reproduced the 124,136 frontier, so require new artifact versions or program bytes before repeating them.
+3. Prioritize a structurally different value-generation or cross-target synthesis method, including target-group sharing and register-pressure-aware scheduling. Use a held-out hard panel before scaling.
+4. Refresh the live leaderboard before each submission decision. Keep exact replay over all 1,000 puzzles as the submission gate.
 
 ## Previous state — 2026-12-21 (Wave122)
 

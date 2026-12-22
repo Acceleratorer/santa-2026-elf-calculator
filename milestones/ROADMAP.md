@@ -1,10 +1,30 @@
-## Current status — 2026-12-21 17:23 UTC
+## Current status — 2026-12-22 04:40 UTC
 
-- Exact-valid frontier: **124,155** instructions over 1,000 puzzles; SHA-256 `e8adb89a6b492dfcdc1bd1555d2ec8aec90d8221eff4475a110dd3f8aa23ba4b`.
-- Wave132 audited 24 complete portfolios, 16 recent kernels, and 2,956 duplicate-bank rows. Exact compaction and nine alternate portfolios found no strict update.
-- Submission **60228918** is COMPLETE at **124,155**, matching full replay.
-- `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **5,036-instruction** gap; **5,037** savings are needed to pass. Top 1 is not reached.
-- Evidence: `evals/wave132-summary.json`, `evals/replay-20261221-wave132.json`, `evals/submission-60228918.json`, and `evals/leaderboard-refresh-20261221T1723Z.json`.
+- Exact-valid frontier: **124,135** instructions over 1,000 puzzles; SHA-256 `b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c`.
+- Wave136 found one strict row and lowered the Wave135 frontier from 124,136 to 124,135. Submission **60256174** is COMPLETE at 124,135, matching full replay.
+- `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **5,016-instruction** gap; **5,017** savings are needed to pass. Top 1 is not reached.
+- A 1,000-row native cut-regrow pass is still running from the 124,139 input; rebase its output against 124,135 before accepting any rows.
+- Evidence: `evals/wave136-summary.json`, `evals/replay-20261222-wave136.json`, `evals/submission-60256174.json`, and `evals/leaderboard-refresh-20261222T0440Z.json`.
+
+## M83 — Wave136 fresh Triwalk update and submission · complete; one-instruction gain
+
+- Gamerd Singhvi's fresh Triwalk kernel shortened `scored_0989` from 75 to 74 instructions, lowering the exact-valid frontier from 124,136 to **124,135**.
+- Submission **60256174** completed at 124,135. The current gap to the 119,119 leader is **5,016**; 5,017 more instructions must be saved to pass.
+- The broader native search is ongoing. Rebase its final output against 124,135 and exact-replay all 1,000 puzzles before accepting updates.
+- Evidence: Wave136 audit, replay, submission, and leaderboard records under `evals/`.
+
+## M82 — Wave135 public refresh and submission · complete; three-instruction gain
+
+- Two exact-valid row improvements lowered the Wave134 frontier from 124,139 to **124,136**. A public CSV sweep of 64 files/31,843 rows and an independent 16-file/16,000-row kernel refresh reproduced the same rows.
+- Submission **60255258** completed at 124,136; the current gap to the 119,119 leader is **5,017** instructions. Top 1 is not reached.
+- The 1,000-row native search remains in progress; rebase against 124,136 and replay all rows before accepting any result.
+- Evidence: Wave135 summary, audit, replay, submission, and leaderboard records under `evals/`.
+
+## M81 — Wave134 public refresh and submission · complete; six-instruction gain
+
+- Six exact-valid public row improvements lowered the Wave133 frontier from 124,145 to **124,139**.
+- Submission **60254003** completed at 124,139; the 04:11 UTC snapshot showed the leader at 119,119, a 5,020-instruction gap.
+- Evidence: Wave134 summary, audits, replay, submission, and leaderboard records under `evals/`.
 
 ## M80 — Refresh and compact current public lineages · complete; no score change
 

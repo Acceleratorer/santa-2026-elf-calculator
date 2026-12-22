@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-12-22T04:40:11Z",
+  "competition": "santa-2026",
+  "submission_ref": "60256174",
+  "file": "santa-2026-wave136-124135.csv",
+  "path": "work/wave136/staging/santa-2026-wave136-124135.csv",
+  "status": "COMPLETE",
+  "public_score": 124135,
+  "local_score": 124135,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "b7d98668b1f752ec5fae34993ba210c304ae56ebc9b63482057cec591ce19e1c",
+  "submitted_at_reported_by_kaggle": "2026-12-22T04:39:16.640000",
+  "top1": {
+    "team_id": 17399636,
+    "team_name": "Isaiah @ Tufa Labs",
+    "score": 119119
+  },
+  "leaderboard_snapshot_checked_at_utc": "2026-12-22T04:40:11Z",
+  "verified_gap_to_top1": 5016,
+  "instructions_needed_to_pass": 5017,
+  "top1_reached": false,
+  "leaderboard_currently_verified": true,
+  "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
+  "previous_best_submission": "60255258",
+  "audit_reports": [
+    "evals/wave135-followup-audit.json",
+    "evals/wave135-followup2-audit.json"
+  ],
+  "replay_report": "evals/replay-20261222-wave136.json",
+  "leaderboard_record": "evals/leaderboard-refresh-20261222T0440Z.json",
+  "message": "Wave136 submitted the best exact-valid portfolio after one strict row improvement. Kaggle marked submission 60256174 COMPLETE at 124135, matching full local replay.",
+  "record": "evals/submission-60256174.json",
+  "top1_status_as_of_utc": "2026-12-22T04:40:11Z"
+}

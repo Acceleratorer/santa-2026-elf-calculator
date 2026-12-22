@@ -1,0 +1,33 @@
+{
+  "checked_at_utc": "2026-12-22T17:03:17Z",
+  "competition": "santa-2026",
+  "submission_ref": "60286676",
+  "file": "santa-2026-wave140-public-124111.csv",
+  "path": "work/wave140/staging/santa-2026-wave140-public-124111.csv",
+  "status": "COMPLETE",
+  "public_score": 124111,
+  "local_score": 124111,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054",
+  "submitted_at_reported_by_kaggle": "2026-12-22T16:54:46.143",
+  "top1": {
+    "team_id": 17399636,
+    "team_name": "Isaiah @ Tufa Labs",
+    "score": 119119
+  },
+  "leaderboard_snapshot_checked_at_utc": "2026-12-22T17:03:17Z",
+  "verified_gap_to_top1": 4992,
+  "instructions_needed_to_pass": 4993,
+  "top1_reached": false,
+  "previous_best_submission": "60284027",
+  "audit_reports": [
+    "evals/wave140-public-kernel-audit.json",
+    "evals/wave140-public-kernel-audit2.json",
+    "evals/wave140-public-dataset-audit.json",
+    "evals/wave140-register-order-search.json"
+  ],
+  "replay_report": "evals/replay-20261222-wave140.json",
+  "leaderboard_record": "evals/leaderboard-refresh-20261222T1703Z.json",
+  "message": "Wave140 accepted 12 exact-valid reductions from a fresh public portfolio audit, saving 14 instructions. Kaggle submission 60286676 completed at 124111 and matched full local replay."
+}

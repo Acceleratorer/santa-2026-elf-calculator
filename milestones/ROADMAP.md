@@ -1,11 +1,18 @@
-## Current status — 2026-12-22 16:25 UTC
+## Current status — 2026-12-22 17:04 UTC
 
-- Exact-valid frontier: **124,125** instructions over 1,000 puzzles; SHA-256 `3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2`.
-- Wave138 shortened nine rows by one instruction each. Submission **60284027** is COMPLETE at 124,125, matching full replay.
-- `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **5,006-instruction** gap; **5,007** savings are needed to pass. Top 1 is not reached.
-- The Sidhaarth seedbank/LNS pilot exact-checked all 15 hard-panel rows in 1,067.9 seconds with no strict update.
-- Wave139's fresh public audit and 15-row standalone register-polish pilot also found no strict update; exact full replay remained 124,125.
-- Evidence: `evals/wave138-summary.json`, `evals/wave138-public-kernel-audit.json`, `evals/wave138-seedbank-lns-pilot.json`, `evals/wave139-summary.json`, `evals/wave139-public-kernel-audit.json`, `evals/wave139-register-polish-pilot.json`, `evals/replay-20261222-wave138.json`, `evals/submission-60284027.json`, and `evals/leaderboard-refresh-20261222T1623Z.json`.
+- Exact-valid frontier: **124,111** instructions over 1,000 puzzles; SHA-256 `4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054`.
+- Wave140's fresh public-kernel audit shortened 12 rows by 14 instructions. Submission **60286676** is COMPLETE at 124,111, matching full replay.
+- `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **4,992-instruction** gap; **4,993** savings are needed to pass. Top 1 is not reached.
+- Follow-up audits of 11 newer kernel outputs and seven dataset artifacts found no additional savings. Register-order search and from-scratch target-DAG/value-closure pilots also found no strict updates.
+- Evidence: `evals/wave140-summary.json`, `evals/wave140-public-kernel-audit.json`, `evals/wave140-public-kernel-audit2.json`, `evals/wave140-public-dataset-audit.json`, `evals/wave140-register-order-search.json`, `evals/replay-20261222-wave140.json`, `evals/submission-60286676.json`, and `evals/leaderboard-refresh-20261222T1703Z.json`.
+
+## M87 — Wave140 public frontier and submission · complete; fourteen-instruction gain
+
+- A fresh public-kernel audit accepted 12 exact-valid row reductions from Dennis6886's public merge, lowering 124,125 to **124,111**.
+- Full replay passed all 1,000 puzzles. Submission **60286676** completed at 124,111 with matching SHA-256.
+- The 17:03 UTC leader remains at 119,119, a **4,992-instruction** gap; at least **4,993** more instructions must be saved to pass.
+- Later kernel and dataset refreshes, 15-row register-order search, and target-DAG/value-closure pilots found no further update.
+- Evidence: Wave140 audit, replay, submission, and leaderboard records under `evals/`.
 
 ## M86 — Wave139 public refresh and allocator pilot · complete; no score change
 

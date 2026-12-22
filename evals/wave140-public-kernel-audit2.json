@@ -1,0 +1,63 @@
+{
+  "checked_at_utc": "2026-12-22T16:57:04Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054",
+  "frontier_path": "work/wave140/staging/santa-2026-wave140-public-124111.csv",
+  "frontier_score": 124111,
+  "candidate_files_unique": 11,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave140/public/avazaku__elf-calc-register-pressure-search/submission.csv",
+      "sha256": "9b23a5ea3cebea79c20309a920234338d5b6cf69f95523ca6fc25d91795ebe5c"
+    },
+    {
+      "path": "work/wave140/public/dennis6886__santa-2026-elf-calculator-public-merge/submission.csv",
+      "sha256": "b45e446c4acb828a29cb903190755c1d6152ddbb01317de50adfcc31cd7ee0d9"
+    },
+    {
+      "path": "work/wave140/public/gamerdsinghvi__santa-2026-triwalk-live-annealing-lb-124-111/submission.csv",
+      "sha256": "85d434eed856ecd445998b7d0e263ae9f692b589aa94cd2e747575ac95a55313"
+    },
+    {
+      "path": "work/wave140/public/goodpjw2008__santa-2026-gap-guided-gpu-rebuild-lb-124-111/submission.csv",
+      "sha256": "7a4338923f4c0d790ff327ac6b3c5c51f33e5bedb923d2f43028bf803fdceec0"
+    },
+    {
+      "path": "work/wave140/public/goodpjw2008__santa-2026-gap-guided-gpu-rebuild-lb-124-111/submission_live_merge.csv",
+      "sha256": "10b2ac73d28770bde952fdfb98bb6ac44380e483c31ce36221f11b7110192fb3"
+    },
+    {
+      "path": "work/wave140/public/jinusun__santa-2026-lb-124-125-register-wall-atlas/submission.csv",
+      "sha256": "c86302acb10f48d6b59eed3967c4ae8788463360972595e1b73584c6ab24f870"
+    },
+    {
+      "path": "work/wave140/public/leoprovorov__cut-regrow-value-set-search-santa-2026/submission.csv",
+      "sha256": "d16aa2dcdd3f042c7eb8512fdc552133a7f53f54706f636ac65481e91a6cbd59"
+    },
+    {
+      "path": "work/wave140/public/leoprovorov__engine-race-triwalk-vs-value-set-lns/submission.csv",
+      "sha256": "db2db64f162bdd9a019baf8597c2fa18d85045c9f0f4f2e87a6a51edaca9e91f"
+    },
+    {
+      "path": "work/wave140/public/n01else__santa-2026-open-frontier-lb-124112/submission.csv",
+      "sha256": "4b10a17d09e8e591eb2160b7698228ca92d6eedc184d9891b7c3b1e26433fbdf"
+    },
+    {
+      "path": "work/wave140/public/ozertuu__santa-2026-public-frontier-lb-124-112/submission.csv",
+      "sha256": "48532b483555c9f415eb6b557c094d553c3385cd7b2ed05ca004b17a3b788f93"
+    },
+    {
+      "path": "work/wave140/public/sefacicek46__santa-2026-hyperwalk-pollard-rho-lb-124-111/submission.csv",
+      "sha256": "f8895d341a07ee25639fd660aa57c584b49a05dd50e52c83490529ff78f52b47"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 124111,
+  "valid": true,
+  "output_path": "work/wave140/public-harvest2.csv",
+  "output_sha256": "4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054",
+  "changes": []
+}

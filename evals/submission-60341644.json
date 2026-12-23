@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-23T15:23:45Z",
+  "submission_ref": "60341644",
+  "file_path": "work\\wave151-oengine\\merge.csv",
+  "file_sha256": "66fe6b63e20a3a09e703d5eca68851820469df0212b1e89bfe11ef731449193a",
+  "local_score": 123862,
+  "local_valid": true,
+  "puzzle_count": 1000,
+  "status": "COMPLETE",
+  "public_score": 123862,
+  "description": "Wave151 O Engine public kernel merge; exact replay 123862; five strict rows"
+}

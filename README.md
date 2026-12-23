@@ -3,20 +3,20 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-23 (Wave142)
+## Current verified frontier — 2026-12-23 (Wave143)
 
-Wave142 audited fresh public portfolios against the Wave141 frontier and
-accepted strict exact-valid row reductions. The resulting portfolio is
-**123,875 instructions** across all 1,000 scored puzzles; independent replay
-passed. Kaggle submission **60331430** is COMPLETE at **123,875**, matching the
+Wave143 audited five fresh public candidate files against the Wave142 frontier
+and accepted two strict exact-valid row reductions. The resulting portfolio is
+**123,873 instructions** across all 1,000 scored puzzles; independent replay
+passed. Kaggle submission **60336050** is COMPLETE at **123,873**, matching the
 local replay. Output SHA-256:
-`163e25d5b9d3550f53954ef55f45f7cf1381e63cfbae31116b851936ae846309`.
+`43dab63743edee9291720a66c97423de95a39ed1444578e89ef870275479cfe2`.
 
-Evidence: `evals/wave142-fresh123875-audit.json`, `work/wave142/fresh-merge.csv`,
-and `logs/2026-12-23-wave142.md`.
+Evidence: `evals/wave143-public-audit.json`, `work/wave143/public-merge.csv`,
+and `logs/2026-12-23-wave143.md`.
 
 The current public leader is `Isaiah @ Tufa Labs` at **118,811**. The gap is
-**5,064 instructions**; top 1 is not reached.
+**5,062 instructions**; top 1 is not reached.
 
 ## Previous verified frontier — 2026-12-22 (Wave140)
 

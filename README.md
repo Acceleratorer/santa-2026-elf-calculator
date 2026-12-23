@@ -3,7 +3,22 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-22 (Wave140)
+## Current verified frontier — 2026-12-23 (Wave142)
+
+Wave142 audited six fresh public portfolios against the Wave141 frontier and
+accepted two strict exact-valid row reductions. The resulting portfolio is
+**123,876 instructions** across all 1,000 scored puzzles; independent replay
+passed. Kaggle submission **60330537** is COMPLETE at **123,876**, matching the
+local replay. Output SHA-256:
+`3eddda1b3e86bf13153a4b4ea48422a90cb5d4ac1274ee1f7656ef17eaa833a4`.
+
+Evidence: `evals/wave142-public-audit.json`, `work/wave142/public-merge.csv`,
+and `logs/2026-12-23-wave142.md`.
+
+The current public leader is `Isaiah @ Tufa Labs` at **118,811**. The gap is
+**5,065 instructions**; top 1 is not reached.
+
+## Previous verified frontier — 2026-12-22 (Wave140)
 
 The best exact-valid portfolio is **124,111 instructions** across all 1,000 scored puzzles. Wave140's fresh public-kernel audit shortened 12 rows by 14 instructions, all from Dennis6886's public merge. Full exact replay passed at SHA-256 `4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054`. Kaggle submission **60286676** is COMPLETE at **124,111**, matching the replay.
 

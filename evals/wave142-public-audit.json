@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-12-23T10:56:58Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "90926d1703f9b9b54be864dc5a410420f55c59bea509f5dd040f6befd9c6fff9",
+  "frontier_path": "work/wave141/public-refresh-123878.csv",
+  "frontier_score": 123878,
+  "candidate_files_unique": 6,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave142/sources/santa-2026-gap-guided-gpu-rebuild-lb-123-876/submission.csv",
+      "sha256": "021c5ff97d96a6ba939e270afc75a0379cfff111de3cba89ae62df8129bd270b"
+    },
+    {
+      "path": "work/wave142/sources/santa-2026-gap-guided-gpu-rebuild-lb-123-876/submission_live_merge.csv",
+      "sha256": "950b5a31a27a7b9340e515b52473344f8532d188662a10866eaa03d8ed2a702a"
+    },
+    {
+      "path": "work/wave142/sources/santa-2026-lb-123-877-register-wall-atlas/submission.csv",
+      "sha256": "79d4cfb8164c49d00fd71047f44c9183b01deac3bb0227309330bf59d573dc01"
+    },
+    {
+      "path": "work/wave142/sources/santa-2026-triwalk-live-annealing-lb-123-877/submission.csv",
+      "sha256": "e22840feeabe8eefb34ec6d4a315282651170e31b09521076a8c3b873b34fa96"
+    },
+    {
+      "path": "work/wave142/sources/santa-2026-verified-merge/submission.csv",
+      "sha256": "d2101736ecc0f46f045e30503808b5c3d712a5b8c58f771e7c3bbe2f79725180"
+    },
+    {
+      "path": "work/wave142/sources/search-animated-in-3blue1brown-style-123-877/submission.csv",
+      "sha256": "c22fa6c7d4f74173af5df100c693629f4474eab2e11fe7c0078b413fb36544c7"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 2,
+  "score": 123876,
+  "valid": true,
+  "output_path": "work/wave142/public-merge.csv",
+  "output_sha256": "3eddda1b3e86bf13153a4b4ea48422a90cb5d4ac1274ee1f7656ef17eaa833a4",
+  "changes": [
+    {
+      "puzzle_id": "scored_0458",
+      "previous_instructions": 136,
+      "instructions": 135,
+      "source": "work/wave142/sources/santa-2026-gap-guided-gpu-rebuild-lb-123-876/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0838",
+      "previous_instructions": 129,
+      "instructions": 128,
+      "source": "work/wave142/sources/santa-2026-gap-guided-gpu-rebuild-lb-123-876/submission.csv"
+    }
+  ]
+}

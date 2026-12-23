@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-23T15:13:59Z",
+  "submission_ref": "60341098",
+  "file_path": "work\\wave150-kernels\\merged.csv",
+  "file_sha256": "ce00990f8c0454fe336fec93a22d80b02f13e6d03bb3af046e25566bd486d0c9",
+  "local_score": 123870,
+  "local_valid": true,
+  "puzzle_count": 1000,
+  "status": "COMPLETE",
+  "public_score": 123870,
+  "description": "Wave150 latest public kernels merged; exact replay 123870; scored_0054 and scored_0642 strict updates"
+}

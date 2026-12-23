@@ -1,0 +1,21 @@
+{
+  "competition": "santa-2026",
+  "submission_ref": 60337216,
+  "file": "work/wave146/public-merge.csv",
+  "description": "Wave146 best verified frontier 123872",
+  "submitted_at_utc": "2026-12-23T13:40:31Z",
+  "status": "COMPLETE",
+  "public_score": 123872,
+  "private_score": null,
+  "local_evaluation": {
+    "valid": true,
+    "puzzles": 1000,
+    "instructions": 123872,
+    "sha256": "d82af5e83e65b6b34bb69c780633bdf25fac9075bca899d448d114808ac5a4dd"
+  },
+  "leaderboard_snapshot": {
+    "leader": "Isaiah @ Tufa Labs",
+    "leader_score": 118811,
+    "gap": 5061
+  }
+}

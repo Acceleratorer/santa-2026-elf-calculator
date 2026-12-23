@@ -1,0 +1,71 @@
+{
+  "checked_at_utc": "2026-12-23T13:39:36Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "43dab63743edee9291720a66c97423de95a39ed1444578e89ef870275479cfe2",
+  "frontier_path": "work/wave143/public-merge.csv",
+  "frontier_score": 123873,
+  "candidate_files_unique": 10,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave146/sources/avazaku__elf-calc-scheduling-pairs-frees-10-registers/submission.csv",
+      "sha256": "37511d7c88869ed69c37cfe5a0e5094264eec2cd6d189da9d9f6e431f15ac1e0"
+    },
+    {
+      "path": "work/wave146/sources/boruikang__santa-2026-live-intel-frontier-lb-123-907/submission.csv",
+      "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "path": "work/wave146/sources/farshidamira__opprime-six-public-programs-in-1-place/submission.csv",
+      "sha256": "b4a0e1e5667e07fcf5a61aa927e9c61758c9ba29f486e0a2da928e4128085e17"
+    },
+    {
+      "path": "work/wave146/sources/goodpjw2008__santa-2026-gap-guided-gpu-rebuild-lb-123-872/submission.csv",
+      "sha256": "902d945b93dcd23f81236ec12b5ca90071798a7f0cf63b00cd9e92ab512a6688"
+    },
+    {
+      "path": "work/wave146/sources/jinusun__santa-2026-lb-123-877-register-wall-atlas/submission.csv",
+      "sha256": "79d4cfb8164c49d00fd71047f44c9183b01deac3bb0227309330bf59d573dc01"
+    },
+    {
+      "path": "work/wave146/sources/ozertuu__santa-2026-public-frontier-lb-123-872/submission.csv",
+      "sha256": "d718d0bd0fc7ddefcf5e7316ecfc13ce68dc6b812c7bc153bb26ff54fb4238f4"
+    },
+    {
+      "path": "work/wave146/sources/prvsiyan__santa-is-not-happy/submission.csv",
+      "sha256": "6f80e97189d8b8231baf92ee579fe2fe29b31f91a05efe1585bc620a8228b3fd"
+    },
+    {
+      "path": "work/wave146/sources/viktorbarbarich__search-animated-in-3blue1brown-style-123-874/submission.csv",
+      "sha256": "a05af6a570c30b27227182ae8874cd72a22bd871df4b18bf705a45f5382febe0"
+    },
+    {
+      "path": "work/wave146/sources/xaxipirulazo__santa-2026-a-gift-from-the-grinch-lb-123-873/submission.csv",
+      "sha256": "34d4923dc509f5a1827d381ae292ee6032026189c0cd72546d336d38b7960366"
+    },
+    {
+      "path": "work/wave146/sources/prvsiyan__santa-is-not-happy/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/wave146/sources/xaxipirulazo__santa-2026-a-gift-from-the-grinch-lb-123-873/other_lineage_entries.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    }
+  ],
+  "skipped_file_count": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 123872,
+  "valid": true,
+  "output_path": "work/wave146/public-merge.csv",
+  "output_sha256": "d82af5e83e65b6b34bb69c780633bdf25fac9075bca899d448d114808ac5a4dd",
+  "changes": [
+    {
+      "puzzle_id": "scored_0073",
+      "previous_instructions": 108,
+      "instructions": 107,
+      "source": "work/wave146/sources/avazaku__elf-calc-scheduling-pairs-frees-10-registers/submission.csv"
+    }
+  ]
+}

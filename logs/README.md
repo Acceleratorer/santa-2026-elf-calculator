@@ -3,7 +3,8 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
-- 2026-12-23-wave145.md — refreshed public-kernel audit, retained the 123,873 frontier, and completed best-frontier submission 60336794.
+- 2026-12-23-wave145.md — first public-kernel audit to reach 123,872; the initial resubmission 60336794 still recorded the prior 123,873 file.
+- 2026-12-23-wave146.md — broader public refresh accepted `scored_0073` 108→107, reaching 123,872 and completing submission 60337216.
 
 - 2026-12-21-wave127.md — five strict row improvements, exact replay, and submission 60221630 completed at 124,160; top 1 remains unreached.
 - 2026-12-21-waves124-126.md — public, synthesis, and native optimizer negative controls before Wave127.

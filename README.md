@@ -3,27 +3,27 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-23 (Wave143)
+## Current verified frontier — 2026-12-23 (Wave146)
 
-Wave143 audited five fresh public candidate files against the Wave142 frontier
-and accepted two strict exact-valid row reductions. The resulting portfolio is
-**123,873 instructions** across all 1,000 scored puzzles; independent replay
-passed. Kaggle submission **60336050** is COMPLETE at **123,873**, matching the
-local replay. Output SHA-256:
-`43dab63743edee9291720a66c97423de95a39ed1444578e89ef870275479cfe2`.
+Wave146 audited ten fresh public candidate files against the Wave143 frontier
+and accepted one strict exact-valid row reduction (`scored_0073`, 108→107).
+The resulting portfolio is **123,872 instructions** across all 1,000 scored
+puzzles; independent replay passed. Kaggle submission **60337216** is COMPLETE
+at **123,872**, matching the local replay. Output SHA-256:
+`d82af5e83e65b6b34bb69c780633bdf25fac9075bca899d448d114808ac5a4dd`.
 
-Evidence: `evals/wave143-public-audit.json`, `work/wave143/public-merge.csv`,
-and `logs/2026-12-23-wave143.md`.
+Evidence: `evals/wave146-public-audit.json`, `work/wave146/public-merge.csv`,
+and `logs/2026-12-23-wave146.md`.
 
-Wave145 audited three newer public kernel outputs. One candidate shortened
-`scored_0073` by one instruction, but its merged portfolio scored **123,872**,
-so the Wave143 portfolio remains the best verified frontier. It was resubmitted
-as Kaggle **60336794**, which completed at **123,873**. Evidence:
+Wave145 first found the same strict row reduction and produced a valid
+**123,872** portfolio; Wave146 confirmed it during a broader refresh. The
+earlier best-frontier resubmission **60336794** remains recorded at 123,873.
+Evidence:
 `evals/wave145-public-audit.json`, `evals/submission-60336794.json`, and
 `logs/2026-12-23-wave145.md`.
 
 The current public leader is `Isaiah @ Tufa Labs` at **118,811**. The gap is
-**5,062 instructions**; top 1 is not reached.
+**5,061 instructions**; top 1 is not reached.
 
 ## Previous verified frontier — 2026-12-22 (Wave140)
 

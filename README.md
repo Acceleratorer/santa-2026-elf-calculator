@@ -3,17 +3,21 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-23 (Wave146)
+## Current verified frontier — 2026-12-23 (Wave150)
 
-Wave146 audited ten fresh public candidate files against the Wave143 frontier
-and accepted one strict exact-valid row reduction (`scored_0073`, 108→107).
-The resulting portfolio is **123,872 instructions** across all 1,000 scored
-puzzles; independent replay passed. Kaggle submission **60337216** is COMPLETE
-at **123,872**, matching the local replay. Output SHA-256:
-`d82af5e83e65b6b34bb69c780633bdf25fac9075bca899d448d114808ac5a4dd`.
+Wave150 audited the two newest public kernels (Goodpjw and Triwalk) against
+the Wave146 frontier and accepted two strict exact-valid row reductions:
+`scored_0054` (169→168) and `scored_0642` (108→107). The resulting portfolio
+is **123,870 instructions** across all 1,000 scored puzzles; independent replay
+passed. Kaggle submission **60341098** is COMPLETE at **123,870**, matching the
+local replay. Output SHA-256:
+`ce00990f8c0454fe336fec93a22d80b02f13e6d03bb3af046e25566bd486d0c9`.
 
-Evidence: `evals/wave146-public-audit.json`, `work/wave146/public-merge.csv`,
-and `logs/2026-12-23-wave146.md`.
+Evidence: `evals/wave150-public-audit.json`,
+`evals/submission-60341098.json`, and `logs/2026-12-23-wave150.md`.
+
+Wave146 remains recorded below: its `scored_0073` reduction (108→107) moved
+the prior frontier to **123,872** and was submitted as **60337216**.
 
 Wave145 first found the same strict row reduction and produced a valid
 **123,872** portfolio; Wave146 confirmed it during a broader refresh. The
@@ -23,7 +27,7 @@ Evidence:
 `logs/2026-12-23-wave145.md`.
 
 The current public leader is `Isaiah @ Tufa Labs` at **118,811**. The gap is
-**5,061 instructions**; top 1 is not reached.
+**5,059 instructions**; top 1 is not reached.
 
 ## Previous verified frontier — 2026-12-22 (Wave140)
 

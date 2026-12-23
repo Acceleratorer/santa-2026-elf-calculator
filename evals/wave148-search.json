@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-23T14:39:18Z",
+  "frontier_path": "work/wave146/public-merge.csv",
+  "frontier_score": 123872,
+  "frontier_sha256": "d82af5e83e65b6b34bb69c780633bdf25fac9075bca899d448d114808ac5a4dd",
+  "valid": true,
+  "puzzles": 1000,
+  "experiments": [
+    {
+      "method": "prvsiyan value-set LNS",
+      "scope": "hard rows",
+      "elapsed_seconds": 320,
+      "strict_row_updates": 0,
+      "instructions_saved": 0,
+      "artifact": "work/wave148-lns"
+    },
+    {
+      "method": "Leo LNS v3",
+      "scope": "80 longest rows",
+      "elapsed_seconds": 240.6,
+      "strict_row_updates": 0,
+      "instructions_saved": 0,
+      "artifact": "work/wave148-leo-run"
+    },
+    {
+      "method": "Triwalk value-set search",
+      "scope": "80 longest rows",
+      "elapsed_seconds": 242.3,
+      "strict_row_updates": 0,
+      "instructions_saved": 0,
+      "artifact": "work/wave148-triwalk"
+    },
+    {
+      "method": "Triwalk on equal-length public variants",
+      "scope": "72 variants from 12 public lineages",
+      "strict_row_updates": 0,
+      "instructions_saved": 0,
+      "artifact": "work/wave148-variants-tri"
+    },
+    {
+      "method": "exact register-state prefix/suffix stitching",
+      "scope": "12 public lineages, all 1,000 puzzles",
+      "strict_row_updates": 0,
+      "instructions_saved": 0,
+      "artifact": "work/wave148-cross"
+    },
+    {
+      "method": "private-cone cut and regrow",
+      "scope": "200 longest rows",
+      "strict_row_updates": 0,
+      "instructions_saved": 0,
+      "artifact": "work/wave148-cut"
+    },
+    {
+      "method": "goodpjw elfopt native LNS",
+      "scope": "64 longest rows",
+      "elapsed_seconds": 160,
+      "strict_row_updates": 0,
+      "instructions_saved": 0,
+      "artifact": "work/wave148-elfopt"
+    }
+  ],
+  "submission": null
+}

@@ -15,6 +15,13 @@ local replay. Output SHA-256:
 Evidence: `evals/wave143-public-audit.json`, `work/wave143/public-merge.csv`,
 and `logs/2026-12-23-wave143.md`.
 
+Wave145 audited three newer public kernel outputs. One candidate shortened
+`scored_0073` by one instruction, but its merged portfolio scored **123,872**,
+so the Wave143 portfolio remains the best verified frontier. It was resubmitted
+as Kaggle **60336794**, which completed at **123,873**. Evidence:
+`evals/wave145-public-audit.json`, `evals/submission-60336794.json`, and
+`logs/2026-12-23-wave145.md`.
+
 The current public leader is `Isaiah @ Tufa Labs` at **118,811**. The gap is
 **5,062 instructions**; top 1 is not reached.
 

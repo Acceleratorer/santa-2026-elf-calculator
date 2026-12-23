@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-23T14:45:00Z",
+  "frontier_path": "work/wave146/public-merge.csv",
+  "frontier_score": 123872,
+  "frontier_sha256": "d82af5e83e65b6b34bb69c780633bdf25fac9075bca899d448d114808ac5a4dd",
+  "valid": true,
+  "puzzles": 1000,
+  "experiments": [
+    {
+      "method": "CP-SAT free-DAG recombination",
+      "scope": "32 longest rows; 12 public recipe banks; bridge intermediates",
+      "time_limit_seconds": 30,
+      "strict_row_updates": 0,
+      "instructions_saved": 0,
+      "artifact": "work/wave148-cpsat/run/results.json"
+    },
+    {
+      "method": "CP-SAT cross-recipe closure",
+      "scope": "8 longest rows; all pair recipes plus bridge intermediates",
+      "time_limit_seconds": 60,
+      "strict_row_updates": 0,
+      "instructions_saved": 0,
+      "artifact": "work/wave148-cpsat/run/run_cross.py"
+    }
+  ],
+  "submission": null
+}

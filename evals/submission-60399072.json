@@ -1,0 +1,12 @@
+{
+  "submission_ref": "60399072",
+  "local_valid": true,
+  "status": "COMPLETE",
+  "public_score": 123806,
+  "local_score": 123806,
+  "file_path": "work/wave154-kernels/merged.csv",
+  "description": "Wave154 fresh public harvest; two strict rows from Dennis6886; exact replay 123806",
+  "file_sha256": "db6b1ae1b5418de39f60714c45a5496c6b15642b2d63f68e8fa5e77e0b0dbc82",
+  "checked_at_utc": "2026-12-24T14:55:56Z",
+  "puzzle_count": 1000
+}

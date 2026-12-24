@@ -3,22 +3,20 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-23 (Wave151)
+## Current verified frontier — 2026-12-24 (Wave152)
 
-Wave151 audited the latest public O Engine kernel against the Wave150 frontier
-and accepted five strict exact-valid row reductions: `scored_0038` (134→131),
-`scored_0458` (134→133), `scored_0508` (176→174), `scored_0609` (136→135),
-and `scored_0875` (151→150). The resulting portfolio is **123,862
-instructions** across all 1,000 scored puzzles; independent replay passed.
-Kaggle submission **60341644** is COMPLETE at **123,862**, matching the local
-replay. Output SHA-256:
-`66fe6b63e20a3a09e703d5eca68851820469df0212b1e89bfe11ef731449193a`.
+Wave152 audited newly run public kernels against the Wave151 frontier and
+accepted 34 strict exact-valid row reductions, saving 52 instructions in total.
+The resulting portfolio is **123,810 instructions** across all 1,000 scored
+puzzles. Kaggle submission **60396527** is COMPLETE at **123,810**, matching
+the local replay. Output SHA-256:
+`c769ce56c8da542fe0e34f724da78c39a4aee191cab0a6e56e0e5c7ad2a3c2c3`.
 
-Evidence: `evals/wave151-oengine-audit.json`,
-`evals/submission-60341644.json`, and `logs/2026-12-23-wave151.md`.
+Evidence: `evals/wave152-public-audit.json`,
+`evals/submission-60396527.json`, and `logs/2026-12-24-wave152.md`.
 
-Wave150 remains recorded below: its two strict rows moved the prior frontier
-to **123,870** and were submitted as **60341098**.
+Wave151 remains recorded below: its five strict rows moved the prior frontier
+to **123,862** and were submitted as **60341644**.
 
 Wave145 first found the same strict row reduction and produced a valid
 **123,872** portfolio; Wave146 confirmed it during a broader refresh. The
@@ -28,7 +26,7 @@ Evidence:
 `logs/2026-12-23-wave145.md`.
 
 The current public leader is `Isaiah @ Tufa Labs` at **118,811**. The gap is
-**5,051 instructions**; top 1 is not reached.
+**4,999 instructions**; top 1 is not reached.
 
 ## Previous verified frontier — 2026-12-22 (Wave140)
 

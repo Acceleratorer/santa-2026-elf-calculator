@@ -1,0 +1,20 @@
+{
+  "public_score": 123806,
+  "merged_file": "work/wave154-kernels/merged.csv",
+  "wave": "Wave154",
+  "baseline_score": 123808,
+  "submission_ref": "60399072",
+  "changed_rows": [
+    "scored_0083",
+    "scored_0629"
+  ],
+  "status": "COMPLETE",
+  "valid": true,
+  "candidate_score": 123806,
+  "puzzle_count": 1000,
+  "instruction_savings": 2,
+  "source": "dennis6886/santa-2026-elf-calculator-public-merge",
+  "strict_rows": 2,
+  "candidate_file": "work/wave154-kernels/dennis6886__santa-2026-elf-calculator-public-merge/submission.csv",
+  "checked_at_utc": "2026-12-24T14:55:56Z"
+}

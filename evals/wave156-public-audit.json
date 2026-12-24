@@ -1,0 +1,18 @@
+{
+  "wave": "Wave156",
+  "sources": [
+    "prvsiyan/santa-is-not-happy-programs",
+    "viktorbarbarich/santa-2026-best-programs-explained",
+    "viktorbarbarich/santa-2026-value-graph-lns-programs",
+    "viktorbarbarich/search-animated-in-3blue1brown-style-123-806",
+    "avazaku/elf-calc-how-wide-should-a-reordering-window-be",
+    "prvsiyan/santa-is-not-happy"
+  ],
+  "strict_rows": 0,
+  "candidate_score": 123804,
+  "valid_candidates": 10,
+  "baseline_score": 123804,
+  "checked_at_utc": "2026-12-24T15:52:02Z",
+  "instruction_savings": 0,
+  "notes": "All schema-valid portfolios replayed valid. No row shorter than Wave155 frontier. No submission created."
+}

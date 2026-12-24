@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "local_valid": true,
+  "submission_ref": "60398677",
+  "public_score": 123808,
+  "local_score": 123808,
+  "puzzle_count": 1000,
+  "file_sha256": "768c9e6fb21ff9dd978b895e6d35f879a19cf5587575cd8b3451f45420c5350c",
+  "checked_at_utc": "2026-12-24T14:47:46Z",
+  "description": "Best verified frontier resubmission; exact replay 123808; 1000 valid rows",
+  "file_path": "work/best_now3.csv"
+}

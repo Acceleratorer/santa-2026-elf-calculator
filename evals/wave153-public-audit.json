@@ -1,0 +1,24 @@
+{
+  "submission_ref": "60398677",
+  "merged_file": "work/best_now3.csv",
+  "status": "COMPLETE",
+  "puzzle_count": 1000,
+  "public_score": 123808,
+  "checked_at_utc": "2026-12-24T14:47:46Z",
+  "instruction_savings": 2,
+  "valid": true,
+  "notes": "Wave153 public-kernel candidates did not beat 123810. Existing best_now3.csv replayed at 123808 and was resubmitted.",
+  "candidate_score": 123808,
+  "wave": "Wave153",
+  "strict_rows": 0,
+  "baseline_score": 123810,
+  "candidate_files": [
+    "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\work\\wave153-kernels\\gamerdsinghvi__santa-2026-triwalk-live-annealing-lb-123-810\\submission.csv",
+    "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\work\\wave153-kernels\\jakiduy__santa-2026-sota-portfolio-merge-lb-124-795\\submission.csv",
+    "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\work\\wave153-kernels\\kalidenaiarys__santa-2026-register-rewrites-lb-123-823\\submission.csv",
+    "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\work\\wave153-kernels\\prvsiyan__santa-is-not-happy\\submission.csv",
+    "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\work\\wave153-kernels\\sameershaikh27__santa-2026-can-one-intermediate-disappear\\submission.csv",
+    "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\work\\wave153-kernels\\sharad9369__santa-2026-v302-leoengine-fork\\submission.csv",
+    "D:\\Code\\Kaggle\\competitions\\Santa 2026 - The Elf Calculator\\work\\wave153-kernels\\viktorbarbarich__search-animated-in-3blue1brown-style-123-811\\submission.csv"
+  ]
+}

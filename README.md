@@ -3,31 +3,22 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-24 (Wave152)
+## Current verified frontier — 2026-12-24 (Wave153)
 
-Wave152 audited newly run public kernels against the Wave151 frontier and
-accepted 34 strict exact-valid row reductions, saving 52 instructions in total.
-The resulting portfolio is **123,810 instructions** across all 1,000 scored
-puzzles. Kaggle submission **60396527** is COMPLETE at **123,810**, matching
-the local replay. Output SHA-256:
-`c769ce56c8da542fe0e34f724da78c39a4aee191cab0a6e56e0e5c7ad2a3c2c3`.
+Wave153 replayed the newly harvested public kernels and then rechecked the
+strongest existing artifact. The best exact-valid portfolio is
+**123,808 instructions** across all 1,000 scored puzzles. Kaggle submission
+**60398677** is COMPLETE at **123,808**, matching local replay. Output SHA-256:
+`768c9e6fb21ff9dd978b895e6d35f879a19cf5587575cd8b3451f45420c5350c`.
 
-Evidence: `evals/wave152-public-audit.json`,
-`evals/submission-60396527.json`, and `logs/2026-12-24-wave152.md`.
-
-Wave151 remains recorded below: its five strict rows moved the prior frontier
-to **123,862** and were submitted as **60341644**.
-
-Wave145 first found the same strict row reduction and produced a valid
-**123,872** portfolio; Wave146 confirmed it during a broader refresh. The
-earlier best-frontier resubmission **60336794** remains recorded at 123,873.
-Evidence:
-`evals/wave145-public-audit.json`, `evals/submission-60336794.json`, and
-`logs/2026-12-23-wave145.md`.
+Evidence: `evals/wave153-public-audit.json`,
+`evals/submission-60398677.json`, and `logs/2026-12-24-wave153.md`.
+The Wave153 public-kernel harvest itself supplied no strict rows below the
+Wave152 123,810 merge. The two-instruction improvement comes from the already
+staged `work/best_now3.csv` artifact, which was exact-replayed and resubmitted.
 
 The current public leader is `Isaiah @ Tufa Labs` at **118,811**. The gap is
-**4,999 instructions**; top 1 is not reached.
-
+**4,997 instructions**; top 1 is not reached.
 ## Previous verified frontier — 2026-12-22 (Wave140)
 
 The best exact-valid portfolio is **124,111 instructions** across all 1,000 scored puzzles. Wave140's fresh public-kernel audit shortened 12 rows by 14 instructions, all from Dennis6886's public merge. Full exact replay passed at SHA-256 `4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054`. Kaggle submission **60286676** is COMPLETE at **124,111**, matching the replay.
@@ -440,3 +431,4 @@ Fresh Goodpjw/Ozertuu/Zhurunda artifacts supplied four strict improvements: `sco
 - The exact validator found **0 invalid improving rows and 0 strict improvements** over 125,269; the rebuilt output stayed valid at 125,269.
 - Re-run the audit with `python tools/harvest_audit.py`; details are in `evals/harvest-all-20261201.json`.
 - Kaggle CLI currently reports `ghostmaxxx` at 123,300; top 1 remains unreached.\n
+

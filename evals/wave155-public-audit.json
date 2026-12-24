@@ -1,0 +1,19 @@
+{
+  "candidate_score": 123804,
+  "candidate_file": "work/wave155-datasets/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv",
+  "submission_ref": "60400759",
+  "strict_rows": 1,
+  "wave": "Wave155",
+  "public_score": 123804,
+  "valid": true,
+  "instruction_savings": 2,
+  "baseline_score": 123806,
+  "checked_at_utc": "2026-12-24T15:35:48Z",
+  "changed_rows": [
+    "scored_0588"
+  ],
+  "status": "COMPLETE",
+  "merged_file": "work/wave155-datasets/merged.csv",
+  "source": "alexchilton/santa-2026-rudolph-programs",
+  "puzzle_count": 1000
+}

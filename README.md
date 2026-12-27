@@ -3,20 +3,21 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-24 (Wave155)
+## Current verified frontier — 2026-12-27 (Wave157)
 
-Wave155 audited refreshed public datasets and found one strict exact-valid row
-reduction in Alex Chilton's Rudolph programs. `scored_0588` improved from 125
-to 123 instructions, saving two instructions. The best exact-valid portfolio
-is **123,804 instructions** across all 1,000 scored puzzles. Kaggle submission
-**60400759** is COMPLETE at **123,804**, matching local replay. Output SHA-256:
-`d04dfbe07f42e09a42a4f5d14fafc029b9971634e9d9ff99eb21fef079fad27f`.
+Wave157 pulled refreshed public datasets from 2026-12-27. Alex Chilton's
+updated Rudolph programs supplied **88 strict exact-valid row reductions**,
+saving **144 instructions** against the Wave155 frontier. The best exact-valid
+portfolio is **123,660 instructions** across all 1,000 scored puzzles. Kaggle
+submission **60550587** is COMPLETE at **123,660**, matching local replay.
+Output SHA-256:
+`128f647fee6f59743727f0c77c3609b13d216c2b85234e14aa4b41bef1b47c82`.
 
-Evidence: `evals/wave155-public-audit.json`,
-`evals/submission-60400759.json`, and `logs/2026-12-24-wave155.md`.
+Evidence: `evals/wave157-public-audit.json`,
+`evals/submission-60550587.json`, and `logs/2026-12-27-wave157.md`.
 
-The current public leader is `Isaiah @ Tufa Labs` at **118,811**. The gap is
-**4,993 instructions**; top 1 is not reached.
+The current public leader is `Cong Lu` at **118,184**. The gap is **5,476
+instructions**; top 1 is not reached.
 ## Previous verified frontier — 2026-12-22 (Wave140)
 
 The best exact-valid portfolio is **124,111 instructions** across all 1,000 scored puzzles. Wave140's fresh public-kernel audit shortened 12 rows by 14 instructions, all from Dennis6886's public merge. Full exact replay passed at SHA-256 `4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054`. Kaggle submission **60286676** is COMPLETE at **124,111**, matching the replay.
@@ -429,6 +430,7 @@ Fresh Goodpjw/Ozertuu/Zhurunda artifacts supplied four strict improvements: `sco
 - The exact validator found **0 invalid improving rows and 0 strict improvements** over 125,269; the rebuilt output stayed valid at 125,269.
 - Re-run the audit with `python tools/harvest_audit.py`; details are in `evals/harvest-all-20261201.json`.
 - Kaggle CLI currently reports `ghostmaxxx` at 123,300; top 1 remains unreached.\n
+
 
 
 

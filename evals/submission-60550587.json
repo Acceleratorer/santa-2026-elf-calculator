@@ -1,0 +1,12 @@
+{
+  "file_sha256": "128f647fee6f59743727f0c77c3609b13d216c2b85234e14aa4b41bef1b47c82",
+  "description": "Wave157 refreshed Rudolph merge; 88 strict rows; 144 instructions saved; exact replay 123660",
+  "local_valid": true,
+  "submission_ref": "60550587",
+  "public_score": 123660,
+  "local_score": 123660,
+  "puzzle_count": 1000,
+  "checked_at_utc": "2026-12-27T09:48:32Z",
+  "status": "COMPLETE",
+  "file_path": "work/wave157/merged.csv"
+}

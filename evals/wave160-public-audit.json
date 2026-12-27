@@ -1,0 +1,20 @@
+{
+  "wave": "Wave160",
+  "sources": [
+    "evgendvorkin/santa-2026-arithmetic-program-atlas/submission_V108_123662.csv",
+    "evgendvorkin/santa-2026-arithmetic-program-atlas/submission_V107_123790.csv",
+    "evgendvorkin/santa-2026-inside-the-elf-s-calculator/submission.csv"
+  ],
+  "strict_rows": 0,
+  "notes": "All Evgen candidates replayed valid, none improved Wave157.",
+  "checked_at_utc": "2026-12-27T10:04:09Z",
+  "valid_candidates": 3,
+  "replayed": {
+    "V108": 123662,
+    "V107": 123790,
+    "kernel": 123790
+  },
+  "candidate_score": 123660,
+  "baseline_score": 123660,
+  "instruction_savings": 0
+}

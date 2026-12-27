@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-27T10:10:01Z",
+  "strict_rows": 0,
+  "wave": "Wave162",
+  "replayed": {
+    "kg_best": 123662
+  },
+  "sources": [
+    "ghazarosbarseghyan91/santa-2026-kg-state",
+    "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis"
+  ],
+  "instruction_savings": 0,
+  "candidate_score": 123660,
+  "valid_candidates": 1,
+  "notes": "KG state replayed valid with no strict rows. Kernel output exposed no downloadable submission artifact.",
+  "baseline_score": 123660
+}

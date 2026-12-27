@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "candidate_local_score": 123663,
+  "source": "avazaku/elf-calc-rotating-windows-win-on-pass-12",
+  "strict_rows": 0,
+  "candidate_score": 123660,
+  "puzzle_count": 1000,
+  "notes": "Latest Avazaku rotating-window submission replayed valid but did not beat Wave157.",
+  "wave": "Wave159",
+  "checked_at_utc": "2026-12-27T10:00:44Z",
+  "baseline_score": 123660,
+  "instruction_savings": 0
+}

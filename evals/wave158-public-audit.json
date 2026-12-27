@@ -1,0 +1,20 @@
+{
+  "strict_rows": 0,
+  "replayed": {
+    "akib_submission": 123663,
+    "leo3d_submission": 123662,
+    "dennis_submission": 123662
+  },
+  "notes": "All candidate submissions replayed across 1000 puzzles. The Wave157 portfolio remains shorter, so no duplicate submission.",
+  "wave": "Wave158",
+  "valid_candidates": 3,
+  "checked_at_utc": "2026-12-27T09:53:41Z",
+  "candidate_score": 123660,
+  "baseline_score": 123660,
+  "sources": [
+    "akibshaikh07/santa-2026-lb-123627-merge-value-fusion",
+    "leoprovorov/santa-26-inside-1000-programs-in-3d",
+    "dennis6886/santa-2026-elf-calculator-public-merge"
+  ],
+  "instruction_savings": 0
+}

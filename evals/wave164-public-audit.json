@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-12-28T07:12:35Z",
+  "strict_rows": 21,
+  "source_files": [
+    "work/best_now10.csv",
+    "work/best_now12.csv",
+    "work/best_now21.csv",
+    "work/best_now24.csv",
+    "work/best_now26.csv",
+    "work/best_now28.csv"
+  ],
+  "instruction_savings": 34,
+  "leader": "Cong Lu",
+  "wave": "Wave164",
+  "candidate_score": 123626,
+  "leader_score": 118117,
+  "puzzle_count": 1000,
+  "merged_file": "work/wave164-all-history-merge.csv",
+  "baseline_score": 123660,
+  "gap": 5509,
+  "valid": true,
+  "submission_ref": "60601378",
+  "public_score": 123626,
+  "status": "COMPLETE"
+}

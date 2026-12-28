@@ -3,20 +3,20 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-27 (Wave157)
+## Current verified frontier — 2026-12-28 (Wave164)
 
-Wave157 pulled refreshed public datasets from 2026-12-27. Alex Chilton's
-updated Rudolph programs supplied **88 strict exact-valid row reductions**,
-saving **144 instructions** against the Wave155 frontier. The best exact-valid
-portfolio is **123,660 instructions** across all 1,000 scored puzzles. Kaggle
-submission **60550587** is COMPLETE at **123,660**, matching local replay.
-Output SHA-256:
-`128f647fee6f59743727f0c77c3609b13d216c2b85234e14aa4b41bef1b47c82`.
+Wave164 scanned all schema-valid program CSVs under `data/` and `work/`,
+including staged `best_now` artifacts that had not been merged into the public
+frontier. Five artifacts supplied **21 strict exact-valid row reductions**,
+saving **34 instructions**. The best exact-valid portfolio is
+**123,626 instructions** across all 1,000 scored puzzles. Kaggle submission
+**60601378** is COMPLETE at **123,626**, matching local replay. Output SHA-256:
+`3787d4024f260cd5cbb1eedc8a5a041813e6c4313d75963d6874559eabd62843`.
 
-Evidence: `evals/wave157-public-audit.json`,
-`evals/submission-60550587.json`, and `logs/2026-12-27-wave157.md`.
+Evidence: `evals/wave164-public-audit.json`,
+`evals/submission-60601378.json`, and `logs/2026-12-28-wave164.md`.
 
-The current public leader is `Cong Lu` at **118,184**. The gap is **5,476
+The current public leader is `Cong Lu` at **118,117**. The gap is **5,509
 instructions**; top 1 is not reached.
 ## Previous verified frontier — 2026-12-22 (Wave140)
 
@@ -430,6 +430,7 @@ Fresh Goodpjw/Ozertuu/Zhurunda artifacts supplied four strict improvements: `sco
 - The exact validator found **0 invalid improving rows and 0 strict improvements** over 125,269; the rebuilt output stayed valid at 125,269.
 - Re-run the audit with `python tools/harvest_audit.py`; details are in `evals/harvest-all-20261201.json`.
 - Kaggle CLI currently reports `ghostmaxxx` at 123,300; top 1 remains unreached.\n
+
 
 
 

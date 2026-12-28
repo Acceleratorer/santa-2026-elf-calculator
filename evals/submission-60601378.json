@@ -1,0 +1,12 @@
+{
+  "local_score": 123626,
+  "puzzle_count": 1000,
+  "file_path": "work/wave164-all-history-merge.csv",
+  "local_valid": true,
+  "checked_at_utc": "2026-12-28T07:12:35Z",
+  "submission_ref": "60601378",
+  "file_sha256": "3787d4024f260cd5cbb1eedc8a5a041813e6c4313d75963d6874559eabd62843",
+  "public_score": 123626,
+  "status": "COMPLETE",
+  "description": "Wave164 all-history merge; 21 strict rows from previously staged best_now artifacts; 34 instructions saved; exact replay 123626"
+}

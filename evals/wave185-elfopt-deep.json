@@ -1,0 +1,9 @@
+{
+  "checked_at_utc": "2026-12-28T16:00:00Z",
+  "frontier_score": 123573,
+  "runs": [
+    {"scope": "scored_0183", "seconds": 120, "strict_row_updates": 0, "score": 123573, "valid": true},
+    {"scope": "five longest rows", "seconds": 60, "strict_row_updates": 0, "score": 123573, "valid": true}
+  ],
+  "status": "COMPLETE"
+}

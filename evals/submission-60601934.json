@@ -1,0 +1,12 @@
+{
+  "local_valid": true,
+  "file_path": "work/wave167-merge.csv",
+  "public_score": 123577,
+  "checked_at_utc": "2026-12-28T07:27:07Z",
+  "file_sha256": "e4e350b1f422b4b2dfd97c127bbb0fc1c379d8aa9c0529401bcb7ccdfe59fb7a",
+  "puzzle_count": 1000,
+  "status": "COMPLETE",
+  "submission_ref": "60601934",
+  "description": "Wave167 best_now31 artifact merge; one strict row; exact replay 123577",
+  "local_score": 123577
+}

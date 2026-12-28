@@ -1,0 +1,18 @@
+{
+  "baseline_score": 123578,
+  "instruction_savings": 0,
+  "strict_rows": 0,
+  "valid_candidates": 2,
+  "candidate_score": 123578,
+  "notes": "Both candidates replayed valid but did not improve Wave165.",
+  "replayed": {
+    "proamari": 123600,
+    "kg_best": 123600
+  },
+  "sources": [
+    "ghazarosbarseghyan91/santa-2026-kg-state",
+    "proamari/the-elf-calculator-drawn-santa-2026"
+  ],
+  "wave": "Wave166",
+  "checked_at_utc": "2026-12-28T07:23:34Z"
+}

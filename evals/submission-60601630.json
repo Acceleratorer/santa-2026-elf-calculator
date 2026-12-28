@@ -1,0 +1,12 @@
+{
+  "puzzle_count": 1000,
+  "file_sha256": "b98383e7dd3fbdaa2cd94d526ac5e8406ed6fb5d56aab827690e1a127468ec31",
+  "local_valid": true,
+  "checked_at_utc": "2026-12-28T07:18:56Z",
+  "local_score": 123578,
+  "submission_ref": "60601630",
+  "file_path": "work/wave165/merged.csv",
+  "description": "Wave165 refreshed Rudolph merge; 18 strict rows; 48 instructions saved; exact replay 123578",
+  "status": "COMPLETE",
+  "public_score": 123578
+}

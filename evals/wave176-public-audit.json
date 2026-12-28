@@ -1,0 +1,21 @@
+{
+  "puzzle_count": 1000,
+  "source": "work/best_now40.csv",
+  "gap": 5457,
+  "merged_file": "work/best_now40.csv",
+  "status": "COMPLETE",
+  "leader": "Cong Lu",
+  "public_score": 123574,
+  "wave": "Wave176",
+  "baseline_score": 123577,
+  "valid": true,
+  "changed_rows": [
+    "scored_0150"
+  ],
+  "checked_at_utc": "2026-12-28T14:50:35Z",
+  "instruction_savings": 3,
+  "leader_score": 118117,
+  "strict_rows": 1,
+  "submission_ref": "60610649",
+  "candidate_score": 123574
+}

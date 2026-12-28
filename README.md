@@ -3,20 +3,19 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-28 (Wave167)
+## Current verified frontier — 2026-12-28 (Wave176)
 
-Wave167 audited newly created `best_now29` through `best_now38` artifacts.
-`best_now31.csv` supplied one strict exact-valid row reduction on
-`scored_0173`, saving one instruction against the Wave165 frontier. The best
-exact-valid portfolio is **123,577 instructions** across all 1,000 scored
-puzzles. Kaggle submission **60601934** is COMPLETE at **123,577**, matching
-local replay. Output SHA-256:
-`e4e350b1f422b4b2dfd97c127bbb0fc1c379d8aa9c0529401bcb7ccdfe59fb7a`.
+External Kaggle state exposed a new `best_now40.csv` public refresh. It supplied
+one strict exact-valid row reduction on `scored_0150`, improving 153 to 150
+instructions and saving three instructions. The best exact-valid portfolio is
+**123,574 instructions** across all 1,000 scored puzzles. Kaggle submission
+**60610649** is COMPLETE at **123,574**, matching local replay. Output SHA-256:
+`7ab08c10f0c0f99d506afbdbb045bee82820c5d9210e03496440612d1604ddb7`.
 
-Evidence: `evals/wave167-public-audit.json`,
-`evals/submission-60601934.json`, and `logs/2026-12-28-wave167.md`.
+Evidence: `evals/wave176-public-audit.json`,
+`evals/submission-60610649.json`, and `logs/2026-12-28-wave176.md`.
 
-The current public leader is `Cong Lu` at **118,117**. The gap is **5,460
+The current public leader is `Cong Lu` at **118,117**. The gap is **5,457
 instructions**; top 1 is not reached.
 ## Previous verified frontier — 2026-12-22 (Wave140)
 
@@ -430,6 +429,7 @@ Fresh Goodpjw/Ozertuu/Zhurunda artifacts supplied four strict improvements: `sco
 - The exact validator found **0 invalid improving rows and 0 strict improvements** over 125,269; the rebuilt output stayed valid at 125,269.
 - Re-run the audit with `python tools/harvest_audit.py`; details are in `evals/harvest-all-20261201.json`.
 - Kaggle CLI currently reports `ghostmaxxx` at 123,300; top 1 remains unreached.\n
+
 
 
 

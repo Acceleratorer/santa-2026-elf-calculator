@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-12-28T15:22:43Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/harvest-latest-merge.csv",
+  "frontier_sha256": "81eabe29219da71ae6fb164e58a3bc803daf382f796478a81ce7b392a1f40cee",
+  "frontier_score": 123573,
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/banany-complete/submission.csv",
+      "sha256": "f0db477f92714d82838edc7f36604ee5704cf71e4ec529ba09052ef201decd2a"
+    }
+  ],
+  "rows_scanned": 1000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 0,
+  "compaction_enabled": true,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 0,
+  "score": 123573,
+  "valid": true,
+  "changes": [],
+  "skipped_files": [],
+  "output_path": "work/banany-merge.csv",
+  "output_sha256": "81eabe29219da71ae6fb164e58a3bc803daf382f796478a81ce7b392a1f40cee"
+}

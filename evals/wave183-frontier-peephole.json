@@ -1,0 +1,15 @@
+{
+  "method": "exact DCE, duplicate live-value forwarding, and two-to-one live-register rewrite",
+  "puzzle_count": 1000,
+  "input_path": "work/harvest-latest-merge.csv",
+  "input_sha256": "81eabe29219da71ae6fb164e58a3bc803daf382f796478a81ce7b392a1f40cee",
+  "baseline_score": 123573,
+  "score": 123573,
+  "valid": true,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "output_path": "work/peephole183.csv",
+  "output_sha256": "81eabe29219da71ae6fb164e58a3bc803daf382f796478a81ce7b392a1f40cee",
+  "elapsed_seconds": 51.567
+}

@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-28T07:58:00Z",
+  "wave": "Wave168",
+  "notes": "All four submissions replayed valid but did not improve Wave167.",
+  "valid_candidates": 4,
+  "candidate_score": 123577,
+  "replayed": {
+    "jinusun": 123600,
+    "dilyorbek": 123600,
+    "ozertuu": 123600,
+    "dennis": 123600
+  },
+  "baseline_score": 123577,
+  "instruction_savings": 0,
+  "sources": [
+    "jinusun/santa-2026-lb-123-600-register-wall-atlas",
+    "sharad9369/santa-2026-v396-dennis-fork",
+    "sharad9369/santa-2026-v396-ozertuu600-fork",
+    "sharad9369/santa-2026-v396-dilyorbek600-fork"
+  ],
+  "strict_rows": 0
+}

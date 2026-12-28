@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-12-28T08:01:25Z",
+  "valid_candidates": 8,
+  "candidate_score": 123577,
+  "instruction_savings": 0,
+  "wave": "Wave169",
+  "strict_rows": 0,
+  "baseline_score": 123577,
+  "sources": [
+    "aryanawasthiteykik/santa-2026-elf-toolkit",
+    "leoprovorov/santa-2026-ice-and-fire-programs",
+    "georgymamarin/santa-2026-two-program-lineages",
+    "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-601"
+  ],
+  "notes": "All schema-valid Wave169 artifacts replayed or compared with no strict row updates."
+}

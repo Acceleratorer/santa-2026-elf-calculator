@@ -1,0 +1,19 @@
+{
+  "public_score": 123578,
+  "candidate_file": "work/wave165/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv",
+  "strict_rows": 18,
+  "gap": 5461,
+  "leader": "Cong Lu",
+  "candidate_score": 123578,
+  "checked_at_utc": "2026-12-28T07:18:56Z",
+  "instruction_savings": 48,
+  "wave": "Wave165",
+  "submission_ref": "60601630",
+  "status": "COMPLETE",
+  "valid": true,
+  "puzzle_count": 1000,
+  "source": "alexchilton/santa-2026-rudolph-programs",
+  "merged_file": "work/wave165/merged.csv",
+  "leader_score": 118117,
+  "baseline_score": 123626
+}

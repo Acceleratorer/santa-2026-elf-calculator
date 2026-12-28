@@ -1,0 +1,14 @@
+{
+  "notes": "Akib exposed no submission artifact. 64 X-Ray schema-valid CSVs replayed or compared with no strict rows.",
+  "sources": [
+    "akibshaikh07/santa-2026-lb-123606-merge-value-fusion",
+    "lucifer19/elf-calculator-x-ray-programs"
+  ],
+  "wave": "Wave172",
+  "instruction_savings": 0,
+  "baseline_score": 123577,
+  "valid_candidates": 64,
+  "checked_at_utc": "2026-12-28T08:10:50Z",
+  "candidate_score": 123577,
+  "strict_rows": 0
+}

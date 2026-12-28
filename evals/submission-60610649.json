@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-28T14:50:35Z",
+  "puzzle_count": 1000,
+  "local_score": 123574,
+  "file_sha256": "7ab08c10f0c0f99d506afbdbb045bee82820c5d9210e03496440612d1604ddb7",
+  "public_score": 123574,
+  "submission_ref": "60610649",
+  "local_valid": true,
+  "file_path": "work/best_now40.csv",
+  "status": "COMPLETE",
+  "description": "best_now40 public refresh; scored_0150 153 to 150; exact replay 123574"
+}

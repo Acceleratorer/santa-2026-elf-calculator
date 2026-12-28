@@ -3,7 +3,15 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier - 2026-12-28 (Wave177)
+## Current verified frontier - 2026-12-28 (Wave186)
+
+The refreshed Helloromiro graph merge supplied one strict exact-valid row reduction on `scored_0900`, improving 145 to 144 instructions. The best exact-valid portfolio is **123,572 instructions** across all 1,000 scored puzzles. Kaggle submission **60622428** is COMPLETE at **123,572**, matching local replay. Output SHA-256: `ff3d2f95ea4244c045e5df5e26066927bb4797b388658d21fb164515a7baec24`.
+
+Evidence: `evals/wave186-helloromiro-audit.json`, `evals/submission-60622428.json`, and `logs/2026-12-28-wave186.md`.
+
+The current public leader is **118,117**; the gap is **5,455 instructions**.
+
+## Previous verified frontier - 2026-12-28 (Wave177)
 
 Fresh Kaggle artifacts supplied one strict exact-valid row reduction on `scored_0293`, improving 171 to 170 instructions and saving one instruction. The best exact-valid portfolio is **123,573 instructions** across all 1,000 scored puzzles. Kaggle submission **60619223** is COMPLETE at **123,573**, matching local replay. Output SHA-256: `81eabe29219da71ae6fb164e58a3bc803daf382f796478a81ce7b392a1f40cee`.
 

@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-28T16:40:10Z",
+  "puzzle_count": 1000,
+  "local_score": 123572,
+  "file_sha256": "ff3d2f95ea4244c045e5df5e26066927bb4797b388658d21fb164515a7baec24",
+  "public_score": 123572,
+  "submission_ref": "60622428",
+  "local_valid": true,
+  "file_path": "work/helloromiro-merge.csv",
+  "status": "COMPLETE",
+  "description": "Wave186 Helloromiro graph merge; scored_0900 145 to 144"
+}

@@ -1,0 +1,1068 @@
+{
+  "checked_at_utc": "2026-12-23T08:50:37Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054",
+  "frontier_path": "work/wave140/staging/santa-2026-wave140-public-124111.csv",
+  "frontier_score": 124111,
+  "candidate_files_unique": 10,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave141/leader-sources/audit-alex.csv",
+      "sha256": "90926d1703f9b9b54be864dc5a410420f55c59bea509f5dd040f6befd9c6fff9"
+    },
+    {
+      "path": "work/wave141/leader-sources/audit-georgy.csv",
+      "sha256": "60482b0de407fff85bfa9dc273482e6518f721cd65827e18425bb4e3d3957cca"
+    },
+    {
+      "path": "work/wave141/leader-sources/audit-ghazaros.csv",
+      "sha256": "81deac5f5cbd98d5342cb9e8ee79b82de7b7f424bf6168db372fc757afe5ca3f"
+    },
+    {
+      "path": "work/wave141/leader-sources/audit-goodpjw-frontier.csv",
+      "sha256": "13fb15a481ca4e822d7aec9fd41015946505e5e7602f758b9a7d043947c9aabd"
+    },
+    {
+      "path": "work/wave141/leader-sources/audit-goodpjw-our.csv",
+      "sha256": "04542817b9100eb7860a68418dbe4d578ff7f82df9dc7240eb978b4f4fd37ca1"
+    },
+    {
+      "path": "work/wave141/leader-sources/alex/rudolph_programs.csv",
+      "sha256": "297d8f616b9b4428b44629370b707987c732918de5503eaca4196f7ad2ea4001"
+    },
+    {
+      "path": "work/wave141/leader-sources/georgy/best_programs.csv",
+      "sha256": "af8d1213a731dca14b2cf30b467fc92233ad27c1adb57bddfbae4dedecccbec3"
+    },
+    {
+      "path": "work/wave141/leader-sources/ghazaros/best.csv",
+      "sha256": "57774cc7f5eb4850bf99db9efe14cfa44b9ba3d1b37e4524799e9a0c22a1db91"
+    },
+    {
+      "path": "work/wave141/leader-sources/goodpjw-frontier/public_frontier.csv",
+      "sha256": "b735412977970c4028395f6270febcccb64e43919700ccce9981055fbb04a5c9"
+    },
+    {
+      "path": "work/wave141/leader-sources/goodpjw-our/our_programs.csv",
+      "sha256": "35f849b60260ff3b73aa0c21cc2c81992f8d4f6bda64b7e7be0cfca7b574ada9"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 168,
+  "score": 123878,
+  "valid": true,
+  "output_path": "work/wave141/public-refresh-123878.csv",
+  "output_sha256": "90926d1703f9b9b54be864dc5a410420f55c59bea509f5dd040f6befd9c6fff9",
+  "changes": [
+    {
+      "puzzle_id": "scored_0001",
+      "previous_instructions": 214,
+      "instructions": 213,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0002",
+      "previous_instructions": 228,
+      "instructions": 227,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0003",
+      "previous_instructions": 181,
+      "instructions": 180,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0031",
+      "previous_instructions": 233,
+      "instructions": 232,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0033",
+      "previous_instructions": 199,
+      "instructions": 197,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0035",
+      "previous_instructions": 99,
+      "instructions": 98,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0037",
+      "previous_instructions": 183,
+      "instructions": 182,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0047",
+      "previous_instructions": 158,
+      "instructions": 157,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0049",
+      "previous_instructions": 138,
+      "instructions": 137,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0051",
+      "previous_instructions": 260,
+      "instructions": 259,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0058",
+      "previous_instructions": 247,
+      "instructions": 246,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0060",
+      "previous_instructions": 239,
+      "instructions": 238,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0062",
+      "previous_instructions": 134,
+      "instructions": 133,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0067",
+      "previous_instructions": 247,
+      "instructions": 246,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0069",
+      "previous_instructions": 260,
+      "instructions": 259,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0074",
+      "previous_instructions": 196,
+      "instructions": 194,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0087",
+      "previous_instructions": 230,
+      "instructions": 229,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0090",
+      "previous_instructions": 163,
+      "instructions": 161,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0094",
+      "previous_instructions": 234,
+      "instructions": 233,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0104",
+      "previous_instructions": 216,
+      "instructions": 215,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0107",
+      "previous_instructions": 230,
+      "instructions": 229,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0111",
+      "previous_instructions": 187,
+      "instructions": 185,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0119",
+      "previous_instructions": 193,
+      "instructions": 192,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0129",
+      "previous_instructions": 253,
+      "instructions": 252,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0146",
+      "previous_instructions": 246,
+      "instructions": 244,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0148",
+      "previous_instructions": 156,
+      "instructions": 154,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0159",
+      "previous_instructions": 201,
+      "instructions": 200,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0163",
+      "previous_instructions": 235,
+      "instructions": 233,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0165",
+      "previous_instructions": 227,
+      "instructions": 226,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0166",
+      "previous_instructions": 195,
+      "instructions": 194,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0167",
+      "previous_instructions": 230,
+      "instructions": 229,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0168",
+      "previous_instructions": 254,
+      "instructions": 253,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0172",
+      "previous_instructions": 146,
+      "instructions": 145,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0179",
+      "previous_instructions": 189,
+      "instructions": 188,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0183",
+      "previous_instructions": 265,
+      "instructions": 264,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0193",
+      "previous_instructions": 112,
+      "instructions": 111,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0203",
+      "previous_instructions": 188,
+      "instructions": 187,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0204",
+      "previous_instructions": 191,
+      "instructions": 188,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0218",
+      "previous_instructions": 262,
+      "instructions": 260,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0230",
+      "previous_instructions": 198,
+      "instructions": 197,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0242",
+      "previous_instructions": 149,
+      "instructions": 148,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0249",
+      "previous_instructions": 239,
+      "instructions": 238,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0251",
+      "previous_instructions": 191,
+      "instructions": 188,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0255",
+      "previous_instructions": 256,
+      "instructions": 255,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0257",
+      "previous_instructions": 168,
+      "instructions": 167,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0258",
+      "previous_instructions": 256,
+      "instructions": 255,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0265",
+      "previous_instructions": 175,
+      "instructions": 173,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0268",
+      "previous_instructions": 181,
+      "instructions": 179,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0279",
+      "previous_instructions": 243,
+      "instructions": 241,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0285",
+      "previous_instructions": 197,
+      "instructions": 196,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0287",
+      "previous_instructions": 172,
+      "instructions": 171,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0306",
+      "previous_instructions": 244,
+      "instructions": 243,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0314",
+      "previous_instructions": 166,
+      "instructions": 165,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0319",
+      "previous_instructions": 196,
+      "instructions": 195,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0321",
+      "previous_instructions": 258,
+      "instructions": 256,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0324",
+      "previous_instructions": 153,
+      "instructions": 152,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0328",
+      "previous_instructions": 196,
+      "instructions": 195,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0334",
+      "previous_instructions": 200,
+      "instructions": 199,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0335",
+      "previous_instructions": 172,
+      "instructions": 171,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0336",
+      "previous_instructions": 138,
+      "instructions": 137,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0349",
+      "previous_instructions": 159,
+      "instructions": 158,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0357",
+      "previous_instructions": 212,
+      "instructions": 211,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0360",
+      "previous_instructions": 114,
+      "instructions": 113,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0363",
+      "previous_instructions": 141,
+      "instructions": 139,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0373",
+      "previous_instructions": 192,
+      "instructions": 190,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0374",
+      "previous_instructions": 192,
+      "instructions": 191,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0375",
+      "previous_instructions": 189,
+      "instructions": 188,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0380",
+      "previous_instructions": 140,
+      "instructions": 138,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0391",
+      "previous_instructions": 180,
+      "instructions": 179,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0400",
+      "previous_instructions": 208,
+      "instructions": 207,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0403",
+      "previous_instructions": 205,
+      "instructions": 203,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0424",
+      "previous_instructions": 193,
+      "instructions": 192,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0426",
+      "previous_instructions": 131,
+      "instructions": 128,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0433",
+      "previous_instructions": 116,
+      "instructions": 115,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0438",
+      "previous_instructions": 172,
+      "instructions": 170,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0440",
+      "previous_instructions": 166,
+      "instructions": 165,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0444",
+      "previous_instructions": 228,
+      "instructions": 226,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0445",
+      "previous_instructions": 215,
+      "instructions": 214,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0446",
+      "previous_instructions": 231,
+      "instructions": 229,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0447",
+      "previous_instructions": 207,
+      "instructions": 206,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0448",
+      "previous_instructions": 193,
+      "instructions": 191,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0468",
+      "previous_instructions": 141,
+      "instructions": 140,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0470",
+      "previous_instructions": 239,
+      "instructions": 237,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0493",
+      "previous_instructions": 209,
+      "instructions": 208,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0494",
+      "previous_instructions": 199,
+      "instructions": 195,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0508",
+      "previous_instructions": 178,
+      "instructions": 176,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0511",
+      "previous_instructions": 228,
+      "instructions": 227,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0526",
+      "previous_instructions": 197,
+      "instructions": 196,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0527",
+      "previous_instructions": 195,
+      "instructions": 192,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0536",
+      "previous_instructions": 230,
+      "instructions": 228,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0541",
+      "previous_instructions": 49,
+      "instructions": 48,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0546",
+      "previous_instructions": 136,
+      "instructions": 134,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0552",
+      "previous_instructions": 206,
+      "instructions": 205,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0571",
+      "previous_instructions": 170,
+      "instructions": 169,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0576",
+      "previous_instructions": 151,
+      "instructions": 150,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0580",
+      "previous_instructions": 204,
+      "instructions": 203,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0581",
+      "previous_instructions": 237,
+      "instructions": 236,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0582",
+      "previous_instructions": 153,
+      "instructions": 152,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0594",
+      "previous_instructions": 200,
+      "instructions": 196,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0612",
+      "previous_instructions": 243,
+      "instructions": 242,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0622",
+      "previous_instructions": 152,
+      "instructions": 151,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0638",
+      "previous_instructions": 248,
+      "instructions": 247,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0644",
+      "previous_instructions": 131,
+      "instructions": 129,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0647",
+      "previous_instructions": 195,
+      "instructions": 194,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0655",
+      "previous_instructions": 240,
+      "instructions": 239,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0662",
+      "previous_instructions": 152,
+      "instructions": 151,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0671",
+      "previous_instructions": 168,
+      "instructions": 167,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0672",
+      "previous_instructions": 49,
+      "instructions": 48,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0677",
+      "previous_instructions": 210,
+      "instructions": 209,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0679",
+      "previous_instructions": 102,
+      "instructions": 101,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0680",
+      "previous_instructions": 176,
+      "instructions": 175,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0682",
+      "previous_instructions": 247,
+      "instructions": 245,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0687",
+      "previous_instructions": 212,
+      "instructions": 211,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0690",
+      "previous_instructions": 246,
+      "instructions": 245,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0698",
+      "previous_instructions": 202,
+      "instructions": 200,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0702",
+      "previous_instructions": 198,
+      "instructions": 197,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0706",
+      "previous_instructions": 163,
+      "instructions": 162,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0712",
+      "previous_instructions": 165,
+      "instructions": 164,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0719",
+      "previous_instructions": 236,
+      "instructions": 235,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0725",
+      "previous_instructions": 194,
+      "instructions": 190,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0728",
+      "previous_instructions": 238,
+      "instructions": 237,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0729",
+      "previous_instructions": 259,
+      "instructions": 256,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0742",
+      "previous_instructions": 166,
+      "instructions": 165,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0744",
+      "previous_instructions": 258,
+      "instructions": 257,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0751",
+      "previous_instructions": 187,
+      "instructions": 186,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0756",
+      "previous_instructions": 138,
+      "instructions": 135,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0757",
+      "previous_instructions": 117,
+      "instructions": 116,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0759",
+      "previous_instructions": 166,
+      "instructions": 165,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0762",
+      "previous_instructions": 249,
+      "instructions": 248,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0774",
+      "previous_instructions": 257,
+      "instructions": 256,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0781",
+      "previous_instructions": 227,
+      "instructions": 224,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0786",
+      "previous_instructions": 226,
+      "instructions": 225,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0788",
+      "previous_instructions": 202,
+      "instructions": 200,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0790",
+      "previous_instructions": 193,
+      "instructions": 192,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0793",
+      "previous_instructions": 187,
+      "instructions": 185,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0799",
+      "previous_instructions": 216,
+      "instructions": 215,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0802",
+      "previous_instructions": 157,
+      "instructions": 156,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0808",
+      "previous_instructions": 231,
+      "instructions": 230,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0813",
+      "previous_instructions": 205,
+      "instructions": 203,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0815",
+      "previous_instructions": 185,
+      "instructions": 183,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0819",
+      "previous_instructions": 196,
+      "instructions": 195,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0820",
+      "previous_instructions": 194,
+      "instructions": 193,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0826",
+      "previous_instructions": 185,
+      "instructions": 184,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0827",
+      "previous_instructions": 166,
+      "instructions": 165,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0834",
+      "previous_instructions": 201,
+      "instructions": 200,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0837",
+      "previous_instructions": 210,
+      "instructions": 209,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0838",
+      "previous_instructions": 130,
+      "instructions": 129,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0840",
+      "previous_instructions": 214,
+      "instructions": 213,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0844",
+      "previous_instructions": 241,
+      "instructions": 240,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0845",
+      "previous_instructions": 202,
+      "instructions": 201,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0848",
+      "previous_instructions": 234,
+      "instructions": 232,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0857",
+      "previous_instructions": 193,
+      "instructions": 190,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0859",
+      "previous_instructions": 206,
+      "instructions": 205,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0861",
+      "previous_instructions": 145,
+      "instructions": 143,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0865",
+      "previous_instructions": 218,
+      "instructions": 217,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0870",
+      "previous_instructions": 187,
+      "instructions": 184,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0876",
+      "previous_instructions": 185,
+      "instructions": 183,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0878",
+      "previous_instructions": 138,
+      "instructions": 137,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0905",
+      "previous_instructions": 216,
+      "instructions": 215,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0939",
+      "previous_instructions": 206,
+      "instructions": 205,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0944",
+      "previous_instructions": 191,
+      "instructions": 189,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0970",
+      "previous_instructions": 216,
+      "instructions": 215,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0974",
+      "previous_instructions": 214,
+      "instructions": 213,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0982",
+      "previous_instructions": 253,
+      "instructions": 252,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0991",
+      "previous_instructions": 156,
+      "instructions": 155,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0992",
+      "previous_instructions": 242,
+      "instructions": 239,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0993",
+      "previous_instructions": 193,
+      "instructions": 191,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    },
+    {
+      "puzzle_id": "scored_0998",
+      "previous_instructions": 175,
+      "instructions": 174,
+      "source": "work/wave141/leader-sources/audit-alex.csv"
+    }
+  ]
+}

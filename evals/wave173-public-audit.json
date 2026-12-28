@@ -1,0 +1,13 @@
+{
+  "candidate_score": 123577,
+  "puzzle_count": 1000,
+  "baseline_score": 123577,
+  "checked_at_utc": "2026-12-28T08:13:27Z",
+  "wave": "Wave173",
+  "notes": "Latest X-Ray kernel submission replayed valid without strict updates.",
+  "instruction_savings": 0,
+  "valid": true,
+  "source": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+  "strict_rows": 0,
+  "candidate_local_score": 123600
+}

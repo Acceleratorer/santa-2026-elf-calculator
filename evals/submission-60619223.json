@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-28T15:03:03Z",
+  "puzzle_count": 1000,
+  "local_score": 123573,
+  "file_sha256": "81eabe29219da71ae6fb164e58a3bc803daf382f796478a81ce7b392a1f40cee",
+  "public_score": 123573,
+  "submission_ref": "60619223",
+  "local_valid": true,
+  "file_path": "work/harvest-latest-merge.csv",
+  "status": "COMPLETE",
+  "description": "Wave177 Akib value-fusion strict row improvement; scored_0293 171 to 170"
+}

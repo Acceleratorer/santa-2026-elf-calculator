@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-28T15:00:49Z",
+  "puzzle_count": 1000,
+  "source": "work/harvest-latest-merge.csv",
+  "frontier_score": 123574,
+  "candidate_score": 123573,
+  "strict_row_updates": 1,
+  "valid": true,
+  "changed_rows": ["scored_0293"],
+  "previous_instructions": 171,
+  "instructions": 170,
+  "instruction_savings": 1,
+  "output_sha256": "81eabe29219da71ae6fb164e58a3bc803daf382f796478a81ce7b392a1f40cee",
+  "submission_ref": "60619223"
+}

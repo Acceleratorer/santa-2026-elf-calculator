@@ -1,0 +1,62 @@
+{
+  "checked_at_utc": "2026-12-28T15:03:08Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "7ab08c10f0c0f99d506afbdbb045bee82820c5d9210e03496440612d1604ddb7",
+  "frontier_path": "work/best_now40.csv",
+  "frontier_score": 123574,
+  "candidate_files_unique": 9,
+  "candidate_artifacts": [
+    {
+      "path": "work/fresh-20261228/akib/submission.csv",
+      "sha256": "5da4698d3dbfa72ae90a8293255a4f7cebefb8e430a205c5362a9f0b99849f05"
+    },
+    {
+      "path": "work/fresh-20261228/alexchilton_rudolph-the-red-nosed-register-allocator/submission.csv",
+      "sha256": "c9879c34bd894355dfbd268d6f2012a44caeffd15f0c5259856eb3d06855222c"
+    },
+    {
+      "path": "work/fresh-20261228/avazaku_elf-calc-four-offsets-two-fewer-registers/submission.csv",
+      "sha256": "ea34f72e711f2bcea14121fda5bedd140c048f4180f095995ed8341fb6a6900f"
+    },
+    {
+      "path": "work/fresh-20261228/borui/submission.csv",
+      "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "path": "work/fresh-20261228/gamerd/submission.csv",
+      "sha256": "8a6c7607c8472a79adf75588c695617df4b5c5453ac3cf97fcf07819dfeb2db3"
+    },
+    {
+      "path": "work/fresh-20261228/ghazaros/submission.csv",
+      "sha256": "8f8ee21007bb19d26658c47a9bd123b29bb58aa61678e13efb834182b4dec150"
+    },
+    {
+      "path": "work/fresh-20261228/leoprovorov/submission.csv",
+      "sha256": "694ab6054984ad91fa54667d6752302656a2f8f14fd16956b2b8eeb66c91b31f"
+    },
+    {
+      "path": "work/fresh-20261228/prvsiyan/submission.csv",
+      "sha256": "cf872e8d4c828a484742ae47ab71a4587df8401e9678a417b546b6040ecf904f"
+    },
+    {
+      "path": "work/fresh-20261228/prvsiyan_santa-is-not-happy/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "f6322d6a140c35ebbcc70f4b767cbab006856d6eb4e128bdafd66ca8411e8a81"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score": 123573,
+  "valid": true,
+  "output_path": "work/fresh-20261228-merged.csv",
+  "output_sha256": "81eabe29219da71ae6fb164e58a3bc803daf382f796478a81ce7b392a1f40cee",
+  "changes": [
+    {
+      "puzzle_id": "scored_0293",
+      "previous_instructions": 171,
+      "instructions": 170,
+      "source": "work/fresh-20261228/akib/submission.csv"
+    }
+  ]
+}

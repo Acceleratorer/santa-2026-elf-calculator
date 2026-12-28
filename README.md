@@ -3,7 +3,15 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-28 (Wave176)
+## Current verified frontier - 2026-12-28 (Wave177)
+
+Fresh Kaggle artifacts supplied one strict exact-valid row reduction on `scored_0293`, improving 171 to 170 instructions and saving one instruction. The best exact-valid portfolio is **123,573 instructions** across all 1,000 scored puzzles. Kaggle submission **60619223** is COMPLETE at **123,573**, matching local replay. Output SHA-256: `81eabe29219da71ae6fb164e58a3bc803daf382f796478a81ce7b392a1f40cee`.
+
+Evidence: `evals/wave177-public-audit.json`, `evals/submission-60619223.json`, and `logs/2026-12-28-wave177.md`.
+
+The current public leader is **118,117**. The gap is **5,456 instructions**; top 1 is not reached.
+
+## Previous verified frontier - 2026-12-28 (Wave176)
 
 External Kaggle state exposed a new `best_now40.csv` public refresh. It supplied
 one strict exact-valid row reduction on `scored_0150`, improving 153 to 150

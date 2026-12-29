@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-12-29T08:45:00Z",
+  "frontier_path": "work/alex17-merge.csv",
+  "frontier_score": 123568,
+  "binary": "triwalk.cpp",
+  "scope": "all 1000 rows",
+  "seconds_per_row": 2,
+  "score": 123568,
+  "valid": true,
+  "strict_row_updates": 0
+}

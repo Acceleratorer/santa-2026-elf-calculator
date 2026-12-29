@@ -3,7 +3,7 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier - 2026-12-29 (Wave206)`r`n`r`nThe Banany 13:26 Triwalk rerun completed with a valid portfolio but produced zero strict row updates against the Wave201 frontier. The best exact-valid portfolio remains **123,565 instructions** across all 1,000 scored puzzles. Kaggle submission **60671002** is COMPLETE at **123,565**, matching local replay. Output SHA-256 remains `eddce69bf9508c95cf4eced52eb6a33cf3111309ae66fdccb4534c85a4501842`.`r`n`r`nEvidence: `evals/wave206-banany1326-audit.json`, `evals/submission-60671002.json`, and `logs/2026-12-29-wave206.md`.`r`n`r`n## Previous verified frontier - 2026-12-29 (Wave192)
+## Current verified frontier - 2026-12-29 (Wave207)`r`n`r`nGamerd\'s public Triwalk Annealing II artifact supplied one strict exact-valid row reduction on `scored_0398`, improving 194 to 193 instructions. The best exact-valid portfolio is **123,564 instructions** across all 1,000 scored puzzles. Kaggle submission **60671177** is COMPLETE at **123,564**, matching local replay. Output SHA-256: `cea64874d422c4eb36c7d5f85a524998ba767908681642d7efeb8db25be79e20`.`r`n`r`nEvidence: `evals/wave207-gamerd-audit.json`, `evals/submission-60671177.json`, and `logs/2026-12-29-wave207.md`.`r`n`r`n## Previous verified frontier - 2026-12-29 (Wave192)
 
 Alex's completed Rudolph kernel supplied two strict exact-valid row reductions: `scored_0468` (138 to 135) and `scored_0827` (164 to 163), saving four instructions. The best exact-valid portfolio is **123,568 instructions** across all 1,000 scored puzzles. Kaggle submission **60655867** is COMPLETE at **123,568**, matching local replay. Output SHA-256: `e75ab0d5caf0ee11460fcc5231407290df7a5a4d235c1539baa212cc25128e65`.
 
@@ -451,6 +451,7 @@ Fresh Goodpjw/Ozertuu/Zhurunda artifacts supplied four strict improvements: `sco
 - The exact validator found **0 invalid improving rows and 0 strict improvements** over 125,269; the rebuilt output stayed valid at 125,269.
 - Re-run the audit with `python tools/harvest_audit.py`; details are in `evals/harvest-all-20261201.json`.
 - Kaggle CLI currently reports `ghostmaxxx` at 123,300; top 1 remains unreached.\n
+
 
 
 

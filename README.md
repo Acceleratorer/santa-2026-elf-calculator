@@ -3,7 +3,13 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier - 2026-12-28 (Wave186)
+## Current verified frontier - 2026-12-29 (Wave192)
+
+Alex's completed Rudolph kernel supplied two strict exact-valid row reductions: `scored_0468` (138 to 135) and `scored_0827` (164 to 163), saving four instructions. The best exact-valid portfolio is **123,568 instructions** across all 1,000 scored puzzles. Kaggle submission **60655867** is COMPLETE at **123,568**, matching local replay. Output SHA-256: `e75ab0d5caf0ee11460fcc5231407290df7a5a4d235c1539baa212cc25128e65`.
+
+Evidence: `evals/wave192-alex17-audit.json`, `evals/submission-60655867.json`, and `logs/2026-12-29-wave192.md`.
+
+## Previous verified frontier - 2026-12-28 (Wave186)
 
 The refreshed Helloromiro graph merge supplied one strict exact-valid row reduction on `scored_0900`, improving 145 to 144 instructions. The best exact-valid portfolio is **123,572 instructions** across all 1,000 scored puzzles. Kaggle submission **60622428** is COMPLETE at **123,572**, matching local replay. Output SHA-256: `ff3d2f95ea4244c045e5df5e26066927bb4797b388658d21fb164515a7baec24`.
 

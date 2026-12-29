@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2026-12-29T13:28:12Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/banany911-merge.csv",
+  "frontier_sha256": "eddce69bf9508c95cf4eced52eb6a33cf3111309ae66fdccb4534c85a4501842",
+  "frontier_score": 123565,
+  "candidate_files_unique": 4,
+  "candidate_artifacts": [
+    {
+      "path": "work/fresh-20261229-ozertuu1155/submission.csv",
+      "sha256": "12f2a30f30b70a0f13d33f50d993a3c0fdade4695c3e1ede4bd7cafc64d911b4"
+    },
+    {
+      "path": "work/fresh-20261229-hamatz1147/submission.csv",
+      "sha256": "a6aebbb09a3f1ec2228072f040573337ed8f06b08b2038c3eff6ce1fec0d85bb"
+    },
+    {
+      "path": "work/fresh-20261229-liyouyi1134/submission.csv",
+      "sha256": "05e0f208cd8bee32b07961791a867e46cb3cd4038c7fad9d686e542bc688d920"
+    },
+    {
+      "path": "work/fresh-20261229-sefa-hyp1149/submission.csv",
+      "sha256": "bf95dcd4333ca5c4aa3b94ffa2d16b730799572869f2069ceb95d1aaccf1c4fd"
+    }
+  ],
+  "rows_scanned": 4000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 0,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 0,
+  "score": 123565,
+  "valid": true,
+  "changes": [],
+  "skipped_files": [],
+  "output_path": "work/wave205-merge.csv",
+  "output_sha256": "eddce69bf9508c95cf4eced52eb6a33cf3111309ae66fdccb4534c85a4501842"
+}

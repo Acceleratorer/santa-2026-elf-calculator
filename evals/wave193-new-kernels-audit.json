@@ -1,0 +1,48 @@
+{
+  "checked_at_utc": "2026-12-29T08:31:13Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/alex17-merge.csv",
+  "frontier_sha256": "e75ab0d5caf0ee11460fcc5231407290df7a5a4d235c1539baa212cc25128e65",
+  "frontier_score": 123568,
+  "candidate_files_unique": 6,
+  "candidate_artifacts": [
+    {
+      "path": "work/fresh-20261229-jinusun29/submission.csv",
+      "sha256": "08b778190f38c2780b1c535b25ba911ae0c7934f0cf730521c4eb7c2971e5fcb"
+    },
+    {
+      "path": "work/fresh-20261229-prvsiyan29/submission.csv",
+      "sha256": "3eb8d8627d745ea3191754a3e718fd56caeb25cefbf587e1b76d5828d793b473"
+    },
+    {
+      "path": "work/fresh-20261229-farshid29/submission.csv",
+      "sha256": "82d3582fe291bb7aaf2df67d953f6c89167971b4aca5c8c8dcdd9aae30a96de9"
+    },
+    {
+      "path": "work/fresh-20261229-gamerd29/submission.csv",
+      "sha256": "db993ad19944c20d928324f247919969fbde8b512c1097706581717140fcb974"
+    },
+    {
+      "path": "work/fresh-20261229-aryan29/submission.csv",
+      "sha256": "c7b76361c40bd3c8224f1f06236068aee45b0a910ca13acba697ef2833ba16dd"
+    },
+    {
+      "path": "work/fresh-20261229-alex29/submission.csv",
+      "sha256": "a28da1f02a023d1df555f810c33d5a38c3af2c80fe0a4c99be1101ace310539c"
+    }
+  ],
+  "rows_scanned": 6000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 0,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 0,
+  "score": 123568,
+  "valid": true,
+  "changes": [],
+  "skipped_files": [],
+  "output_path": "work/wave193-merge.csv",
+  "output_sha256": "e75ab0d5caf0ee11460fcc5231407290df7a5a4d235c1539baa212cc25128e65"
+}

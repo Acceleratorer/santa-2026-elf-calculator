@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-29T08:20:46Z",
+  "puzzle_count": 1000,
+  "local_score": 123568,
+  "file_sha256": "e75ab0d5caf0ee11460fcc5231407290df7a5a4d235c1539baa212cc25128e65",
+  "public_score": 123568,
+  "submission_ref": "60655867",
+  "local_valid": true,
+  "file_path": "work/alex17-merge.csv",
+  "status": "COMPLETE",
+  "description": "Wave192 Alex Rudolph strict updates; scored_0468 138 to 135 and scored_0827 164 to 163"
+}

@@ -3,7 +3,13 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier - 2026-12-29 (Wave192)
+## Current verified frontier - 2026-12-29 (Wave201)
+
+Banany's completed Triwalk rerun supplied one strict exact-valid row reduction on `scored_0516`, improving 137 to 134 instructions and saving three instructions. The best exact-valid portfolio is **123,565 instructions** across all 1,000 scored puzzles. Kaggle submission **60666475** is COMPLETE at **123,565**, matching local replay. Output SHA-256: `eddce69bf9508c95cf4eced52eb6a33cf3111309ae66fdccb4534c85a4501842`.
+
+Evidence: `evals/wave201-banany911-audit.json`, `evals/submission-60666475.json`, and `logs/2026-12-29-wave201.md`.
+
+## Previous verified frontier - 2026-12-29 (Wave192)
 
 Alex's completed Rudolph kernel supplied two strict exact-valid row reductions: `scored_0468` (138 to 135) and `scored_0827` (164 to 163), saving four instructions. The best exact-valid portfolio is **123,568 instructions** across all 1,000 scored puzzles. Kaggle submission **60655867** is COMPLETE at **123,568**, matching local replay. Output SHA-256: `e75ab0d5caf0ee11460fcc5231407290df7a5a4d235c1539baa212cc25128e65`.
 

@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-29T13:07:05Z",
+  "puzzle_count": 1000,
+  "local_score": 123565,
+  "file_sha256": "eddce69bf9508c95cf4eced52eb6a33cf3111309ae66fdccb4534c85a4501842",
+  "public_score": 123565,
+  "submission_ref": "60666475",
+  "local_valid": true,
+  "file_path": "work/banany911-merge.csv",
+  "status": "COMPLETE",
+  "description": "Wave201 Banany strict update; scored_0516 137 to 134"
+}

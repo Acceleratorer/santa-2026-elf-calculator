@@ -1,0 +1,816 @@
+{
+  "baseline_score": 123534,
+  "score": 123534,
+  "own_saved_operations": 0,
+  "validated_programs": 1000,
+  "ids": [
+    "scored_0783",
+    "scored_0744",
+    "scored_0740",
+    "scored_0939",
+    "scored_0373",
+    "scored_0666",
+    "scored_0758",
+    "scored_0871",
+    "scored_0645",
+    "scored_0778",
+    "scored_0640",
+    "scored_0728",
+    "scored_0879",
+    "scored_0547",
+    "scored_0773",
+    "scored_0021",
+    "scored_0121",
+    "scored_0040",
+    "scored_0379",
+    "scored_0829",
+    "scored_0797",
+    "scored_0468",
+    "scored_0774",
+    "scored_0729"
+  ],
+  "changes": [],
+  "runs": [
+    {
+      "id": "scored_0783",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 100,
+      "after": 100,
+      "seconds": 0.047,
+      "diagnostic": "scored_0783 attempts=350 missing=350 repairs=973 cut=-1 seconds=0.0230828 -> 100"
+    },
+    {
+      "id": "scored_0783",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 100,
+      "after": 100,
+      "seconds": 0.047,
+      "diagnostic": "scored_0783 windows=390 eligible=74 checks=302 l=-1 h=-1 seconds=0.0086527 -> 100"
+    },
+    {
+      "id": "scored_0783",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 100,
+      "after": 100,
+      "seconds": 0.016,
+      "diagnostic": "{\"cuts\": 70, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0744",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 257,
+      "after": 257,
+      "seconds": 0.203,
+      "diagnostic": "scored_0744 attempts=1125 missing=1125 repairs=7230 cut=-1 seconds=0.168008 -> 257"
+    },
+    {
+      "id": "scored_0744",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 257,
+      "after": 257,
+      "seconds": 0.062,
+      "diagnostic": "scored_0744 windows=1018 eligible=264 checks=399 l=-1 h=-1 seconds=0.0404714 -> 257"
+    },
+    {
+      "id": "scored_0744",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 257,
+      "after": 257,
+      "seconds": 0.094,
+      "diagnostic": "{\"cuts\": 225, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0740",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 112,
+      "after": 112,
+      "seconds": 0.063,
+      "diagnostic": "scored_0740 attempts=420 missing=420 repairs=838 cut=-1 seconds=0.0216604 -> 112"
+    },
+    {
+      "id": "scored_0740",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 112,
+      "after": 112,
+      "seconds": 0.047,
+      "diagnostic": "scored_0740 windows=438 eligible=97 checks=561 l=-1 h=-1 seconds=0.01064 -> 112"
+    },
+    {
+      "id": "scored_0740",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 112,
+      "after": 112,
+      "seconds": 0.015,
+      "diagnostic": "{\"cuts\": 84, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0939",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 205,
+      "after": 205,
+      "seconds": 0.156,
+      "diagnostic": "scored_0939 attempts=865 missing=865 repairs=3991 cut=-1 seconds=0.114715 -> 205"
+    },
+    {
+      "id": "scored_0939",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 205,
+      "after": 205,
+      "seconds": 0.079,
+      "diagnostic": "scored_0939 windows=810 eligible=228 checks=479 l=-1 h=-1 seconds=0.045315 -> 205"
+    },
+    {
+      "id": "scored_0939",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 205,
+      "after": 205,
+      "seconds": 0.046,
+      "diagnostic": "{\"cuts\": 173, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0373",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 190,
+      "after": 190,
+      "seconds": 0.141,
+      "diagnostic": "scored_0373 attempts=800 missing=800 repairs=3684 cut=-1 seconds=0.101282 -> 190"
+    },
+    {
+      "id": "scored_0373",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 190,
+      "after": 190,
+      "seconds": 0.063,
+      "diagnostic": "scored_0373 windows=750 eligible=212 checks=616 l=-1 h=-1 seconds=0.0442173 -> 190"
+    },
+    {
+      "id": "scored_0373",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 190,
+      "after": 190,
+      "seconds": 0.062,
+      "diagnostic": "{\"cuts\": 160, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0666",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 136,
+      "after": 136,
+      "seconds": 0.078,
+      "diagnostic": "scored_0666 attempts=530 missing=530 repairs=2902 cut=-1 seconds=0.0500434 -> 136"
+    },
+    {
+      "id": "scored_0666",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 136,
+      "after": 136,
+      "seconds": 0.047,
+      "diagnostic": "scored_0666 windows=534 eligible=101 checks=464 l=-1 h=-1 seconds=0.0146226 -> 136"
+    },
+    {
+      "id": "scored_0666",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 136,
+      "after": 136,
+      "seconds": 0.016,
+      "diagnostic": "{\"cuts\": 106, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0758",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 95,
+      "after": 95,
+      "seconds": 0.062,
+      "diagnostic": "scored_0758 attempts=335 missing=335 repairs=521 cut=-1 seconds=0.0199987 -> 95"
+    },
+    {
+      "id": "scored_0758",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 95,
+      "after": 95,
+      "seconds": 0.031,
+      "diagnostic": "scored_0758 windows=370 eligible=69 checks=285 l=-1 h=-1 seconds=0.0050253 -> 95"
+    },
+    {
+      "id": "scored_0758",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 95,
+      "after": 95,
+      "seconds": 0.016,
+      "diagnostic": "{\"cuts\": 67, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0871",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 99,
+      "after": 99,
+      "seconds": 0.063,
+      "diagnostic": "scored_0871 attempts=355 missing=355 repairs=1471 cut=-1 seconds=0.0240748 -> 99"
+    },
+    {
+      "id": "scored_0871",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 99,
+      "after": 99,
+      "seconds": 0.031,
+      "diagnostic": "scored_0871 windows=386 eligible=61 checks=431 l=-1 h=-1 seconds=0.0081653 -> 99"
+    },
+    {
+      "id": "scored_0871",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 99,
+      "after": 99,
+      "seconds": 0.015,
+      "diagnostic": "{\"cuts\": 71, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0645",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 165,
+      "after": 165,
+      "seconds": 0.11,
+      "diagnostic": "scored_0645 attempts=670 missing=670 repairs=3787 cut=-1 seconds=0.0787341 -> 165"
+    },
+    {
+      "id": "scored_0645",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 165,
+      "after": 165,
+      "seconds": 0.047,
+      "diagnostic": "scored_0645 windows=650 eligible=90 checks=373 l=-1 h=-1 seconds=0.0143461 -> 165"
+    },
+    {
+      "id": "scored_0645",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 165,
+      "after": 165,
+      "seconds": 0.031,
+      "diagnostic": "{\"cuts\": 134, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0778",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 109,
+      "after": 109,
+      "seconds": 0.062,
+      "diagnostic": "scored_0778 attempts=395 missing=395 repairs=1373 cut=-1 seconds=0.0285337 -> 109"
+    },
+    {
+      "id": "scored_0778",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 109,
+      "after": 109,
+      "seconds": 0.047,
+      "diagnostic": "scored_0778 windows=426 eligible=89 checks=497 l=-1 h=-1 seconds=0.0111354 -> 109"
+    },
+    {
+      "id": "scored_0778",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 109,
+      "after": 109,
+      "seconds": 0.016,
+      "diagnostic": "{\"cuts\": 79, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0640",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 184,
+      "after": 184,
+      "seconds": 0.125,
+      "diagnostic": "scored_0640 attempts=780 missing=780 repairs=4804 cut=-1 seconds=0.0997156 -> 184"
+    },
+    {
+      "id": "scored_0640",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 184,
+      "after": 184,
+      "seconds": 0.047,
+      "diagnostic": "scored_0640 windows=726 eligible=118 checks=215 l=-1 h=-1 seconds=0.0134315 -> 184"
+    },
+    {
+      "id": "scored_0640",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 184,
+      "after": 184,
+      "seconds": 0.031,
+      "diagnostic": "{\"cuts\": 156, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0728",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 237,
+      "after": 237,
+      "seconds": 0.172,
+      "diagnostic": "scored_0728 attempts=1040 missing=1040 repairs=5322 cut=-1 seconds=0.137682 -> 237"
+    },
+    {
+      "id": "scored_0728",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 237,
+      "after": 237,
+      "seconds": 0.078,
+      "diagnostic": "scored_0728 windows=938 eligible=264 checks=508 l=-1 h=-1 seconds=0.0458194 -> 237"
+    },
+    {
+      "id": "scored_0728",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 237,
+      "after": 237,
+      "seconds": 0.078,
+      "diagnostic": "{\"cuts\": 208, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0879",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 95,
+      "after": 95,
+      "seconds": 0.031,
+      "diagnostic": "scored_0879 attempts=330 missing=330 repairs=602 cut=-1 seconds=0.0153861 -> 95"
+    },
+    {
+      "id": "scored_0879",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 95,
+      "after": 95,
+      "seconds": 0.032,
+      "diagnostic": "scored_0879 windows=370 eligible=57 checks=224 l=-1 h=-1 seconds=0.003646 -> 95"
+    },
+    {
+      "id": "scored_0879",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 95,
+      "after": 95,
+      "seconds": 0.015,
+      "diagnostic": "{\"cuts\": 66, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0547",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 97,
+      "after": 97,
+      "seconds": 0.047,
+      "diagnostic": "scored_0547 attempts=335 missing=335 repairs=1505 cut=-1 seconds=0.0178309 -> 97"
+    },
+    {
+      "id": "scored_0547",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 97,
+      "after": 97,
+      "seconds": 0.031,
+      "diagnostic": "scored_0547 windows=378 eligible=48 checks=214 l=-1 h=-1 seconds=0.005247 -> 97"
+    },
+    {
+      "id": "scored_0547",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 97,
+      "after": 97,
+      "seconds": 0.016,
+      "diagnostic": "{\"cuts\": 67, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0773",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 38,
+      "after": 38,
+      "seconds": 0.047,
+      "diagnostic": "scored_0773 attempts=150 missing=150 repairs=530 cut=-1 seconds=0.0043861 -> 38"
+    },
+    {
+      "id": "scored_0773",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 38,
+      "after": 38,
+      "seconds": 0.031,
+      "diagnostic": "scored_0773 windows=142 eligible=28 checks=133 l=-1 h=-1 seconds=0.0012176 -> 38"
+    },
+    {
+      "id": "scored_0773",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 38,
+      "after": 38,
+      "seconds": 0.0,
+      "diagnostic": "{\"cuts\": 30, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0021",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 36,
+      "after": 36,
+      "seconds": 0.031,
+      "diagnostic": "scored_0021 attempts=125 missing=125 repairs=258 cut=-1 seconds=0.002248 -> 36"
+    },
+    {
+      "id": "scored_0021",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 36,
+      "after": 36,
+      "seconds": 0.032,
+      "diagnostic": "scored_0021 windows=134 eligible=14 checks=87 l=-1 h=-1 seconds=0.0009159 -> 36"
+    },
+    {
+      "id": "scored_0021",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 36,
+      "after": 36,
+      "seconds": 0.0,
+      "diagnostic": "{\"cuts\": 25, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0121",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 42,
+      "after": 42,
+      "seconds": 0.031,
+      "diagnostic": "scored_0121 attempts=135 missing=135 repairs=367 cut=-1 seconds=0.0035953 -> 42"
+    },
+    {
+      "id": "scored_0121",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 42,
+      "after": 42,
+      "seconds": 0.031,
+      "diagnostic": "scored_0121 windows=158 eligible=21 checks=165 l=-1 h=-1 seconds=0.0013354 -> 42"
+    },
+    {
+      "id": "scored_0121",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 42,
+      "after": 42,
+      "seconds": 0.0,
+      "diagnostic": "{\"cuts\": 27, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0040",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 158,
+      "after": 158,
+      "seconds": 0.11,
+      "diagnostic": "scored_0040 attempts=635 missing=635 repairs=3434 cut=-1 seconds=0.0676917 -> 158"
+    },
+    {
+      "id": "scored_0040",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 158,
+      "after": 158,
+      "seconds": 0.031,
+      "diagnostic": "scored_0040 windows=622 eligible=84 checks=188 l=-1 h=-1 seconds=0.0061936 -> 158"
+    },
+    {
+      "id": "scored_0040",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 158,
+      "after": 158,
+      "seconds": 0.031,
+      "diagnostic": "{\"cuts\": 127, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0379",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 102,
+      "after": 102,
+      "seconds": 0.047,
+      "diagnostic": "scored_0379 attempts=350 missing=350 repairs=715 cut=-1 seconds=0.0193823 -> 102"
+    },
+    {
+      "id": "scored_0379",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 102,
+      "after": 102,
+      "seconds": 0.031,
+      "diagnostic": "scored_0379 windows=398 eligible=76 checks=257 l=-1 h=-1 seconds=0.0059205 -> 102"
+    },
+    {
+      "id": "scored_0379",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 102,
+      "after": 102,
+      "seconds": 0.016,
+      "diagnostic": "{\"cuts\": 70, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0829",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 156,
+      "after": 156,
+      "seconds": 0.094,
+      "diagnostic": "scored_0829 attempts=630 missing=630 repairs=4294 cut=-1 seconds=0.064594 -> 156"
+    },
+    {
+      "id": "scored_0829",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 156,
+      "after": 156,
+      "seconds": 0.046,
+      "diagnostic": "scored_0829 windows=614 eligible=127 checks=247 l=-1 h=-1 seconds=0.0135339 -> 156"
+    },
+    {
+      "id": "scored_0829",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 156,
+      "after": 156,
+      "seconds": 0.032,
+      "diagnostic": "{\"cuts\": 126, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0797",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 69,
+      "after": 69,
+      "seconds": 0.047,
+      "diagnostic": "scored_0797 attempts=295 missing=295 repairs=1252 cut=-1 seconds=0.0134489 -> 69"
+    },
+    {
+      "id": "scored_0797",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 69,
+      "after": 69,
+      "seconds": 0.031,
+      "diagnostic": "scored_0797 windows=266 eligible=66 checks=116 l=-1 h=-1 seconds=0.0029612 -> 69"
+    },
+    {
+      "id": "scored_0797",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 69,
+      "after": 69,
+      "seconds": 0.0,
+      "diagnostic": "{\"cuts\": 59, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0468",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 135,
+      "after": 135,
+      "seconds": 0.078,
+      "diagnostic": "scored_0468 attempts=530 missing=530 repairs=1086 cut=-1 seconds=0.0415882 -> 135"
+    },
+    {
+      "id": "scored_0468",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 135,
+      "after": 135,
+      "seconds": 0.031,
+      "diagnostic": "scored_0468 windows=530 eligible=130 checks=428 l=-1 h=-1 seconds=0.011266 -> 135"
+    },
+    {
+      "id": "scored_0468",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 135,
+      "after": 135,
+      "seconds": 0.031,
+      "diagnostic": "{\"cuts\": 106, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0774",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 256,
+      "after": 256,
+      "seconds": 0.188,
+      "diagnostic": "scored_0774 attempts=1120 missing=1120 repairs=5662 cut=-1 seconds=0.15149 -> 256"
+    },
+    {
+      "id": "scored_0774",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 256,
+      "after": 256,
+      "seconds": 0.109,
+      "diagnostic": "scored_0774 windows=1014 eligible=327 checks=359 l=-1 h=-1 seconds=0.0705567 -> 256"
+    },
+    {
+      "id": "scored_0774",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 256,
+      "after": 256,
+      "seconds": 0.078,
+      "diagnostic": "{\"cuts\": 224, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    },
+    {
+      "id": "scored_0729",
+      "engine": "sol_tape",
+      "lineage": 0,
+      "before": 256,
+      "after": 256,
+      "seconds": 0.188,
+      "diagnostic": "scored_0729 attempts=1120 missing=1120 repairs=6207 cut=-1 seconds=0.146855 -> 256"
+    },
+    {
+      "id": "scored_0729",
+      "engine": "window_exact",
+      "lineage": 0,
+      "before": 256,
+      "after": 256,
+      "seconds": 0.078,
+      "diagnostic": "scored_0729 windows=1014 eligible=271 checks=489 l=-1 h=-1 seconds=0.0499794 -> 256"
+    },
+    {
+      "id": "scored_0729",
+      "engine": "graph_cut",
+      "lineage": 0,
+      "before": 256,
+      "after": 256,
+      "seconds": 0.078,
+      "diagnostic": "{\"cuts\": 224, \"feasible_cuts\": 0, \"assignments\": 0, \"register_rejects\": 0, \"valid_reductions\": 0}"
+    }
+  ],
+  "elapsed_seconds": 35.031,
+  "submission_sha256": "d82cfede35057342a7fe209caaf4fc5b84fc848474f68afd1dae55f0496cb450",
+  "input_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "seconds_per_engine": 3.0,
+  "seed": 2811,
+  "donor_counts": {
+    "valid_distinct_donors": 0,
+    "invalid": 0,
+    "too_long": 0,
+    "identical": 0
+  },
+  "diversity": {
+    "scored_0021": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0040": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0121": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0373": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0379": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0468": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0547": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0640": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0645": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0666": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0728": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0729": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0740": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0744": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0758": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0773": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0774": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0778": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0783": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0797": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0829": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0871": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0879": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    },
+    "scored_0939": {
+      "variants": 0,
+      "max_distance": 0,
+      "min_extra": null
+    }
+  }
+}

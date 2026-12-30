@@ -1,3 +1,24 @@
+# Wave218 — 2026-12-31 late refresh and solver probes
+
+Wave218 audited the latest public datasets and kernels, including a late refresh
+of seven candidate portfolios plus the decompressed Prvsiyan program bank. The
+audit covered more than 7,000 candidate rows and found **0 strict exact-valid
+updates** over Wave217. An independent SOL arithmetic pass ran 72 bounded
+searches across 24 register-pressure and lineage-diversity puzzles; all outputs
+replayed validly and found **0 strict updates**. The verified portfolio remains
+**123,534 instructions** across 1,000 puzzles, with SHA-256
+`f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4`.
+
+The best authorized submission is Kaggle **60726268**, COMPLETE at **123,534**.
+The fresh public leaderboard still shows **Cong Lu — 118,087** in first place,
+so top 1 has not been reached. A Hansen 40-row run is still active (30/40
+completed, 0 strict wins so far), and the private GPU search kernel remains
+queued; neither is trusted until its output is downloaded and exact-audited.
+
+Evidence: `evals/late-refresh-audit.json`,
+`evals/late-prvsiyan-json-audit.json`, `evals/late-hazard-audit.json`,
+`evals/wave218-sol-pass.json`, and `logs/2026-12-31-wave218.md`.
+
 # Wave217 — 2026-12-30 public refresh and resubmission
 
 Wave217 refreshed ten Kaggle dataset families and ran Ross value-set, seeded anneal, and slack anneal searches over the 120 longest rows. All exact audits found **0 strict updates** over Wave216. The verified portfolio remains **123,534 instructions** across 1,000 puzzles, with SHA-256 `f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4`. Kaggle submission **60726268** is COMPLETE at **123,534**. The current public leader is **118,087**, leaving a **5,447-instruction gap**; top 1 has not been reached.

@@ -1,0 +1,69 @@
+{
+  "checked_at_utc": "2026-12-30T16:59:29Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/wave216-kernel-merge-v2.csv",
+  "frontier_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "frontier_score": 123534,
+  "candidate_files_unique": 6,
+  "candidate_artifacts": [
+    {
+      "path": "work/late-kg-state/best.csv",
+      "sha256": "7d7b025703be2887658c52ab358c81f01e1d341c49206a3b4b5e478254626912"
+    },
+    {
+      "path": "work/late-ice-fire/public_merge.csv",
+      "sha256": "20f7d6ffca6c5a4fad8bca3ea612bdbbe3d3af919f514249122e3ecfe3188cfd"
+    },
+    {
+      "path": "work/late-ice-fire/snapshots/2026-11-20.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/late-ice-fire/snapshots/2026-11-22.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/late-ice-fire/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    },
+    {
+      "path": "work/late-prvsiyan/own_finds.csv",
+      "sha256": "77a091ab3cd261908e6bdda62d10e2605bb79b64befdc1073d03eb84969f86d4"
+    }
+  ],
+  "rows_scanned": 6000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 0,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 0,
+  "score": 123534,
+  "valid": true,
+  "changes": [],
+  "skipped_files": [
+    {
+      "path": "work/late-kg-state/history_chunk.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/late-kg-state/history_daily.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/late-borui-intel/public_algorithms_benchmark.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/late-ice-fire/sq_frontier_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/late-prvsiyan/sources.csv",
+      "reason": "missing id/program columns"
+    }
+  ],
+  "output_path": "work/late-refresh-merge.csv",
+  "output_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4"
+}

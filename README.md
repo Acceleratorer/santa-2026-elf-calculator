@@ -3,18 +3,18 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-30 (Wave213)
+## Current verified frontier — 2026-12-30 (Wave215)
 
-Wave213 audited 47 fresh public datasets and 16 fresh kernel outputs, then ran a 13-engine native sweep over the 64 longest frontier rows. All candidates were exact-valid, but none supplied a strict row reduction. The best exact-valid portfolio remains **123,540 instructions** across all 1,000 scored puzzles. Kaggle submission **60717501** is COMPLETE at **123,540**, matching exact replay.
+Wave215 audited 47 newly refreshed public dataset artifacts and 16 fresh kernel outputs, then ran checkpointed native pilots over the longest frontier rows. Every accepted candidate was exact-valid, but none supplied a strict row reduction. The best exact-valid portfolio remains **123,540 instructions** across all 1,000 scored puzzles. Kaggle submission **60718679** is COMPLETE at **123,540**, matching exact replay.
 
 - Portfolio: `work/wave212-harvest/kernel-merge-compact.csv`
 - SHA-256: `9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1`
-- Replay: `evals/replay-20261230-wave213.json`
-- Dataset audit: `evals/wave213-live-audit.json`
-- Kernel audit: `evals/wave213-kernel-audit.json`
-- Summary: `evals/wave213-summary.json`
-- Submission: `evals/submission-60717501.json`
-- Log: `logs/2026-12-30-wave213.md`
+- Replay: `evals/replay-20261230-wave215.json`
+- Dataset audit: `evals/wave215-dataset-audit.json`
+- Kernel audit: `evals/wave215-kernel-audit-v2.json`
+- Native audits: `evals/wave215-native-cap2-32.json`, `evals/wave215-native-hyper-64.json`
+- Submission: `evals/submission-60718679.json`
+- Log: `logs/2026-12-30-wave215.md`
 
 The current public leader snapshot is **118,087** (lower is better), leaving a **5,453-instruction** gap. Top 1 has not been reached.
 

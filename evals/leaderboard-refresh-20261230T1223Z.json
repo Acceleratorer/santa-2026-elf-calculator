@@ -1,0 +1,134 @@
+{
+  "checked_at_utc": "2026-12-30T12:23:37Z",
+  "source": "kaggle competitions leaderboard santa-2026 --show --format json",
+  "leaders": [
+    {
+      "teamId": 17592424,
+      "teamName": "Cong Lu",
+      "submissionDate": "2026-12-29T12:29:25.803000",
+      "score": "118087"
+    },
+    {
+      "teamId": 17399636,
+      "teamName": "Isaiah @ Tufa Labs",
+      "submissionDate": "2026-12-29T12:27:29.803000",
+      "score": "118088"
+    },
+    {
+      "teamId": 17385129,
+      "teamName": "Yash & Aneesh & PJ & Sato",
+      "submissionDate": "2026-12-29T12:31:36.936000",
+      "score": "119115"
+    },
+    {
+      "teamId": 17386277,
+      "teamName": "wata",
+      "submissionDate": "2026-12-23T00:51:44.350000",
+      "score": "119117"
+    },
+    {
+      "teamId": 17432876,
+      "teamName": "67",
+      "submissionDate": "2026-12-29T05:21:26.793000",
+      "score": "119136"
+    },
+    {
+      "teamId": 17386520,
+      "teamName": "KaizaburoChubachi",
+      "submissionDate": "2026-12-30T12:00:07.283000",
+      "score": "119161"
+    },
+    {
+      "teamId": 17559758,
+      "teamName": "fshindo",
+      "submissionDate": "2026-12-30T03:54:43.590000",
+      "score": "119409"
+    },
+    {
+      "teamId": 17386020,
+      "teamName": "racket",
+      "submissionDate": "2026-12-30T12:20:27.753000",
+      "score": "119858"
+    },
+    {
+      "teamId": 17601284,
+      "teamName": "yicheng guang",
+      "submissionDate": "2026-12-30T11:37:05.433000",
+      "score": "119859"
+    },
+    {
+      "teamId": 17385452,
+      "teamName": "Smart Santa \ud83c\udf85",
+      "submissionDate": "2026-12-30T11:29:21.336000",
+      "score": "119927"
+    },
+    {
+      "teamId": 17405703,
+      "teamName": "Los Santas",
+      "submissionDate": "2026-12-30T12:00:25.870000",
+      "score": "120006"
+    },
+    {
+      "teamId": 17657866,
+      "teamName": "Roberto Manea",
+      "submissionDate": "2026-12-25T23:19:34.946000",
+      "score": "120130"
+    },
+    {
+      "teamId": 17657300,
+      "teamName": "Tao He",
+      "submissionDate": "2026-12-25T11:47:21.106000",
+      "score": "120200"
+    },
+    {
+      "teamId": 17387314,
+      "teamName": "Elias & Luis & Steven & Egor",
+      "submissionDate": "2026-12-28T18:53:33.840000",
+      "score": "120200"
+    },
+    {
+      "teamId": 17419753,
+      "teamName": "Ushimaru",
+      "submissionDate": "2026-12-30T05:22:11.910000",
+      "score": "120287"
+    },
+    {
+      "teamId": 17422830,
+      "teamName": "thoth",
+      "submissionDate": "2026-12-25T22:10:00.436000",
+      "score": "120288"
+    },
+    {
+      "teamId": 17514293,
+      "teamName": "Rauru",
+      "submissionDate": "2026-12-24T15:24:49.430000",
+      "score": "120313"
+    },
+    {
+      "teamId": 17385187,
+      "teamName": "Give Us Emerald\ud83d\udfe2Medals Team",
+      "submissionDate": "2026-12-23T03:13:38.573000",
+      "score": "120324"
+    },
+    {
+      "teamId": 17611310,
+      "teamName": "\u5976\u5a03",
+      "submissionDate": "2026-12-30T03:44:21.906000",
+      "score": "120338"
+    },
+    {
+      "teamId": 17392524,
+      "teamName": "Mateo Llallire Meza",
+      "submissionDate": "2026-12-30T11:32:38.106000",
+      "score": "120373"
+    }
+  ],
+  "leader": {
+    "teamId": 17592424,
+    "teamName": "Cong Lu",
+    "submissionDate": "2026-12-29T12:29:25.803000",
+    "score": "118087"
+  },
+  "frontier_score": 123540,
+  "gap_to_public_leader": 5453
+}

@@ -1,0 +1,43 @@
+{
+  "checked_at_utc": "2026-12-30T11:54:18Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "frontier_path": "work/wave212-harvest/kernel-merge-compact.csv",
+  "frontier_score": 123540,
+  "candidate_files_unique": 6,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave214-live/ghazarosbarseghyan91__santa-2026-kg-state/best.csv",
+      "sha256": "d5f0d7f6505e8c63e02947aaebd93edf9cf994ce6d558ef6ba0bd2c80c902e5a"
+    },
+    {
+      "path": "work/wave214-live/leoprovorov__santa-2026-ice-and-fire-programs/public_merge.csv",
+      "sha256": "5b14b0babb2e66d23ce394e2a5bebdcbf76c903c3bc82b5e01c71de2499a990d"
+    },
+    {
+      "path": "work/wave214-live/ozertuu__santa-2026-sota-portfolio-programs/best_programs.csv",
+      "sha256": "1319e94f69ae806933ed36b759d8c7e3b4edcd41b5fc8a6db83dd539f7e64eeb"
+    },
+    {
+      "path": "work/wave214-live/leoprovorov__santa-2026-ice-and-fire-programs/snapshots/2026-11-20.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave214-live/leoprovorov__santa-2026-ice-and-fire-programs/snapshots/2026-11-22.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave214-live/leoprovorov__santa-2026-ice-and-fire-programs/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 123540,
+  "valid": true,
+  "output_path": "work/wave214-live-merge.csv",
+  "output_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "changes": []
+}

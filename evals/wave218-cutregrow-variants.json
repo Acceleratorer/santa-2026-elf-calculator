@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-30T16:35:00Z",
+  "input": "work\\wave216-kernel-merge-v2.csv",
+  "input_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "seed_bank": "work\\kernels\\cutregrow\\variants-seed-bank.json",
+  "seed_bank_sha256": "0390f33653c1684b295b1486ad68c3e4b4576a3f2019bce238c504812ec2ab5f",
+  "output": "work\\wave218-cutregrow-variants.csv",
+  "output_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "binary": "work\\kernels\\cutregrow\\lns.exe",
+  "chosen_puzzles": 5,
+  "jobs": 18,
+  "seconds_per_seed": 30.0,
+  "baseline_score": 123534,
+  "score": 123534,
+  "valid": true,
+  "strict_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "invalid_engine_rows": 0,
+  "raw_lines": 18,
+  "errors": [],
+  "elapsed_seconds": 91.031
+}

@@ -1,0 +1,21 @@
+{
+  "checked_at_utc": "2026-12-30T15:51:58Z",
+  "input": "work\\wave216-kernel-merge-v2.csv",
+  "input_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "output": "work\\wave218-cutregrow-local-100.csv",
+  "output_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "binary": "work\\kernels\\cutregrow\\lns.exe",
+  "ids": 100,
+  "seconds_per_puzzle": 30.0,
+  "jobs": 8,
+  "baseline_score": 123534,
+  "score": 123534,
+  "valid": true,
+  "strict_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "invalid_engine_rows": 0,
+  "errors": [],
+  "raw_lines": 100,
+  "elapsed_seconds": 392.532
+}

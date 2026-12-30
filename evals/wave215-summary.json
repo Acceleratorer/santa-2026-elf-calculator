@@ -1,0 +1,70 @@
+{
+  "checked_at_utc": "2026-12-30T12:24:15Z",
+  "frontier": "work/wave212-harvest/kernel-merge-compact.csv",
+  "frontier_score": 123540,
+  "frontier_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "dataset_audit": "evals/wave215-dataset-audit.json",
+  "kernel_audit": "evals/wave215-kernel-audit-v2.json",
+  "row_level_audit": "evals/wave215-dataset-rows.json",
+  "native_audits": [
+    "evals/wave215-native-cap2-32.json",
+    "evals/wave215-native-hyper-64.json",
+    "evals/wave214-native-io3-audit.json"
+  ],
+  "audits": [
+    {
+      "kind": "datasets",
+      "unique_files": 47,
+      "invalid_candidate_rows": 0,
+      "strict_row_updates": 0,
+      "score": 123540
+    },
+    {
+      "kind": "kernels",
+      "unique_files": 16,
+      "invalid_candidate_rows": 0,
+      "strict_row_updates": 0,
+      "score": 123540
+    },
+    {
+      "kind": "dataset_row_exports",
+      "rows_scanned": 3000,
+      "valid_shorter_rows": 0,
+      "compaction_updates": 0,
+      "strict_row_updates": 0,
+      "score": 123540
+    },
+    {
+      "kind": "native_triwalk_checkpoint",
+      "scope": "32 longest frontier rows",
+      "strict_row_updates": 0,
+      "score": 123540
+    },
+    {
+      "kind": "native_hyperwalk_checkpoint",
+      "scope": "64 longest frontier rows",
+      "strict_row_updates": 0,
+      "score": 123540
+    },
+    {
+      "kind": "native_io3_followup",
+      "scope": "23 complete CSV candidates",
+      "invalid_candidate_rows": 0,
+      "strict_row_updates": 0,
+      "score": 123540
+    }
+  ],
+  "replay": "evals/replay-20261230-wave215.json",
+  "submission": {
+    "ref": 60718679,
+    "status": "COMPLETE",
+    "public_score": 123540
+  },
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20261230T1223Z.json",
+  "leaderboard": {
+    "public_leader": "Cong Lu",
+    "public_leader_score": 118087,
+    "gap": 5453
+  },
+  "conclusion": "Wave215 public artifact and checkpointed native audits found no strict exact-valid row below the 123540 frontier; the authorized best-frontier resubmission completed at 123540."
+}

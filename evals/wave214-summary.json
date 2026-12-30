@@ -1,0 +1,41 @@
+{
+  "checked_at_utc": "2026-12-30T12:10:50Z",
+  "frontier": "work/wave212-harvest/kernel-merge-compact.csv",
+  "frontier_score": 123540,
+  "frontier_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "dataset_audit": "evals/wave214-live-audit.json",
+  "kernel_audit": "evals/wave214-kernel-audit.json",
+  "audits": [
+    {
+      "kind": "datasets",
+      "unique_files": 6,
+      "invalid_candidate_rows": 0,
+      "strict_row_updates": 0,
+      "score": 123540
+    },
+    {
+      "kind": "kernels",
+      "unique_files": 4,
+      "invalid_candidate_rows": 0,
+      "strict_row_updates": 0,
+      "score": 123540
+    }
+  ],
+  "native_attempt": {
+    "scope": "240 longest frontier rows",
+    "status": "stopped before a round checkpoint",
+    "strict_updates": null,
+    "candidate_not_used_as_evidence": "work/wave214-native/run3/submission_shard0.csv"
+  },
+  "submission": {
+    "ref": "60717501",
+    "status": "COMPLETE",
+    "public_score": 123540
+  },
+  "leaderboard_snapshot": {
+    "public_leader": "Cong Lu",
+    "public_leader_score": 118087,
+    "gap": 5453
+  },
+  "conclusion": "Wave214 refreshes supplied no strict exact-valid update. The 123540 frontier and submission 60717501 remain current."
+}

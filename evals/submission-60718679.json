@@ -1,0 +1,15 @@
+{
+  "submission_ref": 60718679,
+  "file": "kernel-merge-compact.csv",
+  "status": "COMPLETE",
+  "score": 123540,
+  "public_score": 123540,
+  "exact_replay": "evals/replay-20261230-wave215.json",
+  "dataset_audit": "evals/wave215-dataset-audit.json",
+  "kernel_audit": "evals/wave215-kernel-audit-v2.json",
+  "native_audits": [
+    "evals/wave215-native-cap2-32.json",
+    "evals/wave215-native-hyper-64.json"
+  ],
+  "message": "Wave215 exact-valid best frontier resubmission after fresh dataset/kernel/native audits; no strict update."
+}

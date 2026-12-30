@@ -1,0 +1,29 @@
+{
+  "checked_at_utc": "2026-12-30T12:15:20Z",
+  "input": "work\\wave212-harvest\\kernel-merge-compact.csv",
+  "input_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "output": "work\\native-checkpoint\\wave215-cap2-32.csv",
+  "output_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "binary": "work\\bin\\triwalk.exe",
+  "ids": 32,
+  "seconds_per_puzzle": 10.0,
+  "jobs": 8,
+  "extra": [
+    "--cap",
+    "2",
+    "--T",
+    "0.2",
+    "--rb",
+    "0.85",
+    "--deep",
+    "0.4"
+  ],
+  "baseline_score": 123540,
+  "score": 123540,
+  "valid": true,
+  "strict_updates": 0,
+  "instructions_saved": 0,
+  "changes": [],
+  "errors": [],
+  "elapsed_seconds": 42.141
+}

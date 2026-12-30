@@ -3,7 +3,7 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier - 2026-12-30 (Wave209)`r`n`r`nHazard\'s refreshed public lab supplied eight strict exact-valid row reductions saving 12 instructions. The best exact-valid portfolio is **123,550 instructions** across all 1,000 scored puzzles. Kaggle submission **60711399** is COMPLETE at **123,550**, matching local replay. Output SHA-256: `$(Get-FileHash work/hazard-fresh-merge.csv -Algorithm SHA256 | Select-Object -ExpandProperty Hash | ForEach-Object {$_.ToLower()})`.`r`n`r`nEvidence: `evals/wave209-hazard-audit.json`, `evals/submission-60711399.json`, and `logs/2026-12-30-wave209.md`.`r`n`r`n## Previous verified frontier - 2026-12-29 (Wave192)
+## Current verified frontier - 2026-12-30 (Wave210)`r`n`r`nA fresh Gamerd Triwalk rerun supplied six strict exact-valid row reductions on top of the Wave209 Hazard portfolio, saving eight instructions. The best exact-valid portfolio is **123,542 instructions** across all 1,000 scored puzzles. Kaggle submission **60711682** is COMPLETE at **123,542**, matching local replay. Output SHA-256: `$(Get-FileHash work/wave210-gamerd-hazard.csv -Algorithm SHA256 | Select-Object -ExpandProperty Hash | ForEach-Object {$_.ToLower()})`.`r`n`r`nEvidence: `evals/wave210-gamerd-hazard-audit.json`, `evals/submission-60711682.json`, and `logs/2026-12-30-wave210.md`.`r`n`r`n## Previous verified frontier - 2026-12-29 (Wave192)
 
 Alex's completed Rudolph kernel supplied two strict exact-valid row reductions: `scored_0468` (138 to 135) and `scored_0827` (164 to 163), saving four instructions. The best exact-valid portfolio is **123,568 instructions** across all 1,000 scored puzzles. Kaggle submission **60655867** is COMPLETE at **123,568**, matching local replay. Output SHA-256: `e75ab0d5caf0ee11460fcc5231407290df7a5a4d235c1539baa212cc25128e65`.
 
@@ -451,6 +451,7 @@ Fresh Goodpjw/Ozertuu/Zhurunda artifacts supplied four strict improvements: `sco
 - The exact validator found **0 invalid improving rows and 0 strict improvements** over 125,269; the rebuilt output stayed valid at 125,269.
 - Re-run the audit with `python tools/harvest_audit.py`; details are in `evals/harvest-all-20261201.json`.
 - Kaggle CLI currently reports `ghostmaxxx` at 123,300; top 1 remains unreached.\n
+
 
 
 

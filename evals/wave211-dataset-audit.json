@@ -1,0 +1,257 @@
+{
+  "checked_at_utc": "2026-12-30T10:01:40Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/wave210-gamerd-hazard.csv",
+  "frontier_sha256": "648414dcef865e9de73177680a319fe40d8488796249328b6cdf04e2006c698e",
+  "frontier_score": 123542,
+  "candidate_files_unique": 22,
+  "candidate_artifacts": [
+    {
+      "path": "work/datasets-new/0/santa_2026_frontier_programs.csv",
+      "sha256": "8f81ec39d5dbb05913480f5174bf3d3290a24c5e3c63c88ddd56da28d5b233e5"
+    },
+    {
+      "path": "work/datasets-new/1/submission.csv",
+      "sha256": "dda614925ce076ca688043dc21b9474e8144c8329f4c65b4ecf1e30ca8d980ad"
+    },
+    {
+      "path": "work/datasets-new/2/submission (46).csv",
+      "sha256": "9ec5cd04e71dd1c5f671f32842c7c162befc74781b57e08c9566dcbf7bb826cb"
+    },
+    {
+      "path": "work/datasets-new/3/bank.csv",
+      "sha256": "7cd3f8574d734842a26955a61705594601ba9857e7eec2aafd8a730f86c3b600"
+    },
+    {
+      "path": "work/datasets-new/3/best_programs.csv",
+      "sha256": "44813e9bb2ba6c18ede650f07e1719ad78a660f095a491cb8259daa2e8583cbf"
+    },
+    {
+      "path": "work/datasets-new/3/submission.csv",
+      "sha256": "c54474b62c5f88b9f5291ae6df64bc22548d6d9b5b53fc9e7dcbbad49a75f5f5"
+    },
+    {
+      "path": "work/datasets-new/4/submission.csv",
+      "sha256": "13d6ade4d1e9bae0d3bf9512782f0cd931157582c185b2cfe49724b76127d316"
+    },
+    {
+      "path": "work/datasets-new/5/best_programs.csv",
+      "sha256": "e5025c083e04b1f49922ad139c5b5c94f0379dfce9c82edde4f50cfffffb827c"
+    },
+    {
+      "path": "work/datasets-new/5/public_baseline_126665.csv",
+      "sha256": "3ebdb4950433584cd8a1fa2a7c80225a241e316c55e24a62b7178e305daadd60"
+    },
+    {
+      "path": "work/datasets-new/5/public_baseline_127992.csv",
+      "sha256": "492ae4ed0b463f1ef8ed258ead941123ed6f3510e168b552e649fb693c42b54d"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/bank.csv",
+      "sha256": "219026b784cd082bc65897f8d942381e3c0cb4509a7e2fa9c839520aeecea748"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/best_programs.csv",
+      "sha256": "b95e8ba33dcf3baa90078fd562e1e158b8a0428061c07a98a1e9ebdcd8cd205a"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/submission.csv",
+      "sha256": "b4bf59e79de9713d656eca5652fc8af2e0011eb9ed0495b9a530d30085aaaa4e"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/our_programs.csv",
+      "sha256": "de9d3246dc7f4ef201720a0ce7cfb9a065f0f4c3c7643d52822e8bc68cedf284"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/public_frontier.csv",
+      "sha256": "16b9d681d0917359e87dd68bc279abbbdafd74e6c19f1d417842970289c60207"
+    },
+    {
+      "path": "work/datasets-new/ozertuu-sota/best_programs.csv",
+      "sha256": "7d9a7c51ea3b74159ef9de8966562482dfe77ddfe4f409cbb71b4aa1677688a0"
+    },
+    {
+      "path": "work/datasets-new/prvsiyan-programs/own_finds.csv",
+      "sha256": "e80470e145ce63777031c1a9574ee9d63d57603217ae719d3fd24cfac85d7a3d"
+    },
+    {
+      "path": "work/datasets-new/raunak-solver/elf_solver_programs.csv",
+      "sha256": "2c6e7602898dd2fc3a9629c338cc700aaa4962897e3efe22e95543de1c44a411"
+    },
+    {
+      "path": "work/datasets-new/raunak-solver/frontier_programs.csv",
+      "sha256": "d0da74fa32cf6501e9df3a10fb26b4f3d50290c40c78f459423009b5210be8bf"
+    },
+    {
+      "path": "work/datasets-new/zhurunda-frontier/submission.csv",
+      "sha256": "e30d845480ae281d5aa431eda61c080df500b6da390ae62eb36cf1ae64ac4371"
+    }
+  ],
+  "rows_scanned": 25306,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 0,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 0,
+  "score": 123542,
+  "valid": true,
+  "changes": [],
+  "skipped_files": [
+    {
+      "path": "work/datasets-new/1/puzzles.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/3/disputed_sources.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/3/frontier_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/3/history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/3/l9_followup.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/3/l9_summary.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/3/puzzle_stats.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/3/sources.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/3/target_anatomy.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/4/sources.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/disputed_sources.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/frontier_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/frontier_timeseries.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/improvements.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/l9_followup.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/open_targets.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/puzzle_stats.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/register_pressure.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/replay_cases.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/rewrite_steps.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/sources.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/georgy-lineages/target_anatomy.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/anneal_by_size.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/families.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/our_notebooks_lb.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/public_history.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/public_history_ts.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/race.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/regcheck.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/goodpjw-dag/search_stats.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/prvsiyan-programs/sources.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/raunak-solver/program_lengths.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/zhurunda-frontier/pinned_48_puzzles.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/datasets-new/zhurunda-frontier/register_wall_audit.csv",
+      "reason": "missing id/program columns"
+    }
+  ],
+  "output_path": "work/datasets-new-merge.csv",
+  "output_sha256": "648414dcef865e9de73177680a319fe40d8488796249328b6cdf04e2006c698e"
+}

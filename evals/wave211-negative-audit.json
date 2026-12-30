@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-12-30T10:03:45Z",
+  "frontier": "work/wave210-gamerd-hazard.csv",
+  "frontier_score": 123542,
+  "dataset_audit": {
+    "candidate_files_unique": 22,
+    "rows_scanned": 25306,
+    "strict_row_updates": 0,
+    "valid": true,
+    "report": "evals/wave211-dataset-audit.json"
+  },
+  "kernel_output_audit": {
+    "candidate_files_unique": 20,
+    "rows_scanned": 20000,
+    "strict_row_updates": 0,
+    "valid": true,
+    "report": "evals/wave211-kernel-output-audit.json"
+  },
+  "native_audit": {
+    "engine": "elfopt",
+    "rows": 20,
+    "budget_seconds_per_puzzle": 90,
+    "workers": 8,
+    "strict_row_updates": 0,
+    "replay_score": 123542,
+    "valid": true,
+    "artifact": "work/native212-elfopt-top20-90s.csv"
+  },
+  "conclusion": "No strict row update was found; retain the verified frontier."
+}

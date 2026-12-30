@@ -1,0 +1,121 @@
+{
+  "checked_at_utc": "2026-12-30T09:58:50Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/wave210-gamerd-hazard.csv",
+  "frontier_sha256": "648414dcef865e9de73177680a319fe40d8488796249328b6cdf04e2006c698e",
+  "frontier_score": 123542,
+  "candidate_files_unique": 20,
+  "candidate_artifacts": [
+    {
+      "path": "work/kaggle-new/0/submission.csv",
+      "sha256": "f6f6b8087c36a6abad1ac688651e054debf4757109d2035c7e921f91424d8a82"
+    },
+    {
+      "path": "work/kaggle-new/3/submission.csv",
+      "sha256": "47ee669d22b1994ba7706c0c97a86b8ddb63166e52cd8e5202b82be024cf91f8"
+    },
+    {
+      "path": "work/kaggle-new/4/submission.csv",
+      "sha256": "baa86fb6c39ff6e2bb1978346ab69467302d52367940d14afd24b0bee9d61516"
+    },
+    {
+      "path": "work/kaggle-new/5/submission.csv",
+      "sha256": "606ca7251f519f6a3ef8d2dfcb6155cd08ae16f87e6988e81b6aa10ba4ce62f3"
+    },
+    {
+      "path": "work/kaggle-new/6/submission.csv",
+      "sha256": "8c08acd9280a45ddaf3f5bae6d68f498d52b825156dd1a2e8f294a661ed8995f"
+    },
+    {
+      "path": "work/kaggle-new/7/submission.csv",
+      "sha256": "16cd72baf0e2b4246497893b89633d32479a464c5c75030a61cd65c230c263e1"
+    },
+    {
+      "path": "work/kaggle-new/hazard-123573/submission.csv",
+      "sha256": "5dd36968ca350b5e905c2db62056bec9c9d5b4dcb633921efd46d8aee5b07fa5"
+    },
+    {
+      "path": "work/kaggle-new/latest-goodpjw/submission.csv",
+      "sha256": "2ff75438eda64bf96d7f0f64b529783d1970ea27b5405448a2f0759eef463027"
+    },
+    {
+      "path": "work/kaggle-new/latest-goodpjw/submission_live_merge.csv",
+      "sha256": "291a0dfa9b054ede313919e4587563f45fdb8575fdd34a49ac7f9bcff0da33e3"
+    },
+    {
+      "path": "work/kaggle-new/latest-ozertuu/submission.csv",
+      "sha256": "5caf5a41ec6626105064352e351b801ea72712fa50eecaeb9ce8839a72939f12"
+    },
+    {
+      "path": "work/kaggle-new/latest-viktor/submission.csv",
+      "sha256": "fe417e4d855a7abaa72a7e7b2fbdf74c34cb430acbe6accd4d864cb9f7e6ae75"
+    },
+    {
+      "path": "work/kaggle-new/latest-yusuke/submission.csv",
+      "sha256": "2ca655bb5b34440b97c2cd9361da414ad65b14be022e2667b113d72b2e4514d4"
+    },
+    {
+      "path": "work/kaggle-new/m1/submission.csv",
+      "sha256": "e61a593bd4507e39e7645f43ffcd0c238616442c50e5ea15981d7fed635d53c7"
+    },
+    {
+      "path": "work/kaggle-new/m2/stages/this-notebook-earlier-stages/submission.csv",
+      "sha256": "1f7abf1d272c9b93ee79a0f695e5412c3c0442b51995c243c3bd36ea883e39cd"
+    },
+    {
+      "path": "work/kaggle-new/m2/submission.csv",
+      "sha256": "ba73f6c66ab913826e7171ab14e02698df16cae5f43cf3fb9c1e74fdda705bc6"
+    },
+    {
+      "path": "work/kaggle-new/m3/submission.csv",
+      "sha256": "7e0ec24a341dadea3ed3806a6ee6a922c47142970c6d4bd5359fdbe7fd21beaf"
+    },
+    {
+      "path": "work/kaggle-new/m4/submission.csv",
+      "sha256": "11a613427b34f65ba596fb4fa469e505d6eb5dc3b1508345ddae61a7a971b971"
+    },
+    {
+      "path": "work/kaggle-new/m5/submission.csv",
+      "sha256": "de9a14ba9ff251bea9b1c901b9eeffdf9dfad65f5e28afc88d3b47f4826815ba"
+    },
+    {
+      "path": "work/kaggle-new/m6/submission.csv",
+      "sha256": "ca1ecf778a748df046c9add904161548ed67cdba667d474d6dc6f422652f2d18"
+    },
+    {
+      "path": "work/kaggle-new/m7/submission.csv",
+      "sha256": "14ab906273f408f87496b7d78eb3fadc005e0d19d8fa0fe21a38446047cc9bab"
+    }
+  ],
+  "rows_scanned": 20000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 0,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 0,
+  "score": 123542,
+  "valid": true,
+  "changes": [],
+  "skipped_files": [
+    {
+      "path": "work/kaggle-new/1/division_overflow_map.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/kaggle-new/m1/integrity_audit.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/kaggle-new/m2/source_table.csv",
+      "reason": "missing id/program columns"
+    },
+    {
+      "path": "work/kaggle-new/m2/verified_program_sources.csv",
+      "reason": "missing id/program columns"
+    }
+  ],
+  "output_path": "work/kaggle-new-merge-nocompact.csv",
+  "output_sha256": "648414dcef865e9de73177680a319fe40d8488796249328b6cdf04e2006c698e"
+}

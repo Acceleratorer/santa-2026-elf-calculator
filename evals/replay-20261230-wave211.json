@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-12-30T10:02:17Z",
+  "frontier_path": "work\\wave210-gamerd-hazard.csv",
+  "frontier_sha256": "648414dcef865e9de73177680a319fe40d8488796249328b6cdf04e2006c698e",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "valid": true,
+  "total_instructions": 123542,
+  "puzzle_count": 1000,
+  "invalid": 0,
+  "missing": 0
+}

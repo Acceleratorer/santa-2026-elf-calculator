@@ -1,0 +1,9 @@
+{
+  "submission_ref": "60713844",
+  "file": "wave210-gamerd-hazard.csv",
+  "status": "COMPLETE",
+  "score": 123542,
+  "public_score": 123542,
+  "exact_replay": "evals/replay-20261230-wave211.json",
+  "message": "Wave211 resubmission of the verified frontier after negative audits"
+}

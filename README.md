@@ -1,3 +1,24 @@
+# Wave220 — 2026-12-31 targeted reheats and resubmission
+
+Wave220 ran a 15-second triwalk pass over 212 rows in the 150–199 instruction
+band, then 300-second reheats on the three Wave216 movers (`scored_0204`,
+`scored_0381`, `scored_0708`) and the repeatedly improved rows `scored_0040`
+and `scored_0468`. Every result replayed validly and all passes found **0
+strict updates**. The exact-valid frontier remains **123,534 instructions**
+with SHA-256
+`f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4`.
+
+The best portfolio was resubmitted as Kaggle **60731465**, which is COMPLETE at
+**123,534**. The public leader is still **Cong Lu — 118,087**, leaving a
+5,447-instruction gap; top 1 has not been reached.
+
+The GPU runner now points at the public input dataset after fixing a stale
+private-slug glob. Version 2 is queued and has no output to audit yet.
+
+Evidence: `evals/wave220-summary.json`, `evals/wave220-audit.json`,
+`evals/submission-60731465.json`, `evals/wave220-gpu.json`, and
+`logs/2026-12-31-wave220.md`.
+
 # Wave218 — 2026-12-31 late refresh and solver probes
 
 Wave218 audited the latest public datasets and kernels, including a late refresh

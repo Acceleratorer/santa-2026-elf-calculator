@@ -1,0 +1,27 @@
+{
+  "wave": 220,
+  "frontier": "work/wave216-kernel-merge-v2.csv",
+  "frontier_score": 123534,
+  "frontier_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "puzzles": 1000,
+  "mid_range_triwalk": {
+    "rows": 212,
+    "seconds_per_row": 15,
+    "strict_updates": 0
+  },
+  "fresh_mover_reheat": {
+    "ids": ["scored_0204", "scored_0381", "scored_0708"],
+    "seconds_per_row": 300,
+    "strict_updates": 0
+  },
+  "repeat_mover_reheat": {
+    "ids": ["scored_0040", "scored_0468"],
+    "seconds_per_row": 300,
+    "strict_updates": 0
+  },
+  "exact_audit": "evals/wave220-audit.json",
+  "submission": "evals/submission-60731465.json",
+  "top1_reached": false,
+  "leader_score": 118087,
+  "gap": 5447
+}

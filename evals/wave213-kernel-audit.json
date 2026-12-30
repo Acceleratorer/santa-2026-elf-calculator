@@ -1,0 +1,83 @@
+{
+  "checked_at_utc": "2026-12-30T11:21:00Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "frontier_path": "work/wave212-harvest/kernel-merge-compact.csv",
+  "frontier_score": 123540,
+  "candidate_files_unique": 16,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave213-kernels/akibshaikh07__santa-2026-lb-123562-merge-value-fusion/submission.csv",
+      "sha256": "707ebe8cdce110c52878e8766aadcce58b02bfe21a77400be9d209c383e0faac"
+    },
+    {
+      "path": "work/wave213-kernels/atakanaldemir__santa-2026-joint-recipes-for-large-puzzles/submission.csv",
+      "sha256": "dec99e871c6fea2405bb02d13cb8cf60de90e696e0db88787fb632a7f020c3ba"
+    },
+    {
+      "path": "work/wave213-kernels/avazaku__elf-calc-zigzag-window-scheduling/submission.csv",
+      "sha256": "6e26ed87f8585915fb5b43912a19481c3624fe22139b0a4dd2abd69c0f63e4c3"
+    },
+    {
+      "path": "work/wave213-kernels/banany338__santa-2026-124-424-explained-triwalk-anneal/submission.csv",
+      "sha256": "880ccac93eeaaa82d508841e6f202fdeb3edc8828ed7ddb32b132fa3aa8da5de"
+    },
+    {
+      "path": "work/wave213-kernels/boruikang__santa-2026-live-intel-frontier-lb-123-907/submission.csv",
+      "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "path": "work/wave213-kernels/dennis6886__santa-2026-elf-calculator-public-merge/submission.csv",
+      "sha256": "40e07544efedb767a2b2a6bc724a246f147a062e70ecc72ce3a3730e4d53eed7"
+    },
+    {
+      "path": "work/wave213-kernels/farshidamira__opprime-six-public-programs-in-1-place/submission.csv",
+      "sha256": "f5066d67ecbb8e9a1b5197d651084047d5dcc306a930f9963fbaee203799142d"
+    },
+    {
+      "path": "work/wave213-kernels/gamerdsinghvi__santa-2026-triwalk-annealing-ii-lb-123-562/submission.csv",
+      "sha256": "ca886c7b5a479644bc5ec4c73331555a45d327f7e2957944d5231de217d34b46"
+    },
+    {
+      "path": "work/wave213-kernels/ghazarosbarseghyan91__santa-2026-best-public-approach-with-deep-analysis/submission.csv",
+      "sha256": "16b4d1cf37ed6aa0918ac2ead9471c09cc43b00993071afe119953670af39e5c"
+    },
+    {
+      "path": "work/wave213-kernels/goodpjw2008__santa-2026-gap-guided-gpu-rebuild-lb-123-562/submission.csv",
+      "sha256": "105b5072a485a5eb7cc8f10781547cd63bbe108729dc5e25e31543dd21ea9cf7"
+    },
+    {
+      "path": "work/wave213-kernels/goodpjw2008__santa-2026-gap-guided-gpu-rebuild-lb-123-562/submission_live_merge.csv",
+      "sha256": "471c1055540cd4d748842ce199b080e021679fc118bc12ea279f30bc8d0f573f"
+    },
+    {
+      "path": "work/wave213-kernels/hamatz__santa-2026-public-frontier-lb-123-562/submission.csv",
+      "sha256": "d5f0d7f6505e8c63e02947aaebd93edf9cf994ce6d558ef6ba0bd2c80c902e5a"
+    },
+    {
+      "path": "work/wave213-kernels/leoprovorov__cut-regrow-value-set-search-santa-2026/submission.csv",
+      "sha256": "654eed275c88d3740dc87186572379b3bb3311d3767193de7bae91d43b83d568"
+    },
+    {
+      "path": "work/wave213-kernels/leoprovorov__santa-26-inside-1000-programs-in-3d/submission.csv",
+      "sha256": "0b91284c6a4bf897e07452276b00bf070e16c3f260a3befbcb1087b74abe4d2e"
+    },
+    {
+      "path": "work/wave213-kernels/omralinovtllama__santa-2026-how-programs-get-shorter-lb-123-562/submission.csv",
+      "sha256": "31ddfeadaeb28c48e46c301c5223703e45f3557087fcd29a5db9314e606556c1"
+    },
+    {
+      "path": "work/wave213-kernels/sefacicek46__santa-2026-hyperwalk-pollard-rho-lb-123-562/submission.csv",
+      "sha256": "319d93dee605eb4d722c9a461d149b7e2befbf5f1ba875b61cb075cdb824c7ea"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 123540,
+  "valid": true,
+  "output_path": "work/wave213-kernels-merge.csv",
+  "output_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "changes": []
+}

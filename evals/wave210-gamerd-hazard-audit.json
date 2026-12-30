@@ -1,0 +1,65 @@
+{
+  "checked_at_utc": "2026-12-30T09:11:14Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/hazard-fresh-merge.csv",
+  "frontier_sha256": "4d6ac90d3a14400a28b20629474fcda6d21cd518aa68eed9d02cba82626ef67e",
+  "frontier_score": 123550,
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/gamerd565-fresh/submission.csv",
+      "sha256": "4658193f75929b08b8235c6445dc14cb0a1caa2e506974497ba1901ebe007219"
+    }
+  ],
+  "rows_scanned": 1000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 6,
+  "compaction_enabled": true,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 6,
+  "score": 123542,
+  "valid": true,
+  "changes": [
+    {
+      "puzzle_id": "scored_0013",
+      "previous_instructions": 161,
+      "instructions": 160,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0037",
+      "previous_instructions": 178,
+      "instructions": 177,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0117",
+      "previous_instructions": 174,
+      "instructions": 173,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0157",
+      "previous_instructions": 139,
+      "instructions": 138,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0739",
+      "previous_instructions": 133,
+      "instructions": 132,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0953",
+      "previous_instructions": 165,
+      "instructions": 162,
+      "saved": 3
+    }
+  ],
+  "skipped_files": [],
+  "output_path": "work/wave210-gamerd-hazard.csv",
+  "output_sha256": "648414dcef865e9de73177680a319fe40d8488796249328b6cdf04e2006c698e"
+}

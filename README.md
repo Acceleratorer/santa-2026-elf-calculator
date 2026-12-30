@@ -3,21 +3,24 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-30 (Wave212)
+## Current verified frontier — 2026-12-30 (Wave213)
 
-Fresh Jinusun register-wall and Omralinovtllama kernel outputs supplied two strict exact-valid row reductions over the Wave210 portfolio. The best exact-valid portfolio is now **123,540 instructions** across all 1,000 scored puzzles. Kaggle submission **60716017** is COMPLETE at **123,540**, matching exact replay.
+Wave213 audited 47 fresh public datasets and 16 fresh kernel outputs, then ran a 13-engine native sweep over the 64 longest frontier rows. All candidates were exact-valid, but none supplied a strict row reduction. The best exact-valid portfolio remains **123,540 instructions** across all 1,000 scored puzzles. Kaggle submission **60717501** is COMPLETE at **123,540**, matching exact replay.
 
-- `scored_0413`: 136 → 135
-- `scored_0671`: 165 → 164
 - Portfolio: `work/wave212-harvest/kernel-merge-compact.csv`
 - SHA-256: `9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1`
-- Replay: `evals/replay-20261230-wave212.json`
-- Audit: `evals/wave212-kernel-audit.json`
-- Summary: `evals/wave212-summary.json`
-- Submission: `evals/submission-60716017.json`
-- Log: `logs/2026-12-30-wave212.md`
+- Replay: `evals/replay-20261230-wave213.json`
+- Dataset audit: `evals/wave213-live-audit.json`
+- Kernel audit: `evals/wave213-kernel-audit.json`
+- Summary: `evals/wave213-summary.json`
+- Submission: `evals/submission-60717501.json`
+- Log: `logs/2026-12-30-wave213.md`
 
-Fresh native checks on long/register-pressure rows (Hyperwalk, ElfOpt, Triwalk) produced no additional strict updates. The current public leader snapshot is **118,087** (lower is better), leaving a **5,453-instruction** gap. Top 1 has not been reached.
+The current public leader snapshot is **118,087** (lower is better), leaving a **5,453-instruction** gap. Top 1 has not been reached.
+
+## Previous verified frontier — 2026-12-30 (Wave212)
+
+Fresh Jinusun register-wall and Omralinovtllama kernel outputs supplied two strict exact-valid row reductions over the Wave210 portfolio. Wave213 retained this frontier after fresh negative audits and native search. See `evals/wave212-summary.json`, `evals/replay-20261230-wave212.json`, and `logs/2026-12-30-wave212.md`.
 
 ## Previous verified frontier — 2026-12-30 (Wave211)
 

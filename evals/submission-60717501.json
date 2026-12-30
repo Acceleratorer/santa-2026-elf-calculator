@@ -1,0 +1,10 @@
+{
+  "submission_ref": "60717501",
+  "file": "kernel-merge-compact.csv",
+  "status": "COMPLETE",
+  "score": 123540,
+  "public_score": 123540,
+  "exact_replay": "evals/replay-20261230-wave213.json",
+  "summary": "evals/wave213-summary.json",
+  "message": "Wave213 native engine sweep and authorized best-frontier resubmission; no strict native update."
+}

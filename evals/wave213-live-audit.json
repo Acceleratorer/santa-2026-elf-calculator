@@ -1,0 +1,388 @@
+{
+  "checked_at_utc": "2026-12-30T11:13:33Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "frontier_path": "work/wave212-harvest/kernel-merge-compact.csv",
+  "frontier_score": 123540,
+  "candidate_files_unique": 47,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave213-live/alexchilton__santa-2026-rudolph-programs/rudolph_programs.csv",
+      "sha256": "f5066d67ecbb8e9a1b5197d651084047d5dcc306a930f9963fbaee203799142d"
+    },
+    {
+      "path": "work/wave213-live/georgymamarin__santa-2026-two-program-lineages/best_programs.csv",
+      "sha256": "616b38c1a1cba055f1cd9cdfd08f966a973941dfb4af1c63653a8a544aa68a68"
+    },
+    {
+      "path": "work/wave213-live/georgymamarin__santa-2026-two-program-lineages/submission.csv",
+      "sha256": "8bde3e3f62fce25ef2516be80da52eda7599e25324484031bade922702e6f7f3"
+    },
+    {
+      "path": "work/wave213-live/ghazarosbarseghyan91__santa-2026-program-pool/best.csv",
+      "sha256": "fa75eb3255d5f4b5dfcd58ab2926aa0c6dd36e5fdd079ec8f10e0e9694654f8d"
+    },
+    {
+      "path": "work/wave213-live/goodpjw2008__santa-2026-dag-lns-programs/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave213-live/goodpjw2008__santa-2026-dag-lns-programs/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave213-live/goodpjw2008__santa-2026-dag-lns-programs/our_programs.csv",
+      "sha256": "d5f0d7f6505e8c63e02947aaebd93edf9cf994ce6d558ef6ba0bd2c80c902e5a"
+    },
+    {
+      "path": "work/wave213-live/leoprovorov__santa-2026-ice-and-fire-programs/public_merge.csv",
+      "sha256": "0b91284c6a4bf897e07452276b00bf070e16c3f260a3befbcb1087b74abe4d2e"
+    },
+    {
+      "path": "work/wave213-live/liyouyi__santa-2026-five-shorter-programs/submission.csv",
+      "sha256": "05e0f208cd8bee32b07961791a867e46cb3cd4038c7fad9d686e542bc688d920"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_anchor_v2.csv",
+      "sha256": "dec43a70903bd17c7fd0fd5118bbf9f15194fcf9735ee17c3abb59589a137d73"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_anchor_v3.csv",
+      "sha256": "17bf5add669325081c501dcfdd7164dc5346931290e875d48fe6c8ce98caf640"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_anchor_v4.csv",
+      "sha256": "d6f6596d9f3627e51f01a34ff0157012c2fc942a963228036a7db6d8f68a3cfc"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v49.csv",
+      "sha256": "2453bb54f43d69c46023f9f1284beaa2ea918db4e2943830a43a280cefd7f5e4"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v50.csv",
+      "sha256": "fc48c15f509a98ad18e638ba5d0acd0db2ed0530e3d82f4e2645b96434280fdc"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v51.csv",
+      "sha256": "fb7420edb3bd2fc88635da9b334c7d813486a9a1c146ab831a030fd2949cc79d"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v52.csv",
+      "sha256": "54e0dd83fe1b9ffeb3c87f0db16c56b7a8476e18b1f1bc5ab294bd8b81890796"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v53.csv",
+      "sha256": "6826d93eeb5cdd0c02ef35a2fb6d6c709e8bce1eddfad2fba18fc985330ada8f"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v54.csv",
+      "sha256": "dfdcd71e2fb1403320d1e6ccac85aa6083348afd98d76f84f39bca9884e3335e"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v55.csv",
+      "sha256": "46a943fb390c6259b2b379b8505d1a7fca73d511e6d35872e33fe5c1cb93c06d"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v56.csv",
+      "sha256": "2d267d6494ef351a9d4a2c4a08afc59d9f52bdc0bb33e67340c2ee912aad09f4"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v57.csv",
+      "sha256": "0b6e3360e0d6f0d7b78d7b1965c646a3fee1d30359ae7e018f938933fb75ffe0"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v59.csv",
+      "sha256": "d8dd9c5259700e81085a587b4eaab6f767fff78d80953eb5979f853e31e72a91"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v60.csv",
+      "sha256": "879f479f40e7beb49a5feb0cd5cd4a0bfc13049eae3e881dbf72ea73a7becddf"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v61.csv",
+      "sha256": "92c9af5fb4ceacd1d6d41a4cf9306a7ef86aa24f2e7c213dd83747b84fafc7d8"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v62.csv",
+      "sha256": "31788f6cbeda5a6f3ae9d927f8e0e406ce42ca01b91f59e059e0c7e1e3858e57"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v63.csv",
+      "sha256": "c16469d57f6653a6b693ab3a0d1580a0620688aa3e83913dbe866f681197eb00"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v64.csv",
+      "sha256": "67c33bea45f27f0a17d2d37d60cfde71a0f4b33a74005029ff50637edbc6335c"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v65.csv",
+      "sha256": "fd0e9e06807dc0ee30f310f80f95bb9012079000dc1d0b9bca94f7a706925f9a"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v66.csv",
+      "sha256": "9d08fa5ae4747922b4756655b186cb47bb7ee0fdbca0833b3161ade1392998cd"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v67.csv",
+      "sha256": "b29697951645e4c43f50fcfe3cb4b6167af9df61bfb1a726e90f4d618715d8d5"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_programs_v68.csv",
+      "sha256": "ac1393631f7752c66b135489206ca9f29ec50bf6a04762a50f5cb5c88a410f75"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_scored_v10.csv",
+      "sha256": "adcdf3f64f0d999fc3409af5e98317c3262b026717d983b2b7324bbd239da99e"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_scored_v11.csv",
+      "sha256": "6519b4ee6d5ee56f6d223b591814a2c48d09df8b491cc4f73318e1f00dac5428"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_scored_v3.csv",
+      "sha256": "237dc869de1856e5d275e12ccd3dc9db423f3cc3ec4841b3a9e486d0acaa92e0"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_scored_v4.csv",
+      "sha256": "54ad2030ba70c09186fc602b111408e951c8e3ee3d837510c641323235e317fe"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_scored_v5.csv",
+      "sha256": "f5dd8cbcb17ae94687ae3a70df04ef0637da2edf47f02ac2d1c07ac51a892b97"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_scored_v6.csv",
+      "sha256": "ce274a00d9a15ee3a53cf8791754a7d320bc027eb0a408055c691df2e3e88460"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_scored_v7.csv",
+      "sha256": "87f6dfd82183c2ddfcc20604e68e7a49b766c4921d55fbab5fac76f3c02440cd"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_scored_v8.csv",
+      "sha256": "e862331144d65d911460a3c598b5097ae017eefb3a6c3f67513881a492f22c40"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_scored_v9.csv",
+      "sha256": "50bff227947bb2e28aceda4bb787fb1a973847e3b4dca0947fda8cd57e19683a"
+    },
+    {
+      "path": "work/wave213-live/ozertuu__santa-2026-sota-portfolio-programs/best_programs.csv",
+      "sha256": "1319e94f69ae806933ed36b759d8c7e3b4edcd41b5fc8a6db83dd539f7e64eeb"
+    },
+    {
+      "path": "work/wave213-live/prvsiyan__santa-is-not-happy-programs/own_finds.csv",
+      "sha256": "c08bcc8d675a4bdf0c4c465d863083aac721acb17f2b51449bfcbe81348e3775"
+    },
+    {
+      "path": "work/wave213-live/sefacicek46__santa-2026-hyperwalk-programs-127988/best_programs.csv",
+      "sha256": "319d93dee605eb4d722c9a461d149b7e2befbf5f1ba875b61cb075cdb824c7ea"
+    },
+    {
+      "path": "work/wave213-live/sefacicek46__santa-2026-hyperwalk-programs-127988/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/wave213-live/sefacicek46__santa-2026-hyperwalk-programs-127988/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/wave213-live/sefacicek46__santa-2026-hyperwalk-programs-127988/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/wave213-live/leoprovorov__santa-2026-ice-and-fire-programs/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/wave213-live/georgymamarin__santa-2026-two-program-lineages/bank.csv",
+      "reason": "work\\wave213-live\\georgymamarin__santa-2026-two-program-lineages\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "work/wave213-live/liyouyi__santa-2026-five-shorter-programs/observations.csv",
+      "reason": "work\\wave213-live\\liyouyi__santa-2026-five-shorter-programs\\observations.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "work/wave213-live/liyouyi__santa-2026-five-shorter-programs/patch.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/liyouyi__santa-2026-five-shorter-programs/v352_five.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v10.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v11.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v12.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v13.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v14.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v15.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v20.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v21.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v22.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v23.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v24.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v25.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v26.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v27.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v28.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v29.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v30.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v31.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v32.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v33.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v34.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v35.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v36.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v37.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v38.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v39.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v40.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v40b.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v41.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v43.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v44.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v45.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v46.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v47.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v48.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v49.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v5.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v6.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v7.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v8.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave213-live/lucifer19__elf-calculator-x-ray-programs/xray_public_patch_v9.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    }
+  ],
+  "skipped_file_count": 45,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 123540,
+  "valid": true,
+  "output_path": "work/wave213-live-merge.csv",
+  "output_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "changes": []
+}

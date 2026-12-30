@@ -1,0 +1,90 @@
+{
+  "checked_at_utc": "2026-12-30T14:15:11Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "frontier_path": "work/wave212-harvest/kernel-merge-compact.csv",
+  "frontier_score": 123540,
+  "candidate_files_unique": 13,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave216-kernels/alex-rudolph/submission.csv",
+      "sha256": "6e26ed87f8585915fb5b43912a19481c3624fe22139b0a4dd2abd69c0f63e4c3"
+    },
+    {
+      "path": "work/wave216-kernels/atakan-joint/submission.csv",
+      "sha256": "dec99e871c6fea2405bb02d13cb8cf60de90e696e0db88787fb632a7f020c3ba"
+    },
+    {
+      "path": "work/wave216-kernels/dennis-public/submission.csv",
+      "sha256": "40e07544efedb767a2b2a6bc724a246f147a062e70ecc72ce3a3730e4d53eed7"
+    },
+    {
+      "path": "work/wave216-kernels/farshid-opprime/submission.csv",
+      "sha256": "f5066d67ecbb8e9a1b5197d651084047d5dcc306a930f9963fbaee203799142d"
+    },
+    {
+      "path": "work/wave216-kernels/gamerd-123556/submission.csv",
+      "sha256": "57b54641c0e9d30a7d1ab66c8741f9c269017eace150952c350a799e880bacd8"
+    },
+    {
+      "path": "work/wave216-kernels/ghazaros-best/submission.csv",
+      "sha256": "33d9380cd3a8b6ea2ce2294874d98f2f4aa4390f6cc13320c699ee3318cbe71a"
+    },
+    {
+      "path": "work/wave216-kernels/ghazaros-error/submission.csv",
+      "sha256": "16b4d1cf37ed6aa0918ac2ead9471c09cc43b00993071afe119953670af39e5c"
+    },
+    {
+      "path": "work/wave216-kernels/goodpjw-gap/submission.csv",
+      "sha256": "90ef4daf77752cdac327a71c7f04384e77348478cee4e4fd766019f91b06a352"
+    },
+    {
+      "path": "work/wave216-kernels/goodpjw-gap/submission_live_merge.csv",
+      "sha256": "5d38d8711f5dfb351a7dc55851d186a317993d88af893b52c941ce8dc0857d1f"
+    },
+    {
+      "path": "work/wave216-kernels/prvsiyan-sleepless/submission.csv",
+      "sha256": "31a0c4671c12af6e3c51ea9c2acfb6407c3d8337dc4ac86e306008f0016e6c2f"
+    },
+    {
+      "path": "work/wave216-kernels/raunak-123595/submission.csv",
+      "sha256": "18bfe34c396b079b40c39302378617914c5ff4acd84cb8cc1fa7093d6a6de23f"
+    },
+    {
+      "path": "work/wave216-kernels/siemmebrahtu-123561/submission.csv",
+      "sha256": "9974a130056d928df3bde9b68de8261d3699e4463f936e38395b6b2022f23160"
+    },
+    {
+      "path": "work/wave216-kernels/prvsiyan-sleepless/stages/this-notebook-earlier-stages/earlier_stages.csv",
+      "sha256": "2e97d29328a2a0caed56f799505307ece95a2c7937f3471a9502ac6bdd00258e"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 3,
+  "score": 123534,
+  "valid": true,
+  "output_path": "work/wave216-kernel-merge-v2.csv",
+  "output_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "changes": [
+    {
+      "puzzle_id": "scored_0204",
+      "previous_instructions": 188,
+      "instructions": 187,
+      "source": "work/wave216-kernels/gamerd-123556/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0381",
+      "previous_instructions": 188,
+      "instructions": 184,
+      "source": "work/wave216-kernels/gamerd-123556/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0708",
+      "previous_instructions": 133,
+      "instructions": 132,
+      "source": "work/wave216-kernels/gamerd-123556/submission.csv"
+    }
+  ]
+}

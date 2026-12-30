@@ -1,0 +1,9 @@
+{
+  "submission_ref": "60716017",
+  "file": "kernel-merge-compact.csv",
+  "status": "COMPLETE",
+  "score": 123540,
+  "public_score": 123540,
+  "exact_replay": "evals/replay-20261230-wave212.json",
+  "message": "Wave212 Jinusun and Omralinovtllama strict row union"
+}

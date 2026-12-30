@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-12-30T10:57:45Z",
+  "frontier_path": "work/wave212-harvest/kernel-merge-compact.csv",
+  "frontier_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "valid": true,
+  "total_instructions": 123540,
+  "puzzle_count": 1000,
+  "invalid": 0,
+  "missing": 0
+}

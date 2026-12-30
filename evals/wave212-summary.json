@@ -1,0 +1,29 @@
+{
+  "checked_at_utc": "2026-12-30T10:57:55Z",
+  "frontier": "work/wave212-harvest/kernel-merge-compact.csv",
+  "frontier_score": 123540,
+  "strict_updates": [
+    {"puzzle_id": "scored_0413", "previous_instructions": 136, "instructions": 135, "saved": 1},
+    {"puzzle_id": "scored_0671", "previous_instructions": 165, "instructions": 164, "saved": 1}
+  ],
+  "candidate_sources": [
+    "jinusun/santa-2026-lb-123-591-register-wall-atlas",
+    "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-565"
+  ],
+  "kernel_audit": {
+    "candidate_files_unique": 2,
+    "rows_scanned": 2000,
+    "strict_row_updates": 2,
+    "compaction_enabled": true,
+    "valid": true,
+    "report": "evals/wave212-kernel-audit.json"
+  },
+  "native_negative_checks": [
+    {"engine": "hyperwalk", "puzzles": 30, "seconds_per_puzzle": 25, "strict_updates": 0},
+    {"engine": "elfopt", "puzzles": 30, "seconds_per_puzzle": 25, "strict_updates": 0},
+    {"engine": "triwalk", "puzzles": 30, "seconds_per_puzzle": 25, "strict_updates": 0},
+    {"engine": "elfopt", "puzzles": 10, "seconds_per_puzzle": 300, "strict_updates": 0},
+    {"engine": "triwalk", "puzzles": 10, "seconds_per_puzzle": 300, "strict_updates": 0}
+  ],
+  "conclusion": "The two strict row reductions are exact-valid and retained."
+}

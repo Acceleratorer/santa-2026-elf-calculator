@@ -3,18 +3,25 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-30 (Wave211)
+## Current verified frontier — 2026-12-30 (Wave212)
 
-The Wave210 Gamerd-Hazard portfolio remains the best exact-valid artifact after auditing 22 newly downloaded portfolio CSVs (25,306 rows), recent Santa 2026 kernels, and a native top-20 search. Those audits produced zero strict row updates. Exact replay passes all 1,000 puzzles at **123,542 instructions**. Kaggle submission **60713844** is COMPLETE at **123,542**.
+Fresh Jinusun register-wall and Omralinovtllama kernel outputs supplied two strict exact-valid row reductions over the Wave210 portfolio. The best exact-valid portfolio is now **123,540 instructions** across all 1,000 scored puzzles. Kaggle submission **60716017** is COMPLETE at **123,540**, matching exact replay.
 
-- Portfolio: `work/wave210-gamerd-hazard.csv`
-- SHA-256: `648414dcef865e9de73177680a319fe40d8488796249328b6cdf04e2006c698e`
-- Replay: `evals/replay-20261230-wave211.json`
-- Audit: `evals/wave211-negative-audit.json`
-- Submission: `evals/submission-60713844.json`
-- Log: `logs/2026-12-30-wave211.md`
+- `scored_0413`: 136 → 135
+- `scored_0671`: 165 → 164
+- Portfolio: `work/wave212-harvest/kernel-merge-compact.csv`
+- SHA-256: `9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1`
+- Replay: `evals/replay-20261230-wave212.json`
+- Audit: `evals/wave212-kernel-audit.json`
+- Summary: `evals/wave212-summary.json`
+- Submission: `evals/submission-60716017.json`
+- Log: `logs/2026-12-30-wave212.md`
 
-The current public leader snapshot is **118,087** (lower is better), leaving a **5,455-instruction** gap. Top 1 has not been reached.
+Fresh native checks on long/register-pressure rows (Hyperwalk, ElfOpt, Triwalk) produced no additional strict updates. The current public leader snapshot is **118,087** (lower is better), leaving a **5,453-instruction** gap. Top 1 has not been reached.
+
+## Previous verified frontier — 2026-12-30 (Wave211)
+
+Wave211 retained the 123,542 frontier after negative audits and resubmitted it as Kaggle submission 60713844. See `evals/wave211-negative-audit.json` and `logs/2026-12-30-wave211.md`.
 
 ## Previous verified frontier - 2026-12-29 (Wave192)
 
@@ -463,5 +470,4 @@ Fresh Goodpjw/Ozertuu/Zhurunda artifacts supplied four strict improvements: `sco
 - Deduplicated **450 loadable candidate CSVs** from `data/raw` and the fresh Kaggle refresh workspace; 12 bank/pool files with duplicate IDs were recorded and skipped.
 - The exact validator found **0 invalid improving rows and 0 strict improvements** over 125,269; the rebuilt output stayed valid at 125,269.
 - Re-run the audit with `python tools/harvest_audit.py`; details are in `evals/harvest-all-20261201.json`.
-- Kaggle CLI currently reports `ghostmaxxx` at 123,300; top 1 remains unreached.\n
-
+- Kaggle CLI currently reports `ghostmaxxx` at 123,300; top 1 remains unreached.\n\n

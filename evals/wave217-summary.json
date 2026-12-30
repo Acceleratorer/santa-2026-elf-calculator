@@ -1,0 +1,36 @@
+{
+  "wave": 217,
+  "frontier_score": 123534,
+  "valid": true,
+  "puzzles": 1000,
+  "portfolio": "work/wave216-kernel-merge-v2.csv",
+  "submitted_portfolio": "work/wave217-best-resubmission.csv",
+  "portfolio_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "strict_row_updates": 0,
+  "leader_score": 118087,
+  "gap": 5447,
+  "top1_reached": false,
+  "audits": [
+    {
+      "path": "evals/wave217-all-public-audit.json",
+      "strict_row_updates": 0
+    },
+    {
+      "path": "evals/wave217-anneal-audit.json",
+      "strict_row_updates": 0
+    },
+    {
+      "path": "evals/wave217-frontier-audit.json",
+      "strict_row_updates": 0
+    },
+    {
+      "path": "evals/wave217-ghazaros-audit.json",
+      "strict_row_updates": 0
+    },
+    {
+      "path": "evals/wave217-public-audit.json",
+      "strict_row_updates": 0
+    }
+  ],
+  "submission_ref": 60726268
+}

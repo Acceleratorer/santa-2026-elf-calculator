@@ -1,9 +1,15 @@
+# Wave217 — 2026-12-30 public refresh and resubmission
+
+Wave217 refreshed ten Kaggle dataset families and ran Ross value-set, seeded anneal, and slack anneal searches over the 120 longest rows. All exact audits found **0 strict updates** over Wave216. The verified portfolio remains **123,534 instructions** across 1,000 puzzles, with SHA-256 `f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4`. Kaggle submission **60726268** is COMPLETE at **123,534**. The current public leader is **118,087**, leaving a **5,447-instruction gap**; top 1 has not been reached.
+
+Evidence: `evals/wave217-summary.json`, `evals/replay-20261230-wave217.json`, `evals/submission-60726268.json`, `evals/wave217-all-public-audit.json`, `evals/wave217-anneal-audit.json`, and `logs/2026-12-30-wave217.md`.
+
 # Santa 2026 — The Elf Calculator
 
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-30 (Wave216)
+## Previous verified frontier — 2026-12-30 (Wave216)
 
 Wave216 audited fresh public dataset and kernel refreshes. Gamerd's Triwalk output and Alex's Rudolph dataset supplied three strict exact-valid row reductions: `scored_0204` (188 to 187), `scored_0381` (188 to 184), and `scored_0708` (133 to 132), saving six instructions. The best exact-valid portfolio is now **123,534 instructions** across all 1,000 scored puzzles. Kaggle submission **60723606** is COMPLETE at **123,534**, matching exact replay.
 

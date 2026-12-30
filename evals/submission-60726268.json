@@ -1,0 +1,11 @@
+{
+  "submission_ref": 60726268,
+  "file": "wave217-best-resubmission.csv",
+  "status": "COMPLETE",
+  "score": 123534,
+  "public_score": 123534,
+  "exact_replay": "evals/replay-20261230-wave217.json",
+  "leaderboard": "evals/leaderboard-refresh-20261230T1531Z.json",
+  "changes": [],
+  "message": "Wave217 authorized best exact-valid resubmission; public refresh and native negative audit; replay 123534"
+}

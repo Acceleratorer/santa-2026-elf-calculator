@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-30T14:56:13Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "frontier_path": "work/wave216-kernel-merge-v2.csv",
+  "frontier_score": 123534,
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/refresh-20261230/best.csv",
+      "sha256": "90ef4daf77752cdac327a71c7f04384e77348478cee4e4fd766019f91b06a352"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 123534,
+  "valid": true,
+  "output_path": "work/wave217-ghazaros-merge.csv",
+  "output_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "changes": []
+}

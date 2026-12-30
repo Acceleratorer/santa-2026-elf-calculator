@@ -1,0 +1,10 @@
+{
+  "wave": 217,
+  "portfolio": "work/wave217-best-resubmission.csv",
+  "sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "score": 123534,
+  "valid": true,
+  "puzzles": 1000,
+  "command": "PYTHONPATH=src python -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/wave217-best-resubmission.csv",
+  "stdout": "work/wave217-replay.stdout"
+}

@@ -3,20 +3,20 @@
 A small Python toolkit for checking arithmetic programs, comparing public
 portfolios, and rebuilding the shortest valid program for each puzzle.
 
-## Current verified frontier — 2026-12-30 (Wave215)
+## Current verified frontier — 2026-12-30 (Wave216)
 
-Wave215 audited 47 newly refreshed public dataset artifacts and 16 fresh kernel outputs, then ran checkpointed native pilots over the longest frontier rows. Every accepted candidate was exact-valid, but none supplied a strict row reduction. The best exact-valid portfolio remains **123,540 instructions** across all 1,000 scored puzzles. Kaggle submission **60718679** is COMPLETE at **123,540**, matching exact replay.
+Wave216 audited fresh public dataset and kernel refreshes. Gamerd's Triwalk output and Alex's Rudolph dataset supplied three strict exact-valid row reductions: `scored_0204` (188 to 187), `scored_0381` (188 to 184), and `scored_0708` (133 to 132), saving six instructions. The best exact-valid portfolio is now **123,534 instructions** across all 1,000 scored puzzles. Kaggle submission **60723606** is COMPLETE at **123,534**, matching exact replay.
 
-- Portfolio: `work/wave212-harvest/kernel-merge-compact.csv`
-- SHA-256: `9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1`
-- Replay: `evals/replay-20261230-wave215.json`
-- Dataset audit: `evals/wave215-dataset-audit.json`
-- Kernel audit: `evals/wave215-kernel-audit-v2.json`
-- Native audits: `evals/wave215-native-cap2-32.json`, `evals/wave215-native-hyper-64.json`
-- Submission: `evals/submission-60718679.json`
-- Log: `logs/2026-12-30-wave215.md`
+- Portfolio: `work/wave216-kernel-merge-v2.csv`
+- SHA-256: `f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4`
+- Replay: `evals/replay-20261230-wave216-v2.json`
+- Dataset audit: `evals/wave216-dataset-audit.json`
+- Kernel audit: `evals/wave216-kernel-audit-v2.json`
+- Summary: `evals/wave216-summary.json`
+- Submission: `evals/submission-60723606.json`
+- Log: `logs/2026-12-30-wave216.md`
 
-The current public leader snapshot is **118,087** (lower is better), leaving a **5,453-instruction** gap. Top 1 has not been reached.
+The current public leader snapshot is **118,087** (lower is better), leaving a **5,447-instruction** gap. Top 1 has not been reached.
 
 ## Previous verified frontier — 2026-12-30 (Wave212)
 

@@ -1,0 +1,119 @@
+{
+  "checked_at_utc": "2026-12-30T14:17:23Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "9422752e37c6251eadd1e8f6ad19ec81403396969140af459bc79dc4a127b4f1",
+  "frontier_path": "work/wave212-harvest/kernel-merge-compact.csv",
+  "frontier_score": 123540,
+  "candidate_files_unique": 15,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave216-datasets/alex/rudolph_programs.csv",
+      "sha256": "f976815fb46dac3242a427b86a55ca8f51d4e9b1d1094d49a3596794f8b3d9a4"
+    },
+    {
+      "path": "work/wave216-datasets/ghazaros-kg/best.csv",
+      "sha256": "f863cf72ad3f210139c6ad1b7c477c95541f9e53cf47fa5085bbde22b3837134"
+    },
+    {
+      "path": "work/wave216-datasets/ghazaros-pool/best.csv",
+      "sha256": "90ef4daf77752cdac327a71c7f04384e77348478cee4e4fd766019f91b06a352"
+    },
+    {
+      "path": "work/wave216-datasets/goodpjw/frontier_20nov.csv",
+      "sha256": "4523ac0daee9866fb007cbacc88adc8659de1a2ceda57247559d992797795c40"
+    },
+    {
+      "path": "work/wave216-datasets/goodpjw/frontier_22nov.csv",
+      "sha256": "e1974d11c1b7a27e41846e41c9b168d3578849a769dc107bcb6a218bfbaaa412"
+    },
+    {
+      "path": "work/wave216-datasets/goodpjw/our_programs.csv",
+      "sha256": "a1ff93ad0aa1206b39ac924fc214745d46ad5272c5506469a9e850162abaddd9"
+    },
+    {
+      "path": "work/wave216-datasets/leo/public_merge.csv",
+      "sha256": "eae4208081e045b460112a60691ca23b924120ef4d6ae6da623b30c93b2a89ef"
+    },
+    {
+      "path": "work/wave216-datasets/liyouyi/submission.csv",
+      "sha256": "05e0f208cd8bee32b07961791a867e46cb3cd4038c7fad9d686e542bc688d920"
+    },
+    {
+      "path": "work/wave216-datasets/ozertuu/best_programs.csv",
+      "sha256": "15139176d3430f6be43a15928a0364b67b16b0b7a6eac48953f99e2487715ed2"
+    },
+    {
+      "path": "work/wave216-datasets/sefa/best_programs.csv",
+      "sha256": "5767d27cd4c03e8d339f89919b0d0955e20c8bce833851849fad0919165ea1c1"
+    },
+    {
+      "path": "work/wave216-datasets/sefa/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/wave216-datasets/sefa/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/wave216-datasets/sefa/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "work/wave216-datasets/xaxi/submission.csv",
+      "sha256": "c4dc758aa51306ef42b5cef4ed64e579faf03053a5064313797024fde9c2501c"
+    },
+    {
+      "path": "work/wave216-datasets/leo/snapshots/2026-12-08a.csv",
+      "sha256": "f17e17f6bb4fa22052649c8e69928008a3a6bdf59fe21b274386cad3ecc0ae85"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/wave216-datasets/liyouyi/observations.csv",
+      "reason": "work\\wave216-datasets\\liyouyi\\observations.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "work/wave216-datasets/liyouyi/patch.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave216-datasets/liyouyi/patch_0381.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave216-datasets/liyouyi/v352_five.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/wave216-datasets/xaxi/bank.csv",
+      "reason": "work\\wave216-datasets\\xaxi\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    }
+  ],
+  "skipped_file_count": 5,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 3,
+  "score": 123534,
+  "valid": true,
+  "output_path": "work/wave216-dataset-merge.csv",
+  "output_sha256": "c6eac420d343aa0f08d84bbff862e7b951f8c923eab71756674708f2ae7b5247",
+  "changes": [
+    {
+      "puzzle_id": "scored_0204",
+      "previous_instructions": 188,
+      "instructions": 187,
+      "source": "work/wave216-datasets/alex/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0381",
+      "previous_instructions": 188,
+      "instructions": 184,
+      "source": "work/wave216-datasets/alex/rudolph_programs.csv"
+    },
+    {
+      "puzzle_id": "scored_0708",
+      "previous_instructions": 133,
+      "instructions": 132,
+      "source": "work/wave216-datasets/alex/rudolph_programs.csv"
+    }
+  ]
+}

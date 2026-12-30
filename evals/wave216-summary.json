@@ -1,0 +1,45 @@
+{
+  "checked_at_utc": "2026-12-30T14:18:20Z",
+  "frontier": "work/wave216-kernel-merge-v2.csv",
+  "frontier_score": 123534,
+  "frontier_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "puzzles": "data/raw/puzzles.csv",
+  "dataset_audit": "evals/wave216-dataset-audit.json",
+  "kernel_audit": "evals/wave216-kernel-audit-v2.json",
+  "native_audits": [
+    "evals/wave216-native-triwalk-100.json",
+    "evals/wave216-native-hyper-100.json"
+  ],
+  "strict_updates": 3,
+  "instructions_saved": 6,
+  "changes": [
+    {
+      "puzzle_id": "scored_0204",
+      "from": 188,
+      "to": 187
+    },
+    {
+      "puzzle_id": "scored_0381",
+      "from": 188,
+      "to": 184
+    },
+    {
+      "puzzle_id": "scored_0708",
+      "from": 133,
+      "to": 132
+    }
+  ],
+  "replay": "evals/replay-20261230-wave216-v2.json",
+  "submission": {
+    "ref": 60723606,
+    "status": "COMPLETE",
+    "public_score": 123534
+  },
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20261230T1418Z.json",
+  "leaderboard": {
+    "public_leader": "Cong Lu",
+    "public_leader_score": 118087,
+    "gap": 5447
+  },
+  "conclusion": "Wave216 fresh kernel and dataset outputs supplied three strict exact-valid row reductions, lowering the verified frontier to 123534. Submission 60723606 completed at the replayed score."
+}

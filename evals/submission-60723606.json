@@ -1,0 +1,28 @@
+{
+  "submission_ref": 60723606,
+  "file": "wave216-kernel-merge-v2.csv",
+  "status": "COMPLETE",
+  "score": 123534,
+  "public_score": 123534,
+  "exact_replay": "evals/replay-20261230-wave216-v2.json",
+  "kernel_audit": "evals/wave216-kernel-audit-v2.json",
+  "dataset_audit": "evals/wave216-dataset-audit.json",
+  "changes": [
+    {
+      "puzzle_id": "scored_0204",
+      "from": 188,
+      "to": 187
+    },
+    {
+      "puzzle_id": "scored_0381",
+      "from": 188,
+      "to": 184
+    },
+    {
+      "puzzle_id": "scored_0708",
+      "from": 133,
+      "to": 132
+    }
+  ],
+  "message": "Wave216 Gamerd Triwalk/Alex Rudolph strict rows; exact replay 123534."
+}

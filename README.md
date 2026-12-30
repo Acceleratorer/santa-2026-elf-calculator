@@ -12,8 +12,8 @@ replayed validly and found **0 strict updates**. The verified portfolio remains
 The best authorized submission is Kaggle **60726268**, COMPLETE at **123,534**.
 The fresh public leaderboard still shows **Cong Lu — 118,087** in first place,
 so top 1 has not been reached. A Hansen 40-row run is still active (30/40
-completed, 0 strict wins so far), and the private GPU search kernel remains
-queued; neither is trusted until its output is downloaded and exact-audited.
+completed, 0 strict wins), and the private GPU search kernel remains queued; the
+GPU result is not trusted until its output is downloaded and exact-audited.
 
 Evidence: `evals/late-refresh-audit.json`,
 `evals/late-prvsiyan-json-audit.json`, `evals/late-hazard-audit.json`,

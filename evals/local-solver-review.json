@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-12-31T00:55:00Z",
+  "baseline": "work/wave216-kernel-merge-v2.csv",
+  "baseline_score": 123534,
+  "valid": true,
+  "experiments": [
+    {"method": "prune_redundant_target_branches", "rows": 1000, "strict_updates": 0, "score": 123534},
+    {"method": "native-new/frontier", "rows": 16, "parameters": [24, 1800, 9, 10, 9, 30000], "strict_updates": 0, "score": 123534},
+    {"method": "native-new/closure", "rows": 16, "parameters": [24, 12, 9, 30000], "strict_updates": 0, "score": 123534},
+    {"method": "native-new/blocks", "rows": 16, "parameters": [14, 10, 6, 3, 30000], "strict_updates": 0, "score": 123534},
+    {"method": "root_work_csv_scan", "candidate_files": 26749, "best_score": 123534}
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-30T17:46:49Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "frontier_path": "work/wave216-kernel-merge-v2.csv",
+  "frontier_score": 123534,
+  "candidate_files_unique": 8,
+  "candidate_artifacts": [
+    {
+      "path": "work/comp-kernel-prvsiyan__santa-and-the-sleepless-elves/submission.csv",
+      "sha256": "9e83976f3aaec40c8b7440365fcce73409fe418a06024395044c4b8c2f6b3d1a"
+    },
+    {
+      "path": "work/comp-kernel-prvsiyan__santa-and-the-sleepless-elves/stages/this-notebook-earlier-stages/earlier_stages.csv",
+      "sha256": "2e97d29328a2a0caed56f799505307ece95a2c7937f3471a9502ac6bdd00258e"
+    },
+    {
+      "path": "work/comp-kernel-avazaku__elf-calc-eight-ways-to-sweep-173-windows/submission.csv",
+      "sha256": "24edc83999113304e0e991a21171a6267df7d70494e0ba9d1d71ed0fb2d55efe"
+    },
+    {
+      "path": "work/comp-kernel-hamatz__santa-2026-public-frontier-lb-123-562/submission.csv",
+      "sha256": "d5f0d7f6505e8c63e02947aaebd93edf9cf994ce6d558ef6ba0bd2c80c902e5a"
+    },
+    {
+      "path": "work/comp-kernel-xaxipirulazo__santa-2026-a-gift-from-the-grinch-lb-123-560/submission.csv",
+      "sha256": "75fc73671fcc4c231a580a7c9037df593468602aa1462acfe8839ce9dbc46f13"
+    },
+    {
+      "path": "work/comp-kernel-gamerdsinghvi__santa-2026-triwalk-annealing-ii-lb-123-556/submission.csv",
+      "sha256": "57b54641c0e9d30a7d1ab66c8741f9c269017eace150952c350a799e880bacd8"
+    },
+    {
+      "path": "work/comp-kernel-aryanawasthiteykik__santa-2026-57-puzzles-to-shorten-lb-123-573/submission.csv",
+      "sha256": "17c05307ea43e797d1ad59167d8ba5f08c5fb2a61b89142620a425306e6acaae"
+    },
+    {
+      "path": "work/comp-kernel-sameershaikh27__santa-2026-can-one-intermediate-disappear/submission.csv",
+      "sha256": "010d8387cb31f084c9d498c80ff3754db5f9bf5e365545c0d8a6fd64e37b4623"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "work/comp-kernel-liyouyi__santa-2026-what-we-lose-when-we-merge/picker_output/patch_0381.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/comp-kernel-xaxipirulazo__santa-2026-a-gift-from-the-grinch-lb-123-560/other_lineage_entries.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    },
+    {
+      "path": "work/comp-kernel-aryanawasthiteykik__santa-2026-57-puzzles-to-shorten-lb-123-573/own_programs.csv",
+      "reason": "candidate IDs do not exactly match puzzle IDs"
+    }
+  ],
+  "skipped_file_count": 3,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 123534,
+  "valid": true,
+  "output_path": "work/comp-kernels-audit.csv",
+  "output_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "changes": []
+}

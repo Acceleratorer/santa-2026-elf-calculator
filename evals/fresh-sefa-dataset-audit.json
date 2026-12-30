@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-12-30T17:43:48Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "frontier_path": "work/wave216-kernel-merge-v2.csv",
+  "frontier_score": 123534,
+  "candidate_files_unique": 4,
+  "candidate_artifacts": [
+    {
+      "path": "work/fresh-sefa-dataset/best_programs.csv",
+      "sha256": "56e6811140fc4ec9e45b99f9202999c0bd94a43d1bdd0b3c709c7e604da2ad6c"
+    },
+    {
+      "path": "work/fresh-sefa-dataset/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "work/fresh-sefa-dataset/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "work/fresh-sefa-dataset/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 123534,
+  "valid": true,
+  "output_path": "work/fresh-sefa-dataset-merge.csv",
+  "output_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "changes": []
+}

@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-30T18:16:00Z",
+  "kernel": "accelra/santa-2026-wave218-gpu-search",
+  "kernel_url": "https://www.kaggle.com/code/accelra/santa-2026-wave218-gpu-search",
+  "dataset": "accelra/santa-2026-wave218-gpu-public",
+  "version_1": {
+    "status": "ERROR",
+    "reason": "runner glob used the old private dataset slug"
+  },
+  "fix": "runner glob now uses santa-2026-wave218-gpu-public",
+  "version_2_status": "QUEUED",
+  "output_audited": false,
+  "submission_allowed": false
+}

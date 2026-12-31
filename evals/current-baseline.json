@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T09:37:01Z",
+  "checked_at_utc": "2026-12-31T10:01:33Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -21,12 +21,12 @@
       "evals/wave221-frontier-audit.json",
       "evals/wave221-public-refresh-audit.json",
       "evals/submission-60762213.json",
-      "evals/leaderboard-refresh-20261231T0918Z.json",
+      "evals/leaderboard-refresh-20261231T1001Z.json",
       "evals/wave221-summary.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-31T08:47:23Z",
+    "checked_at_utc": "2026-12-31T10:01:33Z",
     "competition": "santa-2026",
     "submission_ref": "60762213",
     "file": "best_now52.csv",
@@ -43,7 +43,7 @@
       "team_name": "Cong Lu",
       "score": 118087
     },
-    "leaderboard_snapshot_checked_at_utc": "2026-12-31T09:18:05Z",
+    "leaderboard_snapshot_checked_at_utc": "2026-12-31T10:01:33Z",
     "verified_gap_to_top1": 5439,
     "instructions_needed_to_pass": 5440,
     "top1_reached": false,
@@ -53,7 +53,7 @@
       "evals/wave221-frontier-audit.json",
       "evals/wave221-public-refresh-audit.json"
     ],
-    "leaderboard_record": "evals/leaderboard-refresh-20261231T0918Z.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261231T1001Z.json",
     "message": "Seven exact-valid row reductions saved eight instructions over the 123534 frontier. Submission 60762213 completed at 123526 and matched full local replay.",
     "record": "evals/submission-60762213.json"
   },
@@ -63,8 +63,8 @@
     "verified_gap": 5439,
     "instructions_needed_to_pass": 5440,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T0918Z.json",
-    "checked_at_utc": "2026-12-31T09:18:05Z",
+    "record": "evals/leaderboard-refresh-20261231T1001Z.json",
+    "checked_at_utc": "2026-12-31T10:01:33Z",
     "refresh_status": "Fresh public leaderboard query succeeded with Kaggle CLI 2.2.5."
   },
   "public_candidate_replays": [
@@ -2504,7 +2504,7 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-31T09:18:05Z",
+    "checked_at_utc": "2026-12-31T10:01:33Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI 2.2.5",
     "top5": [
@@ -2540,7 +2540,7 @@
     "gap_to_verified_local": 5439,
     "instructions_needed_to_pass": 5440,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T0918Z.json"
+    "record": "evals/leaderboard-refresh-20261231T1001Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -3813,10 +3813,10 @@
     "noncsv_programs": "evals/noncsv-program-audit-20261202.json",
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
-  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261231T0918Z.json",
+  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261231T1001Z.json",
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261231T0918Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261231T1001Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -5397,7 +5397,7 @@
     "frontier_audit": "evals/wave221-frontier-audit.json",
     "public_refresh_audit": "evals/wave221-public-refresh-audit.json",
     "submission": "evals/submission-60762213.json",
-    "leaderboard": "evals/leaderboard-refresh-20261231T0918Z.json",
+    "leaderboard": "evals/leaderboard-refresh-20261231T1001Z.json",
     "score": 123526,
     "strict_row_updates": 7,
     "instructions_saved": 8,
@@ -5412,17 +5412,16 @@
     "public_refresh_rows_scanned": 126010,
     "public_refresh_strict_updates": 0,
     "segment_cut_search_strict_updates": 0,
-    "pending_kernels": [
-      "Adil recombination v4",
-      "GPU kernel v6"
-    ],
+    "pending_kernels": [],
     "segment_cut_search": "evals/wave221-segment-cut-search.json",
     "gpu_kernel_version": 6,
-    "gpu_kernel_status": "QUEUED",
+    "gpu_kernel_status": "COMPLETE",
     "gpu_kernel_v4_audit": "evals/wave221-gpu-v4-audit.json",
     "gpu_kernel_v5_status": "ERROR",
     "gpu_kernel_v5_audit": "evals/wave221-gpu-v5-audit.json",
-    "gpu_kernel_v6_status": "QUEUED",
-    "gpu_kernel_v6_run_record": "evals/wave221-gpu-v6-run.json"
+    "gpu_kernel_v6_status": "COMPLETE",
+    "gpu_kernel_v6_run_record": "evals/wave221-gpu-v6-run.json",
+    "adil_v4_status": "COMPLETE",
+    "adil_v4_audit": "evals/wave221-adil-v4-audit.json"
   }
 }

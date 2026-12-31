@@ -1,6 +1,6 @@
 {
   "wave": 221,
-  "checked_at_utc": "2026-12-31T09:37:01Z",
+  "checked_at_utc": "2026-12-31T10:01:33Z",
   "previous_frontier": 123534,
   "previous_frontier_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
   "frontier": "work/best_now52.csv",
@@ -28,20 +28,19 @@
   "submission_id": "60762213",
   "submission_status": "COMPLETE",
   "submission_score": 123526,
-  "leaderboard": "evals/leaderboard-refresh-20261231T0918Z.json",
+  "leaderboard": "evals/leaderboard-refresh-20261231T1001Z.json",
   "leader_score": 118087,
   "gap": 5439,
   "instructions_needed_to_pass": 5440,
   "top1_reached": false,
   "prize_eligibility": "Unresolved for reused public instruction sequences.",
-  "gpu_kernel_status": "Version 5 compiled with one context but timed out after 260 seconds on scored_0183 and emitted no candidate. Version 6 is QUEUED with one context, two longest rows, 420 seconds per row, and timeout handling that records failures and emits the baseline report.",
+  "gpu_kernel_status": "Adil recombination v4 completed with a byte-identical duplicate and no update. GPU kernel v5 timed out at 260 seconds with no candidate. GPU kernel v6 completed both rows after catching 420-second timeouts; its baseline candidate exact-replays valid at 123526 with zero strict updates.",
   "gpu_kernel_v4_audit": "evals/wave221-gpu-v4-audit.json",
   "gpu_kernel_v5_status": "ERROR",
-  "pending_kernels": [
-    "Adil recombination v4",
-    "GPU kernel v6"
-  ],
+  "pending_kernels": [],
   "gpu_kernel_v5_audit": "evals/wave221-gpu-v5-audit.json",
-  "gpu_kernel_v6_status": "QUEUED",
-  "gpu_kernel_v6_run_record": "evals/wave221-gpu-v6-run.json"
+  "gpu_kernel_v6_status": "COMPLETE",
+  "gpu_kernel_v6_run_record": "evals/wave221-gpu-v6-run.json",
+  "adil_v4_status": "COMPLETE",
+  "adil_v4_audit": "evals/wave221-adil-v4-audit.json"
 }

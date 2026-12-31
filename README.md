@@ -10,10 +10,12 @@ The fresh public leaderboard has **Cong Lu — 118,087** first, a
 **5,439-instruction gap**; 5,440 further savings are needed to pass. Top 1
 has not been reached. A segment-cut search over 20 longest rows and a
 refresh of 115 public CSV artifacts found no strict update. Adil recombination
-v4 is still RUNNING. GPU kernel v4 ran out of memory at eight contexts and
-found no update. Kernel v5 compiled with one context but timed out after 260
-seconds on its first target and emitted no candidate. Kernel v6 is QUEUED with
-a 420-second per-row timeout and two targets.
+v4 completed with a valid but byte-duplicate portfolio, no strict update. GPU
+kernel v4 ran out of memory at eight contexts; its output audit found no update.
+Kernel v5 compiled with one
+context but timed out after 260 seconds on its first target and emitted no
+candidate. Kernel v6 caught 420-second timeouts on both longest rows, emitted a
+baseline candidate, and exact-replayed valid at 123,526 with no strict update.
 Prize eligibility for reused public programs remains unresolved.
 
 Evidence:
@@ -23,9 +25,10 @@ Evidence:
 - [evals/wave221-segment-cut-search.json](evals/wave221-segment-cut-search.json)
 - [evals/wave221-gpu-v4-audit.json](evals/wave221-gpu-v4-audit.json)
 - [evals/wave221-gpu-v5-audit.json](evals/wave221-gpu-v5-audit.json)
+- [evals/wave221-adil-v4-audit.json](evals/wave221-adil-v4-audit.json)
 - [evals/wave221-gpu-v6-run.json](evals/wave221-gpu-v6-run.json)
 - [evals/submission-60762213.json](evals/submission-60762213.json)
-- [evals/leaderboard-refresh-20261231T0918Z.json](evals/leaderboard-refresh-20261231T0918Z.json)
+- [evals/leaderboard-refresh-20261231T1001Z.json](evals/leaderboard-refresh-20261231T1001Z.json)
 - [logs/2026-12-31-wave221.md](logs/2026-12-31-wave221.md)
 
 # Wave220 — 2026-12-31 targeted reheats and resubmission

@@ -1,0 +1,26 @@
+{
+  "checked_at_utc": "2026-12-31T09:55:04Z",
+  "kernel": "adiltajdar/santa-2026-recombination-v4",
+  "status": "COMPLETE",
+  "frontier_score": 123526,
+  "candidate_path": "tmp/live-frontier-20261231/kernels/adilrecomb/submission.csv",
+  "candidate_sha256": "85c339cffbb182034e48fd795975b0c41acb10fd6b03d5d0ec0099699c73b52e",
+  "valid": true,
+  "puzzles": 1000,
+  "strict_updates": 0,
+  "candidate_unique": false,
+  "duplicate_of": "tmp/live-frontier-20261231/kernels/adil2step/submission.csv",
+  "duplicate_sha256": "85c339cffbb182034e48fd795975b0c41acb10fd6b03d5d0ec0099699c73b52e",
+  "audit_scope": {
+    "unique_candidate_files": 115,
+    "rows_scanned": 126010,
+    "valid_shorter_rows": 0,
+    "invalid_shorter_rows": 0,
+    "strict_updates": 0
+  },
+  "merged_portfolio_score": 123526,
+  "merged_portfolio_sha256": "da0fc374eae0f900e9c3329580c32deb6e5797ca7832b38691253518930d2072",
+  "best_frontier": "work/best_now52.csv",
+  "best_frontier_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "submission_allowed": false
+}

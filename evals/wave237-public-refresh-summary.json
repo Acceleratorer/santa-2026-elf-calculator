@@ -1,0 +1,22 @@
+{
+  "wave": 237,
+  "checked_at_utc": "2026-12-31T23:19:02Z",
+  "baseline_path": "work/wave228-goodpjw/merged.csv",
+  "baseline_score": 123519,
+  "baseline_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "recent_public_kernel_outputs": 10,
+  "recent_public_kernel_unique_hashes": 8,
+  "additional_public_kernel_outputs": 3,
+  "additional_candidate_csv_paths": 4,
+  "total_candidate_csv_paths": 14,
+  "total_unique_candidate_hashes": 12,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "merged_score": 123519,
+  "merged_valid": true,
+  "merged_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "audit_records": [
+    "evals/wave237-public-frontier-audit.json",
+    "evals/wave237-recent-kernel-audit.json"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2026-12-31T23:18:32Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "frontier_path": "work/wave228-goodpjw/merged.csv",
+  "frontier_score": 123519,
+  "candidate_files_unique": 8,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave237-wide-public/akash-horner/submission.csv",
+      "sha256": "f6cc448fd0f055d97b6f084011f7e8f44a758804f544bfd461fa4e015691d7a9"
+    },
+    {
+      "path": "work/wave237-wide-public/alex-register-allocator/submission.csv",
+      "sha256": "0cda91132e4735cfeb1baa6edcb4980f0cbbb6f980aa8c85f8230e28cf847230"
+    },
+    {
+      "path": "work/wave237-wide-public/borui-live-intel/submission.csv",
+      "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "path": "work/wave237-wide-public/gamerd-triwalk-ii/submission.csv",
+      "sha256": "9838e4c37c76b661e7f04ba15f0ebdfe04e58453d6b9d82829f648287032bac9"
+    },
+    {
+      "path": "work/wave237-wide-public/goodpjw-frontier/submission.csv",
+      "sha256": "2ccbbd66838d8086cc60adf5a501d0551d95e040a2efb15ab9bdbbfd639eb46a"
+    },
+    {
+      "path": "work/wave237-wide-public/omralinov-shorter/submission.csv",
+      "sha256": "0437ae379befa3c0c3b91b83229da6ff1a0b4941a7677576f2e454e553b97363"
+    },
+    {
+      "path": "work/wave237-wide-public/ozertuu-frontier/submission.csv",
+      "sha256": "62676a8f4e0d3dbc08eec89725d5ab0b90ec2ca09bad7f4356795431f54839c2"
+    },
+    {
+      "path": "work/wave237-wide-public/sefa-hyperwalk/submission.csv",
+      "sha256": "1d9c1d65341942afcce5919cb3d4b6a1f2487ecfdf0fce5cf9b62ea19f74927a"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 123519,
+  "valid": true,
+  "output_path": "work/wave237-wide-public/merged.csv",
+  "output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "changes": []
+}

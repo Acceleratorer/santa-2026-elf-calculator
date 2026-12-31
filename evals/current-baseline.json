@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T22:50:05Z",
+  "checked_at_utc": "2026-12-31T23:19:02Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,14 +9,14 @@
   "verified_local_score": 123519,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave236-public-refresh-audit.json",
+  "latest_refresh": "evals/wave237-public-refresh-audit.json",
   "current_frontier": {
     "score": 123519,
     "output_path": "work/wave228-goodpjw/merged.csv",
     "output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
     "strict_improvements": 2,
     "changed_puzzles_count": 2,
-    "source_version": "2026-12-31 Wave228 public refresh; full exact replay",
+    "source_version": "2026-12-31 Wave228 public frontier; Wave237 public and solver audits; exact replay",
     "source_refs": [
       "evals/wave228-public-refresh-audit.json",
       "evals/submission-60785657.json",
@@ -41,13 +41,21 @@
       "evals/wave236-single-target-resynthesis.json",
       "evals/wave236-public-source-audit.json",
       "evals/wave236-public-refresh-audit.json",
-      "evals/leaderboard-refresh-20261231T2250Z.json"
+      "evals/leaderboard-refresh-20261231T2250Z.json",
+      "evals/wave237-schedule-bubble.json",
+      "evals/wave237-public-frontier-audit.json",
+      "evals/wave237-recent-kernel-audit.json",
+      "evals/wave237-public-refresh-summary.json",
+      "evals/wave237-top3-source-audit.json",
+      "evals/wave237-public-refresh-audit.json",
+      "evals/leaderboard-refresh-20261231T2318Z.json",
+      "evals/submission-60788802.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-31T20:53:34Z",
+    "checked_at_utc": "2026-12-31T23:15:28Z",
     "competition": "santa-2026",
-    "submission_ref": "60785657",
+    "submission_ref": "60788802",
     "file": "merged.csv",
     "path": "work/wave228-goodpjw/merged.csv",
     "status": "COMPLETE",
@@ -56,20 +64,20 @@
     "exact_replay_matches": true,
     "valid": true,
     "sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
-    "submitted_at_reported_by_kaggle": "2026-12-31T20:53:34.147000",
+    "submitted_at_reported_by_kaggle": "2026-12-31T23:15:28.067000",
+    "duplicate_of": "60785657",
     "top1": {
       "team_id": 17592424,
       "team_name": "Cong Lu",
       "score": 118087
     },
-    "leaderboard_snapshot_checked_at_utc": "2026-12-31T20:52:05Z",
+    "leaderboard_snapshot_checked_at_utc": "2026-12-31T23:18:40Z",
     "verified_gap_to_top1": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "previous_best_submission": "60784564",
-    "source_audit": "evals/wave228-public-refresh-audit.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261231T2052Z.json",
-    "record": "evals/submission-60785657.json"
+    "source_audit": "evals/wave237-public-refresh-summary.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20261231T2318Z.json",
+    "record": "evals/submission-60788802.json"
   },
   "public_leader": {
     "team_name": "Cong Lu",
@@ -77,8 +85,8 @@
     "verified_gap": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T2250Z.json",
-    "checked_at_utc": "2026-12-31T22:50:05Z",
+    "record": "evals/leaderboard-refresh-20261231T2318Z.json",
+    "checked_at_utc": "2026-12-31T23:18:40Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [

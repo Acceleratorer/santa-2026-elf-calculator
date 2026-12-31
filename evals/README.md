@@ -1,3 +1,25 @@
+## Current status — 2026-12-31 (Wave237)
+
+The exact-valid frontier is **123,519** across all 1,000 puzzles. Submission
+**60788802** is COMPLETE at the same score. Cong Lu leads at **118,087**, leaving
+a **5,432-instruction gap**; 5,433 savings are needed to pass. Top 1 has not
+been reached.
+
+Wave237 exact-replayed 12 unique public candidate CSVs and found zero strict
+updates. The fixed-DAG scheduling pilot exact-validated 160 candidates across
+the 10 longest rows and found zero wins. Searches of the surfaced public
+results found no attributable source for the top three. Tony Meta-Port and two
+Ghazaros kernels remained RUNNING at 23:18 UTC.
+
+Evidence: [`wave237-public-refresh-summary.json`](wave237-public-refresh-summary.json),
+[`wave237-public-frontier-audit.json`](wave237-public-frontier-audit.json),
+[`wave237-recent-kernel-audit.json`](wave237-recent-kernel-audit.json),
+[`wave237-schedule-bubble.json`](wave237-schedule-bubble.json),
+[`wave237-top3-source-audit.json`](wave237-top3-source-audit.json),
+[`wave237-public-refresh-audit.json`](wave237-public-refresh-audit.json),
+[`submission-60788802.json`](submission-60788802.json), and
+[`leaderboard-refresh-20261231T2318Z.json`](leaderboard-refresh-20261231T2318Z.json).
+
 ## Latest verified frontier — 2026-12-31 (Wave228)
 
 The exact-valid frontier is **123,519** across all 1,000 puzzles. Submission

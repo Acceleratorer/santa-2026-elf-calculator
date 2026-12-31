@@ -1,0 +1,40 @@
+{
+  "wave": 237,
+  "checked_at_utc": "2026-12-31T23:06:00Z",
+  "competition": "santa-2026",
+  "leaderboard": [
+    {
+      "score": 118087,
+      "rank": 1,
+      "team": "Cong Lu"
+    },
+    {
+      "score": 118088,
+      "rank": 2,
+      "team": "Isaiah @ Tufa Labs"
+    },
+    {
+      "score": 118917,
+      "rank": 3,
+      "team": "Gnomes Alone"
+    }
+  ],
+  "searches": {
+    "competition_kernels": "Kaggle CLI list, surfaced first 100 kernels sorted by dateRun",
+    "handles": [
+      "congluml",
+      "pressman1",
+      "gnomes"
+    ],
+    "forum_terms": [
+      "Cong Lu",
+      "Isaiah",
+      "Tufa",
+      "Gnomes",
+      "Santa 2026"
+    ]
+  },
+  "conclusion": "No public artifact attributable to the top three surfaced in the queried results; this does not establish that no public or private artifact exists.",
+  "local_raw_results": "work/wave237-top3-public/",
+  "surfaced_attributable_kernel_or_discussion_writeup": false
+}

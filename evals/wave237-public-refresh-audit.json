@@ -1,0 +1,47 @@
+{
+  "wave": 237,
+  "checked_at_utc": "2026-12-31T23:19:02Z",
+  "competition": "santa-2026",
+  "frontier_score": 123519,
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "current_leader": {
+    "team": "Cong Lu",
+    "score": 118087
+  },
+  "gap_to_first": 5432,
+  "additional_savings_needed_to_pass": 5433,
+  "top_one_reached": false,
+  "pending_public_kernels": [
+    {
+      "checked_at_utc": "2026-12-31T23:18:40Z",
+      "ref": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
+      "status": "RUNNING",
+      "output_downloaded": false
+    },
+    {
+      "checked_at_utc": "2026-12-31T23:18:40Z",
+      "ref": "ghazarosbarseghyan91/santa-2026-error-chunk-merge",
+      "status": "RUNNING",
+      "output_downloaded": false
+    },
+    {
+      "checked_at_utc": "2026-12-31T23:18:40Z",
+      "ref": "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
+      "status": "RUNNING",
+      "output_downloaded": false
+    }
+  ],
+  "alexchilton_register_allocator": {
+    "strict_row_updates": 0,
+    "status": "COMPLETE",
+    "output_audited": true
+  },
+  "latest_submission": {
+    "local_score": 123519,
+    "ref": "60788802",
+    "status": "COMPLETE",
+    "public_score": 123519
+  },
+  "latest_leaderboard_record": "evals/leaderboard-refresh-20261231T2318Z.json",
+  "next": "Recheck the three pending public kernels after they complete; audit outputs before considering a new frontier."
+}

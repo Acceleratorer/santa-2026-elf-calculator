@@ -1,0 +1,55 @@
+{
+  "wave": "wave234-public-refresh",
+  "checked_at_utc": "2026-12-31T21:57:54Z",
+  "competition": "santa-2026",
+  "frontier": {
+    "path": "work/wave228-goodpjw/merged.csv",
+    "sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+    "score": 123519
+  },
+  "kernels": [
+    {
+      "ref": "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
+      "status": "COMPLETE",
+      "last_run_utc": "2026-12-31T21:25:53.710Z",
+      "artifact_downloaded": true
+    },
+    {
+      "ref": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
+      "status": "RUNNING",
+      "last_run_utc": "2026-12-31T19:05:20.160Z",
+      "artifact_downloaded": false
+    },
+    {
+      "ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "status": "COMPLETE",
+      "last_run_utc": "2026-12-31T21:30:44.957Z",
+      "artifact_downloaded": false,
+      "note": "Same completed run already fetched in Wave233; no newer run listed."
+    }
+  ],
+  "candidates": [
+    {
+      "path": "work/wave234-public/ghazaros-best-public/submission.csv",
+      "sha256": "52b3943bebbe0decba2f51f04463e9e142d06ae738de83c638ea9edab3a561fa",
+      "rows": 1000,
+      "score": 123519,
+      "valid": true
+    }
+  ],
+  "audit": {
+    "report_path": "work/wave234-public/harvest-report.json",
+    "candidate_files_unique": 1,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "merged_score": 123519,
+    "merged_valid": true,
+    "merged_output_path": "work/wave234-public/merged.csv",
+    "merged_output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+    "changes": []
+  },
+  "access": {
+    "401_or_403_encountered": false
+  },
+  "submission_made": false
+}

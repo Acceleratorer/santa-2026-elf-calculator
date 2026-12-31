@@ -67,6 +67,27 @@ Evidence: [`wave233-public-refresh-audit.json`](wave233-public-refresh-audit.jso
 [`submission-60785657.json`](submission-60785657.json), and
 [`leaderboard-refresh-20261231T2151Z.json`](leaderboard-refresh-20261231T2151Z.json).
 
+## Latest refresh and search — 2026-12-31 (Wave234)
+
+Ghazaros's completed public output replayed validly at 123,519 with zero strict
+row updates. A same-value DAG rewrite pilot checked 20 long rows: 3,382
+alternatives produced 24 smaller-cone exact-valid trials and no wins. An exact
+root-cover search checked the same panel in 513 nodes, validated all 20 rows,
+and found no wins. A lifetime-extension pilot found one overwritten duplicate
+value but no feasible dead register, so it ran zero trials. Public CLI
+discovery checked 400 competition kernels plus search/owner lookups and found
+no exact Cong Lu artifact; that result is limited to surfaced public results.
+Tony Meta-Port remained RUNNING at the latest kernel status check. The 22:06
+UTC leaderboard query still had Cong Lu first at 118,087.
+
+Evidence: [`wave234-public-refresh-audit.json`](wave234-public-refresh-audit.json),
+[`wave234-same-value-dag-rewrite.json`](wave234-same-value-dag-rewrite.json),
+[`wave234-root-cover-search.json`](wave234-root-cover-search.json),
+[`wave234-lifetime-reuse.json`](wave234-lifetime-reuse.json),
+[`wave234-leader-public-discovery.json`](wave234-leader-public-discovery.json),
+[`submission-60785657.json`](submission-60785657.json), and
+[`leaderboard-refresh-20261231T2206Z.json`](leaderboard-refresh-20261231T2206Z.json).
+
 Wave229 also audited six new public output CSVs. Every candidate was valid and
 none improved 123,519. Two additional kernels had no submission CSV; one
 failed an obsolete score assertion. Tony Meta-Port remained RUNNING at the

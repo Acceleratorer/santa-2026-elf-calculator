@@ -8,12 +8,15 @@ exactly. Cong Lu remains first at **118,087**, a **5,434-instruction** gap;
 The latest public refresh accepted three strict rows (`scored_0622` 149→148,
 `scored_0836` 169→167, and `scored_0587` 137→136). A StructSolver V24/V25
 probe found no further strict row. V19–V22 and local Triwalk also found none.
+An additional sweep of ten public datasets audited 14 unique portfolio CSVs
+and supplied no further strict row.
 V23 is still running; Kaggle rejected the V24 push after the weekly GPU quota
 was exhausted, and V25 remains local. Any V23 output must be replayed and merged against
 `work/best_now55.csv` before another submission.
 
 Evidence: [`wave223-public-refresh-audit.json`](wave223-public-refresh-audit.json),
 [`wave223-public-refresh-latest-audit.json`](wave223-public-refresh-latest-audit.json),
+[`wave223-public-next-audit.json`](wave223-public-next-audit.json),
 [`submission-60776534.json`](submission-60776534.json),
 [`wave223-structsolver-v24-v25-audit.json`](wave223-structsolver-v24-v25-audit.json),
 [`wave223-v19-audit.json`](wave223-v19-audit.json),

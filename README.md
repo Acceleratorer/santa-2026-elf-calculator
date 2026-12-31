@@ -10,7 +10,8 @@ A fresh audit of public artifacts found three strict row updates: `scored_0622`
 portfolio passed exact replay across all 1,000 puzzles. V19–V22, the StructSolver
 probe, and local Triwalk found no strict updates. V23 is still running. Kaggle
 rejected the V24 push after the account's weekly GPU quota was exhausted; V25
-remains prepared locally.
+remains prepared locally. A later sweep of ten additional public datasets
+audited 14 portfolio CSVs and found no further improvements.
 
 Evidence: `evals/wave223-public-refresh-audit.json`,
 `evals/wave223-public-refresh-latest-audit.json`,

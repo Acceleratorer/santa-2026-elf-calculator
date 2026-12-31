@@ -3,9 +3,10 @@
 - Exact-valid frontier is **123,521** instructions over 1,000 puzzles; SHA-256 `dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea`.
 - Submission **60776534** is COMPLETE at 123,521 and matches exact replay. Cong Lu is first at **118,087**, leaving **5,434** instructions; **5,435** further savings are needed to pass. Top 1 is not reached.
 - Fresh public artifacts supplied strict updates on `scored_0622` (149→148), `scored_0836` (169→167), and `scored_0587` (137→136). Other public, V19–V22, StructSolver, and local Triwalk audits supplied no additional strict rows.
+- A sweep of ten more public datasets checked 14 unique portfolio CSVs and found no new update.
 - V23 is still running. V24/V25 are prepared locally, but Kaggle rejected V24 after the account reached its 30-hour weekly GPU quota. Exact-audit any output against `work/best_now55.csv`.
 - If V23 finds a strict improvement, submit it after exact replay. The current best has already been submitted as **60776534**.
-- Evidence: `evals/wave223-public-refresh-audit.json`, `evals/wave223-public-refresh-latest-audit.json`, `evals/submission-60776534.json`, `evals/wave223-structsolver-v24-v25-audit.json`, `evals/wave223-v19-audit.json`, `evals/wave223-v20-run.json`, `evals/wave223-v20-audit.json`, `evals/wave223-v21-run.json`, `evals/wave223-v21-audit.json`, `evals/wave223-v22-run.json`, `evals/wave223-v22-audit.json`, `evals/wave223-alex-register-allocator-audit.json`, `evals/wave223-structsolver-probe.json`, `evals/wave223-triwalk-hard-audit.json`, and `evals/wave223-submitted-best54-audit.json`.
+- Evidence: `evals/wave223-public-refresh-audit.json`, `evals/wave223-public-refresh-latest-audit.json`, `evals/wave223-public-next-audit.json`, `evals/submission-60776534.json`, `evals/wave223-structsolver-v24-v25-audit.json`, `evals/wave223-v19-audit.json`, `evals/wave223-v20-run.json`, `evals/wave223-v20-audit.json`, `evals/wave223-v21-run.json`, `evals/wave223-v21-audit.json`, `evals/wave223-v22-run.json`, `evals/wave223-v22-audit.json`, `evals/wave223-alex-register-allocator-audit.json`, `evals/wave223-structsolver-probe.json`, `evals/wave223-triwalk-hard-audit.json`, and `evals/wave223-submitted-best54-audit.json`.
 
 ## Previous status — 2026-12-31 Wave222
 

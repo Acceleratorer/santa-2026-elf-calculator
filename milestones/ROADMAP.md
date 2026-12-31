@@ -1,4 +1,4 @@
-## Current status — 2026-12-31 Wave232
+## Current status — 2026-12-31 Wave233
 
 - Exact-valid frontier: **123,519** across 1,000 puzzles; Wave228 full replay passed and Kaggle submission **60785657** is COMPLETE at the same score.
 - Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
@@ -8,9 +8,9 @@
 - Wave229's six newly completed public CSVs were exact-valid and supplied zero further updates; two kernels exposed logs only.
 - Wave230's four new public portfolios supplied zero further updates. Its two-operation shared-helper gate found no positive-saving, register-feasible pair on three hard rows.
 - Wave232's time-resolved helper scan found four two-target helper values; two were buildable in two operations, but neither had positive estimated savings.
-- Alex, Ghazaros, and Tony Meta-Port were still RUNNING at the 21:44 UTC check, with no CSV outputs available.
-- Next: recheck those public runs after completion, then test a construction route that introduces and shares values earlier in the DAG.
-- Evidence: `evals/wave227-constructive-pilot.json`, `evals/wave228-public-refresh-audit.json`, `evals/wave229-multioutput-pilot.json`, `evals/wave229-public-refresh-audit.json`, `evals/wave230-public-refresh-audit.json`, `evals/wave230-multiop-pilot.json`, `evals/wave231-pending-kernels.json`, `evals/wave232-early-liveness-pilot.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2145Z.json`.
+- Alex Rudolph's fresh CSV replayed to 123,519 with zero strict updates; Ghazaros and Tony Meta-Port were still RUNNING at 21:50 UTC.
+- Next: recheck pending public runs after completion, then continue with a construction route that introduces and shares values earlier in the DAG.
+- Evidence: `evals/wave227-constructive-pilot.json`, `evals/wave228-public-refresh-audit.json`, `evals/wave229-multioutput-pilot.json`, `evals/wave229-public-refresh-audit.json`, `evals/wave230-public-refresh-audit.json`, `evals/wave230-multiop-pilot.json`, `evals/wave231-pending-kernels.json`, `evals/wave232-early-liveness-pilot.json`, `evals/wave233-public-refresh-audit.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2151Z.json`.
 
 ## Previous status — 2026-12-31 Wave226
 

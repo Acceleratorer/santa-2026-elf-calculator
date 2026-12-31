@@ -1,4 +1,4 @@
-# Wave232 — 2026-12-31 search update
+# Wave233 — 2026-12-31 search update
 
 The exact-valid frontier is **123,519 instructions** across all 1,000
 puzzles. Submission **60785657** is COMPLETE at 123,519. Cong Lu leads at
@@ -6,16 +6,16 @@ puzzles. Submission **60785657** is COMPLETE at 123,519. Cong Lu leads at
 needed to pass. Top 1 has not been reached.
 
 Wave228's public output supplied two strict rows: `scored_0441` (156→155) and
-`scored_0621` (155→154). Wave229 and Wave230 public refreshes and three bounded
-helper pilots supplied no further updates. Wave231 has three public kernels
-still running with no CSVs available yet.
+`scored_0621` (155→154). Wave233's fresh Alex output replayed at the same
+score with zero strict updates. The current pending runs are Ghazaros and
+Tony Meta-Port.
 
 Evidence: [`evals/submission-60785657.json`](evals/submission-60785657.json),
-[`evals/wave231-pending-kernels.json`](evals/wave231-pending-kernels.json),
+[`evals/wave233-public-refresh-audit.json`](evals/wave233-public-refresh-audit.json),
 [`evals/wave232-early-liveness-pilot.json`](evals/wave232-early-liveness-pilot.json),
 [`logs/2026-12-31-wave228.md`](logs/2026-12-31-wave228.md), and
-[`logs/2026-12-31-wave232.md`](logs/2026-12-31-wave232.md). Next: recheck the
-pending kernels after their runs finish.
+[`logs/2026-12-31-wave233.md`](logs/2026-12-31-wave233.md). Next: recheck
+Ghazaros and Tony's public outputs after their runs finish.
 
 ## Previous snapshot — Wave226
 

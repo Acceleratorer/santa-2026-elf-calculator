@@ -1,0 +1,21 @@
+{
+  "checked_at_utc": "2026-12-31T16:39:42Z",
+  "competition": "santa-2026",
+  "submission_ref": "60779159",
+  "file": "submission-123521.csv",
+  "path": "tmp/wave224/submission-123521.csv",
+  "status": "COMPLETE",
+  "public_score": 123521,
+  "local_score": 123521,
+  "puzzles": 1000,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "top1": {
+    "team_name": "Cong Lu",
+    "score": 118087
+  },
+  "verified_gap_to_top1": 5434,
+  "instructions_needed_to_pass": 5435,
+  "top1_reached": false
+}

@@ -1,0 +1,103 @@
+{
+  "checked_at_utc": "2026-12-31T16:43:40Z",
+  "competition": "santa-2026",
+  "method": "Public Juan-Severiano santa-2026 Rust whole-DAG LNS; source pin and attribution in research/WAVE224-WHOLE-DAG-LNS-SOURCE.md",
+  "upstream_commit": "ac55f36a508add0eb121b57f69a584ea90be49a1",
+  "input": {
+    "puzzles_path": "data/raw/puzzles.csv",
+    "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+    "frontier_path": "work/best_now55.csv",
+    "frontier_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+    "frontier_score": 123521,
+    "puzzles": 1000
+  },
+  "runs": [
+    {
+      "rank_range_by_baseline_length": [
+        1,
+        250
+      ],
+      "rows": 250,
+      "flags": 16,
+      "budget_ms_per_row": 2000,
+      "seed_base": 224000,
+      "elapsed_seconds": 508.5,
+      "strict_row_updates": 0,
+      "failed_rows": 0,
+      "valid": true,
+      "exact_replay_matches": true,
+      "candidate_score": 123521,
+      "candidate_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+      "row_id_set_sha256": "f6ede84649334d7c507dbecae13a47e46a486c2feb35d532951371608f2f580f",
+      "search_metrics": {
+        "frontier_cuts": 3392,
+        "frontier_orders": 12847,
+        "frontier_wins": 0,
+        "target_blocks": 8000,
+        "target_block_orders": 6094,
+        "target_block_wins": 0
+      }
+    },
+    {
+      "rank_range_by_baseline_length": [
+        1,
+        250
+      ],
+      "rows": 250,
+      "flags": 20,
+      "budget_ms_per_row": 2000,
+      "seed_base": 225000,
+      "elapsed_seconds": 519.704,
+      "strict_row_updates": 0,
+      "failed_rows": 0,
+      "valid": true,
+      "exact_replay_matches": true,
+      "candidate_score": 123521,
+      "candidate_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+      "row_id_set_sha256": "f6ede84649334d7c507dbecae13a47e46a486c2feb35d532951371608f2f580f",
+      "search_metrics": {
+        "frontier_cuts": 1933,
+        "frontier_orders": 6686,
+        "frontier_wins": 0,
+        "target_blocks": 7999,
+        "target_block_orders": 6223,
+        "target_block_wins": 0
+      }
+    },
+    {
+      "rank_range_by_baseline_length": [
+        251,
+        1000
+      ],
+      "rows": 750,
+      "flags": 16,
+      "budget_ms_per_row": 1000,
+      "seed_base": 226000,
+      "elapsed_seconds": 635.448,
+      "strict_row_updates": 0,
+      "failed_rows": 0,
+      "valid": true,
+      "exact_replay_matches": true,
+      "candidate_score": 123521,
+      "candidate_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+      "row_id_set_sha256": "fde27d77420bf17215ad4b6d45796237d825520e1064389c1d7a3f8a62418b4f",
+      "search_metrics": {
+        "frontier_cuts": 22355,
+        "frontier_orders": 87746,
+        "frontier_wins": 0,
+        "target_blocks": 22705,
+        "target_block_orders": 28996,
+        "target_block_wins": 0
+      }
+    }
+  ],
+  "flags16_unique_rows_covered": 1000,
+  "strict_row_updates": 0,
+  "failed_rows": 0,
+  "score": 123521,
+  "valid": true,
+  "exact_replay_matches": true,
+  "output_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "local_raw_outputs": "tmp/wave223-dag-lns/ (ignored)",
+  "conclusion": "The tested whole-DAG frontier neighborhoods found no strict row update. The best frontier is unchanged."
+}

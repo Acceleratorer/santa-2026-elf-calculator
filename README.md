@@ -1,4 +1,16 @@
-# Wave223 — 2026-12-31 seeded and public search (active)
+# Wave224 — 2026-12-31 whole-DAG LNS and resubmission
+
+The verified exact-valid frontier remains **123,521 instructions** across 1,000
+puzzles. Kaggle submission **60779159** is COMPLETE at 123,521. Cong Lu remains
+first at **118,087**, a **5,434-instruction gap**; top 1 has not been reached.
+
+The public whole-DAG LNS searched all 1,000 rows with flag 16 and the 250
+longest rows with flag 20. All candidates validated and exact-replayed, with
+zero strict row updates. See [evals/wave224-lns-audit.json](evals/wave224-lns-audit.json),
+[evals/submission-60779159.json](evals/submission-60779159.json), and
+[logs/2026-12-31-wave224.md](logs/2026-12-31-wave224.md).
+
+# Wave223 — 2026-12-31 seeded and public search (completed)
 
 The verified exact-valid frontier is **123,521 instructions** across all
 1,000 puzzles. Submission **60776534** is COMPLETE at that score; the current

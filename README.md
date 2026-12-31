@@ -1,4 +1,4 @@
-# Wave229 — 2026-12-31 search update
+# Wave230 — 2026-12-31 search update
 
 The exact-valid frontier is **123,519 instructions** across all 1,000
 puzzles. Submission **60785657** is COMPLETE at 123,519. Cong Lu leads at
@@ -7,15 +7,16 @@ needed to pass. Top 1 has not been reached.
 
 Wave228's public output supplied two strict rows: `scored_0441` (156→155) and
 `scored_0621` (155→154). The merged portfolio passed exact replay over all
-1,000 puzzles. Wave229's shared-helper gate and six new public portfolios
+1,000 puzzles. Wave229 and Wave230 public refreshes and bounded helper pilots
 supplied no further updates.
 
 Evidence: [`evals/submission-60785657.json`](evals/submission-60785657.json),
-[`evals/wave229-multioutput-pilot.json`](evals/wave229-multioutput-pilot.json),
-[`evals/wave229-public-refresh-audit.json`](evals/wave229-public-refresh-audit.json),
+[`evals/wave230-public-refresh-audit.json`](evals/wave230-public-refresh-audit.json),
+[`evals/wave230-multiop-pilot.json`](evals/wave230-multiop-pilot.json),
 [`logs/2026-12-31-wave228.md`](logs/2026-12-31-wave228.md), and
-[`logs/2026-12-31-wave229.md`](logs/2026-12-31-wave229.md). Continue with
-newly published public candidate outputs.
+[`logs/2026-12-31-wave230.md`](logs/2026-12-31-wave230.md). Next: recheck
+Tony's pending output and search a construction route that adds shared values
+earlier in the DAG.
 
 ## Previous snapshot — Wave226
 

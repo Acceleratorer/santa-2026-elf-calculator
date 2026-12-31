@@ -1,0 +1,52 @@
+{
+  "wave": 230,
+  "checked_at_utc": "2026-12-31T21:25:56Z",
+  "competition": "santa-2026",
+  "frontier_path": "work/wave228-goodpjw/merged.csv",
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "frontier_score": 123519,
+  "unique_candidate_files": 4,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "candidates": [
+    {
+      "kernel": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "run_at_utc": "2026-12-31T21:03:16.027Z",
+      "path": "work/wave230-public/alex-rudolph/submission.csv",
+      "score": 123519,
+      "valid": true,
+      "sha256": "0cda91132e4735cfeb1baa6edcb4980f0cbbb6f980aa8c85f8230e28cf847230"
+    },
+    {
+      "kernel": "boruikang/santa-2026-live-intel-frontier-lb-123-907",
+      "run_at_utc": "2026-12-31T21:03:23.427Z",
+      "path": "work/wave230-public/borui/submission.csv",
+      "score": 123907,
+      "valid": true,
+      "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "kernel": "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-519",
+      "run_at_utc": "2026-12-31T21:06:02.913Z",
+      "path": "work/wave230-public/omralinov/submission.csv",
+      "score": 123519,
+      "valid": true,
+      "sha256": "0437ae379befa3c0c3b91b83229da6ff1a0b4941a7677576f2e454e553b97363"
+    },
+    {
+      "kernel": "ozertuu/santa-2026-public-frontier-lb-123-519",
+      "run_at_utc": "2026-12-31T21:19:34.697Z",
+      "path": "work/wave230-public/ozertuu/submission.csv",
+      "score": 123519,
+      "valid": true,
+      "sha256": "62676a8f4e0d3dbc08eec89725d5ab0b90ec2ca09bad7f4356795431f54839c2"
+    }
+  ],
+  "replay": {
+    "valid": true,
+    "score": 123519,
+    "output_path": "work/wave230-public/merged.csv",
+    "output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358"
+  },
+  "submission_made": false
+}

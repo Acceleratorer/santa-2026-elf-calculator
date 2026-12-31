@@ -1,0 +1,50 @@
+{
+  "wave": 230,
+  "method": "exactly two-op helper from final live values, followed by two one-op target terminals",
+  "baseline_path": "work/best_now56.csv",
+  "baseline_sha256": "469f9e283f330059c8b3bd09085d5eb512dc90781cdb5c33f7da0c2964e5af51",
+  "baseline_score": 123521,
+  "panel_ids": ["scored_0075", "scored_0844", "scored_0655"],
+  "panel_baseline_instructions": 719,
+  "panel_candidate_instructions": 719,
+  "panel_strict_savings": 0,
+  "rows": [
+    {
+      "id": "scored_0075",
+      "baseline_instructions": 240,
+      "candidate_instructions": 240,
+      "two_op_helper_values": 128120,
+      "two_op_helper_forms": 556918,
+      "helpers_supporting_two_missing_targets": 0,
+      "positive_estimate_register_feasible_pairs": 0,
+      "candidate_trials": 0,
+      "row_elapsed_seconds": 16.1132
+    },
+    {
+      "id": "scored_0844",
+      "baseline_instructions": 240,
+      "candidate_instructions": 240,
+      "two_op_helper_values": 95856,
+      "two_op_helper_forms": 429033,
+      "helpers_supporting_two_missing_targets": 0,
+      "positive_estimate_register_feasible_pairs": 0,
+      "candidate_trials": 0,
+      "row_elapsed_seconds": 12.4881
+    },
+    {
+      "id": "scored_0655",
+      "baseline_instructions": 239,
+      "candidate_instructions": 239,
+      "two_op_helper_values": 93768,
+      "two_op_helper_forms": 420814,
+      "helpers_supporting_two_missing_targets": 0,
+      "positive_estimate_register_feasible_pairs": 0,
+      "candidate_trials": 0,
+      "row_elapsed_seconds": 12.3832
+    }
+  ],
+  "elapsed_seconds": 41.1904,
+  "exact_valid_baseline_rows": 3,
+  "strict_candidates": 0,
+  "result": "negative at shared-helper and positive-saving gates"
+}

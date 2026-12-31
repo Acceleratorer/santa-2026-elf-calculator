@@ -1,4 +1,20 @@
-## Latest verified submission — 2026-12-22 (Wave138)
+## Latest verified frontier — 2026-12-31 (Wave221)
+
+The current portfolio exact-replays at **123,526** across all 1,000 puzzles.
+Seven strict row reductions saved eight instructions from Wave220. Submission
+**60762213** is COMPLETE at the replayed score. The current leader is **Cong
+Lu — 118,087**, leaving a 5,439-instruction gap; top 1 has not been reached.
+Prize eligibility for reused public instruction sequences remains unresolved.
+
+Evidence: [`wave221-summary.json`](wave221-summary.json),
+[`wave221-frontier-audit.json`](wave221-frontier-audit.json),
+[`wave221-public-refresh-audit.json`](wave221-public-refresh-audit.json),
+[`wave221-segment-cut-search.json`](wave221-segment-cut-search.json),
+[`wave221-gpu-v4-audit.json`](wave221-gpu-v4-audit.json),
+[`submission-60762213.json`](submission-60762213.json), and
+[`leaderboard-refresh-20261231T0918Z.json`](leaderboard-refresh-20261231T0918Z.json).
+
+## Historical verified submission — 2026-12-22 (Wave138)
 
 Wave138 exact-audited 21 unique Kaggle portfolios against 124,134: 18 new
 candidate outputs and three prior controls. It accepted nine strict

@@ -1,75 +1,71 @@
 {
-  "checked_at_utc": "2026-12-22T17:04:15Z",
+  "checked_at_utc": "2026-12-31T09:18:05Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
   "puzzles_sha256": "B0C70D849ECA078A0E1CF9A4F7B47FD40B7435663F6F84DE6725F84724500428",
   "practice_puzzles_sha256": "A87E4E0AD263F31AF1A9E51459117212B03404339C5940BE3AA6AFD1596FF6D9",
   "metric": "total instruction count; lower is better",
-  "verified_local_score": 124111,
+  "verified_local_score": 123526,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave140-summary.json",
+  "latest_refresh": "evals/wave221-summary.json",
   "current_frontier": {
-    "score": 124111,
-    "output_path": "work/wave140/staging/santa-2026-wave140-public-124111.csv",
-    "output_sha256": "4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054",
-    "strict_improvements": 12,
-    "changed_puzzles_count": 12,
-    "source_version": "2026-12-22 Wave140 exact-valid public-kernel update; 14 instructions saved",
+    "score": 123526,
+    "output_path": "work/best_now52.csv",
+    "output_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+    "strict_improvements": 7,
+    "changed_puzzles_count": 7,
+    "source_version": "2026-12-31 Wave221 public refresh pub26; exact replay",
     "source_refs": [
-      "evals/wave140-public-kernel-audit.json",
-      "evals/replay-20261222-wave140.json",
-      "evals/submission-60286676.json",
-      "evals/leaderboard-refresh-20261222T1703Z.json",
-      "evals/wave140-summary.json"
+      "evals/wave221-frontier-audit.json",
+      "evals/wave221-public-refresh-audit.json",
+      "evals/submission-60762213.json",
+      "evals/leaderboard-refresh-20261231T0918Z.json",
+      "evals/wave221-summary.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-22T17:03:17Z",
+    "checked_at_utc": "2026-12-31T08:47:23Z",
     "competition": "santa-2026",
-    "submission_ref": "60286676",
-    "file": "santa-2026-wave140-public-124111.csv",
-    "path": "work/wave140/staging/santa-2026-wave140-public-124111.csv",
+    "submission_ref": "60762213",
+    "file": "best_now52.csv",
+    "path": "work/best_now52.csv",
     "status": "COMPLETE",
-    "public_score": 124111,
-    "local_score": 124111,
+    "public_score": 123526,
+    "local_score": 123526,
     "exact_replay_matches": true,
     "valid": true,
-    "sha256": "4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054",
-    "submitted_at_reported_by_kaggle": "2026-12-22T16:54:46.143",
+    "sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+    "submitted_at_reported_by_kaggle": "2026-12-31T08:38:08.373000",
     "top1": {
-      "team_id": 17399636,
-      "team_name": "Isaiah @ Tufa Labs",
-      "score": 119119
+      "team_id": 17592424,
+      "team_name": "Cong Lu",
+      "score": 118087
     },
-    "leaderboard_snapshot_checked_at_utc": "2026-12-22T17:03:17Z",
-    "verified_gap_to_top1": 4992,
-    "instructions_needed_to_pass": 4993,
+    "leaderboard_snapshot_checked_at_utc": "2026-12-31T09:18:05Z",
+    "verified_gap_to_top1": 5439,
+    "instructions_needed_to_pass": 5440,
     "top1_reached": false,
     "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
-    "previous_best_submission": "60284027",
+    "previous_best_submission": "60731465",
     "audit_reports": [
-      "evals/wave140-public-kernel-audit.json",
-      "evals/wave140-public-kernel-audit2.json",
-      "evals/wave140-public-dataset-audit.json",
-      "evals/wave140-register-order-search.json"
+      "evals/wave221-frontier-audit.json",
+      "evals/wave221-public-refresh-audit.json"
     ],
-    "replay_report": "evals/replay-20261222-wave140.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20261222T1703Z.json",
-    "message": "Wave140 accepted 12 exact-valid reductions from a fresh public portfolio audit, saving 14 instructions. Kaggle submission 60286676 completed at 124111 and matched full local replay.",
-    "record": "evals/submission-60286676.json",
-    "top1_status_as_of_utc": "2026-12-22T17:03:17Z"
+    "leaderboard_record": "evals/leaderboard-refresh-20261231T0918Z.json",
+    "message": "Seven exact-valid row reductions saved eight instructions over the 123534 frontier. Submission 60762213 completed at 123526 and matched full local replay.",
+    "record": "evals/submission-60762213.json"
   },
   "public_leader": {
-    "team_name": "Isaiah @ Tufa Labs",
-    "score": 119119,
-    "verified_gap": 4992,
-    "instructions_needed_to_pass": 4993,
+    "team_name": "Cong Lu",
+    "score": 118087,
+    "verified_gap": 5439,
+    "instructions_needed_to_pass": 5440,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261222T1703Z.json",
-    "checked_at_utc": "2026-12-22T17:03:17Z",
-    "refresh_status": "Fresh Kaggle CLI leaderboard query succeeded at 2026-12-22T17:03 UTC."
+    "record": "evals/leaderboard-refresh-20261231T0918Z.json",
+    "checked_at_utc": "2026-12-31T09:18:05Z",
+    "refresh_status": "Fresh public leaderboard query succeeded with Kaggle CLI 2.2.5."
   },
   "public_candidate_replays": [
     {
@@ -2508,43 +2504,43 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-22T16:25:12Z",
+    "checked_at_utc": "2026-12-31T09:18:05Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI 2.2.5",
     "top5": [
       {
+        "team_id": 17592424,
+        "team_name": "Cong Lu",
+        "score": 118087
+      },
+      {
         "team_id": 17399636,
         "team_name": "Isaiah @ Tufa Labs",
-        "score": 119119
-      },
-      {
-        "team_id": 17386277,
-        "team_name": "wata",
-        "score": 119366
-      },
-      {
-        "team_id": 17432876,
-        "team_name": "67",
-        "score": 119482
+        "score": 118088
       },
       {
         "team_id": 17386520,
-        "team_name": "KaizaburoChubachi",
-        "score": 119750
+        "team_name": "Gnomes Alone",
+        "score": 118963
       },
       {
         "team_id": 17385129,
         "team_name": "Yash & Aneesh & PJ & Sato",
-        "score": 120343
+        "score": 119026
+      },
+      {
+        "team_id": 17386277,
+        "team_name": "wata",
+        "score": 119117
       }
     ],
-    "best_score": 119119,
-    "best_team_name": "Isaiah @ Tufa Labs",
-    "verified_local_frontier": 124125,
-    "gap_to_verified_local": 5006,
-    "instructions_needed_to_pass": 5007,
+    "best_score": 118087,
+    "best_team_name": "Cong Lu",
+    "verified_local_frontier": 123526,
+    "gap_to_verified_local": 5439,
+    "instructions_needed_to_pass": 5440,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261222T1623Z.json"
+    "record": "evals/leaderboard-refresh-20261231T0918Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -3780,9 +3776,21 @@
       "sha256": "3c1536c3eb885be1e23107c31462d62a515b7c05e68b06d07faca230caeb11c2",
       "message": "Wave138 accepted nine exact-valid one-instruction row reductions from Alex Chilton’s public allocator portfolio. Kaggle submission 60284027 completed at 124125 and matched full local replay.",
       "submitted_at_utc": "2026-12-22T15:49:59.557000Z"
+    },
+    {
+      "ref": "60762213",
+      "file": "best_now52.csv",
+      "status": "COMPLETE",
+      "public_score": 123526,
+      "local_score": 123526,
+      "exact_replay_matches": true,
+      "valid": true,
+      "sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+      "message": "Seven exact-valid row reductions saved eight instructions over the 123534 frontier. Submission 60762213 completed at 123526 and matched full local replay.",
+      "submitted_at_utc": "2026-12-31T08:38:08.373000Z"
     }
   ],
-  "local_gap_to_public_leader": 5006,
+  "local_gap_to_public_leader": 5439,
   "latest_harvest_audit": "evals/wave132-public-audit.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
@@ -3805,10 +3813,10 @@
     "noncsv_programs": "evals/noncsv-program-audit-20261202.json",
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
-  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261222T1623Z.json",
+  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261231T0918Z.json",
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261222T1623Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261231T0918Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -5373,5 +5381,45 @@
     "top1_reached": false,
     "current_best_submission": "60284027",
     "new_submission_made": false
+  },
+  "latest_wave220": {
+    "summary": "evals/wave220-summary.json",
+    "audit": "evals/wave220-audit.json",
+    "submission": "evals/submission-60731465.json",
+    "gpu": "evals/wave220-gpu.json",
+    "score": 123534,
+    "strict_row_updates": 0,
+    "submission_id": "60731465",
+    "submission_status": "COMPLETE"
+  },
+  "latest_wave221": {
+    "summary": "evals/wave221-summary.json",
+    "frontier_audit": "evals/wave221-frontier-audit.json",
+    "public_refresh_audit": "evals/wave221-public-refresh-audit.json",
+    "submission": "evals/submission-60762213.json",
+    "leaderboard": "evals/leaderboard-refresh-20261231T0918Z.json",
+    "score": 123526,
+    "strict_row_updates": 7,
+    "instructions_saved": 8,
+    "valid": true,
+    "output_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+    "submission_id": "60762213",
+    "submission_status": "COMPLETE",
+    "top1_reached": false,
+    "verified_gap_to_top1": 5439,
+    "instructions_needed_to_pass": 5440,
+    "public_refresh_candidate_files": 115,
+    "public_refresh_rows_scanned": 126010,
+    "public_refresh_strict_updates": 0,
+    "segment_cut_search_strict_updates": 0,
+    "pending_kernels": [
+      "Adil recombination v4",
+      "GPU kernel v5"
+    ],
+    "segment_cut_search": "evals/wave221-segment-cut-search.json",
+    "gpu_kernel_version": 5,
+    "gpu_kernel_status": "RUNNING",
+    "gpu_kernel_v4_audit": "evals/wave221-gpu-v4-audit.json",
+    "gpu_kernel_v5_status": "RUNNING"
   }
 }

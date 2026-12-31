@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-12-31T08:46:16Z",
+  "competition": "santa-2026",
+  "submission_ref": "60762213",
+  "file": "best_now52.csv",
+  "path": "work/best_now52.csv",
+  "status": "COMPLETE",
+  "public_score": 123526,
+  "local_score": 123526,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "submitted_at_reported_by_kaggle": "2026-12-31T08:38:08.373000",
+  "top1": {
+    "team_id": 17592424,
+    "team_name": "Cong Lu",
+    "score": 118087
+  },
+  "leaderboard_snapshot_checked_at_utc": "2026-12-31T08:46:16Z",
+  "verified_gap_to_top1": 5439,
+  "instructions_needed_to_pass": 5440,
+  "top1_reached": false,
+  "prize_eligibility": "Unresolved for reused public instruction sequences; no prize-eligibility claim is made.",
+  "previous_best_submission": "60731465",
+  "audit_reports": [
+    "evals/wave221-frontier-audit.json",
+    "evals/wave221-public-refresh-audit.json"
+  ],
+  "leaderboard_record": "evals/leaderboard-refresh-20261231T0846Z.json",
+  "message": "Seven exact-valid row reductions saved eight instructions over the 123534 frontier. Submission 60762213 completed at 123526 and matched full local replay.",
+  "record": "evals/submission-60762213.json"
+}

@@ -28,6 +28,13 @@ Evidence: [`wave229-multioutput-pilot.json`](wave229-multioutput-pilot.json),
 [`submission-60785657.json`](submission-60785657.json), and
 [`leaderboard-refresh-20261231T2052Z.json`](leaderboard-refresh-20261231T2052Z.json).
 
+Wave229 also audited six new public output CSVs. Every candidate was valid and
+none improved 123,519. Two additional kernels had no submission CSV; one
+failed an obsolete score assertion. Tony Meta-Port remained RUNNING at the
+21:09 UTC leaderboard refresh. Evidence:
+[`wave229-public-refresh-audit.json`](wave229-public-refresh-audit.json) and
+[`leaderboard-refresh-20261231T2109Z.json`](leaderboard-refresh-20261231T2109Z.json).
+
 ## Previous verified frontier — 2026-12-31 (Wave226)
 
 The exact-valid frontier was **123,521** across all 1,000 puzzles, with

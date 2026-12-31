@@ -5,8 +5,9 @@
 - Goodpjw's public output supplied two strict row reductions: `scored_0441` 156→155 and `scored_0621` 155→154.
 - Wave227's CH16/20/24 shared binary-basis pilot was exact-valid but produced zero strict updates; stop that recipe family.
 - Wave229's multi-output helper gate found zero feasible shared helpers on three held-out hard rows and stopped before compilation.
-- Next: audit newly run public outputs, then exact-replay any merged frontier before submitting.
-- Evidence: `evals/wave227-constructive-pilot.json`, `evals/wave228-public-refresh-audit.json`, `evals/wave229-multioutput-pilot.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2052Z.json`.
+- Wave229's six newly completed public CSVs were exact-valid and supplied zero further updates; two kernels exposed logs only.
+- Next: wait for the pending Tony Meta-Port output and test another construction path with an explicit positive-saving gate.
+- Evidence: `evals/wave227-constructive-pilot.json`, `evals/wave228-public-refresh-audit.json`, `evals/wave229-multioutput-pilot.json`, `evals/wave229-public-refresh-audit.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2109Z.json`.
 
 ## Previous status — 2026-12-31 Wave226
 

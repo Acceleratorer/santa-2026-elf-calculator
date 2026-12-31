@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T20:53:34Z",
+  "checked_at_utc": "2026-12-31T21:10:38Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 123519,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave228-public-refresh-audit.json",
+  "latest_refresh": "evals/wave229-public-refresh-audit.json",
   "current_frontier": {
     "score": 123519,
     "output_path": "work/wave228-goodpjw/merged.csv",
@@ -20,7 +20,8 @@
     "source_refs": [
       "evals/wave228-public-refresh-audit.json",
       "evals/submission-60785657.json",
-      "evals/leaderboard-refresh-20261231T2052Z.json"
+      "evals/leaderboard-refresh-20261231T2052Z.json",
+      "evals/wave229-public-refresh-audit.json"
     ]
   },
   "latest_submission": {
@@ -56,8 +57,8 @@
     "verified_gap": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T2052Z.json",
-    "checked_at_utc": "2026-12-31T20:52:05Z",
+    "record": "evals/leaderboard-refresh-20261231T2109Z.json",
+    "checked_at_utc": "2026-12-31T21:09:04Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [
@@ -2497,7 +2498,7 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-31T20:52:05Z",
+    "checked_at_utc": "2026-12-31T21:09:04Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI 2.2.5",
     "top5": [
@@ -2533,7 +2534,7 @@
     "gap_to_verified_local": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T2052Z.json"
+    "record": "evals/leaderboard-refresh-20261231T2109Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -3796,7 +3797,7 @@
     }
   ],
   "local_gap_to_public_leader": 5432,
-  "latest_harvest_audit": "evals/wave228-public-refresh-audit.json",
+  "latest_harvest_audit": "evals/wave229-public-refresh-audit.json",
   "post_frontier_negative_control": "evals/post-frontier-negative-2026-12-01T1845Z.json",
   "refresh_2000z": "evals/frontier-refresh-2026-12-01T2000Z.json",
   "latest_user_provided_leaderboard_snapshot": {
@@ -3818,10 +3819,10 @@
     "noncsv_programs": "evals/noncsv-program-audit-20261202.json",
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
-  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261231T2052Z.json",
+  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261231T2109Z.json",
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261231T2052Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261231T2109Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -5458,13 +5459,22 @@
   },
   "latest_wave229": {
     "pilot": "evals/wave229-multioutput-pilot.json",
+    "public_refresh": "evals/wave229-public-refresh-audit.json",
+    "leaderboard": "evals/leaderboard-refresh-20261231T2109Z.json",
     "score": 123519,
     "strict_row_updates": 0,
     "instructions_saved": 0,
     "valid": true,
     "elapsed_seconds": 0.3866,
-    "status": "stopped at shared-helper feasibility gate",
+    "public_candidate_files": 6,
+    "public_invalid_rows": 0,
+    "public_strict_updates": 0,
+    "status": "negative search and public refresh",
     "frontier_submission_id": "60785657",
-    "top1_reached": false
+    "pending_kernel": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
+    "pending_kernel_status": "RUNNING",
+    "top1_reached": false,
+    "verified_gap_to_top1": 5432,
+    "instructions_needed_to_pass": 5433
   }
 }

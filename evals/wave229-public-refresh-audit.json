@@ -1,0 +1,81 @@
+{
+  "wave": 229,
+  "checked_at_utc": "2026-12-31T21:07:39Z",
+  "competition": "santa-2026",
+  "frontier_path": "work/wave228-goodpjw/merged.csv",
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "frontier_score": 123519,
+  "unique_candidate_files": 6,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "candidates": [
+    {
+      "kernel": "akashkushwaha1092/santa2026-horner-solver",
+      "run_at_utc": "2026-12-31T20:59:54.867Z",
+      "path": "work/wave229-public/akash-horner/submission.csv",
+      "score": 211520,
+      "valid": true,
+      "sha256": "f6cc448fd0f055d97b6f084011f7e8f44a758804f544bfd461fa4e015691d7a9"
+    },
+    {
+      "kernel": "avazaku/elf-calc-peak-first-scheduling-in-24-windows",
+      "run_at_utc": "2026-12-31T20:56:00.610Z",
+      "path": "work/wave229-public/avazaku-peak-first/submission.csv",
+      "score": 123519,
+      "valid": true,
+      "sha256": "0cda91132e4735cfeb1baa6edcb4980f0cbbb6f980aa8c85f8230e28cf847230"
+    },
+    {
+      "kernel": "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-519",
+      "run_at_utc": "2026-12-31T20:53:30.737Z",
+      "path": "work/wave229-public/gamerd-triwalk-ii/submission.csv",
+      "score": 123519,
+      "valid": true,
+      "sha256": "9838e4c37c76b661e7f04ba15f0ebdfe04e58453d6b9d82829f648287032bac9"
+    },
+    {
+      "kernel": "sameershaikh27/santa-2026-can-one-intermediate-disappear",
+      "run_at_utc": "2026-12-31T20:46:47.683Z",
+      "path": "work/wave229-public/sameer-intermediate/submission.csv",
+      "score": 123521,
+      "valid": true,
+      "sha256": "17a02603e881db35a8c8ca5a830427e85bfe3a2d3da1aa9f9190998a81915c92"
+    },
+    {
+      "kernel": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-519",
+      "run_at_utc": "2026-12-31T20:41:24.793Z",
+      "path": "work/wave229-public/sefa-hyperwalk/submission.csv",
+      "score": 123519,
+      "valid": true,
+      "sha256": "1d9c1d65341942afcce5919cb3d4b6a1f2487ecfdf0fce5cf9b62ea19f74927a"
+    },
+    {
+      "kernel": "siemmebrahtu/lb-123-519-verified-public-merge-what-changed",
+      "run_at_utc": "2026-12-31T20:41:01.337Z",
+      "path": "work/wave229-public/siem-public-merge/submission.csv",
+      "score": 123519,
+      "valid": true,
+      "sha256": "0437ae379befa3c0c3b91b83229da6ff1a0b4941a7677576f2e454e553b97363"
+    }
+  ],
+  "log_only_kernels": [
+    {
+      "kernel": "katsudonchan/road-to-557th-123-519-santa-bronze-public-lab",
+      "worker_status": "COMPLETE",
+      "submission_csv": false
+    },
+    {
+      "kernel": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-519",
+      "worker_status": "ERROR",
+      "submission_csv": false,
+      "reason": "stale assertion expected 124481 but got 123519"
+    }
+  ],
+  "replay": {
+    "valid": true,
+    "score": 123519,
+    "output_path": "work/wave229-public/merged.csv",
+    "output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358"
+  },
+  "submission_made": false
+}

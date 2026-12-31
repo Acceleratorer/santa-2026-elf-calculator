@@ -90,14 +90,17 @@ Evidence: [`wave234-public-refresh-audit.json`](wave234-public-refresh-audit.jso
 
 ## Latest search and public source check — 2026-12-31 (Wave235)
 
-Pair-specific cut/regrow considered 4,929 target pairs on the 10 longest rows.
-One exact-valid candidate was 260 instructions against a 259-instruction
-baseline, so there were zero wins. Public searches found no source artifact for
-Isaiah @ Tufa Labs or Gnomes Alone within the queried Kaggle results. Tony
-Meta-Port was still RUNNING at 22:23 UTC; no new public CSV was available.
-The latest leaderboard query had Cong Lu at 118,087.
+The expanded pair-specific cut/regrow audit checked all 16 eligible plans
+across the 20 longest rows. Ten candidates exact-validated, six failed, and
+every valid candidate was one instruction longer than its 259-instruction
+baseline. Six rejected variants attempted a nonpositive subtraction. The remaining ten rows had no eligible plans. Public source searches
+found no attributable artifact for Isaiah @ Tufa Labs or Gnomes Alone within
+the queried Kaggle results. Tony Meta-Port was still RUNNING at 22:23:49 UTC;
+no new public CSV was available. The latest leaderboard query had Cong Lu at
+118,087.
 
-Evidence: [`wave235-cut-regrow.json`](wave235-cut-regrow.json),
+Evidence: [`wave235-cut-regrow-expanded.json`](wave235-cut-regrow-expanded.json),
+[`wave235-cut-regrow.json`](wave235-cut-regrow.json),
 [`wave235-public-source-audit.json`](wave235-public-source-audit.json),
 [`wave235-public-refresh-audit.json`](wave235-public-refresh-audit.json), and
 [`leaderboard-refresh-20261231T2214Z.json`](leaderboard-refresh-20261231T2214Z.json).

@@ -35,7 +35,8 @@
       "evals/wave235-cut-regrow.json",
       "evals/wave235-public-source-audit.json",
       "evals/wave235-public-refresh-audit.json",
-      "evals/leaderboard-refresh-20261231T2214Z.json"
+      "evals/leaderboard-refresh-20261231T2214Z.json",
+      "evals/wave235-cut-regrow-expanded.json"
     ]
   },
   "latest_submission": {
@@ -5688,6 +5689,14 @@
     "frontier_submission_id": "60785657",
     "top1_reached": false,
     "verified_gap_to_top1": 5432,
-    "instructions_needed_to_pass": 5433
+    "instructions_needed_to_pass": 5433,
+    "expanded_cut_regrow_pilot": "evals/wave235-cut-regrow-expanded.json",
+    "expanded_panel_rows": 20,
+    "expanded_trials": 16,
+    "expanded_exact_valid_trials": 10,
+    "expanded_exact_invalid_trials": 6,
+    "expanded_strict_row_wins": 0,
+    "expanded_runtime_seconds": 17.5942,
+    "expanded_invalid_reason": "step 203: subtraction must produce a positive value (6 variants)"
   }
 }

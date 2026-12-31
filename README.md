@@ -5,13 +5,15 @@ puzzles. Submission **60785657** is COMPLETE at 123,519. Cong Lu leads at
 **118,087**, leaving a **5,432-instruction gap**; 5,433 more savings are
 needed to pass. Top 1 has not been reached.
 
-Wave235's pair-specific cut/regrow pilot considered 4,929 target pairs on the
-10 longest rows. One exact-valid candidate was one instruction longer than its
-baseline, so there were zero strict wins. Public source searches found no
-artifact for Isaiah @ Tufa Labs or Gnomes Alone in the checked Kaggle results.
-Tony Meta-Port remained RUNNING at the 22:23 UTC status check.
+The expanded pair-specific cut/regrow audit checked all 16 eligible plans
+across the 20 longest rows. Ten candidates were exact-valid, six were
+rejected, and every valid candidate was one instruction longer than its
+baseline. The remaining ten rows had no eligible plans. Public source searches
+found no artifact for Isaiah @ Tufa Labs or Gnomes Alone in the checked Kaggle
+results. Tony Meta-Port remained RUNNING at the 22:23 UTC status check.
 
-Evidence: [`evals/wave235-cut-regrow.json`](evals/wave235-cut-regrow.json),
+Evidence: [`evals/wave235-cut-regrow-expanded.json`](evals/wave235-cut-regrow-expanded.json),
+[`evals/wave235-cut-regrow.json`](evals/wave235-cut-regrow.json),
 [`evals/wave235-public-source-audit.json`](evals/wave235-public-source-audit.json),
 [`evals/wave235-public-refresh-audit.json`](evals/wave235-public-refresh-audit.json),
 [`evals/leaderboard-refresh-20261231T2214Z.json`](evals/leaderboard-refresh-20261231T2214Z.json),

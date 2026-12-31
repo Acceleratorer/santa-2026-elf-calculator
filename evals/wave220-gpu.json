@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T09:37:01Z",
+  "checked_at_utc": "2026-12-31T10:01:33Z",
   "kernel": "accelra/santa-2026-wave218-gpu-search",
   "kernel_url": "https://www.kaggle.com/code/accelra/santa-2026-wave218-gpu-search",
   "dataset": "accelra/santa-2026-wave218-gpu-public",
@@ -133,7 +133,7 @@
   ],
   "version_5_recommendation": "Two longest rows, one context, preserve 30s+180s budgets, use 420s per-target timeout with TimeoutExpired caught and recorded; 2*420s plus build/finalization remains below the 1200s kernel limit.",
   "version_5_audit": "evals/wave221-gpu-v5-audit.json",
-  "version_6_status": "QUEUED",
+  "version_6_status": "COMPLETE",
   "version_6_kernel": "accelra/santa-2026-wave221-gpu-search-v6",
   "version_6_runner_sha256": "37fa6556a7638308b0fc5d97d484e2179fc2c7cecb2ab7087a559c4c41c7d004",
   "version_6_input_baseline": 123526,
@@ -144,5 +144,17 @@
   ],
   "version_6_plan": "One context, one thread, two longest rows, 420-second timeout per target, catch/record timeouts and always emit baseline candidate/report.",
   "version_6_run_record": "evals/wave221-gpu-v6-run.json",
-  "version_6_output_audited": false
+  "version_6_output_audited": true,
+  "version_6_score": 123526,
+  "version_6_strict_updates": 0,
+  "version_6_candidate_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "version_6_report_sha256": "8c286eff12db212116fccff7fe802b6b5df8c3f506178e1a52ff83918e8d1a77",
+  "version_6_audit_record": "evals/wave221-gpu-v6-run.json",
+  "version_6_targets_timed_out": [
+    "scored_0183",
+    "scored_0218"
+  ],
+  "version_6_exact_replay_valid": true,
+  "version_6_exact_replay_puzzles": 1000,
+  "version_6_new_submission": false
 }

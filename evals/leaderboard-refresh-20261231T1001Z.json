@@ -1,0 +1,38 @@
+{
+  "checked_at_utc": "2026-12-31T10:01:33Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI 2.2.5",
+  "top5": [
+    {
+      "team_id": 17592424,
+      "team_name": "Cong Lu",
+      "score": 118087
+    },
+    {
+      "team_id": 17399636,
+      "team_name": "Isaiah @ Tufa Labs",
+      "score": 118088
+    },
+    {
+      "team_id": 17386520,
+      "team_name": "Gnomes Alone",
+      "score": 118963
+    },
+    {
+      "team_id": 17385129,
+      "team_name": "Yash & Aneesh & PJ & Sato",
+      "score": 119026
+    },
+    {
+      "team_id": 17386277,
+      "team_name": "wata",
+      "score": 119117
+    }
+  ],
+  "best_score": 118087,
+  "best_team_name": "Cong Lu",
+  "verified_local_frontier": 123526,
+  "gap_to_verified_local": 5439,
+  "instructions_needed_to_pass": 5440,
+  "top1_reached": false
+}

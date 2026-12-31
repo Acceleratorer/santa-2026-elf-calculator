@@ -1,4 +1,4 @@
-## Current status — 2026-12-31 Wave229
+## Current status — 2026-12-31 Wave230
 
 - Exact-valid frontier: **123,519** across 1,000 puzzles; Wave228 full replay passed and Kaggle submission **60785657** is COMPLETE at the same score.
 - Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
@@ -6,8 +6,9 @@
 - Wave227's CH16/20/24 shared binary-basis pilot was exact-valid but produced zero strict updates; stop that recipe family.
 - Wave229's multi-output helper gate found zero feasible shared helpers on three held-out hard rows and stopped before compilation.
 - Wave229's six newly completed public CSVs were exact-valid and supplied zero further updates; two kernels exposed logs only.
-- Next: wait for the pending Tony Meta-Port output and test another construction path with an explicit positive-saving gate.
-- Evidence: `evals/wave227-constructive-pilot.json`, `evals/wave228-public-refresh-audit.json`, `evals/wave229-multioutput-pilot.json`, `evals/wave229-public-refresh-audit.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2109Z.json`.
+- Wave230's four new public portfolios supplied zero further updates. Its two-operation shared-helper gate found no positive-saving, register-feasible pair on three hard rows.
+- Tony Meta-Port remained RUNNING at 21:27 UTC. Next: revisit after another status interval, while testing a construction that creates values earlier in the DAG.
+- Evidence: `evals/wave227-constructive-pilot.json`, `evals/wave228-public-refresh-audit.json`, `evals/wave229-multioutput-pilot.json`, `evals/wave229-public-refresh-audit.json`, `evals/wave230-public-refresh-audit.json`, `evals/wave230-multiop-pilot.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2128Z.json`.
 
 ## Previous status — 2026-12-31 Wave226
 

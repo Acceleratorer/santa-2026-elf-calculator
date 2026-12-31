@@ -30,6 +30,20 @@ Evidence: [`wave229-multioutput-pilot.json`](wave229-multioutput-pilot.json),
 [`submission-60785657.json`](submission-60785657.json), and
 [`leaderboard-refresh-20261231T2052Z.json`](leaderboard-refresh-20261231T2052Z.json).
 
+## Latest search — 2026-12-31 (Wave230)
+
+Four recent public portfolios were valid and supplied zero strict updates.
+The two-operation helper pilot enumerated 317,744 distinct helper values and
+1,406,765 helper forms over three held-out rows, but none could serve two
+missing targets while meeting the register and savings gates. There were zero
+candidate trials. The exact-valid frontier and latest submitted score remain
+123,519. Tony Meta-Port was still RUNNING at the 21:27 UTC check.
+
+Evidence: [`wave230-public-refresh-audit.json`](wave230-public-refresh-audit.json),
+[`wave230-multiop-pilot.json`](wave230-multiop-pilot.json),
+[`submission-60785657.json`](submission-60785657.json), and
+[`leaderboard-refresh-20261231T2128Z.json`](leaderboard-refresh-20261231T2128Z.json).
+
 Wave229 also audited six new public output CSVs. Every candidate was valid and
 none improved 123,519. Two additional kernels had no submission CSV; one
 failed an obsolete score assertion. Tony Meta-Port remained RUNNING at the

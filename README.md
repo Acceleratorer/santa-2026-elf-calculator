@@ -7,8 +7,8 @@ needed to pass. Top 1 has not been reached.
 
 Wave228's public output supplied two strict rows: `scored_0441` (156→155) and
 `scored_0621` (155→154). The merged portfolio passed exact replay over all
-1,000 puzzles and submission **60785657** is COMPLETE at 123,519. Wave229's
-shared-helper gate and six new public portfolios supplied no further updates.
+1,000 puzzles. Wave229's shared-helper gate and six new public portfolios
+supplied no further updates.
 
 Evidence: [`evals/submission-60785657.json`](evals/submission-60785657.json),
 [`evals/wave229-multioutput-pilot.json`](evals/wave229-multioutput-pilot.json),

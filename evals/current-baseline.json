@@ -3784,6 +3784,78 @@
       "submitted_at_utc": "2026-12-31T08:38:08.373000Z"
     },
     {
+      "ref": "60766292",
+      "file": "best_now53.csv",
+      "status": "COMPLETE",
+      "public_score": 123525,
+      "local_score": 123525,
+      "exact_replay_matches": true,
+      "valid": true,
+      "sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+      "message": "Wave222 verified frontier 123525 exact replay.",
+      "submitted_at_utc": "2026-12-31T10:28:20.337000Z"
+    },
+    {
+      "ref": "60771741",
+      "file": "best_now54.csv",
+      "status": "COMPLETE",
+      "public_score": 123525,
+      "local_score": 123525,
+      "exact_replay_matches": true,
+      "valid": true,
+      "sha256": "a18aef34dd77516133caef6875335c3835b134f0439df1959e0ce93e16a84c35",
+      "message": "Wave223 public refresh; exact replay.",
+      "submitted_at_utc": "2026-12-31T13:08:44.407000Z"
+    },
+    {
+      "ref": "60776534",
+      "file": "best_now55.csv",
+      "status": "COMPLETE",
+      "public_score": 123521,
+      "local_score": 123521,
+      "exact_replay_matches": true,
+      "valid": true,
+      "sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+      "message": "Wave223 exact-replay verified best frontier.",
+      "submitted_at_utc": "2026-12-31T15:20:38.927000Z"
+    },
+    {
+      "ref": "60779159",
+      "file": "submission-123521.csv",
+      "status": "COMPLETE",
+      "public_score": 123521,
+      "local_score": 123521,
+      "exact_replay_matches": true,
+      "valid": true,
+      "sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+      "message": "Wave224 exact replay best 123521.",
+      "submitted_at_utc": "2026-12-31T16:39:42.160000Z"
+    },
+    {
+      "ref": "60781595",
+      "file": "best_now56.csv",
+      "status": "COMPLETE",
+      "public_score": 123521,
+      "local_score": 123521,
+      "exact_replay_matches": true,
+      "valid": true,
+      "sha256": "469f9e283f330059c8b3bd09085d5eb512dc90781cdb5c33f7da0c2964e5af51",
+      "message": "Public refresh pub28; exact replay.",
+      "submitted_at_utc": "2026-12-31T18:08:10.367000Z"
+    },
+    {
+      "ref": "60784564",
+      "file": "best_now56.csv",
+      "status": "COMPLETE",
+      "public_score": 123521,
+      "local_score": 123521,
+      "exact_replay_matches": true,
+      "valid": true,
+      "sha256": "469f9e283f330059c8b3bd09085d5eb512dc90781cdb5c33f7da0c2964e5af51",
+      "message": "Wave226 verified best frontier resubmission.",
+      "submitted_at_utc": "2026-12-31T20:17:51.987000Z"
+    },
+    {
       "ref": "60785657",
       "file": "merged.csv",
       "status": "COMPLETE",

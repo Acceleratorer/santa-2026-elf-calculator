@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T09:18:05Z",
+  "checked_at_utc": "2026-12-31T09:37:01Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -5413,13 +5413,16 @@
     "public_refresh_strict_updates": 0,
     "segment_cut_search_strict_updates": 0,
     "pending_kernels": [
-      "Adil recombination v4"
+      "Adil recombination v4",
+      "GPU kernel v6"
     ],
     "segment_cut_search": "evals/wave221-segment-cut-search.json",
-    "gpu_kernel_version": 5,
-    "gpu_kernel_status": "ERROR",
+    "gpu_kernel_version": 6,
+    "gpu_kernel_status": "QUEUED",
     "gpu_kernel_v4_audit": "evals/wave221-gpu-v4-audit.json",
     "gpu_kernel_v5_status": "ERROR",
-    "gpu_kernel_v5_audit": "evals/wave221-gpu-v5-audit.json"
+    "gpu_kernel_v5_audit": "evals/wave221-gpu-v5-audit.json",
+    "gpu_kernel_v6_status": "QUEUED",
+    "gpu_kernel_v6_run_record": "evals/wave221-gpu-v6-run.json"
   }
 }

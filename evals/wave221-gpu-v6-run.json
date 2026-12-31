@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-12-31T09:37:01Z",
+  "kernel": "accelra/santa-2026-wave221-gpu-search-v6",
+  "kernel_url": "https://www.kaggle.com/code/accelra/santa-2026-wave221-gpu-search-v6",
+  "version": 6,
+  "status": "QUEUED",
+  "runner_sha256": "37fa6556a7638308b0fc5d97d484e2179fc2c7cecb2ab7087a559c4c41c7d004",
+  "input_frontier": "work/best_now52.csv",
+  "input_score": 123526,
+  "input_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "dataset": "accelra/santa-2026-wave218-gpu-public",
+  "dataset_uploaded_again": false,
+  "context_limit": 1,
+  "threads": 1,
+  "selected_rows": [
+    "scored_0183",
+    "scored_0218"
+  ],
+  "per_target_timeout_seconds": 420,
+  "timeout_is_caught_and_recorded": true,
+  "total_worst_case_search_seconds": 840,
+  "kernel_session_limit_seconds": 1200,
+  "output_audited": false,
+  "submission_allowed": false
+}

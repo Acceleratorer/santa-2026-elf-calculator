@@ -39,3 +39,11 @@ The README says the real scored competition data is not included. Its reported r
 - Alex Chilton's [Rudolph register allocator](https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator) is marked Apache-2.0 and reports 123,592. Its output was checked against the 123,525 frontier; it contributed no strictly shorter row. The exact audit is `evals/wave223-alex-register-allocator-audit.json`.
 - New Boruikang and other public kernels were not downloaded where their license or method provenance could not be verified. A new discussion (#775171) had no comments in the public scan.
 - No host answer resolving the reuse/originality question was found. Recording a source and its license does not establish prize eligibility.
+
+## Fresh public artifact audit — 2026-12-31 15:22 UTC
+
+- The current frontier at the start of this audit was **123,525**. Two independent CLI refreshes found three strict row reductions and replayed the merged portfolio at **123,521** across all 1,000 puzzles.
+- The first artifact set used Banany's Triwalk output for `scored_0622` (149→148) and `scored_0836` (169→167), plus Sefa's Hyperwalk output for `scored_0587` (137→136). The later refresh found the same rows through Avazaku's shift-the-blocks output and Sanpier's verified merge output. Exact audit reports: `evals/wave223-public-refresh-audit.json` and `evals/wave223-public-refresh-latest-audit.json`.
+- Alex Chilton's updated Rudolph dataset is explicitly marked CC0-1.0 by Kaggle; its row candidates did not shorten the frontier. This dataset license does not determine the license or eligibility of the other public outputs.
+- Submission **60776534** is COMPLETE at 123,521 after exact replay. The current leader remains Cong Lu at **118,087**; top 1 is not reached.
+- Public-source reuse eligibility remains unresolved. Preserve the source paths and do not present these audit results as a prize-eligibility ruling.

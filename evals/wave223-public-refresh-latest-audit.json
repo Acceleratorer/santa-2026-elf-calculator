@@ -1,0 +1,78 @@
+{
+  "checked_at_utc": "2026-12-31T15:18:17Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "frontier_path": "work/best_now53.csv",
+  "frontier_score": 123525,
+  "candidate_files_unique": 10,
+  "candidate_artifacts": [
+    {
+      "path": "tmp/wave223-public-refresh/latest/cut-regrow-value-set-search-santa-2026/submission.csv",
+      "sha256": "e0f4e8fb90e0cc1231baea73e52e73e903ebaf71cfdd08410905396e1daf82b2"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/latest/elf-calc-shift-the-blocks-by-three/submission.csv",
+      "sha256": "8d1e961d5ef1a93928c4e4a61a403aaa53eca18700f1fee19fac460980e290e9"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/latest/lb-123-521-verified-merge-own-annealing/submission.csv",
+      "sha256": "c2b5a6ac1498b7314cef339bce267899df7f2acfd0615bb3003c048e89953810"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/latest/lb-123-521-verified-public-merge-what-changed/submission.csv",
+      "sha256": "5d312c8be8b3f8c59de65e7d074820f6d5ec8c283b804302226f62d106373bc3"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/latest/opprime-six-public-programs-in-1-place/submission.csv",
+      "sha256": "d97af5fd0c6af2902b2c78d9542679696d18a4ff8805b045414880dd940206a7"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/latest/santa-2026-elf-calculator-public-merge/submission.csv",
+      "sha256": "4829b3a33a3d4220e932f6b069d4c550359dbddba355b1bb24f78251ff997e50"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/latest/santa-2026-how-programs-get-shorter-lb-123-522/submission.csv",
+      "sha256": "16e33240990338ab6047658fa9d20e15a3496b93fb8d4fddefa50a58c0439ddc"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/latest/santa-2026-public-frontier-lb-123-521/submission.csv",
+      "sha256": "58b4af0469f313f268bc70e6931fd5b933c5e9bef2fb5ba734ba0add2b1461e0"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/latest/santa-2026-triwalk-annealing-ii-lb-123-522/submission.csv",
+      "sha256": "8061ae24a73c6126533af7dba1c1a408d51c935e9d6905310d3a643582ad449c"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/alex-dataset/rudolph_programs.csv",
+      "sha256": "e29dd59f50f4bc33b794ec7174d32a9c9810a90600e7e7c93c2aeb751f291c7d"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 3,
+  "score": 123521,
+  "valid": true,
+  "output_path": "tmp/wave223-public-refresh/merged-latest.csv",
+  "output_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "changes": [
+    {
+      "puzzle_id": "scored_0622",
+      "previous_instructions": 149,
+      "instructions": 148,
+      "source": "tmp/wave223-public-refresh/latest/elf-calc-shift-the-blocks-by-three/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0836",
+      "previous_instructions": 169,
+      "instructions": 167,
+      "source": "tmp/wave223-public-refresh/latest/elf-calc-shift-the-blocks-by-three/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0587",
+      "previous_instructions": 137,
+      "instructions": 136,
+      "source": "tmp/wave223-public-refresh/latest/lb-123-521-verified-merge-own-annealing/submission.csv"
+    }
+  ]
+}

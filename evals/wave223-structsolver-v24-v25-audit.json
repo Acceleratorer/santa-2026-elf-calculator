@@ -1,0 +1,29 @@
+{
+  "checked_at_utc": "2026-12-31T15:22:24Z",
+  "solver": "StructSolver v5",
+  "baseline_path": "work/best_now53.csv",
+  "baseline_score": 123525,
+  "baseline_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "internal_budget_pass": {
+    "rows": 10,
+    "candidate_rows_valid": true,
+    "strict_row_updates": 0,
+    "merged_score": 123525,
+    "merged_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+    "note": "The --budget-ms 5000 setting was advisory; observed per-row generation took 7.5–12.9 seconds."
+  },
+  "externally_capped_pass": {
+    "target_rows": 10,
+    "external_timeouts": 9,
+    "candidate_rows_available": 2,
+    "candidate_rows": [
+      {"puzzle_id": "scored_0536", "baseline_instructions": 228, "candidate_instructions": 335, "valid": true},
+      {"puzzle_id": "scored_0020", "baseline_instructions": 228, "candidate_instructions": 336, "valid": true}
+    ],
+    "strict_row_updates": 0,
+    "merged_score": 123525,
+    "merged_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+    "evidence": "tmp/evals/struct-solver-v24-v25/"
+  },
+  "valid": true
+}

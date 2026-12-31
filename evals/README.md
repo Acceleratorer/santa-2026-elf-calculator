@@ -1,16 +1,22 @@
 ## Latest verified frontier — 2026-12-31 (Wave223 active)
 
-The exact-valid frontier remains **123,525** across all 1,000 puzzles;
-submission **60771741** is COMPLETE at that score and its program rows match
-the current frontier. V19–V22 replayed at 123,526 and supplied no strict row
-update. A fresh Alex Chilton allocator audit, a cold StructSolver constructor
-probe, and a 10-row local Triwalk pass also supplied no strict row. V23 is
-running; V24/V25 are prepared locally, but Kaggle's 30-hour weekly GPU quota is
-exhausted. Exact-replay and merge any new
-candidate against `work/best_now53.csv` before submission. Cong Lu remains
-first at **118,087**, a **5,438-instruction** gap; top 1 has not been reached.
+The exact-valid frontier is **123,521** across all 1,000 puzzles. Submission
+**60776534** is COMPLETE at the same score; the submitted file replayed
+exactly. Cong Lu remains first at **118,087**, a **5,434-instruction** gap;
+5,435 more savings are needed to pass. Top 1 has not been reached.
 
-Evidence: [`wave223-v19-audit.json`](wave223-v19-audit.json),
+The latest public refresh accepted three strict rows (`scored_0622` 149→148,
+`scored_0836` 169→167, and `scored_0587` 137→136). A StructSolver V24/V25
+probe found no further strict row. V19–V22 and local Triwalk also found none.
+V23 is still running; Kaggle rejected the V24 push after the weekly GPU quota
+was exhausted, and V25 remains local. Any V23 output must be replayed and merged against
+`work/best_now55.csv` before another submission.
+
+Evidence: [`wave223-public-refresh-audit.json`](wave223-public-refresh-audit.json),
+[`wave223-public-refresh-latest-audit.json`](wave223-public-refresh-latest-audit.json),
+[`submission-60776534.json`](submission-60776534.json),
+[`wave223-structsolver-v24-v25-audit.json`](wave223-structsolver-v24-v25-audit.json),
+[`wave223-v19-audit.json`](wave223-v19-audit.json),
 [`wave223-v20-run.json`](wave223-v20-run.json),
 [`wave223-v20-audit.json`](wave223-v20-audit.json),
 [`wave223-v21-run.json`](wave223-v21-run.json),

@@ -1,21 +1,22 @@
-# Wave223 — 2026-12-31 seeded hard-row search (active)
+# Wave223 — 2026-12-31 seeded and public search (active)
 
-The verified exact-valid frontier remains **123,525 instructions** across all
-1,000 puzzles; submission **60771741** is COMPLETE at the same score. The
-leader is **Cong Lu — 118,087**, a 5,438-instruction gap; top 1 has not been
-reached.
+The verified exact-valid frontier is **123,521 instructions** across all
+1,000 puzzles. Submission **60776534** is COMPLETE at that score; the current
+leader is **Cong Lu — 118,087**, a **5,434-instruction gap**. Top 1 has not
+been reached.
 
-V19–V22 completed with no strict row updates. A fresh Apache-2.0 public
-allocator output, a cold structural-constructor probe, and a 10-row local
-Triwalk pass also supplied no strict rows. V23 is running with 13 validated,
-distinct Apache-2.0 value-set seeds on five additional hard rows. V24/V25 are
-prepared locally; Kaggle rejected new GPU jobs after the account reached its
-30-hour weekly quota. Exact replay and strict-row merge remain required for
-every candidate.
+A fresh audit of public artifacts found three strict row updates: `scored_0622`
+(149→148), `scored_0836` (169→167), and `scored_0587` (137→136). The merged
+portfolio passed exact replay across all 1,000 puzzles. V19–V22, the StructSolver
+probe, and local Triwalk found no strict updates. V23 is still running. Kaggle
+rejected the V24 push after the account's weekly GPU quota was exhausted; V25
+remains prepared locally.
 
-Evidence: `logs/2026-12-31-wave223.md`, `milestones/2026-12-31-wave223.md`,
-and the Wave223 records under `evals/`. The latest submission's program rows
-match the current frontier.
+Evidence: `evals/wave223-public-refresh-audit.json`,
+`evals/wave223-public-refresh-latest-audit.json`,
+`evals/submission-60776534.json`, and the Wave223 records under `evals/`.
+See `logs/2026-12-31-wave223.md` and `milestones/2026-12-31-wave223.md` for
+the active run and next steps.
 
 # Wave222 — 2026-12-31 public refresh and submission
 

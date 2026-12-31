@@ -44,6 +44,19 @@ Evidence: [`wave230-public-refresh-audit.json`](wave230-public-refresh-audit.jso
 [`submission-60785657.json`](submission-60785657.json), and
 [`leaderboard-refresh-20261231T2128Z.json`](leaderboard-refresh-20261231T2128Z.json).
 
+## Latest search — 2026-12-31 (Wave232)
+
+Wave232 scanned nine earlier DAG boundaries across three held-out rows. It
+found four helpers that could serve two targets and two two-operation
+constructions, but both predicted nonpositive savings. No candidate trials
+ran; the frontier remains 123,519. Wave231's Alex, Ghazaros, and Tony kernels
+were all RUNNING at the 21:44 UTC check, so their current CSV outputs were not
+available yet.
+
+Evidence: [`wave231-pending-kernels.json`](wave231-pending-kernels.json),
+[`wave232-early-liveness-pilot.json`](wave232-early-liveness-pilot.json),
+and [`leaderboard-refresh-20261231T2145Z.json`](leaderboard-refresh-20261231T2145Z.json).
+
 Wave229 also audited six new public output CSVs. Every candidate was valid and
 none improved 123,519. Two additional kernels had no submission CSV; one
 failed an obsolete score assertion. Tony Meta-Port remained RUNNING at the

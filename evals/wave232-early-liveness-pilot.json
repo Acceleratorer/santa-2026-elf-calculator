@@ -1,0 +1,50 @@
+{
+  "wave": 232,
+  "method": "time-resolved two-op shared helper, two one-op target terminals, suffix-safe register reuse",
+  "baseline_path": "work/best_now56.csv",
+  "baseline_sha256": "469f9e283f330059c8b3bd09085d5eb512dc90781cdb5c33f7da0c2964e5af51",
+  "baseline_score": 123521,
+  "panel_ids": ["scored_0075", "scored_0844", "scored_0655"],
+  "boundaries_per_row": 3,
+  "panel_baseline_instructions": 719,
+  "relation_helper_values": 6308,
+  "helpers_supporting_two_targets": 4,
+  "two_op_constructible_helpers": 2,
+  "positive_estimate_register_feasible_helpers": 0,
+  "candidate_trials": 0,
+  "exact_valid_trials": 0,
+  "wins": 0,
+  "instructions_saved": 0,
+  "rows": [
+    {
+      "id": "scored_0075",
+      "baseline_instructions": 240,
+      "candidate_instructions": 240,
+      "relation_helper_values": 2103,
+      "helpers_supporting_two_targets": 4,
+      "two_op_constructible_helpers": 2,
+      "positive_estimate_register_feasible_helpers": 0
+    },
+    {
+      "id": "scored_0844",
+      "baseline_instructions": 240,
+      "candidate_instructions": 240,
+      "relation_helper_values": 2145,
+      "helpers_supporting_two_targets": 0,
+      "two_op_constructible_helpers": 0,
+      "positive_estimate_register_feasible_helpers": 0
+    },
+    {
+      "id": "scored_0655",
+      "baseline_instructions": 239,
+      "candidate_instructions": 239,
+      "relation_helper_values": 2060,
+      "helpers_supporting_two_targets": 0,
+      "two_op_constructible_helpers": 0,
+      "positive_estimate_register_feasible_helpers": 0
+    }
+  ],
+  "runtime_seconds": 9.3515,
+  "exact_valid_baseline_rows": 3,
+  "result": "negative at positive-saving gate; no candidates were compiled"
+}

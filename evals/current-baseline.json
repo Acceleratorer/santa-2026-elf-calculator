@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T21:28:03Z",
+  "checked_at_utc": "2026-12-31T21:45:10Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -58,8 +58,8 @@
     "verified_gap": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T2128Z.json",
-    "checked_at_utc": "2026-12-31T21:28:03Z",
+    "record": "evals/leaderboard-refresh-20261231T2145Z.json",
+    "checked_at_utc": "2026-12-31T21:45:10Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [
@@ -2499,7 +2499,7 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-31T21:28:03Z",
+    "checked_at_utc": "2026-12-31T21:45:10Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI 2.2.5",
     "top5": [
@@ -2535,7 +2535,7 @@
     "gap_to_verified_local": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T2128Z.json"
+    "record": "evals/leaderboard-refresh-20261231T2145Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -3893,10 +3893,10 @@
     "noncsv_programs": "evals/noncsv-program-audit-20261202.json",
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
-  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261231T2128Z.json",
+  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261231T2145Z.json",
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261231T2128Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261231T2145Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -5575,6 +5575,35 @@
     "pending_kernel": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
     "pending_kernel_status": "RUNNING",
     "pending_kernel_checked_at_utc": "2026-12-31T21:27:18Z",
+    "top1_reached": false,
+    "verified_gap_to_top1": 5432,
+    "instructions_needed_to_pass": 5433
+  },
+  "latest_wave231": {
+    "pending_kernels": "evals/wave231-pending-kernels.json",
+    "checked_at_utc": "2026-12-31T21:44:39Z",
+    "frontier_score": 123519,
+    "kernels_running": [
+      "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
+      "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port"
+    ],
+    "submission_csv_available": false,
+    "submission_made": false
+  },
+  "latest_wave232": {
+    "pilot": "evals/wave232-early-liveness-pilot.json",
+    "leaderboard": "evals/leaderboard-refresh-20261231T2145Z.json",
+    "score": 123519,
+    "strict_row_updates": 0,
+    "relation_helper_values": 6308,
+    "helpers_supporting_two_targets": 4,
+    "two_op_constructible_helpers": 2,
+    "positive_estimate_register_feasible_helpers": 0,
+    "candidate_trials": 0,
+    "instructions_saved": 0,
+    "runtime_seconds": 9.3515,
+    "frontier_submission_id": "60785657",
     "top1_reached": false,
     "verified_gap_to_top1": 5432,
     "instructions_needed_to_pass": 5433

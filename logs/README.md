@@ -4,7 +4,7 @@ Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
 - 2026-12-31-wave222.md — one public strict row update reached 123,525; submission 60766292 completed, while GPU v7 found no additional update.
-- 2026-12-31-wave223.md — seeded GPU searches and independent constructor/public audits; V20/V22 remain active and V23 is prepared.
+- 2026-12-31-wave223.md — seeded GPU searches and independent constructor/public audits; V22/V23 are active after V19–V21 completed without strict updates.
 - 2026-12-31-wave221.md — seven strict row reductions saved eight instructions; submission 60762213 reached 123,526, and Adil v4/GPU v6 found no new row win.
 - 2026-12-31-wave220.md — targeted reheats found no strict update; submission 60731465 completed at 123,534.
 - 2026-12-23-wave145.md — first public-kernel audit to reach 123,872; the initial resubmission 60336794 still recorded the prior 123,873 file.

@@ -5,11 +5,11 @@ The verified exact-valid frontier remains **123,525 instructions** across all
 leader is **Cong Lu — 118,087**, a 5,438-instruction gap; top 1 has not been
 reached.
 
-V19 and V21 completed with no strict row updates. A fresh Apache-2.0 public
-allocator output and a cold structural-constructor probe also supplied no
-strict rows. GPU V20 and V22 are running; V23 is prepared with 13 validated,
-distinct Apache-2.0 value-set seeds on five additional hard rows. Exact replay
-and strict-row merge against the current frontier are required before any
+V19, V20, and V21 completed with no strict row updates. A fresh Apache-2.0
+public allocator output and a cold structural-constructor probe also supplied
+no strict rows. GPU V22 and V23 are running; V23 uses 13 validated, distinct
+Apache-2.0 value-set seeds on five additional hard rows. Exact replay and
+strict-row merge against the current frontier are required before any
 candidate can be submitted.
 
 Evidence: `logs/2026-12-31-wave223.md`, `milestones/2026-12-31-wave223.md`,

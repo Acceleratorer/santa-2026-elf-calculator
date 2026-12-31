@@ -2,14 +2,16 @@
 
 The exact-valid frontier remains **123,525** across all 1,000 puzzles;
 submission **60771741** is COMPLETE at that score and its program rows match
-the current frontier. V19 and V21 replayed at
-123,526 and supplied no strict row update. A fresh Alex Chilton allocator
-audit and a cold StructSolver constructor probe also supplied no strict row.
-V20 and V22 are running; V23 is prepared. Exact-replay and merge any new
+the current frontier. V19, V20, and V21 replayed at 123,526 and supplied no
+strict row update. A fresh Alex Chilton allocator audit and a cold StructSolver
+constructor probe also supplied no strict row. V22 and V23 are running.
+Exact-replay and merge any new
 candidate against `work/best_now53.csv` before submission. Cong Lu remains
 first at **118,087**, a **5,438-instruction** gap; top 1 has not been reached.
 
 Evidence: [`wave223-v19-audit.json`](wave223-v19-audit.json),
+[`wave223-v20-run.json`](wave223-v20-run.json),
+[`wave223-v20-audit.json`](wave223-v20-audit.json),
 [`wave223-v21-run.json`](wave223-v21-run.json),
 [`wave223-v21-audit.json`](wave223-v21-audit.json),
 [`wave223-alex-register-allocator-audit.json`](wave223-alex-register-allocator-audit.json),

@@ -1,0 +1,35 @@
+{
+  "wave": 223,
+  "kernel": "accelra/s26-wave223-v20-0744-0729-leo-cc0-batch",
+  "status": "COMPLETE",
+  "ids": ["scored_0744", "scored_0269", "scored_0321", "scored_0450", "scored_0729"],
+  "row_runtime_seconds": {
+    "scored_0744": 761.56,
+    "scored_0269": 713.0,
+    "scored_0321": 763.61,
+    "scored_0450": 771.86,
+    "scored_0729": 736.14
+  },
+  "timed_out": false,
+  "seed_source": "baseline + Leo CC0-1.0 and Alex Apache-2.0 value sets",
+  "external_seed_count_per_id": 2,
+  "seed_file_sha256": {
+    "scored_0744": "8e3c946129b8e8297e48bd2073262006b232487eac5f3a59388664d7e3b20e15",
+    "scored_0269": "97cd6c79b529191df11d3943c6e129861353465d1513c874b3fb1f04cb238ccb",
+    "scored_0321": "9c97441945fdafe4384dc4b74d203c9d55b110b48e584e7e831d3d2eff2c1f93",
+    "scored_0450": "dfcd330201681b5d1ca9cd97517e39c201c68b1ba70021b7b69786964df9d2d2",
+    "scored_0729": "c5ac1073719829e87afc69dc1e3bb671e1ffd6eafe4fe4f53bccc64a31f64d64"
+  },
+  "candidate": "tmp/gpu-runner-fix/kernel-v20-output/candidate.csv",
+  "candidate_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "candidate_exact_replay": {
+    "valid": true,
+    "puzzles": 1000,
+    "score": 123526
+  },
+  "frontier_merge_audit": "evals/wave223-v20-audit.json",
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "current_frontier_score": 123525,
+  "current_frontier_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3"
+}

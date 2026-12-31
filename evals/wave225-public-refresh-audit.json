@@ -1,0 +1,90 @@
+{
+  "checked_at_utc": "2026-12-31T18:07:36Z",
+  "competition": "santa-2026",
+  "baseline": {
+    "score": 123521,
+    "sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+    "puzzles": 1000,
+    "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428"
+  },
+  "dataset_refresh": {
+    "checked_at_utc": "2026-12-31T18:00:29Z",
+    "unique_csvs": 4,
+    "rows_scanned": 4000,
+    "valid": true,
+    "strict_row_updates": 0,
+    "merged_score": 123521,
+    "merged_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+    "sources": [
+      {
+        "source": "leoprovorov Ice and Fire / public_merge.csv",
+        "updated_at_utc": "2026-12-31T17:14:41Z",
+        "sha256": "c0fc6863ad130bf4dc825547cc41c14faa842a2be9b4fb2360710ef39462faa5"
+      },
+      {
+        "source": "Ghazaros KG state / best.csv",
+        "updated_at_utc": "2026-12-31T16:17:12Z",
+        "sha256": "f6073ee06f7f529dced47a55402f2d6a16c3a0b6170d690d6488967b01d50a41"
+      },
+      {
+        "source": "Ghazaros program pool / best.csv",
+        "updated_at_utc": "2026-12-31T15:42:25Z",
+        "sha256": "16e33240990338ab6047658fa9d20e15a3496b93fb8d4fddefa50a58c0439ddc"
+      },
+      {
+        "source": "Alex Chilton Rudolph / rudolph_programs.csv",
+        "updated_at_utc": "2026-12-31T15:31:32Z",
+        "sha256": "169de12daa80f9e2e1fed39c555d16622d71e659cad28c865debd406b6fed4df"
+      }
+    ]
+  },
+  "kernel_refresh": {
+    "checked_at_utc": "2026-12-31T18:07:36Z",
+    "kernels_checked": 13,
+    "submission_files": 11,
+    "unique_csv_contents": 8,
+    "unique_csv_sha256": [
+      "7661e6a09d4a4a101e5ad0e17ce8491f75f4ae8b53040c8d58696d715ac27cd4",
+      "5d312c8be3b8f8c59de65e7d074820f6d5ec8c283b804302226f62d106373bc3",
+      "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "ab03d8061593e8c1b84761ce9e0ca6886018e6c0cb63fdffb71d39db5847721f",
+      "7ada8b224d733b7c618789f75d7a38ab1d2b6e8a15a2531bec977af0b1899884",
+      "f37f04f72060138685ca69ac288d5edffbe4a1583f406c03185c64211ff5c4d1",
+      "f8f50bdd296613e0aaba471e76506d6c967bf21ba3a9d11054cee7f77a0fef6f",
+      "c0fc6863ad130bf4dc825547cc41c14faa842a2be9b4fb2360710ef39462faa5"
+    ],
+    "rows_scanned": 8000,
+    "valid": true,
+    "strict_row_updates": 0,
+    "merged_score": 123521,
+    "merged_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+    "kernels": [
+      {"ref":"boruikang/santa-2026-live-intel-frontier-lb-123-907","last_run_utc":"2026-12-31T18:03:47.367Z","replay_score":123907},
+      {"ref":"ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis","last_run_utc":"2026-12-31T18:01:51.893Z","replay_score":123521},
+      {"ref":"alexchilton/rudolph-the-red-nosed-register-allocator","last_run_utc":"2026-12-31T18:01:29.683Z","replay_score":123521},
+      {"ref":"aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-521","last_run_utc":"2026-12-31T17:54:29.803Z","replay_score":null,"reason":"no CSV output"},
+      {"ref":"akibshaikh07/santa-2026-lb-123527-merge-value-fusion","last_run_utc":"2026-12-31T17:23:48.480Z","replay_score":123521},
+      {"ref":"leoprovorov/cut-regrow-value-set-search-santa-2026","last_run_utc":"2026-12-31T17:15:07.100Z","replay_score":123521},
+      {"ref":"jakiduy/santa-2026-sota-portfolio-merge-lb-124-795","last_run_utc":"2026-12-31T16:56:50.143Z","replay_score":123521},
+      {"ref":"katsudonchan/road-to-557th-123-521-santa-bronze-public-lab","last_run_utc":"2026-12-31T16:06:55.353Z","replay_score":null,"reason":"no submission CSV"},
+      {"ref":"banany338/santa-2026-124-424-explained-triwalk-anneal","last_run_utc":"2026-12-31T15:54:59.600Z","replay_score":123521},
+      {"ref":"gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-521","last_run_utc":"2026-12-31T15:54:50.350Z","replay_score":123521},
+      {"ref":"avazaku/elf-calc-staggered-blocks-in-six-passes","last_run_utc":"2026-12-31T15:52:09.010Z","replay_score":123521},
+      {"ref":"ghazarosbarseghyan91/santa-2026-error-chunk-merge","last_run_utc":"2026-12-31T15:43:06.820Z","replay_score":123522},
+      {"ref":"omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-521","last_run_utc":"2026-12-31T15:30:19.987Z","replay_score":123521}
+    ]
+  },
+  "submission": {
+    "ref": 60779159,
+    "status": "COMPLETE",
+    "public_score": 123521,
+    "sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea"
+  },
+  "leaderboard_snapshot": {
+    "checked_at_utc": "2026-12-31T18:12:50Z",
+    "leader": "Cong Lu",
+    "score": 118087,
+    "gap": 5434,
+    "top_1_reached": false
+  }
+}

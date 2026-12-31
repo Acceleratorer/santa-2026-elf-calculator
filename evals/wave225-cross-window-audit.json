@@ -1,0 +1,20 @@
+{
+  "checked_on_utc_date": "2026-12-31",
+  "method": "Cross-Window exponent and shared-power scan",
+  "baseline_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "baseline_score": 123521,
+  "panel_rule": "50 longest baseline rows",
+  "panel_rows": 50,
+  "target_power_hits_exponent_ge_3": 5,
+  "seeded_power_product_hits_exponent_ge_3": 0,
+  "reusable_power_families": 0,
+  "decision": "No candidate construction found; skipped full replay",
+  "findings": [
+    {"id":"scored_0218","base":2,"exponent":8,"available_power":256,"reason":"baseline already multiplies 256 by the cofactor"},
+    {"id":"scored_0774","base":4,"exponent":4,"available_power":256,"reason":"baseline already multiplies 256 by the cofactor"},
+    {"id":"scored_0168","base":2,"exponent":4,"available_power":16,"reason":"baseline already multiplies 16 by the cofactor"},
+    {"id":"scored_0610","base":2,"exponent":4,"available_power":16,"reason":"baseline already multiplies 16 by the cofactor"},
+    {"id":"scored_0279","base":2,"exponent":4,"available_power":16,"reason":"baseline already multiplies 16 by the cofactor"}
+  ],
+  "raw_evidence": "tmp/cross_window_panel.json"
+}

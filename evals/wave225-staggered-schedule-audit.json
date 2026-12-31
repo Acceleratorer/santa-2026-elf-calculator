@@ -1,0 +1,212 @@
+{
+  "method": "12-write exact window DP with stagger offsets 0, 4, and 8; six passes",
+  "source": "Avazaku, Elf Calc | Staggered Blocks in Six Passes",
+  "source_url": "https://www.kaggle.com/code/avazaku/elf-calc-staggered-blocks-in-six-passes",
+  "baseline_path": "work/best_now55.csv",
+  "baseline_score": 123521,
+  "baseline_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "eligible_unique_dag_rows": 999,
+  "excluded_duplicate_value_rows": 1,
+  "panel_rows": 12,
+  "pressure_improved_rows": 6,
+  "strict_instruction_updates": 0,
+  "final_score": 123521,
+  "final_valid": true,
+  "output_sha256": "185b4f6c361207243b73570d1e44fd0022e5de7d0459e5b545e71a9da509e76c",
+  "output_byte_identical_to_baseline": false,
+  "runtime_seconds": 40.624,
+  "rows": [
+    {
+      "id": "scored_0002",
+      "instructions": 227,
+      "baseline_peak": 48,
+      "candidate_peak": 48,
+      "baseline_area": 7379,
+      "candidate_area": 7371,
+      "candidate_peak_writes": 4,
+      "cache_misses": 26990,
+      "pressure_improved": false,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0013",
+      "instructions": 160,
+      "baseline_peak": 48,
+      "candidate_peak": 42,
+      "baseline_area": 4812,
+      "candidate_area": 4304,
+      "candidate_peak_writes": 4,
+      "cache_misses": 17816,
+      "pressure_improved": true,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0020",
+      "instructions": 228,
+      "baseline_peak": 48,
+      "candidate_peak": 47,
+      "baseline_area": 7658,
+      "candidate_area": 7573,
+      "candidate_peak_writes": 1,
+      "cache_misses": 37085,
+      "pressure_improved": true,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0037",
+      "instructions": 177,
+      "baseline_peak": 48,
+      "candidate_peak": 48,
+      "baseline_area": 6524,
+      "candidate_area": 5795,
+      "candidate_peak_writes": 2,
+      "cache_misses": 51703,
+      "pressure_improved": false,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0043",
+      "instructions": 200,
+      "baseline_peak": 48,
+      "candidate_peak": 45,
+      "baseline_area": 6520,
+      "candidate_area": 6128,
+      "candidate_peak_writes": 8,
+      "cache_misses": 34465,
+      "pressure_improved": true,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0045",
+      "instructions": 144,
+      "baseline_peak": 48,
+      "candidate_peak": 39,
+      "baseline_area": 4558,
+      "candidate_area": 3747,
+      "candidate_peak_writes": 3,
+      "cache_misses": 35481,
+      "pressure_improved": true,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0054",
+      "instructions": 168,
+      "baseline_peak": 48,
+      "candidate_peak": 43,
+      "baseline_area": 5888,
+      "candidate_area": 5062,
+      "candidate_peak_writes": 7,
+      "cache_misses": 58916,
+      "pressure_improved": true,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0058",
+      "instructions": 245,
+      "baseline_peak": 48,
+      "candidate_peak": 48,
+      "baseline_area": 9104,
+      "candidate_area": 8372,
+      "candidate_peak_writes": 14,
+      "cache_misses": 47235,
+      "pressure_improved": false,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0060",
+      "instructions": 238,
+      "baseline_peak": 48,
+      "candidate_peak": 48,
+      "baseline_area": 7919,
+      "candidate_area": 7863,
+      "candidate_peak_writes": 8,
+      "cache_misses": 35811,
+      "pressure_improved": false,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0067",
+      "instructions": 245,
+      "baseline_peak": 48,
+      "candidate_peak": 48,
+      "baseline_area": 9340,
+      "candidate_area": 8948,
+      "candidate_peak_writes": 12,
+      "cache_misses": 41450,
+      "pressure_improved": false,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0069",
+      "instructions": 259,
+      "baseline_peak": 48,
+      "candidate_peak": 48,
+      "baseline_area": 8800,
+      "candidate_area": 8749,
+      "candidate_peak_writes": 13,
+      "cache_misses": 34847,
+      "pressure_improved": false,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "scored_0075",
+      "instructions": 240,
+      "baseline_peak": 48,
+      "candidate_peak": 46,
+      "baseline_area": 8543,
+      "candidate_area": 7891,
+      "candidate_peak_writes": 1,
+      "cache_misses": 43395,
+      "pressure_improved": true,
+      "steps": [
+        0,
+        4,
+        8
+      ]
+    }
+  ]
+}

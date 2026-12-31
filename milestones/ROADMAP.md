@@ -1,20 +1,12 @@
-## Current status — 2026-12-31 Wave234
+## Current status — 2026-12-31 Wave235
 
-- Exact-valid frontier: **123,519** across 1,000 puzzles; Wave228 full replay passed and Kaggle submission **60785657** is COMPLETE at the same score.
+- Exact-valid frontier: **123,519** across 1,000 puzzles; Kaggle submission **60785657** is COMPLETE at the same score.
 - Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
-- Goodpjw's public output supplied two strict row reductions: `scored_0441` 156→155 and `scored_0621` 155→154.
-- Wave227's CH16/20/24 shared binary-basis pilot was exact-valid but produced zero strict updates; stop that recipe family.
-- Wave229's multi-output helper gate found zero feasible shared helpers on three held-out hard rows and stopped before compilation.
-- Wave229's six newly completed public CSVs were exact-valid and supplied zero further updates; two kernels exposed logs only.
-- Wave230's four new public portfolios supplied zero further updates. Its two-operation shared-helper gate found no positive-saving, register-feasible pair on three hard rows.
-- Wave232's time-resolved helper scan found four two-target helper values; two were buildable in two operations, but neither had positive estimated savings.
-- Alex Rudolph's and Ghazaros's fresh public CSVs both replayed to 123,519 with zero strict updates. Tony Meta-Port remains RUNNING.
-- Wave234's same-value DAG rewrite checked 20 long rows, 3,382 alternatives and 24 exact-valid candidates; none shortened a row.
-- Wave234's exact target-root cover checked the same panel in 513 search nodes; all 20 candidate rows validated and none shortened a row.
-- Wave234's lifetime-extension pilot found one overwritten duplicate value but no register that could safely retain it through its later uses; zero trials ran.
-- Public leader-source discovery scanned 400 competition kernels plus exact-name and owner lookups; no public Cong Lu artifact surfaced. The result is bounded to those public queries.
-- Next: recheck Tony Meta-Port and continue testing a construction method that can create useful new intermediate values.
-- Evidence: `evals/wave227-constructive-pilot.json`, `evals/wave228-public-refresh-audit.json`, `evals/wave229-multioutput-pilot.json`, `evals/wave229-public-refresh-audit.json`, `evals/wave230-public-refresh-audit.json`, `evals/wave230-multiop-pilot.json`, `evals/wave231-pending-kernels.json`, `evals/wave232-early-liveness-pilot.json`, `evals/wave233-public-refresh-audit.json`, `evals/wave234-public-refresh-audit.json`, `evals/wave234-same-value-dag-rewrite.json`, `evals/wave234-root-cover-search.json`, `evals/wave234-lifetime-reuse.json`, `evals/wave234-leader-public-discovery.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2206Z.json`.
+- Wave235 pair-specific cut/regrow considered 4,929 target pairs across the 10 longest rows; its one exact-valid candidate was one instruction longer, yielding zero wins.
+- Public source searches for Isaiah @ Tufa Labs and Gnomes Alone found no attributable kernel, dataset, model, or CSV in the surfaced results.
+- Tony Meta-Port remained RUNNING at the 22:23 UTC check; no new public CSV was available.
+- Next: recheck Tony's public output after completion, then keep testing distinct target-directed synthesis methods.
+- Evidence: `evals/wave234-public-refresh-audit.json`, `evals/wave234-same-value-dag-rewrite.json`, `evals/wave234-root-cover-search.json`, `evals/wave234-lifetime-reuse.json`, `evals/wave234-leader-public-discovery.json`, `evals/wave235-cut-regrow.json`, `evals/wave235-public-source-audit.json`, `evals/wave235-public-refresh-audit.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2214Z.json`.
 
 ## Previous status — 2026-12-31 Wave226
 

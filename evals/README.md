@@ -88,6 +88,20 @@ Evidence: [`wave234-public-refresh-audit.json`](wave234-public-refresh-audit.jso
 [`submission-60785657.json`](submission-60785657.json), and
 [`leaderboard-refresh-20261231T2206Z.json`](leaderboard-refresh-20261231T2206Z.json).
 
+## Latest search and public source check — 2026-12-31 (Wave235)
+
+Pair-specific cut/regrow considered 4,929 target pairs on the 10 longest rows.
+One exact-valid candidate was 260 instructions against a 259-instruction
+baseline, so there were zero wins. Public searches found no source artifact for
+Isaiah @ Tufa Labs or Gnomes Alone within the queried Kaggle results. Tony
+Meta-Port was still RUNNING at 22:23 UTC; no new public CSV was available.
+The latest leaderboard query had Cong Lu at 118,087.
+
+Evidence: [`wave235-cut-regrow.json`](wave235-cut-regrow.json),
+[`wave235-public-source-audit.json`](wave235-public-source-audit.json),
+[`wave235-public-refresh-audit.json`](wave235-public-refresh-audit.json), and
+[`leaderboard-refresh-20261231T2214Z.json`](leaderboard-refresh-20261231T2214Z.json).
+
 Wave229 also audited six new public output CSVs. Every candidate was valid and
 none improved 123,519. Two additional kernels had no submission CSV; one
 failed an obsolete score assertion. Tony Meta-Port remained RUNNING at the

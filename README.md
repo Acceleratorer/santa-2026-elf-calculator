@@ -1,27 +1,23 @@
-# Wave234 — 2026-12-31 search update
+# Wave235 — 2026-12-31 search update
 
-The exact-valid frontier is **123,519 instructions** across all 1,000
+The exact-valid frontier remains **123,519 instructions** across all 1,000
 puzzles. Submission **60785657** is COMPLETE at 123,519. Cong Lu leads at
 **118,087**, leaving a **5,432-instruction gap**; 5,433 more savings are
 needed to pass. Top 1 has not been reached.
 
-Wave228's public output supplied two strict rows: `scored_0441` (156→155) and
-`scored_0621` (155→154). Wave233's Alex output and Wave234's Ghazaros output
-both replayed at the same score with zero strict updates. Wave234's same-value
-DAG rewrite and exact root-cover pilots found zero wins across 44 exact-valid
-row checks. A lifetime-extension pilot found no register-feasible case. Public
-discovery surfaced no Cong Lu artifact in 400 competition kernels. Tony
-Meta-Port is the remaining pending public run.
+Wave235's pair-specific cut/regrow pilot considered 4,929 target pairs on the
+10 longest rows. One exact-valid candidate was one instruction longer than its
+baseline, so there were zero strict wins. Public source searches found no
+artifact for Isaiah @ Tufa Labs or Gnomes Alone in the checked Kaggle results.
+Tony Meta-Port remained RUNNING at the 22:23 UTC status check.
 
-Evidence: [`evals/submission-60785657.json`](evals/submission-60785657.json),
-[`evals/wave234-public-refresh-audit.json`](evals/wave234-public-refresh-audit.json),
-[`evals/wave234-same-value-dag-rewrite.json`](evals/wave234-same-value-dag-rewrite.json),
-[`evals/wave234-root-cover-search.json`](evals/wave234-root-cover-search.json),
-[`evals/wave234-lifetime-reuse.json`](evals/wave234-lifetime-reuse.json),
-[`evals/wave234-leader-public-discovery.json`](evals/wave234-leader-public-discovery.json),
-[`evals/leaderboard-refresh-20261231T2206Z.json`](evals/leaderboard-refresh-20261231T2206Z.json), and
-[`logs/2026-12-31-wave234.md`](logs/2026-12-31-wave234.md). Next: recheck
-Tony Meta-Port and continue testing new construction methods.
+Evidence: [`evals/wave235-cut-regrow.json`](evals/wave235-cut-regrow.json),
+[`evals/wave235-public-source-audit.json`](evals/wave235-public-source-audit.json),
+[`evals/wave235-public-refresh-audit.json`](evals/wave235-public-refresh-audit.json),
+[`evals/leaderboard-refresh-20261231T2214Z.json`](evals/leaderboard-refresh-20261231T2214Z.json),
+[`evals/submission-60785657.json`](evals/submission-60785657.json), and
+[`logs/2026-12-31-wave235.md`](logs/2026-12-31-wave235.md). Next: recheck
+Tony's public output after completion and continue with new synthesis routes.
 
 ## Previous snapshot — Wave226
 

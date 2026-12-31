@@ -1,21 +1,18 @@
-## Latest verified frontier — 2026-12-31 (Wave221)
+## Latest verified frontier — 2026-12-31 (Wave222)
 
-The current portfolio exact-replays at **123,526** across all 1,000 puzzles.
-Seven strict row reductions saved eight instructions from Wave220. Submission
-**60762213** is COMPLETE at the replayed score. The current leader is **Cong
-Lu — 118,087**, leaving a 5,439-instruction gap; top 1 has not been reached.
-Prize eligibility for reused public instruction sequences remains unresolved.
+The current portfolio exact-replays at **123,525** across all 1,000 puzzles.
+One public row update shortened `scored_0508` from 172 to 171. Submission
+**60766292** is COMPLETE at the replayed score. The current leader is **Cong
+Lu — 118,087**, leaving a 5,438-instruction gap; top 1 has not been reached.
+Kaggle staff welcomes open-source material in submissions; the exact treatment
+of all reused public sequences is not specifically adjudicated.
 
-Evidence: [`wave221-summary.json`](wave221-summary.json),
-[`wave221-frontier-audit.json`](wave221-frontier-audit.json),
-[`wave221-public-refresh-audit.json`](wave221-public-refresh-audit.json),
-[`wave221-segment-cut-search.json`](wave221-segment-cut-search.json),
-[`wave221-gpu-v4-audit.json`](wave221-gpu-v4-audit.json),
-[`wave221-gpu-v5-audit.json`](wave221-gpu-v5-audit.json),
-[`wave221-adil-v4-audit.json`](wave221-adil-v4-audit.json),
-[`wave221-gpu-v6-run.json`](wave221-gpu-v6-run.json),
-[`submission-60762213.json`](submission-60762213.json), and
-[`leaderboard-refresh-20261231T1001Z.json`](leaderboard-refresh-20261231T1001Z.json).
+Evidence: [`wave222-summary.json`](wave222-summary.json),
+[`wave222-public-refresh-audit.json`](wave222-public-refresh-audit.json),
+[`submission-60766292.json`](submission-60766292.json),
+[`leaderboard-refresh-20261231T1034Z.json`](leaderboard-refresh-20261231T1034Z.json),
+and [`wave221-gpu-v7-run.json`](wave221-gpu-v7-run.json).
+The GPU v7 report is [`wave221-gpu-v7-report.json`](wave221-gpu-v7-report.json).
 
 ## Historical verified submission — 2026-12-22 (Wave138)
 

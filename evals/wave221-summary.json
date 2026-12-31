@@ -1,6 +1,6 @@
 {
   "wave": 221,
-  "checked_at_utc": "2026-12-31T10:01:33Z",
+  "checked_at_utc": "2026-12-31T10:20:21Z",
   "previous_frontier": 123534,
   "previous_frontier_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
   "frontier": "work/best_now52.csv",
@@ -15,7 +15,7 @@
   "public_refresh_candidate_files": 115,
   "public_refresh_rows_scanned": 126010,
   "public_refresh_strict_updates": 0,
-  "gpu_kernel_version": 6,
+  "gpu_kernel_version": 7,
   "segment_cut_search": {
     "rows": 20,
     "max_window": 10,
@@ -34,13 +34,17 @@
   "instructions_needed_to_pass": 5440,
   "top1_reached": false,
   "prize_eligibility": "Unresolved for reused public instruction sequences.",
-  "gpu_kernel_status": "Adil recombination v4 completed with a byte-identical duplicate and no update. GPU kernel v5 timed out at 260 seconds with no candidate. GPU kernel v6 completed both rows after catching 420-second timeouts; its baseline candidate exact-replays valid at 123526 with zero strict updates.",
+  "gpu_kernel_status": "GPU v7 is RUNNING for one 900-second search on scored_0183. Adil v4 and GPU v6 completed with no strict updates; GPU v5 timed out without a candidate.",
   "gpu_kernel_v4_audit": "evals/wave221-gpu-v4-audit.json",
   "gpu_kernel_v5_status": "ERROR",
-  "pending_kernels": [],
+  "pending_kernels": [
+    "GPU kernel v7"
+  ],
   "gpu_kernel_v5_audit": "evals/wave221-gpu-v5-audit.json",
   "gpu_kernel_v6_status": "COMPLETE",
   "gpu_kernel_v6_run_record": "evals/wave221-gpu-v6-run.json",
   "adil_v4_status": "COMPLETE",
-  "adil_v4_audit": "evals/wave221-adil-v4-audit.json"
+  "adil_v4_audit": "evals/wave221-adil-v4-audit.json",
+  "gpu_kernel_v7_status": "RUNNING",
+  "gpu_kernel_v7_run_record": "evals/wave221-gpu-v7-run.json"
 }

@@ -1,0 +1,35 @@
+{
+  "wave": 222,
+  "checked_at_utc": "2026-12-31T10:34:22Z",
+  "previous_frontier": 123526,
+  "previous_frontier_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "frontier": "work/best_now53.csv",
+  "score": 123525,
+  "sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "puzzles": 1000,
+  "strict_row_updates": 1,
+  "instructions_saved": 1,
+  "changed_rows": [
+    "scored_0508"
+  ],
+  "valid": true,
+  "public_refresh_audit": "evals/wave222-public-refresh-audit.json",
+  "submission": "evals/submission-60766292.json",
+  "submission_id": "60766292",
+  "submission_status": "COMPLETE",
+  "submission_score": 123525,
+  "leaderboard": "evals/leaderboard-refresh-20261231T1034Z.json",
+  "leader_score": 118087,
+  "gap": 5438,
+  "instructions_needed_to_pass": 5439,
+  "top1_reached": false,
+  "gpu_kernel_v7": {
+    "status": "COMPLETE",
+    "run_record": "evals/wave221-gpu-v7-run.json",
+    "report": "evals/wave221-gpu-v7-report.json",
+    "exact_replay_score": 123526,
+    "strict_updates": 0
+  },
+  "public_material_guidance": "Kaggle staff discussion 765559 welcomes open-source material in submissions; specific reuse of public instruction sequences is not fully adjudicated.",
+  "next_direction": "Search for a distinct construction seed or stronger public artifact; repeat incumbent-local polish only when a new value-generation basin is available."
+}

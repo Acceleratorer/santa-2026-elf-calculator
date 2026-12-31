@@ -1,10 +1,10 @@
-## Current status — 2026-12-22 17:04 UTC
+## Current status — 2026-12-31 Wave222
 
-- Exact-valid frontier: **124,111** instructions over 1,000 puzzles; SHA-256 `4d6e11e3c20bf58ca21671bcc85f2033714294755ecd2740d79b257473478054`.
-- Wave140's fresh public-kernel audit shortened 12 rows by 14 instructions. Submission **60286676** is COMPLETE at 124,111, matching full replay.
-- `Isaiah @ Tufa Labs` is first at **119,119**, leaving a **4,992-instruction** gap; **4,993** savings are needed to pass. Top 1 is not reached.
-- Follow-up audits of 11 newer kernel outputs and seven dataset artifacts found no additional savings. Register-order search and from-scratch target-DAG/value-closure pilots also found no strict updates.
-- Evidence: `evals/wave140-summary.json`, `evals/wave140-public-kernel-audit.json`, `evals/wave140-public-kernel-audit2.json`, `evals/wave140-public-dataset-audit.json`, `evals/wave140-register-order-search.json`, `evals/replay-20261222-wave140.json`, `evals/submission-60286676.json`, and `evals/leaderboard-refresh-20261222T1703Z.json`.
+- Exact-valid frontier: **123,525** instructions over 1,000 puzzles; SHA-256 `aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3`.
+- Public candidate programs shortened `scored_0508` from 172 to 171. Submission **60766292** is COMPLETE at 123,525, matching full replay.
+- `Cong Lu` is first at **118,087**, leaving a **5,438-instruction** gap; **5,439** savings are needed to pass. Top 1 is not reached.
+- GPU v7 completed on `scored_0183` with no strict update. The next experiment should use a new construction seed or stronger public artifact.
+- Evidence: `evals/wave222-summary.json`, `evals/wave222-public-refresh-audit.json`, `evals/submission-60766292.json`, `evals/leaderboard-refresh-20261231T1034Z.json`, and `evals/wave221-gpu-v7-run.json`.
 
 ## M87 — Wave140 public frontier and submission · complete; fourteen-instruction gain
 

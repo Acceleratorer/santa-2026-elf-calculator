@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-12-31T10:34:22Z",
+  "competition": "santa-2026",
+  "submission_ref": "60766292",
+  "file": "best_now53.csv",
+  "path": "work/best_now53.csv",
+  "status": "COMPLETE",
+  "public_score": 123525,
+  "local_score": 123525,
+  "puzzles": 1000,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "submitted_at_reported_by_kaggle": "2026-12-31T10:28:20.337000",
+  "previous_best_submission": "60762213",
+  "instructions_saved_over_previous_best": 1,
+  "changed_rows": [
+    "scored_0508"
+  ],
+  "source_audit": "evals/wave222-public-refresh-audit.json",
+  "leaderboard_record": "evals/leaderboard-refresh-20261231T1034Z.json",
+  "top1": {
+    "team_id": 17592424,
+    "team_name": "Cong Lu",
+    "score": 118087
+  },
+  "verified_gap_to_top1": 5438,
+  "instructions_needed_to_pass": 5439,
+  "top1_reached": false,
+  "prize_eligibility": "Kaggle staff welcomed open-source material; exact reuse of every public instruction sequence is not specifically adjudicated. Source provenance is recorded.",
+  "record": "evals/submission-60766292.json"
+}

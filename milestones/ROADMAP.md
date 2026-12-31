@@ -1,4 +1,13 @@
-## Current status — 2026-12-31 Wave236
+## Current status — 2026-12-31 Wave237
+
+- Exact-valid frontier: **123,519** across 1,000 puzzles; submission **60788802** is COMPLETE at the same score.
+- Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
+- Wave237 exact-audited 12 unique public candidate CSVs and a 160-trial fixed-DAG scheduling pilot; both produced zero strict row updates.
+- Public searches surfaced no source attributable to the top three. Tony Meta-Port and two Ghazaros kernels remained RUNNING at 23:18 UTC; Alex's latest completed output supplied no improvement.
+- Next: recheck pending outputs after completion, then pursue a distinct intermediate-value synthesis basin.
+- Evidence: `evals/wave237-schedule-bubble.json`, `evals/wave237-public-refresh-summary.json`, `evals/wave237-top3-source-audit.json`, `evals/wave237-public-refresh-audit.json`, `evals/submission-60788802.json`, and `evals/leaderboard-refresh-20261231T2318Z.json`.
+
+## Previous status — 2026-12-31 Wave236
 
 - Exact-valid frontier: **123,519** across 1,000 puzzles; Kaggle submission **60785657** is COMPLETE at the same score.
 - Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.

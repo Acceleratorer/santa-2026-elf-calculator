@@ -1,3 +1,27 @@
+# Wave237 — 2026-12-31 search and submission update
+
+The exact-valid frontier remains **123,519 instructions** across all 1,000
+puzzles. Kaggle submission **60788802** is COMPLETE at 123,519 and matches the
+frontier SHA-256 `476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358`.
+Cong Lu leads at **118,087**, a **5,432-instruction gap**; 5,433 further savings
+are needed to pass. Top 1 has not been reached.
+
+Wave237 tested 160 commuting DAG schedule moves across the 10 longest rows;
+all were exact-valid and none shortened a row. A refresh of 14 public CSV
+paths (12 unique contents) found zero strict row updates. No attributable public
+kernel or discussion writeup surfaced for the current top three. Tony
+Meta-Port and two Ghazaros kernels remained RUNNING at 23:18 UTC; Alex's latest
+output completed and replayed with no improvement.
+
+Evidence: [`evals/wave237-schedule-bubble.json`](evals/wave237-schedule-bubble.json),
+[`evals/wave237-public-refresh-summary.json`](evals/wave237-public-refresh-summary.json),
+[`evals/wave237-top3-source-audit.json`](evals/wave237-top3-source-audit.json),
+[`evals/wave237-public-refresh-audit.json`](evals/wave237-public-refresh-audit.json),
+[`evals/submission-60788802.json`](evals/submission-60788802.json), and
+[`logs/2026-12-31-wave237.md`](logs/2026-12-31-wave237.md). Next: recheck the
+three pending kernels after completion and keep pursuing a distinct synthesis
+route.
+
 # Wave236 — 2026-12-31 search update
 
 The exact-valid frontier remains **123,519 instructions** across all 1,000

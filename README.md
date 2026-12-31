@@ -1,35 +1,35 @@
-# Wave221 — 2026-12-31 public refresh and frontier submission
+# Wave222 — 2026-12-31 public refresh and submission
 
-The verified exact-valid frontier is now **123,526 instructions** across all
-1,000 puzzles. A public refresh shortened seven rows by eight instructions
-from the Wave220 frontier. Kaggle submission **60762213** is COMPLETE at
-123,526, matching exact replay. Portfolio SHA-256:
-`a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44`.
+The verified exact-valid frontier is now **123,525 instructions** across all
+1,000 puzzles. A public refresh shortened `scored_0508` from 172 to 171.
+Kaggle submission **60766292** is COMPLETE at 123,525, matching exact replay.
+Portfolio SHA-256:
+`aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3`.
 
-The fresh public leaderboard has **Cong Lu — 118,087** first, a
-**5,439-instruction gap**; 5,440 further savings are needed to pass. Top 1
-has not been reached. A segment-cut search over 20 longest rows and a
-refresh of 115 public CSV artifacts found no strict update. Adil recombination
-v4 completed with a valid but byte-duplicate portfolio, no strict update. GPU
-kernel v4 ran out of memory at eight contexts; its output audit found no update.
-Kernel v5 compiled with one
-context but timed out after 260 seconds on its first target and emitted no
-candidate. Kernel v6 caught 420-second timeouts on both longest rows, emitted a
-baseline candidate, and exact-replayed valid at 123,526 with no strict update.
-Prize eligibility for reused public programs remains unresolved.
+The latest public leaderboard has **Cong Lu — 118,087** first, a
+**5,438-instruction gap**; 5,439 further savings are needed to pass. Top 1
+has not been reached. Three public candidates exact-replayed at 123,525; two
+shared the same one-step improvement. GPU v7 completed a 734.58-second search
+on `scored_0183` and found no strict update. Kaggle staff welcomes open-source
+material in submissions; exact treatment of every reused public sequence is
+not specifically adjudicated, so source provenance is recorded.
 
 Evidence:
+- [evals/wave222-summary.json](evals/wave222-summary.json)
+- [evals/wave222-public-refresh-audit.json](evals/wave222-public-refresh-audit.json)
+- [evals/submission-60766292.json](evals/submission-60766292.json)
+- [evals/leaderboard-refresh-20261231T1034Z.json](evals/leaderboard-refresh-20261231T1034Z.json)
+- [evals/wave221-gpu-v7-run.json](evals/wave221-gpu-v7-run.json)
+- [evals/wave221-gpu-v7-report.json](evals/wave221-gpu-v7-report.json)
 - [evals/wave221-summary.json](evals/wave221-summary.json)
-- [evals/wave221-frontier-audit.json](evals/wave221-frontier-audit.json)
-- [evals/wave221-public-refresh-audit.json](evals/wave221-public-refresh-audit.json)
-- [evals/wave221-segment-cut-search.json](evals/wave221-segment-cut-search.json)
-- [evals/wave221-gpu-v4-audit.json](evals/wave221-gpu-v4-audit.json)
-- [evals/wave221-gpu-v5-audit.json](evals/wave221-gpu-v5-audit.json)
-- [evals/wave221-adil-v4-audit.json](evals/wave221-adil-v4-audit.json)
-- [evals/wave221-gpu-v6-run.json](evals/wave221-gpu-v6-run.json)
-- [evals/submission-60762213.json](evals/submission-60762213.json)
-- [evals/leaderboard-refresh-20261231T1001Z.json](evals/leaderboard-refresh-20261231T1001Z.json)
+- [milestones/2026-12-31-wave222.md](milestones/2026-12-31-wave222.md)
 - [logs/2026-12-31-wave221.md](logs/2026-12-31-wave221.md)
+- [logs/2026-12-31-wave222.md](logs/2026-12-31-wave222.md)
+
+# Wave221 — 2026-12-31 frontier checkpoint
+
+The prior frontier was **123,526** at Kaggle submission **60762213**. The
+Wave222 update below shortens one additional row.
 
 # Wave220 — 2026-12-31 targeted reheats and resubmission
 

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T10:01:33Z",
+  "checked_at_utc": "2026-12-31T10:20:21Z",
   "kernel": "accelra/santa-2026-wave218-gpu-search",
   "kernel_url": "https://www.kaggle.com/code/accelra/santa-2026-wave218-gpu-search",
   "dataset": "accelra/santa-2026-wave218-gpu-public",
@@ -156,5 +156,14 @@
   ],
   "version_6_exact_replay_valid": true,
   "version_6_exact_replay_puzzles": 1000,
-  "version_6_new_submission": false
+  "version_6_new_submission": false,
+  "version_7_status": "RUNNING",
+  "version_7_kernel": "accelra/santa-2026-wave221-gpu-search-v7",
+  "version_7_runner_sha256": "ecc60462057fa7200702311e9125a110e045ad82fe03ca3b48b56dc0f96d62da",
+  "version_7_selected_row_ids": [
+    "scored_0183"
+  ],
+  "version_7_timeout_seconds": 900,
+  "version_7_run_record": "evals/wave221-gpu-v7-run.json",
+  "version_7_output_audited": false
 }

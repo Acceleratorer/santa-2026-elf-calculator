@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-31T10:34:22Z",
+  "baseline": "work/best_now52.csv",
+  "baseline_score": 123526,
+  "baseline_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "candidate_files_checked": 3,
+  "valid_candidates": 3,
+  "strict_updates": 1,
+  "instructions_saved": 1,
+  "frontier": "work/best_now53.csv",
+  "frontier_score": 123525,
+  "frontier_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "changed_rows": [
+    {
+      "id": "scored_0508",
+      "previous_length": 172,
+      "new_length": 171,
+      "sources": [
+        "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-525",
+        "siemmebrahtu/lb-123-525-verified-public-merge-what-changed"
+      ],
+      "programs_identical_across_sources": true
+    }
+  ],
+  "candidates": [
+    {
+      "kernel": "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-525",
+      "url": "https://www.kaggle.com/code/gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-525",
+      "score": 123525,
+      "valid": true,
+      "sha256": "3bff7eec9bba953c7f0fb158460c0ccadf803330fce02b18af57b1523b4f441e",
+      "license": "Apache-2.0; LICENSE.txt downloaded with the public output"
+    },
+    {
+      "kernel": "siemmebrahtu/lb-123-525-verified-public-merge-what-changed",
+      "url": "https://www.kaggle.com/code/siemmebrahtu/lb-123-525-verified-public-merge-what-changed",
+      "score": 123525,
+      "valid": true,
+      "sha256": "cbed853d37ad2e2e3310285eb838e2cc3a99be0061a9f9612359496e7768c34a",
+      "notes": "Same 171-instruction scored_0508 program as Gamerd; the published changes.csv reports 172 to 171."
+    },
+    {
+      "kernel": "farshidamira/opprime-six-public-programs-in-1-place",
+      "url": "https://www.kaggle.com/code/farshidamira/opprime-six-public-programs-in-1-place",
+      "score": 123525,
+      "valid": true,
+      "sha256": "d97af5fd0c6af2902b2c78d9542679696d18a4ff8805b045414880dd940206a7",
+      "strict_updates_over_frontier": 0
+    }
+  ],
+  "merge_result": {
+    "selected_rows_from_baseline": 999,
+    "selected_rows_from_gamerd": 1,
+    "selected_rows_from_siemme": 0,
+    "selected_rows_from_opprime": 0,
+    "exact_replay_valid": true,
+    "puzzles": 1000
+  },
+  "prize_eligibility_note": "Kaggle staff discussion 765559 welcomes open-source material in submissions. A staff statement addressing every case of reused public instruction sequences was not found; provenance is recorded and no prize-eligibility guarantee is claimed.",
+  "official_guidance": [
+    "https://www.kaggle.com/competitions/santa-2026/discussion/765559",
+    "https://www.kaggle.com/competitions/santa-2026/rules"
+  ]
+}

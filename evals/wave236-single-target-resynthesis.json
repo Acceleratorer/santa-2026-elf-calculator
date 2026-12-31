@@ -1,0 +1,237 @@
+{
+  "wave": 236,
+  "method": "single-target cone resynthesis from 35% and 60% ancestor-prefix cuts using at most three new instructions",
+  "baseline_path": "work\\wave228-goodpjw\\merged.csv",
+  "baseline_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "baseline_total_instructions": 123519,
+  "panel_rule": "top 10 longest rows by baseline instruction count",
+  "panel_ids": [
+    "scored_0183",
+    "scored_0218",
+    "scored_0051",
+    "scored_0069",
+    "scored_0744",
+    "scored_0269",
+    "scored_0321",
+    "scored_0405",
+    "scored_0450",
+    "scored_0729"
+  ],
+  "panel_baseline_instructions": 2579,
+  "panel_candidate_instructions": 2579,
+  "panel_strict_savings": 0,
+  "cut_fractions": [
+    0.35,
+    0.6
+  ],
+  "gates": {
+    "removable_private_cone_instructions_at_least": 2,
+    "deduplicated_live_values_at_least": 4,
+    "at_least_one_suffix_safe_scratch_register": true,
+    "expression_cost_at_most": 3
+  },
+  "max_exact_trials_per_row": 40,
+  "time_limit_seconds": 55.0,
+  "timed_out": false,
+  "strict_rows": [],
+  "full_1000_row_replay": null,
+  "rows": [
+    {
+      "id": "scored_0183",
+      "baseline_instructions": 264,
+      "candidate_instructions": 264,
+      "strict_saving": 0,
+      "stats": {
+        "eligible_cuts": 47,
+        "gate_counts": {
+          "eligible_cuts": 47,
+          "removable_cone_too_small": 16,
+          "no_suffix_safe_scratch_register": 1
+        },
+        "candidate_specs": 0,
+        "exact_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_win": false,
+        "trial_details": []
+      },
+      "row_elapsed_seconds": 0.8782
+    },
+    {
+      "id": "scored_0218",
+      "baseline_instructions": 260,
+      "candidate_instructions": 260,
+      "strict_saving": 0,
+      "stats": {
+        "eligible_cuts": 42,
+        "gate_counts": {
+          "removable_cone_too_small": 22,
+          "eligible_cuts": 42
+        },
+        "candidate_specs": 0,
+        "exact_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_win": false,
+        "trial_details": []
+      },
+      "row_elapsed_seconds": 0.7649
+    },
+    {
+      "id": "scored_0051",
+      "baseline_instructions": 259,
+      "candidate_instructions": 259,
+      "strict_saving": 0,
+      "stats": {
+        "eligible_cuts": 56,
+        "gate_counts": {
+          "eligible_cuts": 56,
+          "removable_cone_too_small": 8
+        },
+        "candidate_specs": 0,
+        "exact_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_win": false,
+        "trial_details": []
+      },
+      "row_elapsed_seconds": 1.0247
+    },
+    {
+      "id": "scored_0069",
+      "baseline_instructions": 259,
+      "candidate_instructions": 259,
+      "strict_saving": 0,
+      "stats": {
+        "eligible_cuts": 42,
+        "gate_counts": {
+          "eligible_cuts": 42,
+          "removable_cone_too_small": 20,
+          "no_suffix_safe_scratch_register": 2
+        },
+        "candidate_specs": 0,
+        "exact_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_win": false,
+        "trial_details": []
+      },
+      "row_elapsed_seconds": 0.8196
+    },
+    {
+      "id": "scored_0744",
+      "baseline_instructions": 257,
+      "candidate_instructions": 257,
+      "strict_saving": 0,
+      "stats": {
+        "eligible_cuts": 44,
+        "gate_counts": {
+          "removable_cone_too_small": 20,
+          "eligible_cuts": 44
+        },
+        "candidate_specs": 0,
+        "exact_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_win": false,
+        "trial_details": []
+      },
+      "row_elapsed_seconds": 0.9004
+    },
+    {
+      "id": "scored_0269",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256,
+      "strict_saving": 0,
+      "stats": {
+        "eligible_cuts": 38,
+        "gate_counts": {
+          "eligible_cuts": 38,
+          "removable_cone_too_small": 26
+        },
+        "candidate_specs": 0,
+        "exact_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_win": false,
+        "trial_details": []
+      },
+      "row_elapsed_seconds": 0.9133
+    },
+    {
+      "id": "scored_0321",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256,
+      "strict_saving": 0,
+      "stats": {
+        "eligible_cuts": 52,
+        "gate_counts": {
+          "eligible_cuts": 52,
+          "removable_cone_too_small": 12
+        },
+        "candidate_specs": 0,
+        "exact_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_win": false,
+        "trial_details": []
+      },
+      "row_elapsed_seconds": 1.3049
+    },
+    {
+      "id": "scored_0405",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256,
+      "strict_saving": 0,
+      "stats": {
+        "eligible_cuts": 44,
+        "gate_counts": {
+          "eligible_cuts": 44,
+          "removable_cone_too_small": 18
+        },
+        "candidate_specs": 0,
+        "exact_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_win": false,
+        "trial_details": []
+      },
+      "row_elapsed_seconds": 0.6644
+    },
+    {
+      "id": "scored_0450",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256,
+      "strict_saving": 0,
+      "stats": {
+        "eligible_cuts": 50,
+        "gate_counts": {
+          "eligible_cuts": 50,
+          "removable_cone_too_small": 14
+        },
+        "candidate_specs": 0,
+        "exact_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_win": false,
+        "trial_details": []
+      },
+      "row_elapsed_seconds": 1.1034
+    },
+    {
+      "id": "scored_0729",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256,
+      "strict_saving": 0,
+      "stats": {
+        "eligible_cuts": 44,
+        "gate_counts": {
+          "removable_cone_too_small": 20,
+          "eligible_cuts": 44
+        },
+        "candidate_specs": 0,
+        "exact_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_win": false,
+        "trial_details": []
+      },
+      "row_elapsed_seconds": 0.8694
+    }
+  ],
+  "runtime_seconds": 9.4778,
+  "candidate_path": "work\\wave236-single-target-resynthesis\\panel-candidate.csv",
+  "merged_frontier_path": null,
+  "submission_made": false,
+  "committed_or_pushed": false
+}

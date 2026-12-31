@@ -1,12 +1,12 @@
-## Current status — 2026-12-31 Wave235
+## Current status — 2026-12-31 Wave236
 
 - Exact-valid frontier: **123,519** across 1,000 puzzles; Kaggle submission **60785657** is COMPLETE at the same score.
 - Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
-- Expanded pair-specific cut/regrow checked all 16 eligible plans on the 20 longest rows: 10 exact-valid, six rejected, zero strict wins. Each valid candidate was one instruction longer; rows 11–20 had no eligible plans.
-- Public source searches for Isaiah @ Tufa Labs and Gnomes Alone found no attributable kernel, dataset, model, or CSV in the surfaced results.
-- Tony Meta-Port remained RUNNING at 22:35:39 UTC; no new public CSV was available.
-- Next: recheck Tony's public output after completion, then keep testing distinct target-directed synthesis methods.
-- Evidence: `evals/wave234-public-refresh-audit.json`, `evals/wave234-same-value-dag-rewrite.json`, `evals/wave234-root-cover-search.json`, `evals/wave234-lifetime-reuse.json`, `evals/wave234-leader-public-discovery.json`, `evals/wave235-cut-regrow.json`, `evals/wave235-cut-regrow-expanded.json`, `evals/wave235-public-source-audit.json`, `evals/wave235-public-refresh-audit.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2235Z.json`.
+- Wave236 single-target prefix resynthesis scanned 459 cut opportunities across the 10 longest rows; no expression passed its three-instruction positive-saving gate. Zero candidates or exact trials were generated.
+- Public source searches for ranks 4–10 found no attributable kernel, dataset, model, or CSV among the queried results.
+- Tony Meta-Port remained RUNNING at 22:49:21 UTC; no new public CSV was available.
+- Next: recheck Tony's public output after completion and continue testing distinct synthesis routes.
+- Evidence: `evals/wave234-public-refresh-audit.json`, `evals/wave234-same-value-dag-rewrite.json`, `evals/wave234-root-cover-search.json`, `evals/wave234-lifetime-reuse.json`, `evals/wave234-leader-public-discovery.json`, `evals/wave235-cut-regrow-expanded.json`, `evals/wave235-public-source-audit.json`, `evals/wave236-single-target-resynthesis.json`, `evals/wave236-public-source-audit.json`, `evals/wave236-public-refresh-audit.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2250Z.json`.
 
 ## Previous status — 2026-12-31 Wave226
 

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T22:35:57Z",
+  "checked_at_utc": "2026-12-31T22:50:05Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 123519,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave235-public-refresh-audit.json",
+  "latest_refresh": "evals/wave236-public-refresh-audit.json",
   "current_frontier": {
     "score": 123519,
     "output_path": "work/wave228-goodpjw/merged.csv",
@@ -37,7 +37,11 @@
       "evals/wave235-public-refresh-audit.json",
       "evals/leaderboard-refresh-20261231T2214Z.json",
       "evals/wave235-cut-regrow-expanded.json",
-      "evals/leaderboard-refresh-20261231T2235Z.json"
+      "evals/leaderboard-refresh-20261231T2235Z.json",
+      "evals/wave236-single-target-resynthesis.json",
+      "evals/wave236-public-source-audit.json",
+      "evals/wave236-public-refresh-audit.json",
+      "evals/leaderboard-refresh-20261231T2250Z.json"
     ]
   },
   "latest_submission": {
@@ -73,8 +77,8 @@
     "verified_gap": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T2235Z.json",
-    "checked_at_utc": "2026-12-31T22:35:57Z",
+    "record": "evals/leaderboard-refresh-20261231T2250Z.json",
+    "checked_at_utc": "2026-12-31T22:50:05Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [
@@ -5700,5 +5704,27 @@
     "expanded_runtime_seconds": 17.5942,
     "expanded_invalid_reason": "step 203: subtraction must produce a positive value (6 variants)",
     "pending_kernel_status_checked_at_utc": "2026-12-31T22:35:39Z"
+  },
+  "latest_wave236": {
+    "single_target_resynthesis": "evals/wave236-single-target-resynthesis.json",
+    "public_source_audit": "evals/wave236-public-source-audit.json",
+    "public_status_check": "evals/wave236-public-refresh-audit.json",
+    "leaderboard": "evals/leaderboard-refresh-20261231T2250Z.json",
+    "score": 123519,
+    "panel_rows": 10,
+    "eligible_cut_opportunities": 459,
+    "candidate_specs": 0,
+    "exact_trials": 0,
+    "strict_row_wins": 0,
+    "runtime_seconds": 9.48,
+    "rank_4_to_10_sources_found": 0,
+    "public_candidate_csvs_found": 0,
+    "pending_kernel": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
+    "pending_kernel_status": "RUNNING",
+    "pending_kernel_status_checked_at_utc": "2026-12-31T22:49:21Z",
+    "frontier_submission_id": "60785657",
+    "top1_reached": false,
+    "verified_gap_to_top1": 5432,
+    "instructions_needed_to_pass": 5433
   }
 }

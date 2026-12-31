@@ -9,6 +9,8 @@ Wave228 accepted two exact-valid public rows from Goodpjw's recent output:
 `scored_0441` (156→155) and `scored_0621` (155→154). The merged portfolio
 passed full replay. Wave227's shared binary-basis pilot found no updates and
 was stopped. Tony Meta-Port remained RUNNING at the 20:52 UTC check.
+Earlier same-score submission 60781595 is recorded with its 1,000-puzzle
+replay in [`submission-60781595.json`](submission-60781595.json).
 
 Evidence: [`wave227-constructive-pilot.json`](wave227-constructive-pilot.json),
 [`wave228-public-refresh-audit.json`](wave228-public-refresh-audit.json),

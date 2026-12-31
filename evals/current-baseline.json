@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T22:23:49Z",
+  "checked_at_utc": "2026-12-31T22:35:57Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -36,7 +36,8 @@
       "evals/wave235-public-source-audit.json",
       "evals/wave235-public-refresh-audit.json",
       "evals/leaderboard-refresh-20261231T2214Z.json",
-      "evals/wave235-cut-regrow-expanded.json"
+      "evals/wave235-cut-regrow-expanded.json",
+      "evals/leaderboard-refresh-20261231T2235Z.json"
     ]
   },
   "latest_submission": {
@@ -72,8 +73,8 @@
     "verified_gap": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T2214Z.json",
-    "checked_at_utc": "2026-12-31T22:14:47Z",
+    "record": "evals/leaderboard-refresh-20261231T2235Z.json",
+    "checked_at_utc": "2026-12-31T22:35:57Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [
@@ -5675,7 +5676,7 @@
     "cut_regrow_pilot": "evals/wave235-cut-regrow.json",
     "public_source_audit": "evals/wave235-public-source-audit.json",
     "public_status_check": "evals/wave235-public-refresh-audit.json",
-    "leaderboard": "evals/leaderboard-refresh-20261231T2214Z.json",
+    "leaderboard": "evals/leaderboard-refresh-20261231T2235Z.json",
     "score": 123519,
     "candidate_panel_rows": 10,
     "target_pairs_considered": 4929,
@@ -5697,6 +5698,7 @@
     "expanded_exact_invalid_trials": 6,
     "expanded_strict_row_wins": 0,
     "expanded_runtime_seconds": 17.5942,
-    "expanded_invalid_reason": "step 203: subtraction must produce a positive value (6 variants)"
+    "expanded_invalid_reason": "step 203: subtraction must produce a positive value (6 variants)",
+    "pending_kernel_status_checked_at_utc": "2026-12-31T22:35:39Z"
   }
 }

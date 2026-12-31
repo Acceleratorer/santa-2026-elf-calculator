@@ -10,13 +10,13 @@ across the 20 longest rows. Ten candidates were exact-valid, six were
 rejected, and every valid candidate was one instruction longer than its
 baseline. The remaining ten rows had no eligible plans. Public source searches
 found no artifact for Isaiah @ Tufa Labs or Gnomes Alone in the checked Kaggle
-results. Tony Meta-Port remained RUNNING at the 22:23 UTC status check.
+results. Tony Meta-Port remained RUNNING at the 22:35 UTC status check.
 
 Evidence: [`evals/wave235-cut-regrow-expanded.json`](evals/wave235-cut-regrow-expanded.json),
 [`evals/wave235-cut-regrow.json`](evals/wave235-cut-regrow.json),
 [`evals/wave235-public-source-audit.json`](evals/wave235-public-source-audit.json),
 [`evals/wave235-public-refresh-audit.json`](evals/wave235-public-refresh-audit.json),
-[`evals/leaderboard-refresh-20261231T2214Z.json`](evals/leaderboard-refresh-20261231T2214Z.json),
+[`evals/leaderboard-refresh-20261231T2235Z.json`](evals/leaderboard-refresh-20261231T2214Z.json),
 [`evals/submission-60785657.json`](evals/submission-60785657.json), and
 [`logs/2026-12-31-wave235.md`](logs/2026-12-31-wave235.md). Next: recheck
 Tony's public output after completion and continue with new synthesis routes.

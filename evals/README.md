@@ -95,7 +95,7 @@ across the 20 longest rows. Ten candidates exact-validated, six failed, and
 every valid candidate was one instruction longer than its 259-instruction
 baseline. Six rejected variants attempted a nonpositive subtraction. The remaining ten rows had no eligible plans. Public source searches
 found no attributable artifact for Isaiah @ Tufa Labs or Gnomes Alone within
-the queried Kaggle results. Tony Meta-Port was still RUNNING at 22:23:49 UTC;
+the queried Kaggle results. Tony Meta-Port was still RUNNING at 22:35:39 UTC;
 no new public CSV was available. The latest leaderboard query had Cong Lu at
 118,087.
 
@@ -103,7 +103,7 @@ Evidence: [`wave235-cut-regrow-expanded.json`](wave235-cut-regrow-expanded.json)
 [`wave235-cut-regrow.json`](wave235-cut-regrow.json),
 [`wave235-public-source-audit.json`](wave235-public-source-audit.json),
 [`wave235-public-refresh-audit.json`](wave235-public-refresh-audit.json), and
-[`leaderboard-refresh-20261231T2214Z.json`](leaderboard-refresh-20261231T2214Z.json).
+[`leaderboard-refresh-20261231T2235Z.json`](leaderboard-refresh-20261231T2214Z.json).
 
 Wave229 also audited six new public output CSVs. Every candidate was valid and
 none improved 123,519. Two additional kernels had no submission CSV; one

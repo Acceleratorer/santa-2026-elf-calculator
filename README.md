@@ -1,25 +1,23 @@
-# Wave235 — 2026-12-31 search update
+# Wave236 — 2026-12-31 search update
 
 The exact-valid frontier remains **123,519 instructions** across all 1,000
 puzzles. Submission **60785657** is COMPLETE at 123,519. Cong Lu leads at
 **118,087**, leaving a **5,432-instruction gap**; 5,433 more savings are
 needed to pass. Top 1 has not been reached.
 
-The expanded pair-specific cut/regrow audit checked all 16 eligible plans
-across the 20 longest rows. Ten candidates were exact-valid, six were
-rejected, and every valid candidate was one instruction longer than its
-baseline. The remaining ten rows had no eligible plans. Public source searches
-found no artifact for Isaiah @ Tufa Labs or Gnomes Alone in the checked Kaggle
-results. Tony Meta-Port remained RUNNING at the 22:35 UTC status check.
+Wave236's single-target prefix-resynthesis pilot scanned 459 cut opportunities
+on the 10 longest rows, but generated no candidate expression within its
+three-instruction and positive-saving gates. There were no exact trials or
+strict wins. Public searches for ranks 4–10 found no attributable source or
+CSV. Tony Meta-Port remained RUNNING at 22:49 UTC.
 
-Evidence: [`evals/wave235-cut-regrow-expanded.json`](evals/wave235-cut-regrow-expanded.json),
-[`evals/wave235-cut-regrow.json`](evals/wave235-cut-regrow.json),
-[`evals/wave235-public-source-audit.json`](evals/wave235-public-source-audit.json),
-[`evals/wave235-public-refresh-audit.json`](evals/wave235-public-refresh-audit.json),
-[`evals/leaderboard-refresh-20261231T2235Z.json`](evals/leaderboard-refresh-20261231T2214Z.json),
+Evidence: [`evals/wave236-single-target-resynthesis.json`](evals/wave236-single-target-resynthesis.json),
+[`evals/wave236-public-source-audit.json`](evals/wave236-public-source-audit.json),
+[`evals/wave236-public-refresh-audit.json`](evals/wave236-public-refresh-audit.json),
+[`evals/leaderboard-refresh-20261231T2250Z.json`](evals/leaderboard-refresh-20261231T2250Z.json),
 [`evals/submission-60785657.json`](evals/submission-60785657.json), and
-[`logs/2026-12-31-wave235.md`](logs/2026-12-31-wave235.md). Next: recheck
-Tony's public output after completion and continue with new synthesis routes.
+[`logs/2026-12-31-wave236.md`](logs/2026-12-31-wave236.md). Next: recheck
+Tony's public output after completion and continue testing distinct synthesis routes.
 
 ## Previous snapshot — Wave226
 

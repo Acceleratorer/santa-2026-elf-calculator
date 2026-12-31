@@ -93,7 +93,7 @@ Evidence: [`wave234-public-refresh-audit.json`](wave234-public-refresh-audit.jso
 The expanded pair-specific cut/regrow audit checked all 16 eligible plans
 across the 20 longest rows. Ten candidates exact-validated, six failed, and
 every valid candidate was one instruction longer than its 259-instruction
-baseline. Six rejected variants attempted a nonpositive subtraction. The remaining ten rows had no eligible plans. Public source searches
+baseline. The remaining ten rows had no eligible plans. Public source searches
 found no attributable artifact for Isaiah @ Tufa Labs or Gnomes Alone within
 the queried Kaggle results. Tony Meta-Port was still RUNNING at 22:35:39 UTC;
 no new public CSV was available. The latest leaderboard query had Cong Lu at
@@ -103,7 +103,21 @@ Evidence: [`wave235-cut-regrow-expanded.json`](wave235-cut-regrow-expanded.json)
 [`wave235-cut-regrow.json`](wave235-cut-regrow.json),
 [`wave235-public-source-audit.json`](wave235-public-source-audit.json),
 [`wave235-public-refresh-audit.json`](wave235-public-refresh-audit.json), and
-[`leaderboard-refresh-20261231T2235Z.json`](leaderboard-refresh-20261231T2214Z.json).
+[`leaderboard-refresh-20261231T2235Z.json`](leaderboard-refresh-20261231T2235Z.json).
+
+## Latest synthesis and public source search — 2026-12-31 (Wave236)
+
+Single-target prefix resynthesis scanned 459 cut opportunities on the 10
+longest rows. No expression passed the three-instruction positive-saving gate,
+so the pilot produced zero candidate specs, exact trials, or strict wins.
+Exact-name public kernel, dataset, and model searches for ranks 4–10 found no
+attributable source or CSV. Tony Meta-Port remained RUNNING at 22:49:21 UTC.
+The 22:50 leaderboard query still had Cong Lu at 118,087.
+
+Evidence: [`wave236-single-target-resynthesis.json`](wave236-single-target-resynthesis.json),
+[`wave236-public-source-audit.json`](wave236-public-source-audit.json),
+[`wave236-public-refresh-audit.json`](wave236-public-refresh-audit.json), and
+[`leaderboard-refresh-20261231T2250Z.json`](leaderboard-refresh-20261231T2250Z.json).
 
 Wave229 also audited six new public output CSVs. Every candidate was valid and
 none improved 123,519. Two additional kernels had no submission CSV; one

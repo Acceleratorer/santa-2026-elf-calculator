@@ -1,0 +1,22 @@
+{
+  "wave": 236,
+  "checked_at_utc": "2026-12-31T22:49:21Z",
+  "competition": "santa-2026",
+  "frontier": {
+    "path": "work/wave228-goodpjw/merged.csv",
+    "sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+    "score": 123519,
+    "submission_id": "60785657",
+    "submission_status": "COMPLETE"
+  },
+  "pending_kernel": {
+    "ref": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
+    "status": "RUNNING",
+    "checked_at_utc": "2026-12-31T22:49:21Z",
+    "artifact_downloaded": false
+  },
+  "completed_public_outputs_available": 0,
+  "strict_row_updates": 0,
+  "leader_source_audit": "evals/wave236-public-source-audit.json",
+  "submission_made": false
+}

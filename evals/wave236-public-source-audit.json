@@ -1,0 +1,172 @@
+{
+  "checked_at_utc": "2026-12-31T22:44:09Z",
+  "competition": "santa-2026",
+  "leaderboard_snapshot_command": "kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
+  "leaderboard_snapshot_file": "work/wave236-public/leaderboard-top10.raw.txt",
+  "frontier_score": 123519,
+  "scope": "Public exact-name queries for leaderboard ranks 4-10 only. No owner-name guesses, hidden/private artifacts, auth workarounds, or submissions.",
+  "ranks_4_to_10": [
+    {
+      "rank": 4,
+      "team": "Yash & Aneesh & PJ & Sato",
+      "score": 119026,
+      "submission_at_utc": "2026-12-31T03:42:59.520Z",
+      "results": {
+        "kernels": "Not found",
+        "datasets": "No datasets found",
+        "models": "No models found"
+      },
+      "exact_metadata_matches": 0,
+      "raw_files": [
+        "work/wave236-public/r4-yash-aneesh-pj-sato-kernels.txt",
+        "work/wave236-public/r4-yash-aneesh-pj-sato-datasets.txt",
+        "work/wave236-public/r4-yash-aneesh-pj-sato-models.txt"
+      ],
+      "exact_name_query_commands": [
+        "kaggle kernels list --competition santa-2026 --search 'Yash & Aneesh & PJ & Sato' --page-size 100 --format json",
+        "kaggle datasets list --search 'Yash & Aneesh & PJ & Sato' --page-size 100 --format json",
+        "kaggle models list --search 'Yash & Aneesh & PJ & Sato' --page-size 100 --format json"
+      ]
+    },
+    {
+      "rank": 5,
+      "team": "wata",
+      "score": 119117,
+      "submission_at_utc": "2026-12-23T00:51:44.350Z",
+      "results": {
+        "kernels": 2,
+        "datasets": 4,
+        "models": "No models found"
+      },
+      "exact_metadata_matches": 0,
+      "raw_files": [
+        "work/wave236-public/r5-wata-kernels.txt",
+        "work/wave236-public/r5-wata-datasets.txt",
+        "work/wave236-public/r5-wata-models.txt"
+      ],
+      "exact_name_query_commands": [
+        "kaggle kernels list --competition santa-2026 --search 'wata' --page-size 100 --format json",
+        "kaggle datasets list --search 'wata' --page-size 100 --format json",
+        "kaggle models list --search 'wata' --page-size 100 --format json"
+      ]
+    },
+    {
+      "rank": 6,
+      "team": "67",
+      "score": 119136,
+      "submission_at_utc": "2026-12-29T05:21:26.793Z",
+      "results": {
+        "kernels": 74,
+        "datasets": 20,
+        "models": 48
+      },
+      "exact_metadata_matches": 0,
+      "raw_files": [
+        "work/wave236-public/r6-67-kernels.txt",
+        "work/wave236-public/r6-67-datasets.txt",
+        "work/wave236-public/r6-67-models.txt"
+      ],
+      "exact_name_query_commands": [
+        "kaggle kernels list --competition santa-2026 --search '67' --page-size 100 --format json",
+        "kaggle datasets list --search '67' --page-size 100 --format json",
+        "kaggle models list --search '67' --page-size 100 --format json"
+      ]
+    },
+    {
+      "rank": 7,
+      "team": "fshindo",
+      "score": 119409,
+      "submission_at_utc": "2026-12-30T03:54:43.590Z",
+      "results": {
+        "kernels": "Not found",
+        "datasets": "No datasets found",
+        "models": "No models found"
+      },
+      "exact_metadata_matches": 0,
+      "raw_files": [
+        "work/wave236-public/r7-fshindo-kernels.txt",
+        "work/wave236-public/r7-fshindo-datasets.txt",
+        "work/wave236-public/r7-fshindo-models.txt"
+      ],
+      "exact_name_query_commands": [
+        "kaggle kernels list --competition santa-2026 --search 'fshindo' --page-size 100 --format json",
+        "kaggle datasets list --search 'fshindo' --page-size 100 --format json",
+        "kaggle models list --search 'fshindo' --page-size 100 --format json"
+      ]
+    },
+    {
+      "rank": 8,
+      "team": "yicheng guang",
+      "score": 119459,
+      "submission_at_utc": "2026-12-31T17:05:22.893Z",
+      "results": {
+        "kernels": "Not found",
+        "datasets": "No datasets found",
+        "models": "No models found"
+      },
+      "exact_metadata_matches": 0,
+      "raw_files": [
+        "work/wave236-public/r8-yicheng-guang-kernels.txt",
+        "work/wave236-public/r8-yicheng-guang-datasets.txt",
+        "work/wave236-public/r8-yicheng-guang-models.txt"
+      ],
+      "exact_name_query_commands": [
+        "kaggle kernels list --competition santa-2026 --search 'yicheng guang' --page-size 100 --format json",
+        "kaggle datasets list --search 'yicheng guang' --page-size 100 --format json",
+        "kaggle models list --search 'yicheng guang' --page-size 100 --format json"
+      ]
+    },
+    {
+      "rank": 9,
+      "team": "Elias-Luis-Steven-Egor-Ilmari",
+      "score": 119569,
+      "submission_at_utc": "2026-12-31T22:28:24.366Z",
+      "results": {
+        "kernels": "Not found",
+        "datasets": "No datasets found",
+        "models": "No models found"
+      },
+      "exact_metadata_matches": 0,
+      "raw_files": [
+        "work/wave236-public/r9-elias-luis-steven-egor-ilmari-kernels.txt",
+        "work/wave236-public/r9-elias-luis-steven-egor-ilmari-datasets.txt",
+        "work/wave236-public/r9-elias-luis-steven-egor-ilmari-models.txt"
+      ],
+      "exact_name_query_commands": [
+        "kaggle kernels list --competition santa-2026 --search 'Elias-Luis-Steven-Egor-Ilmari' --page-size 100 --format json",
+        "kaggle datasets list --search 'Elias-Luis-Steven-Egor-Ilmari' --page-size 100 --format json",
+        "kaggle models list --search 'Elias-Luis-Steven-Egor-Ilmari' --page-size 100 --format json"
+      ]
+    },
+    {
+      "rank": 10,
+      "team": "Tao He",
+      "score": 119600,
+      "submission_at_utc": "2026-12-31T17:00:18.373Z",
+      "results": {
+        "kernels": 8,
+        "datasets": 7,
+        "models": 5
+      },
+      "exact_metadata_matches": 0,
+      "raw_files": [
+        "work/wave236-public/r10-tao-he-kernels.txt",
+        "work/wave236-public/r10-tao-he-datasets.txt",
+        "work/wave236-public/r10-tao-he-models.txt"
+      ],
+      "exact_name_query_commands": [
+        "kaggle kernels list --competition santa-2026 --search 'Tao He' --page-size 100 --format json",
+        "kaggle datasets list --search 'Tao He' --page-size 100 --format json",
+        "kaggle models list --search 'Tao He' --page-size 100 --format json"
+      ]
+    }
+  ],
+  "result_interpretation": "Kaggle CLI search is fuzzy for short/common names. A result counted as a source only if the full listed team name exactly matched a returned author, title, or ref field. No exact metadata match was found.",
+  "public_csv_candidates_found": 0,
+  "public_csv_downloads": 0,
+  "exact_audits_performed": 0,
+  "strict_row_updates": 0,
+  "access_errors": [],
+  "submission_made": false,
+  "conclusion": "No clearly attributable public kernel, dataset, or model was surfaced for leaderboard ranks 4-10. Fuzzy metadata results for the short names wata, 67, and Tao He were unrelated to the exact team names. No candidate CSV appeared, so no download or replay was performed. Findings are limited to the public CLI query results listed above."
+}

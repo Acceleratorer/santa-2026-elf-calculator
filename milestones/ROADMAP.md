@@ -1,4 +1,14 @@
-## Current status — 2026-12-31 Wave223
+## Current status — 2026-12-31 Wave225
+
+- Exact-valid frontier: **123,521** instructions over 1,000 puzzles; SHA-256 `dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea`.
+- Submission **60779159** is COMPLETE at 123,521. Cong Lu is first at **118,087**, leaving a **5,434-instruction gap**; top 1 is not reached.
+- Four refreshed datasets and 11 available public kernel outputs produced zero strict updates. A 32-row, 30-second-per-row Triwalk v8 reheat also produced zero strict updates; full replay matched the frontier hash.
+- Cross-Window found no reusable exponent family. Staggered block scheduling lowered peaks on six of 12 high-pressure rows but saved zero instructions; a 60-second schedule-seeded Triwalk reheat also found zero strict updates.
+- Next search needs new intermediate-value construction or a different synthesis basin.
+- Exact-audit every candidate row, replay all 1,000 puzzles, and submit a new file only if the verified total improves.
+- Evidence: `evals/wave225-public-refresh-audit.json`, `evals/wave225-triwalk-v8-audit.json`, `evals/wave225-cross-window-audit.json`, `evals/wave225-staggered-schedule-audit.json`, `evals/wave225-staggered-reheat-audit.json`, `evals/submission-60779159.json`, and `logs/2026-12-31-wave225.md`.
+
+## Previous status — 2026-12-31 Wave223
 
 - Exact-valid frontier is **123,521** instructions over 1,000 puzzles; SHA-256 `dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea`.
 - Submission **60776534** is COMPLETE at 123,521 and matches exact replay. Cong Lu is first at **118,087**, leaving **5,434** instructions; **5,435** further savings are needed to pass. Top 1 is not reached.

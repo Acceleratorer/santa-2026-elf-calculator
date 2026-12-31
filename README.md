@@ -1,3 +1,23 @@
+# Wave225 — 2026-12-31 public refresh and targeted reheat
+
+The exact-valid frontier remains **123,521 instructions** over all 1,000
+puzzles. Submission **60779159** is COMPLETE at 123,521. Cong Lu leads at
+**118,087**, a **5,434-instruction gap**; top 1 has not been reached.
+
+Four newly updated datasets (4,000 rows) and 11 available kernel outputs (eight
+unique CSVs; 8,000 rows) produced zero strict row updates. Triwalk v8 searched
+the 32 longest rows and also found no strict update. Exact replay remained
+valid at 123,521 with the baseline SHA-256. Evidence:
+[`evals/wave225-public-refresh-audit.json`](evals/wave225-public-refresh-audit.json),
+[`evals/wave225-triwalk-v8-audit.json`](evals/wave225-triwalk-v8-audit.json),
+[`evals/wave225-cross-window-audit.json`](evals/wave225-cross-window-audit.json),
+[`evals/wave225-staggered-schedule-audit.json`](evals/wave225-staggered-schedule-audit.json),
+and [`logs/2026-12-31-wave225.md`](logs/2026-12-31-wave225.md). The staggered
+schedule lowered register pressure on six rows without changing their lengths;
+the schedule-seeded 60-second Triwalk reheat also found no shorter rows. The
+next gate is new intermediate-value construction. See
+[`evals/wave225-staggered-reheat-audit.json`](evals/wave225-staggered-reheat-audit.json).
+
 # Wave224 — 2026-12-31 whole-DAG LNS and resubmission
 
 The verified exact-valid frontier remains **123,521 instructions** across 1,000

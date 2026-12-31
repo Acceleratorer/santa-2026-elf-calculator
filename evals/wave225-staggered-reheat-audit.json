@@ -1,0 +1,72 @@
+{
+  "baseline_path": "work/best_now55.csv",
+  "baseline_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "baseline_score": 123521,
+  "staggered_parent_path": "work/wave141/research/staggered-merged-best-now55.csv",
+  "staggered_parent_sha256": "185b4f6c361207243b73570d1e44fd0022e5de7d0459e5b545e71a9da509e76c",
+  "candidate_path": "work\\wave225\\staggered-reheat\\candidate.csv",
+  "candidate_sha256": "3f9ecec01e7e8733615d081cd688bfa8db8fecb765acce581822442df827b6d4",
+  "candidate_rows": 6,
+  "candidate_valid_rows": 6,
+  "strict_row_updates": 0,
+  "strict_update_ids": [],
+  "panel_baseline_instructions": 1140,
+  "panel_candidate_instructions": 1140,
+  "full_replay": "skipped: no strictly shorter valid row",
+  "rows": [
+    {
+      "id": "scored_0013",
+      "valid": true,
+      "baseline_instructions": 160,
+      "staggered_parent_instructions": 160,
+      "candidate_instructions": 160,
+      "saved_vs_baseline": 0,
+      "reason": null
+    },
+    {
+      "id": "scored_0020",
+      "valid": true,
+      "baseline_instructions": 228,
+      "staggered_parent_instructions": 228,
+      "candidate_instructions": 228,
+      "saved_vs_baseline": 0,
+      "reason": null
+    },
+    {
+      "id": "scored_0043",
+      "valid": true,
+      "baseline_instructions": 200,
+      "staggered_parent_instructions": 200,
+      "candidate_instructions": 200,
+      "saved_vs_baseline": 0,
+      "reason": null
+    },
+    {
+      "id": "scored_0045",
+      "valid": true,
+      "baseline_instructions": 144,
+      "staggered_parent_instructions": 144,
+      "candidate_instructions": 144,
+      "saved_vs_baseline": 0,
+      "reason": null
+    },
+    {
+      "id": "scored_0054",
+      "valid": true,
+      "baseline_instructions": 168,
+      "staggered_parent_instructions": 168,
+      "candidate_instructions": 168,
+      "saved_vs_baseline": 0,
+      "reason": null
+    },
+    {
+      "id": "scored_0075",
+      "valid": true,
+      "baseline_instructions": 240,
+      "staggered_parent_instructions": 240,
+      "candidate_instructions": 240,
+      "saved_vs_baseline": 0,
+      "reason": null
+    }
+  ]
+}

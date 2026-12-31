@@ -1,0 +1,22 @@
+{
+  "checked_on_utc_date": "2026-12-31",
+  "method": "Existing local Triwalk v8 runner; 30 seconds per row, 4 workers",
+  "baseline_path": "work/best_now55.csv",
+  "baseline_score": 123521,
+  "baseline_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "rows": 32,
+  "targets": 992,
+  "valid_rows": 32,
+  "panel_initial_instructions": 8006,
+  "panel_candidate_instructions": 8006,
+  "strict_row_updates": 0,
+  "wall_seconds": 247.76,
+  "candidate_sha256": "507ee61758870c27e3c06bd8e0d64fb0934940935d724b3787335546c0ea3d56",
+  "merged_replay": {
+    "valid": true,
+    "score": 123521,
+    "sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+    "byte_identical_to_baseline": true
+  },
+  "raw_evidence_path": "work/wave141/triwalk/"
+}

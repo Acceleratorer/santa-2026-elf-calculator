@@ -57,6 +57,16 @@ Evidence: [`wave231-pending-kernels.json`](wave231-pending-kernels.json),
 [`wave232-early-liveness-pilot.json`](wave232-early-liveness-pilot.json),
 and [`leaderboard-refresh-20261231T2145Z.json`](leaderboard-refresh-20261231T2145Z.json).
 
+## Latest public refresh — 2026-12-31 (Wave233)
+
+Alex Rudolph's fresh completed output replayed validly at 123,519 and supplied
+zero strict row updates. The frontier remains unchanged. Ghazaros and Tony
+Meta-Port were still RUNNING at the 21:50 UTC check.
+
+Evidence: [`wave233-public-refresh-audit.json`](wave233-public-refresh-audit.json),
+[`submission-60785657.json`](submission-60785657.json), and
+[`leaderboard-refresh-20261231T2151Z.json`](leaderboard-refresh-20261231T2151Z.json).
+
 Wave229 also audited six new public output CSVs. Every candidate was valid and
 none improved 123,519. Two additional kernels had no submission CSV; one
 failed an obsolete score assertion. Tony Meta-Port remained RUNNING at the

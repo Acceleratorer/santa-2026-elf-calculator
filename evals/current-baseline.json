@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T21:45:10Z",
+  "checked_at_utc": "2026-12-31T21:51:25Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 123519,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave230-public-refresh-audit.json",
+  "latest_refresh": "evals/wave233-public-refresh-audit.json",
   "current_frontier": {
     "score": 123519,
     "output_path": "work/wave228-goodpjw/merged.csv",
@@ -22,7 +22,9 @@
       "evals/submission-60785657.json",
       "evals/leaderboard-refresh-20261231T2052Z.json",
       "evals/wave229-public-refresh-audit.json",
-      "evals/wave230-public-refresh-audit.json"
+      "evals/wave230-public-refresh-audit.json",
+      "evals/wave233-public-refresh-audit.json",
+      "evals/leaderboard-refresh-20261231T2151Z.json"
     ]
   },
   "latest_submission": {
@@ -58,8 +60,8 @@
     "verified_gap": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T2145Z.json",
-    "checked_at_utc": "2026-12-31T21:45:10Z",
+    "record": "evals/leaderboard-refresh-20261231T2151Z.json",
+    "checked_at_utc": "2026-12-31T21:51:25Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [
@@ -5603,6 +5605,24 @@
     "candidate_trials": 0,
     "instructions_saved": 0,
     "runtime_seconds": 9.3515,
+    "frontier_submission_id": "60785657",
+    "top1_reached": false,
+    "verified_gap_to_top1": 5432,
+    "instructions_needed_to_pass": 5433
+  },
+  "latest_wave233": {
+    "public_refresh": "evals/wave233-public-refresh-audit.json",
+    "leaderboard": "evals/leaderboard-refresh-20261231T2151Z.json",
+    "score": 123519,
+    "strict_row_updates": 0,
+    "instructions_saved": 0,
+    "valid": true,
+    "candidate_files": 1,
+    "candidate_kernel": "alexchilton/rudolph-the-red-nosed-register-allocator",
+    "pending_kernels_at_check": [
+      "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
+      "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port"
+    ],
     "frontier_submission_id": "60785657",
     "top1_reached": false,
     "verified_gap_to_top1": 5432,

@@ -1,0 +1,26 @@
+{
+  "wave": 233,
+  "checked_at_utc": "2026-12-31T21:50:37Z",
+  "competition": "santa-2026",
+  "frontier_path": "work/wave228-goodpjw/merged.csv",
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "frontier_score": 123519,
+  "unique_candidate_files": 1,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "candidate": {
+    "kernel": "alexchilton/rudolph-the-red-nosed-register-allocator",
+    "run_at_utc": "2026-12-31T21:30:44.957Z",
+    "path": "work/wave233-public/alex-rudolph/submission.csv",
+    "score": 123519,
+    "valid": true,
+    "sha256": "9f1bd6f9228e70acbc1e60ef508b95e5e6d8914061aa776ee42243e25a19737b"
+  },
+  "replay": {
+    "valid": true,
+    "score": 123519,
+    "output_path": "work/wave233-public/merged.csv",
+    "output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358"
+  },
+  "submission_made": false
+}

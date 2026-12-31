@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-31T20:24:32Z",
+  "pending": [
+    {
+      "kernel": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
+      "status": "KernelWorkerStatus.RUNNING",
+      "last_run_time_utc": "2026-12-31T19:05:20.160000Z",
+      "output_available": false
+    }
+  ],
+  "completed_recent_outputs": [
+    {"kernel": "alexchilton/rudolph-the-red-nosed-register-allocator", "status": "COMPLETE", "audit": "evals/wave226-alex-rudolph-late-audit.json"},
+    {"kernel": "ghazarosbarseghyan91/santa-2026-error-chunk-merge", "status": "COMPLETE", "audit": "evals/wave226-ghazaros-error-chunk-audit.json"}
+  ]
+}

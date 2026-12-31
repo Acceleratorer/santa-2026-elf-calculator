@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-31T20:12:19Z",
+  "surface": "Kaggle CLI public search",
+  "queries": [
+    {"surface": "datasets", "term": "118087", "results": 0},
+    {"surface": "datasets", "term": "118,087", "results": 0},
+    {"surface": "datasets", "term": "118088", "results": 0},
+    {"surface": "datasets", "term": "Cong Lu", "results": 1, "relevant_santa_results": 0},
+    {"surface": "datasets", "term": "top 1", "results": 20, "relevant_santa_results": 1},
+    {"surface": "competition kernels", "term": "118087", "results": 2},
+    {"surface": "competition kernels", "term": "118,087", "results": 3},
+    {"surface": "competition kernels", "term": "118088", "results": 0},
+    {"surface": "competition kernels", "term": "Cong Lu", "results": 0},
+    {"surface": "competition kernels", "term": "top 1", "results": 100}
+  ],
+  "leader_team": {
+    "team_id": 17592424,
+    "public_submission_id": 60665089,
+    "public_score": 118087,
+    "download_result": "403 Forbidden; access denied by Kaggle"
+  },
+  "new_public_candidate": {
+    "kernel": "zikuanqi/santa-2026-latest-solution-123769-walkthrough",
+    "status": "COMPLETE",
+    "output_path": "tmp/wave226-topscore-sweep/kernels/zikuanqi/submission.csv",
+    "candidate_sha256": "090bccc615783a2f1ea41c8f657acb573df6eaf2a2200bb00cab1009e55c4fd8",
+    "rows_scanned": 1000,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0,
+    "frontier_score": 123521,
+    "merged_score": 123521,
+    "merged_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+    "audit_path": "tmp/wave226-topscore-sweep/kernels/zikuanqi/audit.json"
+  },
+  "other_candidate_checks": [
+    {
+      "kernel": "s00u7a/how-to-hit-123-573-public-verified-lab",
+      "status": "COMPLETE",
+      "output": "Only a run log; no id,program CSV was produced",
+      "note": "Notebook demonstrates a constructive CH16/20/24 generator on 30 puzzles, not a complete candidate portfolio."
+    },
+    {
+      "kernel": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+      "note": "Existing public artifacts were already present under tmp/live-frontier-20261231/lucifer."
+    },
+    {
+      "kernel": "bytetraveller/santa-2026-123528-verified-frontier",
+      "note": "Already included in the Wave226 value-diverse seed portfolio audit."
+    }
+  ],
+  "raw_query_files": [
+    "tmp/wave226-topscore-sweep/datasets-118087.json",
+    "tmp/wave226-topscore-sweep/datasets-118087-comma.json",
+    "tmp/wave226-topscore-sweep/datasets-118088.json",
+    "tmp/wave226-topscore-sweep/datasets-cong-lu.json",
+    "tmp/wave226-topscore-sweep/datasets-top-1.json",
+    "tmp/wave226-topscore-sweep/kernels-118087.json",
+    "tmp/wave226-topscore-sweep/kernels-118087-comma.json",
+    "tmp/wave226-topscore-sweep/kernels-118088.json",
+    "tmp/wave226-topscore-sweep/kernels-cong-lu.json",
+    "tmp/wave226-topscore-sweep/kernels-top-1.json",
+    "tmp/wave226-topscore-sweep/team-17592424.json"
+  ]
+}

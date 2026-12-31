@@ -1,0 +1,399 @@
+{
+  "method": "target-directed exact two-step target producer using one new intermediate from live DAG values",
+  "baseline_path": "work/best_now55.csv",
+  "baseline_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "baseline_score": 123521,
+  "panel_rule": "50 longest baseline rows",
+  "panel_rows": 50,
+  "targets_with_private_cone_gt_2": 916,
+  "target_forms_checked": 77493,
+  "positive_upper_bound_candidates": 0,
+  "candidates_compiled": 0,
+  "strict_row_updates": 0,
+  "updates": [],
+  "skipped_targets": [
+    {
+      "id": "scored_0183",
+      "target": 850415786320126751,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0051",
+      "target": 453676246745742979,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0051",
+      "target": 571623243692871742,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0051",
+      "target": 226265913156611355,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0744",
+      "target": 571248920059665285,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0269",
+      "target": 482085575102425587,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0269",
+      "target": 760440381691223768,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0450",
+      "target": 125712837697299543,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0774",
+      "target": 298275893539677441,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0258",
+      "target": 265700822845903460,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0258",
+      "target": 455604973163374049,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0058",
+      "target": 314257163380927884,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0058",
+      "target": 331695508461335992,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0067",
+      "target": 265213381909140548,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0067",
+      "target": 158523173164699457,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0067",
+      "target": 438309013665177942,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0067",
+      "target": 132517994221500343,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0067",
+      "target": 144347483442797747,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0780",
+      "target": 635817712856864166,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0771",
+      "target": 170968698810679166,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0655",
+      "target": 854531020934423576,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0992",
+      "target": 162116527294357111,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0470",
+      "target": 281385352132160521,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0581",
+      "target": 278459913996016059,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0636",
+      "target": 231678514788963255,
+      "reason": "no safe temporary register"
+    },
+    {
+      "id": "scored_0636",
+      "target": 497454467861617178,
+      "reason": "no safe temporary register"
+    }
+  ],
+  "elapsed_seconds": 4.68,
+  "panel_programs": [
+    {
+      "id": "scored_0183",
+      "baseline_instructions": 264,
+      "candidate_instructions": 264
+    },
+    {
+      "id": "scored_0218",
+      "baseline_instructions": 260,
+      "candidate_instructions": 260
+    },
+    {
+      "id": "scored_0051",
+      "baseline_instructions": 259,
+      "candidate_instructions": 259
+    },
+    {
+      "id": "scored_0069",
+      "baseline_instructions": 259,
+      "candidate_instructions": 259
+    },
+    {
+      "id": "scored_0744",
+      "baseline_instructions": 257,
+      "candidate_instructions": 257
+    },
+    {
+      "id": "scored_0269",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256
+    },
+    {
+      "id": "scored_0321",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256
+    },
+    {
+      "id": "scored_0405",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256
+    },
+    {
+      "id": "scored_0450",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256
+    },
+    {
+      "id": "scored_0729",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256
+    },
+    {
+      "id": "scored_0774",
+      "baseline_instructions": 256,
+      "candidate_instructions": 256
+    },
+    {
+      "id": "scored_0255",
+      "baseline_instructions": 255,
+      "candidate_instructions": 255
+    },
+    {
+      "id": "scored_0258",
+      "baseline_instructions": 254,
+      "candidate_instructions": 254
+    },
+    {
+      "id": "scored_0168",
+      "baseline_instructions": 253,
+      "candidate_instructions": 253
+    },
+    {
+      "id": "scored_0129",
+      "baseline_instructions": 252,
+      "candidate_instructions": 252
+    },
+    {
+      "id": "scored_0982",
+      "baseline_instructions": 252,
+      "candidate_instructions": 252
+    },
+    {
+      "id": "scored_0610",
+      "baseline_instructions": 249,
+      "candidate_instructions": 249
+    },
+    {
+      "id": "scored_0370",
+      "baseline_instructions": 248,
+      "candidate_instructions": 248
+    },
+    {
+      "id": "scored_0762",
+      "baseline_instructions": 248,
+      "candidate_instructions": 248
+    },
+    {
+      "id": "scored_0638",
+      "baseline_instructions": 247,
+      "candidate_instructions": 247
+    },
+    {
+      "id": "scored_0058",
+      "baseline_instructions": 245,
+      "candidate_instructions": 245
+    },
+    {
+      "id": "scored_0067",
+      "baseline_instructions": 245,
+      "candidate_instructions": 245
+    },
+    {
+      "id": "scored_0682",
+      "baseline_instructions": 245,
+      "candidate_instructions": 245
+    },
+    {
+      "id": "scored_0690",
+      "baseline_instructions": 245,
+      "candidate_instructions": 245
+    },
+    {
+      "id": "scored_0146",
+      "baseline_instructions": 243,
+      "candidate_instructions": 243
+    },
+    {
+      "id": "scored_0306",
+      "baseline_instructions": 243,
+      "candidate_instructions": 243
+    },
+    {
+      "id": "scored_0780",
+      "baseline_instructions": 243,
+      "candidate_instructions": 243
+    },
+    {
+      "id": "scored_0612",
+      "baseline_instructions": 242,
+      "candidate_instructions": 242
+    },
+    {
+      "id": "scored_0279",
+      "baseline_instructions": 241,
+      "candidate_instructions": 241
+    },
+    {
+      "id": "scored_0771",
+      "baseline_instructions": 241,
+      "candidate_instructions": 241
+    },
+    {
+      "id": "scored_0075",
+      "baseline_instructions": 240,
+      "candidate_instructions": 240
+    },
+    {
+      "id": "scored_0844",
+      "baseline_instructions": 240,
+      "candidate_instructions": 240
+    },
+    {
+      "id": "scored_0655",
+      "baseline_instructions": 239,
+      "candidate_instructions": 239
+    },
+    {
+      "id": "scored_0992",
+      "baseline_instructions": 239,
+      "candidate_instructions": 239
+    },
+    {
+      "id": "scored_0060",
+      "baseline_instructions": 238,
+      "candidate_instructions": 238
+    },
+    {
+      "id": "scored_0249",
+      "baseline_instructions": 238,
+      "candidate_instructions": 238
+    },
+    {
+      "id": "scored_0470",
+      "baseline_instructions": 237,
+      "candidate_instructions": 237
+    },
+    {
+      "id": "scored_0728",
+      "baseline_instructions": 237,
+      "candidate_instructions": 237
+    },
+    {
+      "id": "scored_0581",
+      "baseline_instructions": 236,
+      "candidate_instructions": 236
+    },
+    {
+      "id": "scored_0719",
+      "baseline_instructions": 235,
+      "candidate_instructions": 235
+    },
+    {
+      "id": "scored_0636",
+      "baseline_instructions": 234,
+      "candidate_instructions": 234
+    },
+    {
+      "id": "scored_0094",
+      "baseline_instructions": 233,
+      "candidate_instructions": 233
+    },
+    {
+      "id": "scored_0163",
+      "baseline_instructions": 233,
+      "candidate_instructions": 233
+    },
+    {
+      "id": "scored_0031",
+      "baseline_instructions": 232,
+      "candidate_instructions": 232
+    },
+    {
+      "id": "scored_0312",
+      "baseline_instructions": 232,
+      "candidate_instructions": 232
+    },
+    {
+      "id": "scored_0848",
+      "baseline_instructions": 232,
+      "candidate_instructions": 232
+    },
+    {
+      "id": "scored_0331",
+      "baseline_instructions": 230,
+      "candidate_instructions": 230
+    },
+    {
+      "id": "scored_0808",
+      "baseline_instructions": 230,
+      "candidate_instructions": 230
+    },
+    {
+      "id": "scored_0087",
+      "baseline_instructions": 229,
+      "candidate_instructions": 229
+    },
+    {
+      "id": "scored_0107",
+      "baseline_instructions": 229,
+      "candidate_instructions": 229
+    }
+  ]
+}

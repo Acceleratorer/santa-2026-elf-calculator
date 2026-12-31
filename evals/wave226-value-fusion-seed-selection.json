@@ -1,0 +1,598 @@
+{
+  "method": "value-diverse exact-valid seed selection from public portfolio variants",
+  "baseline_path": "work\\best_now55.csv",
+  "baseline_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "baseline_score": 123521,
+  "panel_rule": "50 longest incumbent programs",
+  "panel_rows": 50,
+  "candidate_sources": [
+    {
+      "path": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\georgy\\submission.csv",
+      "sha256": "f3f15a2df52d0cec0b0db0e42b6b2fe5cf3bac9c3bfadc84283362d12a948b5f"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\ghazaros\\best.csv",
+      "sha256": "bc2954ec941b125ab1d70fd7d691ef0cbb9a473d1f1d20b4a0b180837a4e7304"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\goodpjw\\our_programs.csv",
+      "sha256": "134198f33a4c120ff958dee79c43c1efc8fc0cc574c8fe10d56d53ad0360b36e"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\goodpjw\\public_frontier.csv",
+      "sha256": "650001614e9e6d809d599185bdece6803b7fe83fff38730890e0f2329f7b8ae0"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\adil2step\\submission.csv",
+      "sha256": "85c339cffbb182034e48fd795975b0c41acb10fd6b03d5d0ec0099699c73b52e"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\akib\\submission.csv",
+      "sha256": "1c31620fde97326bfab5c218f7d484dfab96760aa5f058d50c6f48ea83f4d1e5"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\alex\\submission.csv",
+      "sha256": "e2bc35a1be832db355448148ab70bbafb890ccdf8336aa53bc7970b2003187f1"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\bytetraveller\\submission.csv",
+      "sha256": "9c47a7d46bb2a964a5685aa026d65a7cf89b601be492d1d6b787da1b682048f6"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\dennis\\submission.csv",
+      "sha256": "ebcc222937f625b792e79d8b6b7d5aad89ee365f2efa68e93619d5d5890b9981"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\farshid\\submission.csv",
+      "sha256": "c5a6b1b002b9a0060f268f3042cd6bb93308d845a3490f20073ebc80aa7263c7"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\gamerd\\submission.csv",
+      "sha256": "bfd3db00dd6e23ab648efec126b4d91699042885f5e0594b58e2a0dcc04c6ab3"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\ghazaros\\submission.csv",
+      "sha256": "52e6cceff22ab855b3bc8e1b07f63aed60eab59551f44fdee087c7b81cbd9ff2"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\hazard\\submission.csv",
+      "sha256": "b3c63cc6b4d53545fd0c7765bb34117ea4302091a0c6288bf2dcae6611b1ae46"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\leo\\submission.csv",
+      "sha256": "c705551b7194bebe4766a73e7e8fd96b65a99191faf5c5d40650bf94fc944da4"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\lucifer\\submission.csv",
+      "sha256": "279a824b6b13d26358bfaab645273609118c7bba995fdeaaa45c6f1f3dce5478"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\omralinov\\submission.csv",
+      "sha256": "876d974e14e744431f695a13e3639128a52f3a56830953fdbdb5ea7d471fa842"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\ozertuu_kernel\\submission.csv",
+      "sha256": "dc6bd066674ee45e7bacc0590e8ab3db1fcd65d4e869c13abca702e8f661b83b"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\prvsiyan_kernel\\submission.csv",
+      "sha256": "9cd4c0530307ce02d07a76403e8cbaacd91fd780cde90e71b621022ba45002e2"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\sefa_hyperwalk\\submission.csv",
+      "sha256": "7d0a9ff5f36e3deb8b5b4ab4ee4f368cdbdb2aeb3d3974e445c0d67edd9303bd"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\kernels\\yoiko\\submission.csv",
+      "sha256": "db9a306111c85cb25445ffc633fcebed49a9cbc716fd8080083767625651999c"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\liyouyi\\submission.csv",
+      "sha256": "05e0f208cd8bee32b07961791a867e46cb3cd4038c7fad9d686e542bc688d920"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\merged-all.csv",
+      "sha256": "da0fc374eae0f900e9c3329580c32deb6e5797ca7832b38691253518930d2072"
+    },
+    {
+      "path": "tmp\\live-frontier-20261231\\prvsiyan\\own_finds.csv",
+      "sha256": "cb17dc72a9ee614577b00293248aa93c44fc629c428bfff08e3ab00ddc64dc21"
+    },
+    {
+      "path": "tmp\\wave225-kernels\\akib-value-fusion\\submission.csv",
+      "sha256": "7661e6a09d4a4a101e5ad0e17ce8491f75f4ae8b53040c8d58696d715ac27cd4"
+    },
+    {
+      "path": "tmp\\wave225-kernels\\banany-triwalk\\submission.csv",
+      "sha256": "5d312c8be8b3f8c59de65e7d074820f6d5ec8c283b804302226f62d106373bc3"
+    },
+    {
+      "path": "tmp\\wave225-kernels\\gamer-triwalk\\submission.csv",
+      "sha256": "ab03d8061593e8c1b84761ce9e0ca6886018e6c0cb63fdffb71d39db5847721f"
+    },
+    {
+      "path": "tmp\\wave225-kernels\\ghaz-deep\\submission.csv",
+      "sha256": "7ada8b224d733b7c618789f75d7a38ab1d2b6e8a15a2531bec977af0b1899884"
+    },
+    {
+      "path": "tmp\\wave225-kernels\\ghaz-error-chunk\\submission.csv",
+      "sha256": "f37f04f72060138685ca69ac288d5edffbe4a1583f406c03185c64211ff5c4d1"
+    },
+    {
+      "path": "tmp\\wave225-kernels\\jaki-portfolio\\submission.csv",
+      "sha256": "f8f50bdd296613e0aaba471e76506d6c967bf21ba3a9d11054cee7f77a0fef6f"
+    },
+    {
+      "path": "tmp\\wave225-kernels\\leo-cut-regrow\\submission.csv",
+      "sha256": "c0fc6863ad130bf4dc825547cc41c14faa842a2be9b4fb2360710ef39462faa5"
+    },
+    {
+      "path": "tmp\\wave226-public-refresh-late\\datasets\\ghazaros-program-pool\\best.csv",
+      "sha256": "f6073ee06f7f529dced47a55402f2d6a16c3a0b6170d690d6488967b01d50a41"
+    },
+    {
+      "path": "tmp\\wave226-public-refresh-late\\kernels\\prvsiyan-late\\submission.csv",
+      "sha256": "aea11bce13ee47cd5af4f57b28f0266b567161c992b62e90fb452993c076ff13"
+    }
+  ],
+  "counts": {
+    "candidate_portfolios": 34,
+    "candidate_files_considered": 54,
+    "source_rows_validated": 161,
+    "valid_alternative_rows": 161,
+    "rows_with_novel_intermediate_values": 44
+  },
+  "selected_rows": [
+    {
+      "id": "scored_0183",
+      "baseline_instructions": 264,
+      "seed_instructions": 264,
+      "novel_intermediate_values": 13,
+      "shared_intermediate_values": 252,
+      "union_intermediate_values": 278,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0218",
+      "baseline_instructions": 260,
+      "seed_instructions": 260,
+      "novel_intermediate_values": 14,
+      "shared_intermediate_values": 247,
+      "union_intermediate_values": 275,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0051",
+      "baseline_instructions": 259,
+      "seed_instructions": 259,
+      "novel_intermediate_values": 6,
+      "shared_intermediate_values": 254,
+      "union_intermediate_values": 266,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0069",
+      "baseline_instructions": 259,
+      "seed_instructions": 259,
+      "novel_intermediate_values": 1,
+      "shared_intermediate_values": 262,
+      "union_intermediate_values": 264,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0744",
+      "baseline_instructions": 257,
+      "seed_instructions": 257,
+      "novel_intermediate_values": 15,
+      "shared_intermediate_values": 245,
+      "union_intermediate_values": 275,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0269",
+      "baseline_instructions": 256,
+      "seed_instructions": 256,
+      "novel_intermediate_values": 3,
+      "shared_intermediate_values": 256,
+      "union_intermediate_values": 262,
+      "source": "tmp\\live-frontier-20261231\\ghazaros\\best.csv",
+      "source_sha256": "bc2954ec941b125ab1d70fd7d691ef0cbb9a473d1f1d20b4a0b180837a4e7304"
+    },
+    {
+      "id": "scored_0321",
+      "baseline_instructions": 256,
+      "seed_instructions": 256,
+      "novel_intermediate_values": 18,
+      "shared_intermediate_values": 242,
+      "union_intermediate_values": 278,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0405",
+      "baseline_instructions": 256,
+      "seed_instructions": 256,
+      "novel_intermediate_values": 3,
+      "shared_intermediate_values": 254,
+      "union_intermediate_values": 260,
+      "source": "tmp\\live-frontier-20261231\\ghazaros\\best.csv",
+      "source_sha256": "bc2954ec941b125ab1d70fd7d691ef0cbb9a473d1f1d20b4a0b180837a4e7304"
+    },
+    {
+      "id": "scored_0729",
+      "baseline_instructions": 256,
+      "seed_instructions": 256,
+      "novel_intermediate_values": 12,
+      "shared_intermediate_values": 246,
+      "union_intermediate_values": 270,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0774",
+      "baseline_instructions": 256,
+      "seed_instructions": 256,
+      "novel_intermediate_values": 2,
+      "shared_intermediate_values": 257,
+      "union_intermediate_values": 261,
+      "source": "tmp\\live-frontier-20261231\\ghazaros\\best.csv",
+      "source_sha256": "bc2954ec941b125ab1d70fd7d691ef0cbb9a473d1f1d20b4a0b180837a4e7304"
+    },
+    {
+      "id": "scored_0255",
+      "baseline_instructions": 255,
+      "seed_instructions": 255,
+      "novel_intermediate_values": 11,
+      "shared_intermediate_values": 249,
+      "union_intermediate_values": 271,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0258",
+      "baseline_instructions": 254,
+      "seed_instructions": 255,
+      "novel_intermediate_values": 8,
+      "shared_intermediate_values": 249,
+      "union_intermediate_values": 264,
+      "source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "id": "scored_0168",
+      "baseline_instructions": 253,
+      "seed_instructions": 253,
+      "novel_intermediate_values": 2,
+      "shared_intermediate_values": 253,
+      "union_intermediate_values": 257,
+      "source": "tmp\\live-frontier-20261231\\ghazaros\\best.csv",
+      "source_sha256": "bc2954ec941b125ab1d70fd7d691ef0cbb9a473d1f1d20b4a0b180837a4e7304"
+    },
+    {
+      "id": "scored_0129",
+      "baseline_instructions": 252,
+      "seed_instructions": 252,
+      "novel_intermediate_values": 1,
+      "shared_intermediate_values": 257,
+      "union_intermediate_values": 259,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0982",
+      "baseline_instructions": 252,
+      "seed_instructions": 252,
+      "novel_intermediate_values": 15,
+      "shared_intermediate_values": 238,
+      "union_intermediate_values": 268,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0610",
+      "baseline_instructions": 249,
+      "seed_instructions": 249,
+      "novel_intermediate_values": 3,
+      "shared_intermediate_values": 248,
+      "union_intermediate_values": 254,
+      "source": "tmp\\live-frontier-20261231\\kernels\\adil2step\\submission.csv",
+      "source_sha256": "85c339cffbb182034e48fd795975b0c41acb10fd6b03d5d0ec0099699c73b52e"
+    },
+    {
+      "id": "scored_0370",
+      "baseline_instructions": 248,
+      "seed_instructions": 248,
+      "novel_intermediate_values": 2,
+      "shared_intermediate_values": 252,
+      "union_intermediate_values": 256,
+      "source": "tmp\\live-frontier-20261231\\ghazaros\\best.csv",
+      "source_sha256": "bc2954ec941b125ab1d70fd7d691ef0cbb9a473d1f1d20b4a0b180837a4e7304"
+    },
+    {
+      "id": "scored_0762",
+      "baseline_instructions": 248,
+      "seed_instructions": 248,
+      "novel_intermediate_values": 15,
+      "shared_intermediate_values": 235,
+      "union_intermediate_values": 265,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0638",
+      "baseline_instructions": 247,
+      "seed_instructions": 247,
+      "novel_intermediate_values": 11,
+      "shared_intermediate_values": 240,
+      "union_intermediate_values": 262,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0058",
+      "baseline_instructions": 245,
+      "seed_instructions": 246,
+      "novel_intermediate_values": 19,
+      "shared_intermediate_values": 232,
+      "union_intermediate_values": 269,
+      "source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "id": "scored_0067",
+      "baseline_instructions": 245,
+      "seed_instructions": 246,
+      "novel_intermediate_values": 17,
+      "shared_intermediate_values": 232,
+      "union_intermediate_values": 265,
+      "source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "id": "scored_0682",
+      "baseline_instructions": 245,
+      "seed_instructions": 245,
+      "novel_intermediate_values": 20,
+      "shared_intermediate_values": 231,
+      "union_intermediate_values": 271,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0690",
+      "baseline_instructions": 245,
+      "seed_instructions": 245,
+      "novel_intermediate_values": 10,
+      "shared_intermediate_values": 237,
+      "union_intermediate_values": 257,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0146",
+      "baseline_instructions": 243,
+      "seed_instructions": 244,
+      "novel_intermediate_values": 24,
+      "shared_intermediate_values": 224,
+      "union_intermediate_values": 271,
+      "source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "id": "scored_0612",
+      "baseline_instructions": 242,
+      "seed_instructions": 242,
+      "novel_intermediate_values": 9,
+      "shared_intermediate_values": 237,
+      "union_intermediate_values": 255,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0279",
+      "baseline_instructions": 241,
+      "seed_instructions": 241,
+      "novel_intermediate_values": 11,
+      "shared_intermediate_values": 234,
+      "union_intermediate_values": 256,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0771",
+      "baseline_instructions": 241,
+      "seed_instructions": 241,
+      "novel_intermediate_values": 3,
+      "shared_intermediate_values": 244,
+      "union_intermediate_values": 250,
+      "source": "tmp\\live-frontier-20261231\\ghazaros\\best.csv",
+      "source_sha256": "bc2954ec941b125ab1d70fd7d691ef0cbb9a473d1f1d20b4a0b180837a4e7304"
+    },
+    {
+      "id": "scored_0844",
+      "baseline_instructions": 240,
+      "seed_instructions": 240,
+      "novel_intermediate_values": 9,
+      "shared_intermediate_values": 234,
+      "union_intermediate_values": 252,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0655",
+      "baseline_instructions": 239,
+      "seed_instructions": 239,
+      "novel_intermediate_values": 15,
+      "shared_intermediate_values": 229,
+      "union_intermediate_values": 259,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0992",
+      "baseline_instructions": 239,
+      "seed_instructions": 239,
+      "novel_intermediate_values": 9,
+      "shared_intermediate_values": 235,
+      "union_intermediate_values": 253,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0060",
+      "baseline_instructions": 238,
+      "seed_instructions": 238,
+      "novel_intermediate_values": 17,
+      "shared_intermediate_values": 223,
+      "union_intermediate_values": 257,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0249",
+      "baseline_instructions": 238,
+      "seed_instructions": 238,
+      "novel_intermediate_values": 14,
+      "shared_intermediate_values": 230,
+      "union_intermediate_values": 258,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0470",
+      "baseline_instructions": 237,
+      "seed_instructions": 237,
+      "novel_intermediate_values": 13,
+      "shared_intermediate_values": 228,
+      "union_intermediate_values": 254,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0728",
+      "baseline_instructions": 237,
+      "seed_instructions": 237,
+      "novel_intermediate_values": 13,
+      "shared_intermediate_values": 226,
+      "union_intermediate_values": 252,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0581",
+      "baseline_instructions": 236,
+      "seed_instructions": 236,
+      "novel_intermediate_values": 12,
+      "shared_intermediate_values": 228,
+      "union_intermediate_values": 252,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0719",
+      "baseline_instructions": 235,
+      "seed_instructions": 235,
+      "novel_intermediate_values": 12,
+      "shared_intermediate_values": 228,
+      "union_intermediate_values": 252,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0636",
+      "baseline_instructions": 234,
+      "seed_instructions": 234,
+      "novel_intermediate_values": 3,
+      "shared_intermediate_values": 236,
+      "union_intermediate_values": 242,
+      "source": "tmp\\live-frontier-20261231\\ghazaros\\best.csv",
+      "source_sha256": "bc2954ec941b125ab1d70fd7d691ef0cbb9a473d1f1d20b4a0b180837a4e7304"
+    },
+    {
+      "id": "scored_0094",
+      "baseline_instructions": 233,
+      "seed_instructions": 233,
+      "novel_intermediate_values": 13,
+      "shared_intermediate_values": 225,
+      "union_intermediate_values": 251,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0163",
+      "baseline_instructions": 233,
+      "seed_instructions": 233,
+      "novel_intermediate_values": 1,
+      "shared_intermediate_values": 237,
+      "union_intermediate_values": 239,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0031",
+      "baseline_instructions": 232,
+      "seed_instructions": 232,
+      "novel_intermediate_values": 12,
+      "shared_intermediate_values": 224,
+      "union_intermediate_values": 248,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0848",
+      "baseline_instructions": 232,
+      "seed_instructions": 232,
+      "novel_intermediate_values": 11,
+      "shared_intermediate_values": 222,
+      "union_intermediate_values": 244,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0808",
+      "baseline_instructions": 230,
+      "seed_instructions": 230,
+      "novel_intermediate_values": 12,
+      "shared_intermediate_values": 220,
+      "union_intermediate_values": 244,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0087",
+      "baseline_instructions": 229,
+      "seed_instructions": 229,
+      "novel_intermediate_values": 9,
+      "shared_intermediate_values": 224,
+      "union_intermediate_values": 242,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "id": "scored_0107",
+      "baseline_instructions": 229,
+      "seed_instructions": 229,
+      "novel_intermediate_values": 11,
+      "shared_intermediate_values": 222,
+      "union_intermediate_values": 244,
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    }
+  ],
+  "seed_path": "tmp\\wave226-value-fusion\\seed.csv",
+  "seed_sha256": "15e963073619ad891e5c2db4543c4ae05385871b7e53b46ffe5720dfaa440c1a",
+  "seed_score": 123525
+}

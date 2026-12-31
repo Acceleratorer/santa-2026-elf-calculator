@@ -1,0 +1,53 @@
+{
+  "method": "fresh-mover Triwalk reheat from exact-valid value-diverse public alternatives",
+  "baseline_path": "work\\best_now55.csv",
+  "baseline_score": 123521,
+  "baseline_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "ids": [
+    "scored_0622",
+    "scored_0836",
+    "scored_0587"
+  ],
+  "candidate_portfolios_checked": 34,
+  "selected_seeds": [
+    {
+      "source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "instructions": 151,
+      "novel_intermediate_values": 87,
+      "shared_intermediate_values": 69,
+      "union_intermediate_values": 240,
+      "edit_distance_proxy": 149,
+      "id": "scored_0622",
+      "baseline_instructions": 148,
+      "seed_type": "public exact-valid value-diverse alternative"
+    },
+    {
+      "source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "instructions": 171,
+      "novel_intermediate_values": 97,
+      "shared_intermediate_values": 76,
+      "union_intermediate_values": 266,
+      "edit_distance_proxy": 169,
+      "id": "scored_0836",
+      "baseline_instructions": 167,
+      "seed_type": "public exact-valid value-diverse alternative"
+    },
+    {
+      "source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375",
+      "instructions": 137,
+      "novel_intermediate_values": 107,
+      "shared_intermediate_values": 34,
+      "union_intermediate_values": 247,
+      "edit_distance_proxy": 137,
+      "id": "scored_0587",
+      "baseline_instructions": 136,
+      "seed_type": "public exact-valid value-diverse alternative"
+    }
+  ],
+  "seed_portfolio_path": "tmp\\wave226-fresh-movers\\seed.csv",
+  "seed_portfolio_score": 123529,
+  "seed_portfolio_sha256": "8e60e8136bb5ef22ae53a04f5828554c178b244be0040755b653a57f87be596c"
+}

@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-31T20:04:56Z",
+  "method": "value-diverse seed selection from exact-valid public portfolio variants, followed by native Triwalk",
+  "baseline_path": "work/best_now55.csv",
+  "baseline_score": 123521,
+  "baseline_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "candidate_files_considered": 54,
+  "candidate_portfolios_deduplicated": 34,
+  "valid_alternative_rows": 161,
+  "rows_with_novel_intermediate_values": 44,
+  "seed_score": 123525,
+  "seed_delta": 4,
+  "seed_sha256": "15e963073619ad891e5c2db4543c4ae05385871b7e53b46ffe5720dfaa440c1a",
+  "panel_rows": 50,
+  "seconds_per_row": 60,
+  "workers": 4,
+  "strict_row_updates": 0,
+  "merged_replay_valid": true,
+  "merged_score": 123521,
+  "merged_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "fresh_mover_reheat": {
+    "merged_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+    "seconds_per_row": 60,
+    "workers": 3,
+    "ids": [
+      "scored_0622",
+      "scored_0836",
+      "scored_0587"
+    ],
+    "merged_score": 123521,
+    "strict_row_updates": 0
+  },
+  "seed_selection_path": "evals/wave226-value-fusion-seed-selection.json",
+  "fresh_mover_seed_path": "evals/wave226-fresh-mover-seeds.json",
+  "fresh_mover_audit_path": "evals/wave226-fresh-movers.json",
+  "raw_audit_path": "evals/wave226-value-fusion-audit.json"
+}

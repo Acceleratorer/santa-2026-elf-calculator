@@ -1,4 +1,13 @@
-## Current status — 2026-12-31 Wave225
+## Current status — 2026-12-31 Wave226
+
+- Exact-valid frontier: **123,521** across 1,000 puzzles; SHA-256 `dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea`.
+- Submission **60784564** is COMPLETE at 123,521. Cong Lu leads at **118,087**, leaving a **5,434-instruction gap**; 5,435 further savings are needed to pass. Top 1 is not reached.
+- Wave226 public refreshes, the top-score search, 77,493 target forms, 980 logged backward-beam jobs, and three value-diverse Triwalk passes found zero strict row updates.
+- Cong Lu's listed public submission 60665089 returned 403 on download. Tony Meta-Port remained RUNNING at the 20:24 UTC check.
+- Next: construct genuinely new shared intermediate values and use exact row validation plus full 1,000-row replay before submitting.
+- Evidence: `evals/submission-60784564.json`, `evals/wave226-*.json`, and `logs/2026-12-31-wave226.md`.
+
+## Previous status — 2026-12-31 Wave225
 
 - Exact-valid frontier: **123,521** instructions over 1,000 puzzles; SHA-256 `dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea`.
 - Submission **60779159** is COMPLETE at 123,521. Cong Lu is first at **118,087**, leaving a **5,434-instruction gap**; top 1 is not reached.

@@ -1,0 +1,31 @@
+{
+  "wave": 223,
+  "method": "cold StructSolver v5 construction: atom-DAG, rational/target hubs, shifted factor trees, and bank beams",
+  "baseline": "work/best_now53.csv",
+  "baseline_score": 123525,
+  "baseline_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "rows": [
+    {
+      "id": "scored_0069",
+      "baseline_instructions": 259,
+      "candidate_instructions": 411,
+      "candidate_valid": true
+    },
+    {
+      "id": "scored_0218",
+      "baseline_instructions": 260,
+      "candidate_instructions": 432,
+      "candidate_valid": true
+    }
+  ],
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "merged_score": 123525,
+  "merged_valid": true,
+  "exact_replay_puzzles": 1000,
+  "merged_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "solver_runtime_seconds": 18.9,
+  "compile_seconds": 149,
+  "reproduction": "tmp/struct_solver_probe.md",
+  "raw_report": "tmp/struct_solver_merge_report.json"
+}

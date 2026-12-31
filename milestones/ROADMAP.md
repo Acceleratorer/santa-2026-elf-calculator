@@ -1,4 +1,13 @@
-## Current status — 2026-12-31 Wave222
+## Current status — 2026-12-31 Wave223
+
+- Exact-valid frontier remains **123,525** instructions over 1,000 puzzles; SHA-256 `aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3`.
+- Submission **60771741** is COMPLETE at 123,525. Its program rows match the exact-valid frontier. Cong Lu is first at **118,087**, leaving **5,438** instructions; **5,439** further savings are needed to pass. Top 1 is not reached.
+- V19 (`scored_0069`) and V21 (`scored_0183`) found no strict update. The fresh Alex allocator audit and cold StructSolver constructor also found none.
+- V20 and V22 are running. V23 is prepared from 13 replay-valid, Apache-2.0 value sets across five distinct hard rows; queued work must be exact-audited against the current frontier.
+- If the active batch finds a strict improvement, submit it. If not, completed submission **60771741** already matches the exact-valid frontier, so avoid a duplicate.
+- Evidence: `evals/wave223-v19-audit.json`, `evals/wave223-v21-run.json`, `evals/wave223-v21-audit.json`, `evals/wave223-alex-register-allocator-audit.json`, `evals/wave223-structsolver-probe.json`, `evals/wave223-submitted-best54-audit.json`, and `evals/submission-60771741.json`.
+
+## Previous status — 2026-12-31 Wave222
 
 - Exact-valid frontier: **123,525** instructions over 1,000 puzzles; SHA-256 `aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3`.
 - Public candidate programs shortened `scored_0508` from 172 to 171. Submission **60766292** is COMPLETE at 123,525, matching full replay.

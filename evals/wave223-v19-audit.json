@@ -1,0 +1,24 @@
+{
+  "wave": 223,
+  "kernel": "accelra/s26-wave223-v19-0069-mixed-external-seeds",
+  "status": "COMPLETE",
+  "puzzle_id": "scored_0069",
+  "exact_replay": {
+    "valid": true,
+    "puzzles": 1000,
+    "score": 123526,
+    "candidate": "tmp/gpu-runner-fix/kernel-v19-output/candidate.csv",
+    "candidate_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44"
+  },
+  "frontier": {
+    "file": "work/best_now53.csv",
+    "score": 123525,
+    "sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3"
+  },
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "seed_source": "baseline + Leo CC0-1.0 + Alex Apache-2.0 value sets",
+  "external_seed_count": 3,
+  "seed_file_sha256": "d6ea0b612d101e8bfc9fb99ba374f40991d354cd177f6c2f11de8ceb3940c6b0",
+  "runner_report": "tmp/gpu-runner-fix/kernel-v19-output/report.json"
+}

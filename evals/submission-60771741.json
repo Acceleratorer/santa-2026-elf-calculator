@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-31T14:26:59Z",
+  "competition": "santa-2026",
+  "submission_ref": "60771741",
+  "file": "best_now54.csv",
+  "path": "work/best_now54.csv",
+  "status": "COMPLETE",
+  "public_score": 123525,
+  "local_score": 123525,
+  "puzzles": 1000,
+  "valid": true,
+  "exact_replay_matches": true,
+  "sha256": "a18aef34dd77516133caef6875335c3835b134f0439df1959e0ce93e16a84c35",
+  "submitted_at_reported_by_kaggle": "2026-12-31T13:08:44.407000",
+  "programs_equal_to_current_frontier": true,
+  "current_frontier": "work/best_now53.csv",
+  "current_frontier_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "row_merge_audit": "evals/wave223-submitted-best54-audit.json",
+  "instructions_saved_over_current_frontier": 0,
+  "top1": {
+    "team_name": "Cong Lu",
+    "score": 118087
+  },
+  "verified_gap_to_top1": 5438,
+  "instructions_needed_to_pass": 5439,
+  "top1_reached": false
+}

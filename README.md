@@ -1,3 +1,21 @@
+# Wave223 — 2026-12-31 seeded hard-row search (active)
+
+The verified exact-valid frontier remains **123,525 instructions** across all
+1,000 puzzles; submission **60771741** is COMPLETE at the same score. The
+leader is **Cong Lu — 118,087**, a 5,438-instruction gap; top 1 has not been
+reached.
+
+V19 and V21 completed with no strict row updates. A fresh Apache-2.0 public
+allocator output and a cold structural-constructor probe also supplied no
+strict rows. GPU V20 and V22 are running; V23 is prepared with 13 validated,
+distinct Apache-2.0 value-set seeds on five additional hard rows. Exact replay
+and strict-row merge against the current frontier are required before any
+candidate can be submitted.
+
+Evidence: `logs/2026-12-31-wave223.md`, `milestones/2026-12-31-wave223.md`,
+and the Wave223 records under `evals/`. The latest submission's program rows
+match the current frontier.
+
 # Wave222 — 2026-12-31 public refresh and submission
 
 The verified exact-valid frontier is now **123,525 instructions** across all

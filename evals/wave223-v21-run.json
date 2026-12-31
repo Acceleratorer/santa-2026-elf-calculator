@@ -1,0 +1,23 @@
+{
+  "wave": 223,
+  "kernel": "accelra/s26-wave223-v21-0183-long-seed",
+  "status": "COMPLETE",
+  "ids": ["scored_0183"],
+  "runtime_seconds": 736.7,
+  "timed_out": false,
+  "seed_source": "baseline + Alex Apache-2.0 + Leo CC0-1.0 value sets",
+  "external_seed_count": 3,
+  "seed_file_sha256": "3b84a364f79e208a3fe1979eaa855984a161b0c6b1f858ea70e887c49bd176a5",
+  "candidate": "tmp/gpu-runner-fix/kernel-v21-output/candidate.csv",
+  "candidate_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "candidate_exact_replay": {
+    "valid": true,
+    "puzzles": 1000,
+    "score": 123526
+  },
+  "frontier_merge_audit": "evals/wave223-v21-audit.json",
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "current_frontier_score": 123525,
+  "current_frontier_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3"
+}

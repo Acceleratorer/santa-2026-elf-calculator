@@ -1,0 +1,113 @@
+{
+  "checked_at_utc": "2026-12-31T14:26:59Z",
+  "competition": "santa-2026",
+  "leaderboard_top": [
+    {
+      "teamId": 17592424,
+      "teamName": "Cong Lu",
+      "submissionDate": "2026-12-29T12:29:25.803",
+      "score": "118087"
+    },
+    {
+      "teamId": 17399636,
+      "teamName": "Isaiah @ Tufa Labs",
+      "submissionDate": "2026-12-29T12:27:29.803",
+      "score": "118088"
+    },
+    {
+      "teamId": 17386520,
+      "teamName": "Gnomes Alone",
+      "submissionDate": "2026-12-31T12:00:04.22",
+      "score": "118944"
+    },
+    {
+      "teamId": 17385129,
+      "teamName": "Yash & Aneesh & PJ & Sato",
+      "submissionDate": "2026-12-31T03:42:59.52",
+      "score": "119026"
+    },
+    {
+      "teamId": 17386277,
+      "teamName": "wata",
+      "submissionDate": "2026-12-23T00:51:44.35",
+      "score": "119117"
+    },
+    {
+      "teamId": 17432876,
+      "teamName": "67",
+      "submissionDate": "2026-12-29T05:21:26.793",
+      "score": "119136"
+    },
+    {
+      "teamId": 17559758,
+      "teamName": "fshindo",
+      "submissionDate": "2026-12-30T03:54:43.59",
+      "score": "119409"
+    },
+    {
+      "teamId": 17601284,
+      "teamName": "yicheng guang",
+      "submissionDate": "2026-12-30T19:22:46.133",
+      "score": "119684"
+    },
+    {
+      "teamId": 17385452,
+      "teamName": "Smart Santa 🎅",
+      "submissionDate": "2026-12-30T19:21:23.056",
+      "score": "119851"
+    },
+    {
+      "teamId": 17386020,
+      "teamName": "racket",
+      "submissionDate": "2026-12-30T12:20:27.753",
+      "score": "119858"
+    }
+  ],
+  "latest_submissions": [
+    {
+      "ref": 60771741,
+      "fileName": "best_now54.csv",
+      "date": "2026-12-31T13:08:44.407000",
+      "description": "123525: public refresh pub27; exact replay",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "123525",
+      "privateScore": ""
+    },
+    {
+      "ref": 60766292,
+      "fileName": "best_now53.csv",
+      "date": "2026-12-31T10:28:20.337",
+      "description": "Wave222 verified frontier 123525 exact replay",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "123525",
+      "privateScore": ""
+    },
+    {
+      "ref": 60762213,
+      "fileName": "best_now52.csv",
+      "date": "2026-12-31T08:38:08.373",
+      "description": "123526: public refresh pub26; exact replay",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "123526",
+      "privateScore": ""
+    },
+    {
+      "ref": 60731465,
+      "fileName": "wave220-best-resubmission.csv",
+      "date": "2026-12-30T18:13:42.177",
+      "description": "Wave220 exact-valid best frontier after fresh mover reheats; 123534 instructions",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "123534",
+      "privateScore": ""
+    },
+    {
+      "ref": 60726268,
+      "fileName": "wave217-best-resubmission.csv",
+      "date": "2026-12-30T15:31:39.693",
+      "description": "Wave217 authorized best exact-valid resubmission; public refresh and native negative audit; replay 123534",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "123534",
+      "privateScore": ""
+    }
+  ]
+}

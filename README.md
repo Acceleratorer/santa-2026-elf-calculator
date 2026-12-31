@@ -11,7 +11,8 @@ The fresh public leaderboard has **Cong Lu — 118,087** first, a
 has not been reached. A segment-cut search over 20 longest rows and a
 refresh of 115 public CSV artifacts found no strict update. Adil recombination
 v4 completed with a valid but byte-duplicate portfolio, no strict update. GPU
-kernel v4 ran out of memory at eight contexts. Kernel v5 compiled with one
+kernel v4 ran out of memory at eight contexts; its output audit found no update.
+Kernel v5 compiled with one
 context but timed out after 260 seconds on its first target and emitted no
 candidate. Kernel v6 caught 420-second timeouts on both longest rows, emitted a
 baseline candidate, and exact-replayed valid at 123,526 with no strict update.

@@ -1,0 +1,96 @@
+{
+  "checked_at_utc": "2026-12-31T22:14:47Z",
+  "competition": "santa-2026",
+  "leaderboard_top_three": [
+    {
+      "rank": 1,
+      "team": "Cong Lu",
+      "score": 118087
+    },
+    {
+      "rank": 2,
+      "team": "Isaiah @ Tufa Labs",
+      "score": 118088
+    },
+    {
+      "rank": 3,
+      "team": "Gnomes Alone",
+      "score": 118917
+    }
+  ],
+  "public_search_scope": "Exact-name and inferred-user searches on public Kaggle CLI listings; no access workarounds or non-public data.",
+  "queries": [
+    {
+      "command": "kaggle kernels list --competition santa-2026 --search 'Isaiah @ Tufa Labs' --page-size 100 --format json",
+      "result_count": 1,
+      "exact_name_match": false,
+      "result": "Sefa Cicek notebook; no Isaiah/Tufa author, ref, or title match",
+      "raw": "work/wave235-public/kernels-isaiah-tufa.txt"
+    },
+    {
+      "command": "kaggle kernels list --competition santa-2026 --search 'Tufa Labs' --page-size 100 --format json",
+      "result_count": 1,
+      "exact_name_match": false,
+      "raw": "work/wave235-public/kernels-tufa-labs.txt"
+    },
+    {
+      "command": "kaggle kernels list --competition santa-2026 --search 'Gnomes Alone' --page-size 100 --format json",
+      "result": "Not found",
+      "raw": "work/wave235-public/kernels-gnomes-alone.txt"
+    },
+    {
+      "command": "kaggle kernels list --competition santa-2026 --search 'Gnomes' --page-size 100 --format json",
+      "result": "Not found",
+      "raw": "work/wave235-public/kernels-gnomes.txt"
+    },
+    {
+      "command": "kaggle kernels list --competition santa-2026 --user pressman1 --page-size 100 --format json",
+      "result": "Not found",
+      "handle_note": "pressman1 is an inferred handle; Kaggle CLI did not resolve it",
+      "raw": "work/wave235-public/kernels-user-pressman1.txt"
+    },
+    {
+      "command": "kaggle datasets list --search 'Isaiah @ Tufa Labs' --page-size 100 --format json",
+      "result": "No datasets found",
+      "raw": "work/wave235-public/datasets-isaiah-tufa.txt"
+    },
+    {
+      "command": "kaggle datasets list --search 'Gnomes Alone' --page-size 100 --format json",
+      "result": "No datasets found",
+      "raw": "work/wave235-public/datasets-gnomes-alone.txt"
+    },
+    {
+      "command": "kaggle datasets list --user pressman1 --page-size 100 --format json",
+      "result": "No datasets found",
+      "raw": "work/wave235-public/datasets-user-pressman1.txt"
+    },
+    {
+      "command": "kaggle models list --search 'Isaiah @ Tufa Labs' --page-size 100 --format json",
+      "result": "No models found",
+      "raw": "work/wave235-public/models-isaiah-tufa.txt"
+    },
+    {
+      "command": "kaggle models list --search 'Gnomes Alone' --page-size 100 --format json",
+      "result": "No models found",
+      "raw": "work/wave235-public/models-gnomes-alone.txt"
+    },
+    {
+      "command": "kaggle models list --owner pressman1 --page-size 100 --format json",
+      "result": "No models found",
+      "raw": "work/wave235-public/models-owner-pressman1.txt"
+    }
+  ],
+  "competition_kernel_listing_review": {
+    "source": "Prior public Kaggle CLI listing artifacts in work/wave234-leader-search/",
+    "pages_reviewed": 4,
+    "results_per_page": 100,
+    "rows_reviewed": 400,
+    "author_ref_title_hits_for_isaiah_tufa_or_gnomes": 0
+  },
+  "candidate_csv_artifacts_found": 0,
+  "candidate_csv_artifacts_downloaded": 0,
+  "exact_audit_performed": false,
+  "strict_row_updates": 0,
+  "submission_made": false,
+  "conclusion": "No exact public competition kernel, dataset, or model for Isaiah @ Tufa Labs or Gnomes Alone surfaced. Fuzzy kernel queries returned one unrelated Sefa Cicek notebook; inferred handle pressman1 was not resolved. No CSV artifact was found or downloaded, so no exact audit was needed. This conclusion is limited to the surfaced public CLI results."
+}

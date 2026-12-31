@@ -1,6 +1,6 @@
 {
   "wave": 221,
-  "checked_at_utc": "2026-12-31T09:18:05Z",
+  "checked_at_utc": "2026-12-31T09:27:55Z",
   "previous_frontier": 123534,
   "previous_frontier_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
   "frontier": "work/best_now52.csv",
@@ -34,11 +34,11 @@
   "instructions_needed_to_pass": 5440,
   "top1_reached": false,
   "prize_eligibility": "Unresolved for reused public instruction sequences.",
-  "gpu_kernel_status": "Version 4 compiled but failed on CUDA out-of-memory while allocating d_HT2; its candidate exact-audited with zero updates over 123526. Kernel v5 uses the 123526 input and one context/one search thread, and is RUNNING with no output available yet. Adil recombination v4 is also RUNNING.",
+  "gpu_kernel_status": "Version 4 compiled but failed on CUDA out-of-memory; its candidate exact-audited with zero updates over 123526. Version 5 compiled with the one-context patch but timed out after 260 seconds on its first target, scored_0183. No candidate or report was emitted. Adil recombination v4 remains RUNNING.",
   "gpu_kernel_v4_audit": "evals/wave221-gpu-v4-audit.json",
-  "gpu_kernel_v5_status": "RUNNING",
+  "gpu_kernel_v5_status": "ERROR",
   "pending_kernels": [
-    "Adil recombination v4",
-    "GPU kernel v5"
-  ]
+    "Adil recombination v4"
+  ],
+  "gpu_kernel_v5_audit": "evals/wave221-gpu-v5-audit.json"
 }

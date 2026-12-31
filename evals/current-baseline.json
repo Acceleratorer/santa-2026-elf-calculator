@@ -5413,13 +5413,13 @@
     "public_refresh_strict_updates": 0,
     "segment_cut_search_strict_updates": 0,
     "pending_kernels": [
-      "Adil recombination v4",
-      "GPU kernel v5"
+      "Adil recombination v4"
     ],
     "segment_cut_search": "evals/wave221-segment-cut-search.json",
     "gpu_kernel_version": 5,
-    "gpu_kernel_status": "RUNNING",
+    "gpu_kernel_status": "ERROR",
     "gpu_kernel_v4_audit": "evals/wave221-gpu-v4-audit.json",
-    "gpu_kernel_v5_status": "RUNNING"
+    "gpu_kernel_v5_status": "ERROR",
+    "gpu_kernel_v5_audit": "evals/wave221-gpu-v5-audit.json"
   }
 }

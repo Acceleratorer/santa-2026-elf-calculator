@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T09:18:05Z",
+  "checked_at_utc": "2026-12-31T09:27:55Z",
   "kernel": "accelra/santa-2026-wave218-gpu-search",
   "kernel_url": "https://www.kaggle.com/code/accelra/santa-2026-wave218-gpu-search",
   "dataset": "accelra/santa-2026-wave218-gpu-public",
@@ -36,7 +36,7 @@
   "version_5_input_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
   "version_5_runner_plan": "one context, one search thread, and four longest rows selected from the current frontier",
   "version_5_dataset_status": "READY",
-  "version_5_status": "RUNNING",
+  "version_5_status": "ERROR",
   "version_5_output_audited": false,
   "output_audited": true,
   "submission_allowed": false,
@@ -108,5 +108,29 @@
     ]
   },
   "version_5_runner_sha256": "636cc02e6c3763627f93ffc7a9b8ecedebecbe31fe8feb72f0db162c089790d8",
-  "version_5_context_fix": "Runner patches gpu.init(max(8, nThreads)) to gpu.init(max(1, nThreads)) and passes --threads 1; this caps the solver to one GPU context."
+  "version_5_context_fix": "Runner patches gpu.init(max(8, nThreads)) to gpu.init(max(1, nThreads)) and passes --threads 1; this caps the solver to one GPU context.",
+  "version_5_solver_outcome": "TIMEOUT",
+  "version_5_failure": {
+    "target": "scored_0183",
+    "target_len": 264,
+    "threads": 1,
+    "source_context_limit": 1,
+    "stage1_sec": 30,
+    "stage2_sec": 180,
+    "subprocess_timeout_sec": 260,
+    "message": "subprocess.TimeoutExpired after 260 seconds; CUDA allocation succeeded and compile completed.",
+    "patched_solver_sha256": "954d647a6d909a49748a9f7f573920a564e5711451f3f7e8d4d107b9c7c6d38f",
+    "output_log": "tmp/gpu-runner-fix/kernel-v5-full-output/santa-2026-wave218-gpu-search.log",
+    "candidate_csv_written": false,
+    "report_json_written": false,
+    "submitted": false
+  },
+  "version_5_selected_row_ids": [
+    "scored_0183",
+    "scored_0218",
+    "scored_0069",
+    "scored_0051"
+  ],
+  "version_5_recommendation": "Two longest rows, one context, preserve 30s+180s budgets, use 420s per-target timeout with TimeoutExpired caught and recorded; 2*420s plus build/finalization remains below the 1200s kernel limit.",
+  "version_5_audit": "evals/wave221-gpu-v5-audit.json"
 }

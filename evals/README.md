@@ -11,6 +11,7 @@ Evidence: [`wave221-summary.json`](wave221-summary.json),
 [`wave221-public-refresh-audit.json`](wave221-public-refresh-audit.json),
 [`wave221-segment-cut-search.json`](wave221-segment-cut-search.json),
 [`wave221-gpu-v4-audit.json`](wave221-gpu-v4-audit.json),
+[`wave221-gpu-v5-audit.json`](wave221-gpu-v5-audit.json),
 [`submission-60762213.json`](submission-60762213.json), and
 [`leaderboard-refresh-20261231T0918Z.json`](leaderboard-refresh-20261231T0918Z.json).
 

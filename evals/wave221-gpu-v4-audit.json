@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-12-31T09:15:18Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/best_now52.csv",
+  "frontier_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "frontier_score": 123526,
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "tmp/gpu-runner-fix/kernel-v4-output/candidate.csv",
+      "sha256": "d82cfede35057342a7fe209caaf4fc5b84fc848474f68afd1dae55f0496cb450"
+    }
+  ],
+  "rows_scanned": 1000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 0,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 0,
+  "score": 123526,
+  "valid": true,
+  "changes": [],
+  "skipped_files": [],
+  "output_path": "tmp/gpu-runner-fix/v4-current-frontier-merge.csv",
+  "output_sha256": "da0fc374eae0f900e9c3329580c32deb6e5797ca7832b38691253518930d2072"
+}

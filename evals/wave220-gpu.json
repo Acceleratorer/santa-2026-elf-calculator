@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-30T18:16:00Z",
+  "checked_at_utc": "2026-12-31T09:37:01Z",
   "kernel": "accelra/santa-2026-wave218-gpu-search",
   "kernel_url": "https://www.kaggle.com/code/accelra/santa-2026-wave218-gpu-search",
   "dataset": "accelra/santa-2026-wave218-gpu-public",
@@ -9,6 +9,140 @@
   },
   "fix": "runner glob now uses santa-2026-wave218-gpu-public",
   "version_2_status": "QUEUED",
-  "output_audited": false,
-  "submission_allowed": false
+  "version_3_status": "ERROR",
+  "version_3_error": "nvcc rejected gold_bilevel_h100.cu because identifiers and include directives were split by line breaks in the attached source file",
+  "version_3_output_audited": false,
+  "repaired_dataset_status": "READY",
+  "repaired_dataset_files": [
+    "gold_bilevel_h100.cu",
+    "gpu_bilevel_rebuilder.cuh",
+    "gpjw_engine_v15.hpp",
+    "pack48_gold.cpp",
+    "LICENSE",
+    "SOURCE_NOTICES.md",
+    "puzzles.csv",
+    "submission.csv"
+  ],
+  "repaired_source_license": "MIT (LICENSE included; dataset metadata remains unknown)",
+  "version_4_status": "COMPLETE",
+  "version_4_error": "CUDA out of memory allocating d_HT2 at gpu_bilevel_rebuilder.cuh:1172; native initialization forced at least eight contexts",
+  "version_4_input_baseline": 123534,
+  "version_4_score": 123534,
+  "version_4_strict_updates": 0,
+  "version_4_output_audited": true,
+  "version_4_audit": "evals/wave221-gpu-v4-audit.json",
+  "version_4_next_attempt": "Implemented in kernel v5: baseline 123526, one context, one search thread.",
+  "version_5_input_baseline": 123526,
+  "version_5_input_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "version_5_runner_plan": "one context, one search thread, and four longest rows selected from the current frontier",
+  "version_5_dataset_status": "READY",
+  "version_5_status": "ERROR",
+  "version_5_output_audited": false,
+  "output_audited": true,
+  "submission_allowed": false,
+  "source_verified_at_utc": "2026-12-31T09:03:50Z",
+  "version_4_runner_sha256": "e9f1ea4fa21ede05aaef58e9df37487f39749593dc73c77c6609ffb44ceddef6",
+  "source_integrity": {
+    "upstream_repo": "https://github.com/nebius/token-factory-cookbook",
+    "upstream_commit": "d0b5db84b7228e785db7aa02531c9b6bc4bec8bc",
+    "upstream_path": "evaluations/kaggle-santa-2026-h100-solver",
+    "license": "MIT; upstream LICENSE included in the repaired dataset",
+    "dataset_metadata_license": "unknown (unchanged)",
+    "git_blob_sha1": {
+      "gold_bilevel_h100.cu": "d6a0c7bbd46c2c7df87b8774fccf24aba21ce34b",
+      "gpu_bilevel_rebuilder.cuh": "e235aa04ecb89d2f6240de9c60ea44283c923117",
+      "gpjw_engine_v15.hpp": "31d4786d7f550506ae8e0c788494fd8c84bc2d14",
+      "pack48_gold.cpp": "7574f166449fada64c1359b18d024f5ab75814b8"
+    },
+    "sha256": {
+      "gold_bilevel_h100.cu": "78bcf9cc5105be836c75ece3e0b3f9395832d7dd4390a07eccb3688a5a4ca242",
+      "gpu_bilevel_rebuilder.cuh": "6b81faf8f315181d1ba60ac8372ef478bed86015918da9dcc2ff6fcb6b778372",
+      "gpjw_engine_v15.hpp": "6850693d4c48c922ab5c4ba3044027471778914d5c1bee46f00840f817c3c1b8",
+      "pack48_gold.cpp": "33b273caaca39842c8e34eb20c018ae4e9810553220d76b930cb9cbf768dd643"
+    },
+    "verified_against_live_dataset": true,
+    "live_dataset_files": [
+      "LICENSE",
+      "gold_bilevel_h100.cu",
+      "gpu_bilevel_rebuilder.cuh",
+      "gpjw_engine_v15.hpp",
+      "pack48_gold.cpp",
+      "puzzles.csv",
+      "submission.csv"
+    ]
+  },
+  "local_cuda_compile_available": false,
+  "local_cuda_compile_reason": "nvcc and a CUDA toolkit are not installed; Kaggle v4 is the compile/run check.",
+  "version_4_solver_outcome": "CUDA_OOM",
+  "version_4_report": {
+    "path": "tmp/gpu-runner-fix/kernel-v4-output/report.json",
+    "sha256": "57d7e631157348e666e685421645a0c43c0c38275fdc46cbb63d8e686f5a4091",
+    "candidate_sha256": "d82cfede35057342a7fe209caaf4fc5b84fc848474f68afd1dae55f0496cb450",
+    "baseline_score": 123534,
+    "score": 123534,
+    "wins": {},
+    "errors": {
+      "all_four_targets": "CUDA ERR out of memory at gpu_bilevel_rebuilder.cuh:1172",
+      "allocation": "d_HT2 = 1 << 27 u64 slots (about 1.0 GiB) per context"
+    },
+    "current_frontier_audit": "evals/wave220-gpu-v4-current-frontier-audit.json",
+    "current_frontier_score": 123526,
+    "current_frontier_strict_updates": 0,
+    "current_frontier_valid": true
+  },
+  "version_5_dataset": {
+    "status": "READY",
+    "metadata_license": "unknown",
+    "baseline_score": 123526,
+    "baseline_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+    "baseline_rows": 1000,
+    "files": [
+      "LICENSE",
+      "SOURCE_NOTICES.md",
+      "gold_bilevel_h100.cu",
+      "gpjw_engine_v15.hpp",
+      "gpu_bilevel_rebuilder.cuh",
+      "pack48_gold.cpp",
+      "puzzles.csv",
+      "submission.csv"
+    ]
+  },
+  "version_5_runner_sha256": "636cc02e6c3763627f93ffc7a9b8ecedebecbe31fe8feb72f0db162c089790d8",
+  "version_5_context_fix": "Runner patches gpu.init(max(8, nThreads)) to gpu.init(max(1, nThreads)) and passes --threads 1; this caps the solver to one GPU context.",
+  "version_5_solver_outcome": "TIMEOUT",
+  "version_5_failure": {
+    "target": "scored_0183",
+    "target_len": 264,
+    "threads": 1,
+    "source_context_limit": 1,
+    "stage1_sec": 30,
+    "stage2_sec": 180,
+    "subprocess_timeout_sec": 260,
+    "message": "subprocess.TimeoutExpired after 260 seconds; CUDA allocation succeeded and compile completed.",
+    "patched_solver_sha256": "954d647a6d909a49748a9f7f573920a564e5711451f3f7e8d4d107b9c7c6d38f",
+    "output_log": "tmp/gpu-runner-fix/kernel-v5-full-output/santa-2026-wave218-gpu-search.log",
+    "candidate_csv_written": false,
+    "report_json_written": false,
+    "submitted": false
+  },
+  "version_5_selected_row_ids": [
+    "scored_0183",
+    "scored_0218",
+    "scored_0069",
+    "scored_0051"
+  ],
+  "version_5_recommendation": "Two longest rows, one context, preserve 30s+180s budgets, use 420s per-target timeout with TimeoutExpired caught and recorded; 2*420s plus build/finalization remains below the 1200s kernel limit.",
+  "version_5_audit": "evals/wave221-gpu-v5-audit.json",
+  "version_6_status": "QUEUED",
+  "version_6_kernel": "accelra/santa-2026-wave221-gpu-search-v6",
+  "version_6_runner_sha256": "37fa6556a7638308b0fc5d97d484e2179fc2c7cecb2ab7087a559c4c41c7d004",
+  "version_6_input_baseline": 123526,
+  "version_6_input_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "version_6_selected_row_ids": [
+    "scored_0183",
+    "scored_0218"
+  ],
+  "version_6_plan": "One context, one thread, two longest rows, 420-second timeout per target, catch/record timeouts and always emit baseline candidate/report.",
+  "version_6_run_record": "evals/wave221-gpu-v6-run.json",
+  "version_6_output_audited": false
 }

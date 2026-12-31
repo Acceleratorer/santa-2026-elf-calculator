@@ -1,0 +1,17 @@
+{
+  "method": "exact one-instruction replacement of contiguous windows, with full replay per candidate",
+  "baseline": "work/best_now52.csv",
+  "baseline_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "baseline_score": 123526,
+  "rows_scanned": 20,
+  "max_window": 10,
+  "strict_updates": 0,
+  "saved": 0,
+  "score": 123526,
+  "valid": true,
+  "changes": [],
+  "output_sha256": "da0fc374eae0f900e9c3329580c32deb6e5797ca7832b38691253518930d2072",
+  "elapsed_seconds": 306.388,
+  "raw_report": "work/segment-cut-one.json",
+  "raw_report_sha256": "8e3eab9a1b99486840fb13d1ef0e881e7cb53138ae44c3978c94fb05b41f255b"
+}

@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-31T08:59:44Z",
+  "frontier_path": "work/best_now52.csv",
+  "frontier_score": 123526,
+  "frontier_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "candidate_files_unique": 115,
+  "rows_scanned": 126010,
+  "valid_shorter_rows": 0,
+  "invalid_shorter_rows": 0,
+  "strict_row_updates": 0,
+  "score": 123526,
+  "valid": true,
+  "output_sha256": "da0fc374eae0f900e9c3329580c32deb6e5797ca7832b38691253518930d2072",
+  "raw_report": "tmp/live-frontier-20261231/audit-all4-123526.json",
+  "raw_report_sha256": "cfa0e0d7420b83e5ed2c1aaeeba8dd0b27bdeb06bce8d8a9642c5617d5dca895",
+  "pending_kernels": [
+    "Adil recombination v4"
+  ]
+}

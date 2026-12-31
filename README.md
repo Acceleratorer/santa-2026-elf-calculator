@@ -1,3 +1,33 @@
+# Wave221 — 2026-12-31 public refresh and frontier submission
+
+The verified exact-valid frontier is now **123,526 instructions** across all
+1,000 puzzles. A public refresh shortened seven rows by eight instructions
+from the Wave220 frontier. Kaggle submission **60762213** is COMPLETE at
+123,526, matching exact replay. Portfolio SHA-256:
+`a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44`.
+
+The fresh public leaderboard has **Cong Lu — 118,087** first, a
+**5,439-instruction gap**; 5,440 further savings are needed to pass. Top 1
+has not been reached. A segment-cut search over 20 longest rows and a
+refresh of 115 public CSV artifacts found no strict update. Adil recombination
+v4 is still RUNNING. GPU kernel v4 ran out of memory at eight contexts and
+found no update. Kernel v5 compiled with one context but timed out after 260
+seconds on its first target and emitted no candidate. Kernel v6 is QUEUED with
+a 420-second per-row timeout and two targets.
+Prize eligibility for reused public programs remains unresolved.
+
+Evidence:
+- [evals/wave221-summary.json](evals/wave221-summary.json)
+- [evals/wave221-frontier-audit.json](evals/wave221-frontier-audit.json)
+- [evals/wave221-public-refresh-audit.json](evals/wave221-public-refresh-audit.json)
+- [evals/wave221-segment-cut-search.json](evals/wave221-segment-cut-search.json)
+- [evals/wave221-gpu-v4-audit.json](evals/wave221-gpu-v4-audit.json)
+- [evals/wave221-gpu-v5-audit.json](evals/wave221-gpu-v5-audit.json)
+- [evals/wave221-gpu-v6-run.json](evals/wave221-gpu-v6-run.json)
+- [evals/submission-60762213.json](evals/submission-60762213.json)
+- [evals/leaderboard-refresh-20261231T0918Z.json](evals/leaderboard-refresh-20261231T0918Z.json)
+- [logs/2026-12-31-wave221.md](logs/2026-12-31-wave221.md)
+
 # Wave220 — 2026-12-31 targeted reheats and resubmission
 
 Wave220 ran a 15-second triwalk pass over 212 rows in the 150–199 instruction

@@ -3,6 +3,8 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2026-12-31-wave221.md — seven strict row reductions saved eight instructions; submission 60762213 completed at 123,526, Adil recombination v4 remains RUNNING, and GPU v6 is queued after v5 timed out.
+- 2026-12-31-wave220.md — targeted reheats found no strict update; submission 60731465 completed at 123,534.
 - 2026-12-23-wave145.md — first public-kernel audit to reach 123,872; the initial resubmission 60336794 still recorded the prior 123,873 file.
 - 2026-12-23-wave146.md — broader public refresh accepted `scored_0073` 108→107, reaching 123,872 and completing submission 60337216.
 - 2026-12-23-wave147.md — latest kernel refresh had no complete candidates or strict updates; next direction is value-set LNS cone regrowth.

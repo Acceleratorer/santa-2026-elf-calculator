@@ -1,0 +1,71 @@
+{
+  "checked_at_utc": "2026-12-31T08:40:13Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/wave216-kernel-merge-v2.csv",
+  "frontier_sha256": "f01d2794545a052b9ae9250dc5e886f2c6fb229da3fcb249edd346ff640f3cf4",
+  "frontier_score": 123534,
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/best_now52.csv",
+      "sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44"
+    }
+  ],
+  "rows_scanned": 1000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 7,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 7,
+  "score": 123526,
+  "valid": true,
+  "changes": [
+    {
+      "puzzle_id": "scored_0238",
+      "previous_instructions": 127,
+      "instructions": 125,
+      "saved": 2
+    },
+    {
+      "puzzle_id": "scored_0281",
+      "previous_instructions": 164,
+      "instructions": 163,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0440",
+      "previous_instructions": 165,
+      "instructions": 164,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0482",
+      "previous_instructions": 165,
+      "instructions": 164,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0671",
+      "previous_instructions": 164,
+      "instructions": 163,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0685",
+      "previous_instructions": 164,
+      "instructions": 163,
+      "saved": 1
+    },
+    {
+      "puzzle_id": "scored_0853",
+      "previous_instructions": 163,
+      "instructions": 162,
+      "saved": 1
+    }
+  ],
+  "skipped_files": [],
+  "output_path": "work/wave221-merged.csv",
+  "output_sha256": "da0fc374eae0f900e9c3329580c32deb6e5797ca7832b38691253518930d2072"
+}

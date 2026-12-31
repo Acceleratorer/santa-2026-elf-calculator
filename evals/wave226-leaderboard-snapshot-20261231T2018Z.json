@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-31T20:18:10Z",
+  "competition": "santa-2026",
+  "source": "kaggle competitions leaderboard santa-2026 --show",
+  "top_entries": [
+    {"rank": 1, "team": "Cong Lu", "score": 118087},
+    {"rank": 2, "team": "Isaiah @ Tufa Labs", "score": 118088},
+    {"rank": 3, "team": "Gnomes Alone", "score": 118917}
+  ],
+  "our_best_score": 123521,
+  "gap_to_first": 5434,
+  "savings_needed_to_pass": 5435,
+  "best_submission": {
+    "ref": 60784564,
+    "status": "COMPLETE",
+    "public_score": 123521,
+    "file": "work/best_now56.csv",
+    "file_sha256": "469f9e283f330059c8b3bd09085d5eb512dc90781cdb5c33f7da0c2964e5af51"
+  }
+}

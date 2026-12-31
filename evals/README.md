@@ -1,4 +1,33 @@
-## Latest verified frontier — 2026-12-31 (Wave223 active)
+## Latest verified frontier — 2026-12-31 (Wave226)
+
+The exact-valid frontier remains **123,521** across all 1,000 puzzles, with
+SHA-256 `dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea`.
+Submission **60784564** is COMPLETE at 123,521. Cong Lu leads at **118,087**;
+the gap is **5,434**, and **5,435** further savings are needed to pass.
+
+Wave226 found zero strict updates across the early and late public refreshes,
+top-score artifact sweep, target-directed two-step scan, backward-beam search,
+and value-diverse Triwalk probes. The latest completed candidates and full
+replays remained valid. Cong Lu's public submission 60665089 returned 403 on
+download; no access workaround was attempted. Tony Meta-Port was still RUNNING
+at the 20:24 UTC check.
+
+Evidence: [`submission-60784564.json`](submission-60784564.json),
+[`wave226-leaderboard-snapshot-20261231T2018Z.json`](wave226-leaderboard-snapshot-20261231T2018Z.json),
+[`wave226-pending-kernel-20261231T2024Z.json`](wave226-pending-kernel-20261231T2024Z.json),
+[`wave226-baseline-equivalence.json`](wave226-baseline-equivalence.json),
+[`wave226-public-refresh-early.json`](wave226-public-refresh-early.json),
+[`wave226-public-refresh-late-completed.json`](wave226-public-refresh-late-completed.json),
+[`wave226-alex-rudolph-late-audit.json`](wave226-alex-rudolph-late-audit.json),
+[`wave226-ghazaros-error-chunk-audit.json`](wave226-ghazaros-error-chunk-audit.json),
+[`wave226-topscore-artifact-sweep.json`](wave226-topscore-artifact-sweep.json),
+[`wave226-two-step-target-scan.json`](wave226-two-step-target-scan.json),
+[`wave226-backward-beam.json`](wave226-backward-beam.json),
+[`wave226-value-fusion.json`](wave226-value-fusion.json),
+[`wave226-value-fusion-wide.json`](wave226-value-fusion-wide.json), and
+[`wave226-fresh-movers.json`](wave226-fresh-movers.json).
+
+## Previous verified frontier — 2026-12-31 (Wave223 active)
 
 The exact-valid frontier is **123,521** across all 1,000 puzzles. Submission
 **60776534** is COMPLETE at the same score; the submitted file replayed

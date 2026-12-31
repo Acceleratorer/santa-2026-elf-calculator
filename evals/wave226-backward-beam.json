@@ -1,0 +1,39 @@
+{
+  "wave": 226,
+  "method": "pinned public backward-beam solver",
+  "source": "https://github.com/ZQ051031/kaggle-santa-2026",
+  "source_commit": "0b8ce7863d0464a0d57780198850dda66f6edd8a",
+  "source_license": "Apache-2.0",
+  "baseline_path": "work/best_now55.csv",
+  "baseline_score": 123521,
+  "baseline_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "logged_solver_jobs": 980,
+  "logged_rank_range": "21-1000",
+  "top20_artifact_audit": {
+    "rows_scanned": 1000,
+    "artifact_path": "work/wave226-backward-solver/candidate-top20.csv",
+    "artifact_matches_baseline": true,
+    "per_job_solver_log_available": false
+  },
+  "bands": [
+    {"ranks": "21-120", "jobs": 100, "improved": 0, "elapsed_seconds": 200.3},
+    {"ranks": "121-320", "jobs": 200, "improved": 0, "elapsed_seconds": 332.2},
+    {"ranks": "321-520", "jobs": 200, "improved": 0, "elapsed_seconds": 289.5},
+    {"ranks": "521-720", "jobs": 200, "improved": 0, "elapsed_seconds": 215.4},
+    {"ranks": "721-1000", "jobs": 280, "improved": 0, "elapsed_seconds": 322.6}
+  ],
+  "elapsed_seconds": 1360.0,
+  "strict_row_updates": 0,
+  "full_replay_rows": 1000,
+  "full_replay_valid": true,
+  "candidate_score": 123521,
+  "candidate_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "candidate_matches_baseline": true,
+  "raw_audit_paths": [
+    "work/wave226-backward-solver/audit.json",
+    "work/wave226-backward-solver/rerun-ranks121-320-20270101/audit.json",
+    "work/wave226-backward-solver/rerun-ranks321-520-20270101/audit.json",
+    "work/wave226-backward-solver/rerun-ranks521-720-20270101/audit.json",
+    "work/wave226-backward-solver/rerun-ranks721-1000-20270101/audit.json"
+  ]
+}

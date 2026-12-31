@@ -1,0 +1,21 @@
+{
+  "checked_at_utc": "2026-12-31T20:00:00Z",
+  "files": [
+    {
+      "path": "work/best_now55.csv",
+      "sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+      "score": 123521,
+      "rows": 1000
+    },
+    {
+      "path": "work/best_now56.csv",
+      "sha256": "469f9e283f330059c8b3bd09085d5eb512dc90781cdb5c33f7da0c2964e5af51",
+      "score": 123521,
+      "rows": 1000,
+      "latest_existing_submission": 60781595,
+      "submission_status": "COMPLETE"
+    }
+  ],
+  "per_row_instruction_length_differences": 0,
+  "note": "The files have different program bytes but identical instruction lengths on every puzzle, so Wave226 audits against best_now55 cover the latest submitted score frontier."
+}

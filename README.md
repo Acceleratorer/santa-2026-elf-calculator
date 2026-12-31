@@ -1,3 +1,22 @@
+# Wave226 — 2026-12-31 public refresh and value-diverse search
+
+The exact-valid frontier remains **123,521 instructions** over all 1,000
+puzzles. Submission **60784564** is COMPLETE at 123,521. Cong Lu leads at
+**118,087**, leaving a **5,434-instruction gap**; top 1 has not been reached.
+
+The public refresh and local probes found no strict row updates. Wave226
+audited 16,830 late public rows, a new Alex Rudolph portfolio, Ghazaros's
+Error-Chunk output, and a new Zikuanqi portfolio. It also checked 77,493
+target-directed forms, 980 backward-beam jobs, and value-diverse seeds across
+all 1,000 rows. Every accepted candidate replayed validly and the frontier hash
+stayed `dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea`.
+
+Evidence: [`evals/submission-60784564.json`](evals/submission-60784564.json),
+[`logs/2026-12-31-wave226.md`](logs/2026-12-31-wave226.md),
+[`milestones/2026-12-31-wave226.md`](milestones/2026-12-31-wave226.md), and the
+Wave226 audits under [`evals/`](evals/README.md). The next search needs new
+intermediate-value construction.
+
 # Wave225 — 2026-12-31 public refresh and targeted reheat
 
 The exact-valid frontier remains **123,521 instructions** over all 1,000

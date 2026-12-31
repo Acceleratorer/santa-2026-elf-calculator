@@ -1,0 +1,16 @@
+{
+  "submission_ref": 60784564,
+  "competition": "santa-2026",
+  "status": "COMPLETE",
+  "public_score": 123521,
+  "private_score": null,
+  "submitted_at": "2026-12-31 20:17:51.987000 UTC",
+  "description": "Wave226 verified best frontier resubmission; exact replay 123521; new search wave found no strict update",
+  "file": "work/best_now56.csv",
+  "file_sha256": "469f9e283f330059c8b3bd09085d5eb512dc90781cdb5c33f7da0c2964e5af51",
+  "validation": {
+    "kaggle_status": "COMPLETE",
+    "kaggle_public_score": 123521,
+    "row_length_differences_from_wave226_baseline": 0
+  }
+}

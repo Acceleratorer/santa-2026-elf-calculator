@@ -1,0 +1,985 @@
+{
+  "method": "all-row exact-valid public value-set/lineage diversity scan",
+  "baseline_path": "work\\best_now55.csv",
+  "baseline_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "baseline_score": 123521,
+  "candidate_bank_portfolios": 34,
+  "missing_or_changed_sources": [],
+  "all_rows": 1000,
+  "excluded_top50_rows": 50,
+  "excluded_fresh_mover_rows": [
+    "scored_0587",
+    "scored_0622",
+    "scored_0836"
+  ],
+  "rows_scanned_after_exclusions": 947,
+  "unique_candidate_rows_exact_validated": 2649,
+  "valid_alternative_rows": 2649,
+  "duplicate_program_bytes_skipped": 29548,
+  "rows_with_novel_lineages": 369,
+  "rows_with_fresh_wave226_lineages": 0,
+  "selected_rows": 50,
+  "selected_rows_with_fresh_wave226_lineages": 0,
+  "ranking": [
+    "union count of novel intermediate values",
+    "count of distinct valid novel candidate program byte strings",
+    "count of novel candidates sourced from Wave226 paths",
+    "incumbent length descending",
+    "selected seed length excess ascending"
+  ],
+  "selected": [
+    {
+      "id": "scored_0671",
+      "baseline_instructions": 163,
+      "novel_intermediate_values_union": 261,
+      "distinct_novel_lineages": 3,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 3,
+      "best_seed_novel_values": 113,
+      "best_seed_instructions": 167,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        261,
+        3,
+        0,
+        163,
+        -4
+      ]
+    },
+    {
+      "id": "scored_0117",
+      "baseline_instructions": 173,
+      "novel_intermediate_values_union": 247,
+      "distinct_novel_lineages": 2,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 2,
+      "best_seed_novel_values": 148,
+      "best_seed_instructions": 181,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        247,
+        2,
+        0,
+        173,
+        -8
+      ]
+    },
+    {
+      "id": "scored_0508",
+      "baseline_instructions": 171,
+      "novel_intermediate_values_union": 227,
+      "distinct_novel_lineages": 4,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 4,
+      "best_seed_novel_values": 116,
+      "best_seed_instructions": 176,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        227,
+        4,
+        0,
+        171,
+        -5
+      ]
+    },
+    {
+      "id": "scored_0275",
+      "baseline_instructions": 132,
+      "novel_intermediate_values_union": 203,
+      "distinct_novel_lineages": 2,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 2,
+      "best_seed_novel_values": 103,
+      "best_seed_instructions": 133,
+      "best_seed_source": "tmp\\live-frontier-20261231\\liyouyi\\submission.csv",
+      "best_seed_source_sha256": "05e0f208cd8bee32b07961791a867e46cb3cd4038c7fad9d686e542bc688d920",
+      "priority": [
+        203,
+        2,
+        0,
+        132,
+        -1
+      ]
+    },
+    {
+      "id": "scored_0257",
+      "baseline_instructions": 162,
+      "novel_intermediate_values_union": 202,
+      "distinct_novel_lineages": 2,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 2,
+      "best_seed_novel_values": 106,
+      "best_seed_instructions": 165,
+      "best_seed_source": "tmp\\live-frontier-20261231\\liyouyi\\submission.csv",
+      "best_seed_source_sha256": "05e0f208cd8bee32b07961791a867e46cb3cd4038c7fad9d686e542bc688d920",
+      "priority": [
+        202,
+        2,
+        0,
+        162,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0013",
+      "baseline_instructions": 160,
+      "novel_intermediate_values_union": 199,
+      "distinct_novel_lineages": 2,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 2,
+      "best_seed_novel_values": 130,
+      "best_seed_instructions": 162,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        199,
+        2,
+        0,
+        160,
+        -2
+      ]
+    },
+    {
+      "id": "scored_0037",
+      "baseline_instructions": 177,
+      "novel_intermediate_values_union": 191,
+      "distinct_novel_lineages": 3,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 3,
+      "best_seed_novel_values": 149,
+      "best_seed_instructions": 182,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        191,
+        3,
+        0,
+        177,
+        -5
+      ]
+    },
+    {
+      "id": "scored_0468",
+      "baseline_instructions": 135,
+      "novel_intermediate_values_union": 188,
+      "distinct_novel_lineages": 2,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 2,
+      "best_seed_novel_values": 112,
+      "best_seed_instructions": 141,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        188,
+        2,
+        0,
+        135,
+        -6
+      ]
+    },
+    {
+      "id": "scored_0441",
+      "baseline_instructions": 156,
+      "novel_intermediate_values_union": 180,
+      "distinct_novel_lineages": 4,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 4,
+      "best_seed_novel_values": 94,
+      "best_seed_instructions": 156,
+      "best_seed_source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "best_seed_source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375",
+      "priority": [
+        180,
+        4,
+        0,
+        156,
+        0
+      ]
+    },
+    {
+      "id": "scored_0915",
+      "baseline_instructions": 165,
+      "novel_intermediate_values_union": 178,
+      "distinct_novel_lineages": 2,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 2,
+      "best_seed_novel_values": 122,
+      "best_seed_instructions": 169,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        178,
+        2,
+        0,
+        165,
+        -4
+      ]
+    },
+    {
+      "id": "scored_0442",
+      "baseline_instructions": 155,
+      "novel_intermediate_values_union": 175,
+      "distinct_novel_lineages": 2,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 2,
+      "best_seed_novel_values": 105,
+      "best_seed_instructions": 158,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        175,
+        2,
+        0,
+        155,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0238",
+      "baseline_instructions": 125,
+      "novel_intermediate_values_union": 167,
+      "distinct_novel_lineages": 5,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 5,
+      "best_seed_novel_values": 88,
+      "best_seed_instructions": 127,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\akib\\submission.csv",
+      "best_seed_source_sha256": "1c31620fde97326bfab5c218f7d484dfab96760aa5f058d50c6f48ea83f4d1e5",
+      "priority": [
+        167,
+        5,
+        0,
+        125,
+        -2
+      ]
+    },
+    {
+      "id": "scored_0293",
+      "baseline_instructions": 170,
+      "novel_intermediate_values_union": 166,
+      "distinct_novel_lineages": 2,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 2,
+      "best_seed_novel_values": 123,
+      "best_seed_instructions": 174,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        166,
+        2,
+        0,
+        170,
+        -4
+      ]
+    },
+    {
+      "id": "scored_0497",
+      "baseline_instructions": 156,
+      "novel_intermediate_values_union": 165,
+      "distinct_novel_lineages": 4,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 4,
+      "best_seed_novel_values": 104,
+      "best_seed_instructions": 156,
+      "best_seed_source": "tmp\\live-frontier-20261231\\georgy\\best_programs.csv",
+      "best_seed_source_sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375",
+      "priority": [
+        165,
+        4,
+        0,
+        156,
+        0
+      ]
+    },
+    {
+      "id": "scored_0482",
+      "baseline_instructions": 164,
+      "novel_intermediate_values_union": 152,
+      "distinct_novel_lineages": 3,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 3,
+      "best_seed_novel_values": 113,
+      "best_seed_instructions": 167,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        152,
+        3,
+        0,
+        164,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0876",
+      "baseline_instructions": 181,
+      "novel_intermediate_values_union": 149,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 149,
+      "best_seed_instructions": 183,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        149,
+        1,
+        0,
+        181,
+        -2
+      ]
+    },
+    {
+      "id": "scored_0133",
+      "baseline_instructions": 196,
+      "novel_intermediate_values_union": 136,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 136,
+      "best_seed_instructions": 197,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        136,
+        1,
+        0,
+        196,
+        -1
+      ]
+    },
+    {
+      "id": "scored_0179",
+      "baseline_instructions": 185,
+      "novel_intermediate_values_union": 132,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 132,
+      "best_seed_instructions": 188,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        132,
+        1,
+        0,
+        185,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0381",
+      "baseline_instructions": 184,
+      "novel_intermediate_values_union": 131,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 131,
+      "best_seed_instructions": 188,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        131,
+        1,
+        0,
+        184,
+        -4
+      ]
+    },
+    {
+      "id": "scored_0964",
+      "baseline_instructions": 182,
+      "novel_intermediate_values_union": 131,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 131,
+      "best_seed_instructions": 184,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        131,
+        1,
+        0,
+        182,
+        -2
+      ]
+    },
+    {
+      "id": "scored_0481",
+      "baseline_instructions": 169,
+      "novel_intermediate_values_union": 131,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 131,
+      "best_seed_instructions": 172,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        131,
+        1,
+        0,
+        169,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0389",
+      "baseline_instructions": 160,
+      "novel_intermediate_values_union": 131,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 131,
+      "best_seed_instructions": 162,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        131,
+        1,
+        0,
+        160,
+        -2
+      ]
+    },
+    {
+      "id": "scored_0318",
+      "baseline_instructions": 160,
+      "novel_intermediate_values_union": 126,
+      "distinct_novel_lineages": 2,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 2,
+      "best_seed_novel_values": 85,
+      "best_seed_instructions": 164,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        126,
+        2,
+        0,
+        160,
+        -4
+      ]
+    },
+    {
+      "id": "scored_0375",
+      "baseline_instructions": 184,
+      "novel_intermediate_values_union": 126,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 126,
+      "best_seed_instructions": 188,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        126,
+        1,
+        0,
+        184,
+        -4
+      ]
+    },
+    {
+      "id": "scored_0703",
+      "baseline_instructions": 156,
+      "novel_intermediate_values_union": 126,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 126,
+      "best_seed_instructions": 157,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        126,
+        1,
+        0,
+        156,
+        -1
+      ]
+    },
+    {
+      "id": "scored_0658",
+      "baseline_instructions": 155,
+      "novel_intermediate_values_union": 126,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 126,
+      "best_seed_instructions": 157,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        126,
+        1,
+        0,
+        155,
+        -2
+      ]
+    },
+    {
+      "id": "scored_0261",
+      "baseline_instructions": 154,
+      "novel_intermediate_values_union": 125,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 125,
+      "best_seed_instructions": 158,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        125,
+        1,
+        0,
+        154,
+        -4
+      ]
+    },
+    {
+      "id": "scored_0986",
+      "baseline_instructions": 157,
+      "novel_intermediate_values_union": 124,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 124,
+      "best_seed_instructions": 159,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        124,
+        1,
+        0,
+        157,
+        -2
+      ]
+    },
+    {
+      "id": "scored_0579",
+      "baseline_instructions": 152,
+      "novel_intermediate_values_union": 124,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 124,
+      "best_seed_instructions": 156,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        124,
+        1,
+        0,
+        152,
+        -4
+      ]
+    },
+    {
+      "id": "scored_0634",
+      "baseline_instructions": 150,
+      "novel_intermediate_values_union": 124,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 124,
+      "best_seed_instructions": 155,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        124,
+        1,
+        0,
+        150,
+        -5
+      ]
+    },
+    {
+      "id": "scored_0422",
+      "baseline_instructions": 153,
+      "novel_intermediate_values_union": 122,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 122,
+      "best_seed_instructions": 154,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        122,
+        1,
+        0,
+        153,
+        -1
+      ]
+    },
+    {
+      "id": "scored_0507",
+      "baseline_instructions": 151,
+      "novel_intermediate_values_union": 122,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 122,
+      "best_seed_instructions": 152,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        122,
+        1,
+        0,
+        151,
+        -1
+      ]
+    },
+    {
+      "id": "scored_0571",
+      "baseline_instructions": 161,
+      "novel_intermediate_values_union": 120,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 120,
+      "best_seed_instructions": 169,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        120,
+        1,
+        0,
+        161,
+        -8
+      ]
+    },
+    {
+      "id": "scored_0012",
+      "baseline_instructions": 164,
+      "novel_intermediate_values_union": 119,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 119,
+      "best_seed_instructions": 166,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        119,
+        1,
+        0,
+        164,
+        -2
+      ]
+    },
+    {
+      "id": "scored_0242",
+      "baseline_instructions": 144,
+      "novel_intermediate_values_union": 119,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 119,
+      "best_seed_instructions": 149,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        119,
+        1,
+        0,
+        144,
+        -5
+      ]
+    },
+    {
+      "id": "scored_0965",
+      "baseline_instructions": 172,
+      "novel_intermediate_values_union": 117,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 117,
+      "best_seed_instructions": 176,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        117,
+        1,
+        0,
+        172,
+        -4
+      ]
+    },
+    {
+      "id": "scored_0475",
+      "baseline_instructions": 172,
+      "novel_intermediate_values_union": 115,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 115,
+      "best_seed_instructions": 173,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        115,
+        1,
+        0,
+        172,
+        -1
+      ]
+    },
+    {
+      "id": "scored_0335",
+      "baseline_instructions": 163,
+      "novel_intermediate_values_union": 115,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 115,
+      "best_seed_instructions": 171,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        115,
+        1,
+        0,
+        163,
+        -8
+      ]
+    },
+    {
+      "id": "scored_0150",
+      "baseline_instructions": 150,
+      "novel_intermediate_values_union": 115,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 115,
+      "best_seed_instructions": 153,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        115,
+        1,
+        0,
+        150,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0670",
+      "baseline_instructions": 154,
+      "novel_intermediate_values_union": 113,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 113,
+      "best_seed_instructions": 160,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        113,
+        1,
+        0,
+        154,
+        -6
+      ]
+    },
+    {
+      "id": "scored_0756",
+      "baseline_instructions": 133,
+      "novel_intermediate_values_union": 111,
+      "distinct_novel_lineages": 4,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 4,
+      "best_seed_novel_values": 102,
+      "best_seed_instructions": 138,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        111,
+        4,
+        0,
+        133,
+        -5
+      ]
+    },
+    {
+      "id": "scored_0122",
+      "baseline_instructions": 146,
+      "novel_intermediate_values_union": 111,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 111,
+      "best_seed_instructions": 147,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        111,
+        1,
+        0,
+        146,
+        -1
+      ]
+    },
+    {
+      "id": "scored_0861",
+      "baseline_instructions": 142,
+      "novel_intermediate_values_union": 111,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 111,
+      "best_seed_instructions": 145,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        111,
+        1,
+        0,
+        142,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0173",
+      "baseline_instructions": 163,
+      "novel_intermediate_values_union": 110,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 110,
+      "best_seed_instructions": 166,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        110,
+        1,
+        0,
+        163,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0491",
+      "baseline_instructions": 163,
+      "novel_intermediate_values_union": 109,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 109,
+      "best_seed_instructions": 165,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        109,
+        1,
+        0,
+        163,
+        -2
+      ]
+    },
+    {
+      "id": "scored_0576",
+      "baseline_instructions": 147,
+      "novel_intermediate_values_union": 109,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 109,
+      "best_seed_instructions": 150,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        109,
+        1,
+        0,
+        147,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0386",
+      "baseline_instructions": 164,
+      "novel_intermediate_values_union": 106,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 106,
+      "best_seed_instructions": 169,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        106,
+        1,
+        0,
+        164,
+        -5
+      ]
+    },
+    {
+      "id": "scored_0935",
+      "baseline_instructions": 150,
+      "novel_intermediate_values_union": 106,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 106,
+      "best_seed_instructions": 153,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        106,
+        1,
+        0,
+        150,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0038",
+      "baseline_instructions": 131,
+      "novel_intermediate_values_union": 106,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 106,
+      "best_seed_instructions": 134,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        106,
+        1,
+        0,
+        131,
+        -3
+      ]
+    },
+    {
+      "id": "scored_0345",
+      "baseline_instructions": 182,
+      "novel_intermediate_values_union": 105,
+      "distinct_novel_lineages": 1,
+      "fresh_novel_lineages": 0,
+      "candidate_alternative_bytes": 1,
+      "best_seed_novel_values": 105,
+      "best_seed_instructions": 184,
+      "best_seed_source": "tmp\\live-frontier-20261231\\kernels\\borui_kernel\\submission.csv",
+      "best_seed_source_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "priority": [
+        105,
+        1,
+        0,
+        182,
+        -2
+      ]
+    }
+  ],
+  "seed_path": "tmp\\wave226-value-fusion-wide\\seed.csv",
+  "seed_sha256": "af30f02afb24cd415995416a6d8ed76bd8b692a1f5a98c586577bc205cf00ad9",
+  "seed_score": 123683
+}

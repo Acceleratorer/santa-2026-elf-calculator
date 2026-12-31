@@ -1,4 +1,41 @@
-## Latest verified frontier — 2026-12-31 (Wave222)
+## Latest verified frontier — 2026-12-31 (Wave223 active)
+
+The exact-valid frontier is **123,521** across all 1,000 puzzles. Submission
+**60776534** is COMPLETE at the same score; the submitted file replayed
+exactly. Cong Lu remains first at **118,087**, a **5,434-instruction** gap;
+5,435 more savings are needed to pass. Top 1 has not been reached.
+
+The latest public refresh accepted three strict rows (`scored_0622` 149→148,
+`scored_0836` 169→167, and `scored_0587` 137→136). A StructSolver V24/V25
+probe found no further strict row. V19–V22 and local Triwalk also found none.
+An additional sweep of ten public datasets audited 14 unique portfolio CSVs
+and supplied no further strict row.
+V23 completed all five targets. Its candidate exact-replayed at 123,526, then
+merged against `work/best_now55.csv` with zero strict updates. Kaggle rejected
+the V24 push after the weekly GPU quota was exhausted, and V25 remains local.
+Submission 60776534 remains the best submitted file.
+
+Evidence: [`wave223-public-refresh-audit.json`](wave223-public-refresh-audit.json),
+[`wave223-public-refresh-latest-audit.json`](wave223-public-refresh-latest-audit.json),
+[`wave223-public-next-audit.json`](wave223-public-next-audit.json),
+[`wave223-v23-run.json`](wave223-v23-run.json),
+[`wave223-v23-audit.json`](wave223-v23-audit.json),
+[`submission-60776534.json`](submission-60776534.json),
+[`wave223-structsolver-v24-v25-audit.json`](wave223-structsolver-v24-v25-audit.json),
+[`wave223-v19-audit.json`](wave223-v19-audit.json),
+[`wave223-v20-run.json`](wave223-v20-run.json),
+[`wave223-v20-audit.json`](wave223-v20-audit.json),
+[`wave223-v21-run.json`](wave223-v21-run.json),
+[`wave223-v21-audit.json`](wave223-v21-audit.json),
+[`wave223-v22-run.json`](wave223-v22-run.json),
+[`wave223-v22-audit.json`](wave223-v22-audit.json),
+[`wave223-alex-register-allocator-audit.json`](wave223-alex-register-allocator-audit.json),
+[`wave223-structsolver-probe.json`](wave223-structsolver-probe.json),
+[`wave223-triwalk-hard-audit.json`](wave223-triwalk-hard-audit.json),
+[`wave223-submitted-best54-audit.json`](wave223-submitted-best54-audit.json),
+and [`submission-60771741.json`](submission-60771741.json).
+
+## Previous verified frontier — 2026-12-31 (Wave222)
 
 The current portfolio exact-replays at **123,525** across all 1,000 puzzles.
 One public row update shortened `scored_0508` from 172 to 171. Submission

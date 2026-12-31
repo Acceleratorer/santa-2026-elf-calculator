@@ -1,3 +1,26 @@
+# Wave223 — 2026-12-31 seeded and public search (active)
+
+The verified exact-valid frontier is **123,521 instructions** across all
+1,000 puzzles. Submission **60776534** is COMPLETE at that score; the current
+leader is **Cong Lu — 118,087**, a **5,434-instruction gap**. Top 1 has not
+been reached.
+
+A fresh audit of public artifacts found three strict row updates: `scored_0622`
+(149→148), `scored_0836` (169→167), and `scored_0587` (137→136). The merged
+portfolio passed exact replay across all 1,000 puzzles. V19–V22, the StructSolver
+probe, local Triwalk, and completed V23 found no further strict updates. Kaggle
+rejected the V24 push after the account's weekly GPU quota was exhausted; V25
+remains prepared locally. A later sweep of ten additional public datasets
+audited 14 portfolio CSVs and found no further improvements.
+
+Evidence: `evals/wave223-public-refresh-audit.json`,
+`evals/wave223-public-refresh-latest-audit.json`,
+`evals/wave223-public-next-audit.json`, `evals/wave223-v23-run.json`,
+`evals/wave223-v23-audit.json`, `evals/submission-60776534.json`, and the
+Wave223 records under `evals/`.
+See `logs/2026-12-31-wave223.md` and `milestones/2026-12-31-wave223.md` for
+the active run and next steps.
+
 # Wave222 — 2026-12-31 public refresh and submission
 
 The verified exact-valid frontier is now **123,525 instructions** across all

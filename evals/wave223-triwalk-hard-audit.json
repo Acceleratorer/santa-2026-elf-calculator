@@ -1,0 +1,20 @@
+{
+  "wave": 223,
+  "method": "local Triwalk native optimizer",
+  "input": "work/best_now53.csv",
+  "input_score": 123525,
+  "input_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "ids": ["scored_0446", "scored_0107", "scored_0087", "scored_0728", "scored_0690", "scored_0067", "scored_0168", "scored_0536", "scored_0020", "scored_0581"],
+  "seconds_per_process": 120,
+  "jobs": 8,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "output": "work/wave223-triwalk-hard.csv",
+  "output_score": 123525,
+  "output_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "exact_replay": {
+    "valid": true,
+    "puzzles": 1000,
+    "score": 123525
+  }
+}

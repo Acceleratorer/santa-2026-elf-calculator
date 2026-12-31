@@ -1,0 +1,62 @@
+{
+  "checked_at_utc": "2026-12-31T15:14:07Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3",
+  "frontier_path": "work/best_now53.csv",
+  "frontier_score": 123525,
+  "candidate_files_unique": 6,
+  "candidate_artifacts": [
+    {
+      "path": "tmp/wave223-public-refresh/santa-2026-124-424-explained-triwalk-anneal/submission.csv",
+      "sha256": "85d9c9ccc07330dd0a50495e4142a49599a19eb13e87d3d6a561c80637902c66"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/santa-2026-gap-guided-gpu-rebuild-lb-123-522/submission.csv",
+      "sha256": "068cbae6dc484c9368eca94b29095e9ea429ae09c324de9ae69343b7b9531aab"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/santa-2026-gap-guided-gpu-rebuild-lb-123-522/submission_live_merge.csv",
+      "sha256": "ad3f7fc715d5328111ab0d5c080e42ff83dc41e39fadd3c6083ba00657b28cdd"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/santa-2026-hyperwalk-pollard-rho-lb-123-521/submission.csv",
+      "sha256": "0d9fa1e9e3aff9bad8e685b91fc735ea940e0ae1da38139ba316b03f08e50118"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/santa-2026-public-frontier-lb-123-522/submission.csv",
+      "sha256": "1f51958c2d1a1d2d1969fa4b0b9526e8e2e4921a2999cb6bfda600b854a08257"
+    },
+    {
+      "path": "tmp/wave223-public-refresh/santa-2026-public-frontier-lb-123-562/submission.csv",
+      "sha256": "16e33240990338ab6047658fa9d20e15a3496b93fb8d4fddefa50a58c0439ddc"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 3,
+  "score": 123521,
+  "valid": true,
+  "output_path": "tmp/wave223-public-refresh/merged.csv",
+  "output_sha256": "ee04b36aa15350a5899f3637d4eb4f4f2af6434a161dace2626e63cf85423b0c",
+  "changes": [
+    {
+      "puzzle_id": "scored_0622",
+      "previous_instructions": 149,
+      "instructions": 148,
+      "source": "tmp/wave223-public-refresh/santa-2026-124-424-explained-triwalk-anneal/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0836",
+      "previous_instructions": 169,
+      "instructions": 167,
+      "source": "tmp/wave223-public-refresh/santa-2026-124-424-explained-triwalk-anneal/submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0587",
+      "previous_instructions": 137,
+      "instructions": 136,
+      "source": "tmp/wave223-public-refresh/santa-2026-hyperwalk-pollard-rho-lb-123-521/submission.csv"
+    }
+  ]
+}

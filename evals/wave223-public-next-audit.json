@@ -1,0 +1,84 @@
+{
+  "checked_at_utc": "2026-12-31T15:29:48Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "frontier_path": "work/best_now55.csv",
+  "frontier_score": 123521,
+  "candidate_files_unique": 14,
+  "candidate_artifacts": [
+    {
+      "path": "tmp/wave223-public-next/ozertuu-santa-2026-sota-portfolio-programs/best_programs.csv",
+      "sha256": "58b4af0469f313f268bc70e6931fd5b933c5e9bef2fb5ba734ba0add2b1461e0"
+    },
+    {
+      "path": "tmp/wave223-public-next/georgymamarin-santa-2026-two-program-lineages/best_programs.csv",
+      "sha256": "c212b25afd725df2ad091cea984b7c01ffd9541baf4df12d114f861cd68f8375"
+    },
+    {
+      "path": "tmp/wave223-public-next/georgymamarin-santa-2026-two-program-lineages/submission.csv",
+      "sha256": "f3f15a2df52d0cec0b0db0e42b6b2fe5cf3bac9c3bfadc84283362d12a948b5f"
+    },
+    {
+      "path": "tmp/wave223-public-next/ghazarosbarseghyan91-santa-2026-program-pool/best.csv",
+      "sha256": "bdb22c144fcf19673f24cf1f12bbd8c96edcbb2f960d087b9f2982245a2da804"
+    },
+    {
+      "path": "tmp/wave223-public-next/sefacicek46-santa-2026-hyperwalk-programs-127988/best_programs.csv",
+      "sha256": "0d9fa1e9e3aff9bad8e685b91fc735ea940e0ae1da38139ba316b03f08e50118"
+    },
+    {
+      "path": "tmp/wave223-public-next/sefacicek46-santa-2026-hyperwalk-programs-127988/public_baseline_125275.csv",
+      "sha256": "577829c5af3d38d675c6ef2e67aa573edf41fb6a4e5976c6c0647add01e9c0e6"
+    },
+    {
+      "path": "tmp/wave223-public-next/sefacicek46-santa-2026-hyperwalk-programs-127988/public_baseline_125276.csv",
+      "sha256": "188eac6ff7ab6ea246ed18b9dfdf3a70b0ceb2443f3bf02a44fb731c93976800"
+    },
+    {
+      "path": "tmp/wave223-public-next/sefacicek46-santa-2026-hyperwalk-programs-127988/public_baseline_125283.csv",
+      "sha256": "75a981588d127452bda9252d6c8415230640ec2d6460697285fd6edd9a74f6d1"
+    },
+    {
+      "path": "tmp/wave223-public-next/evgendvorkin-santa-2026-arithmetic-program-atlas/submission_V107_123790.csv",
+      "sha256": "6e8c64fb6d24f460ca01a484d9dd56a18f9bd5cfae67292e768d3fac02572cc0"
+    },
+    {
+      "path": "tmp/wave223-public-next/evgendvorkin-santa-2026-arithmetic-program-atlas/submission_V108_123662.csv",
+      "sha256": "2da9b51306237d51b213f6c40fe1b1a53423967ab8408381657599acd5c5ba54"
+    },
+    {
+      "path": "tmp/wave223-public-next/ishankarnick-santa-2026-frontier-programs/submission.csv",
+      "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "path": "tmp/wave223-public-next/zhurunda-santa-2026-verified-frontier-programs/submission.csv",
+      "sha256": "e30d845480ae281d5aa431eda61c080df500b6da390ae62eb36cf1ae64ac4371"
+    },
+    {
+      "path": "tmp/wave223-public-next/asteriospanoras-santa-2026-elf-programs-and-experiments/best_programs.csv",
+      "sha256": "93b7bd1fd7ee0abf7594ed970010cce1bda52250f87e68e1e194c0dd0f5ebf6c"
+    },
+    {
+      "path": "tmp/wave223-public-next/asteriospanoras-santa-2026-elf-programs-and-experiments/public_day_ago.csv",
+      "sha256": "1e6b6674f566c0ecbf45fd70b7010f6364640fb159ae9ec56dda883c901ebc41"
+    }
+  ],
+  "skipped_files": [
+    {
+      "path": "tmp/wave223-public-next/georgymamarin-santa-2026-two-program-lineages/bank.csv",
+      "reason": "tmp\\wave223-public-next\\georgymamarin-santa-2026-two-program-lineages\\bank.csv: duplicate puzzle ID 'scored_0001'"
+    },
+    {
+      "path": "tmp/wave223-public-next/asteriospanoras-santa-2026-elf-programs-and-experiments/puzzle_versions.csv",
+      "reason": "tmp\\wave223-public-next\\asteriospanoras-santa-2026-elf-programs-and-experiments\\puzzle_versions.csv: duplicate puzzle ID 'scored_0204'"
+    }
+  ],
+  "skipped_file_count": 2,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 123521,
+  "valid": true,
+  "output_path": "tmp/evals/wave223-public-next/merged.csv",
+  "output_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea",
+  "changes": []
+}

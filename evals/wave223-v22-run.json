@@ -1,0 +1,35 @@
+{
+  "wave": 223,
+  "kernel": "accelra/s26-wave223-v22-hard-ratio-batch",
+  "status": "COMPLETE",
+  "ids": ["scored_0031", "scored_0312", "scored_0848", "scored_0075", "scored_0844"],
+  "row_runtime_seconds": {
+    "scored_0031": 574.92,
+    "scored_0312": 569.21,
+    "scored_0848": 561.63,
+    "scored_0075": 602.36,
+    "scored_0844": 643.29
+  },
+  "timed_out": false,
+  "seed_source": "baseline + Leo CC0-1.0 and Alex Apache-2.0 value sets",
+  "external_seed_count_per_id": 2,
+  "seed_file_sha256": {
+    "scored_0031": "73ca59ef485467e81ed4e1a5e58cd1c6c08563990454162d223d0945ef8e3de0",
+    "scored_0312": "6f002d9ba1e0aa94edf7925ff29b6b105c97ecab03edf2bb09477d53b9d04755",
+    "scored_0848": "da529849154bdf6bcfcdcfbf285b4c53ae53861407236e68e981444dd90f0f3b",
+    "scored_0075": "9120ea28b29b51b81a0d70685e5a732f684bfacd95f91002f0312ddc68f24c36",
+    "scored_0844": "b8b3a9f390ecfe57858e51ba3ef972aae3bbee0605982a98bef5557347fbf222"
+  },
+  "candidate": "tmp/gpu-runner-fix/kernel-v22-output/candidate.csv",
+  "candidate_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "candidate_exact_replay": {
+    "valid": true,
+    "puzzles": 1000,
+    "score": 123526
+  },
+  "frontier_merge_audit": "evals/wave223-v22-audit.json",
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "current_frontier_score": 123525,
+  "current_frontier_sha256": "aeb5bb0013bfa5c3662f26496deef03adf65f73a012421134ce6a3d14ecf58e3"
+}

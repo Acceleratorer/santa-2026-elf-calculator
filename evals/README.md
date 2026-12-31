@@ -2,10 +2,11 @@
 
 The exact-valid frontier remains **123,525** across all 1,000 puzzles;
 submission **60771741** is COMPLETE at that score and its program rows match
-the current frontier. V19, V20, and V21 replayed at 123,526 and supplied no
-strict row update. A fresh Alex Chilton allocator audit and a cold StructSolver
-constructor probe also supplied no strict row. V22 and V23 are running.
-Exact-replay and merge any new
+the current frontier. V19–V22 replayed at 123,526 and supplied no strict row
+update. A fresh Alex Chilton allocator audit, a cold StructSolver constructor
+probe, and a 10-row local Triwalk pass also supplied no strict row. V23 is
+running; V24/V25 are prepared locally, but Kaggle's 30-hour weekly GPU quota is
+exhausted. Exact-replay and merge any new
 candidate against `work/best_now53.csv` before submission. Cong Lu remains
 first at **118,087**, a **5,438-instruction** gap; top 1 has not been reached.
 
@@ -14,8 +15,11 @@ Evidence: [`wave223-v19-audit.json`](wave223-v19-audit.json),
 [`wave223-v20-audit.json`](wave223-v20-audit.json),
 [`wave223-v21-run.json`](wave223-v21-run.json),
 [`wave223-v21-audit.json`](wave223-v21-audit.json),
+[`wave223-v22-run.json`](wave223-v22-run.json),
+[`wave223-v22-audit.json`](wave223-v22-audit.json),
 [`wave223-alex-register-allocator-audit.json`](wave223-alex-register-allocator-audit.json),
 [`wave223-structsolver-probe.json`](wave223-structsolver-probe.json),
+[`wave223-triwalk-hard-audit.json`](wave223-triwalk-hard-audit.json),
 [`wave223-submitted-best54-audit.json`](wave223-submitted-best54-audit.json),
 and [`submission-60771741.json`](submission-60771741.json).
 

@@ -5,12 +5,13 @@ The verified exact-valid frontier remains **123,525 instructions** across all
 leader is **Cong Lu — 118,087**, a 5,438-instruction gap; top 1 has not been
 reached.
 
-V19, V20, and V21 completed with no strict row updates. A fresh Apache-2.0
-public allocator output and a cold structural-constructor probe also supplied
-no strict rows. GPU V22 and V23 are running; V23 uses 13 validated, distinct
-Apache-2.0 value-set seeds on five additional hard rows. Exact replay and
-strict-row merge against the current frontier are required before any
-candidate can be submitted.
+V19–V22 completed with no strict row updates. A fresh Apache-2.0 public
+allocator output, a cold structural-constructor probe, and a 10-row local
+Triwalk pass also supplied no strict rows. V23 is running with 13 validated,
+distinct Apache-2.0 value-set seeds on five additional hard rows. V24/V25 are
+prepared locally; Kaggle rejected new GPU jobs after the account reached its
+30-hour weekly quota. Exact replay and strict-row merge remain required for
+every candidate.
 
 Evidence: `logs/2026-12-31-wave223.md`, `milestones/2026-12-31-wave223.md`,
 and the Wave223 records under `evals/`. The latest submission's program rows

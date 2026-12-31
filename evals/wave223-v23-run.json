@@ -1,0 +1,43 @@
+{
+  "checked_at_utc": "2026-12-31T15:36:14Z",
+  "wave": 223,
+  "kernel": "accelra/s26-wave223-v23-hard-ratio-batch",
+  "status": "COMPLETE",
+  "ids": ["scored_0405", "scored_0808", "scored_0331", "scored_0060", "scored_0258"],
+  "row_runtime_seconds": {
+    "scored_0405": 715.71,
+    "scored_0808": 575.46,
+    "scored_0331": 570.10,
+    "scored_0060": 618.60,
+    "scored_0258": 708.16
+  },
+  "timed_out": false,
+  "seed_source": "mounted baseline plus replay-validated public value sets",
+  "external_seed_count": {
+    "scored_0405": 3,
+    "scored_0808": 2,
+    "scored_0331": 3,
+    "scored_0060": 2,
+    "scored_0258": 3
+  },
+  "seed_file_sha256": {
+    "scored_0405": "ee116004fce9ad962fb2e79072f3fa6bbb555bfcfc6bf9c9ad624b83e8b8488a",
+    "scored_0808": "d87a2b451c3ac4ca7c8e4bd155e49fe15255e0305dc90709bd3093a4acae9255",
+    "scored_0331": "45b599919318384ba5bb5bd4d9bc8c88cf3067bff1f6ba9a2d949e699923dab0",
+    "scored_0060": "5035ec84a128a1fa046b5676da75b95db0b8a998958ffb85d2aab81b49e27486",
+    "scored_0258": "62c5b2c6a10b2a5979ca2905722610bb9edaa556788133ab6da411f087b313c5"
+  },
+  "candidate": "tmp/gpu-runner-fix/kernel-v23-output-final/candidate.csv",
+  "candidate_sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+  "candidate_exact_replay": {"valid": true, "puzzles": 1000, "score": 123526},
+  "mounted_baseline": {
+    "score": 123526,
+    "sha256": "a004e7735be39ae0c3f7caa8970bef0c8e82b359b676b6c276c8140b599d6a44",
+    "matches_current_frontier": false
+  },
+  "frontier_merge_audit": "evals/wave223-v23-audit.json",
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "current_frontier_score": 123521,
+  "current_frontier_sha256": "dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea"
+}

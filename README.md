@@ -8,14 +8,16 @@ been reached.
 A fresh audit of public artifacts found three strict row updates: `scored_0622`
 (149→148), `scored_0836` (169→167), and `scored_0587` (137→136). The merged
 portfolio passed exact replay across all 1,000 puzzles. V19–V22, the StructSolver
-probe, and local Triwalk found no strict updates. V23 is still running. Kaggle
+probe, local Triwalk, and completed V23 found no further strict updates. Kaggle
 rejected the V24 push after the account's weekly GPU quota was exhausted; V25
 remains prepared locally. A later sweep of ten additional public datasets
 audited 14 portfolio CSVs and found no further improvements.
 
 Evidence: `evals/wave223-public-refresh-audit.json`,
 `evals/wave223-public-refresh-latest-audit.json`,
-`evals/submission-60776534.json`, and the Wave223 records under `evals/`.
+`evals/wave223-public-next-audit.json`, `evals/wave223-v23-run.json`,
+`evals/wave223-v23-audit.json`, `evals/submission-60776534.json`, and the
+Wave223 records under `evals/`.
 See `logs/2026-12-31-wave223.md` and `milestones/2026-12-31-wave223.md` for
 the active run and next steps.
 

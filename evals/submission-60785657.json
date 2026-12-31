@@ -1,0 +1,16 @@
+{
+  "competition": "santa-2026",
+  "submission_id": 60785657,
+  "submitted_at_utc": "2026-12-31T20:53:34.147Z",
+  "status": "COMPLETE",
+  "public_score": 123519,
+  "private_score": null,
+  "source_frontier": "wave228-public-refresh",
+  "file": "work/wave228-goodpjw/merged.csv",
+  "sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "exact_replay": {
+    "valid": true,
+    "puzzles": 1000,
+    "total_instructions": 123519
+  }
+}

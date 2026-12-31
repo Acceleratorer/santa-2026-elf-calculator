@@ -1,0 +1,47 @@
+{
+  "wave": 228,
+  "checked_at_utc": "2026-12-31T20:52:35Z",
+  "competition": "santa-2026",
+  "frontier_path": "work/best_now56.csv",
+  "frontier_sha256": "469f9e283f330059c8b3bd09085d5eb512dc90781cdb5c33f7da0c2964e5af51",
+  "frontier_score": 123521,
+  "source_kernel": "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-519",
+  "source_kernel_url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-519",
+  "candidate_artifacts": [
+    {
+      "path": "work/wave228-goodpjw/submission.csv",
+      "sha256": "2ccbbd66838d8086cc60adf5a501d0551d95e040a2efb15ab9bdbbfd639eb46a"
+    },
+    {
+      "path": "work/wave228-goodpjw/submission_live_merge.csv",
+      "sha256": "27173ad15544c4ace19f2b2dd6b41a4b46ce1aec5bdda1eabbd8fc467dd11eb4"
+    }
+  ],
+  "unique_candidate_files": 2,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 2,
+  "changes": [
+    {
+      "puzzle_id": "scored_0441",
+      "previous_instructions": 156,
+      "instructions": 155,
+      "source": "submission.csv"
+    },
+    {
+      "puzzle_id": "scored_0621",
+      "previous_instructions": 155,
+      "instructions": 154,
+      "source": "submission.csv"
+    }
+  ],
+  "full_replay": {
+    "valid": true,
+    "puzzles": 1000,
+    "score": 123519,
+    "output_path": "work/wave228-goodpjw/merged.csv",
+    "output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358"
+  },
+  "submission_id": 60785657,
+  "submission_status": "COMPLETE",
+  "submission_score": 123519
+}

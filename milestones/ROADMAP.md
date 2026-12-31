@@ -1,4 +1,14 @@
-## Current status — 2026-12-31 Wave226
+## Current status — 2026-12-31 Wave229
+
+- Exact-valid frontier: **123,519** across 1,000 puzzles; Wave228 full replay passed and Kaggle submission **60785657** is COMPLETE at the same score.
+- Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
+- Goodpjw's public output supplied two strict row reductions: `scored_0441` 156→155 and `scored_0621` 155→154.
+- Wave227's CH16/20/24 shared binary-basis pilot was exact-valid but produced zero strict updates; stop that recipe family.
+- Wave229's multi-output helper gate found zero feasible shared helpers on three held-out hard rows and stopped before compilation.
+- Next: audit newly run public outputs, then exact-replay any merged frontier before submitting.
+- Evidence: `evals/wave227-constructive-pilot.json`, `evals/wave228-public-refresh-audit.json`, `evals/wave229-multioutput-pilot.json`, `evals/submission-60785657.json`, and `evals/leaderboard-refresh-20261231T2052Z.json`.
+
+## Previous status — 2026-12-31 Wave226
 
 - Exact-valid frontier: **123,521** across 1,000 puzzles; SHA-256 `dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea`.
 - Submission **60784564** is COMPLETE at 123,521. Cong Lu leads at **118,087**, leaving a **5,434-instruction gap**; 5,435 further savings are needed to pass. Top 1 is not reached.

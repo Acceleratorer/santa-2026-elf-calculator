@@ -1,0 +1,75 @@
+{
+  "checked_at_utc": "2026-12-31T22:08:04Z",
+  "competition": "santa-2026",
+  "leaderboard": {
+    "team": "Cong Lu",
+    "score": 118087,
+    "frontier_score": 123519,
+    "gap": 5432,
+    "additional_savings_to_pass": 5433
+  },
+  "scope": "Public Kaggle CLI discovery only; exact-match source/artifact searches. No private, hidden, or access-controlled content was sought.",
+  "queries": [
+    {
+      "command": "kaggle kernels list --competition santa-2026 --page-size 100 --page N --format json",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "results_per_page": 100,
+      "rows_scanned": 400,
+      "matches_by_author_or_ref": 0,
+      "raw_files": [
+        "work/wave234-leader-search/competition-kernels.raw.txt",
+        "work/wave234-leader-search/competition-kernels-page2.raw.txt",
+        "work/wave234-leader-search/competition-kernels-page3.raw.txt",
+        "work/wave234-leader-search/competition-kernels-page4.raw.txt"
+      ]
+    },
+    {
+      "command": "kaggle kernels list --competition santa-2026 --search 'Cong Lu' --page-size 100 --format json",
+      "result": "Not found"
+    },
+    {
+      "command": "kaggle kernels list --search 'Cong Lu' --page-size 50 --format json",
+      "rows_scanned": 50,
+      "matches_by_author_or_ref": 0,
+      "raw_file": "work/wave234-leader-search/cong-lu-kernel-search.raw.txt"
+    },
+    {
+      "command": "kaggle kernels list --competition santa-2026 --search '118,087' --page-size 100 --format json",
+      "rows_scanned": 3,
+      "leader_match": false
+    },
+    {
+      "command": "kaggle kernels list --competition santa-2026 --page-size 100 --sort-by scoreAscending --format json",
+      "rows_scanned": 100,
+      "matches_by_author_or_ref": 0
+    },
+    {
+      "command": "kaggle kernels list --user congluml --page-size 200 --format json",
+      "result": "Not found"
+    },
+    {
+      "command": "kaggle datasets list --user congluml --page-size 50 --format json",
+      "result": "No datasets found"
+    },
+    {
+      "command": "kaggle models list --owner congluml --page-size 100 --format json",
+      "result": "No models found"
+    }
+  ],
+  "handle_lookup_note": "congluml is an inferred public handle, not confirmed by Kaggle CLI in this query; CLI owner lookup returned Not found.",
+  "official_sources": [
+    "https://www.kaggle.com/competitions/santa-2026/code",
+    "https://www.kaggle.com/competitions/santa-2026/models",
+    "https://www.kaggle.com/competitions/santa-2026/discussion"
+  ],
+  "discussion_result": "Kaggle discussion page returned no machine-readable lines in the available public web view.",
+  "candidate_artifacts_downloaded": 0,
+  "exact_audit_performed": false,
+  "strict_row_updates": 0,
+  "conclusion": "No public Cong Lu kernel, dataset, model, or exact-match artifact appeared in the queried results. This is limited to the surfaced public query scope; it does not establish that no hidden, unindexed, or private artifact exists. No submission was made."
+}

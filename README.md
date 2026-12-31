@@ -1,4 +1,4 @@
-# Wave233 — 2026-12-31 search update
+# Wave234 — 2026-12-31 search update
 
 The exact-valid frontier is **123,519 instructions** across all 1,000
 puzzles. Submission **60785657** is COMPLETE at 123,519. Cong Lu leads at
@@ -6,16 +6,22 @@ puzzles. Submission **60785657** is COMPLETE at 123,519. Cong Lu leads at
 needed to pass. Top 1 has not been reached.
 
 Wave228's public output supplied two strict rows: `scored_0441` (156→155) and
-`scored_0621` (155→154). Wave233's fresh Alex output replayed at the same
-score with zero strict updates. The current pending runs are Ghazaros and
-Tony Meta-Port.
+`scored_0621` (155→154). Wave233's Alex output and Wave234's Ghazaros output
+both replayed at the same score with zero strict updates. Wave234's same-value
+DAG rewrite and exact root-cover pilots found zero wins across 44 exact-valid
+row checks. A lifetime-extension pilot found no register-feasible case. Public
+discovery surfaced no Cong Lu artifact in 400 competition kernels. Tony
+Meta-Port is the remaining pending public run.
 
 Evidence: [`evals/submission-60785657.json`](evals/submission-60785657.json),
-[`evals/wave233-public-refresh-audit.json`](evals/wave233-public-refresh-audit.json),
-[`evals/wave232-early-liveness-pilot.json`](evals/wave232-early-liveness-pilot.json),
-[`logs/2026-12-31-wave228.md`](logs/2026-12-31-wave228.md), and
-[`logs/2026-12-31-wave233.md`](logs/2026-12-31-wave233.md). Next: recheck
-Ghazaros and Tony's public outputs after their runs finish.
+[`evals/wave234-public-refresh-audit.json`](evals/wave234-public-refresh-audit.json),
+[`evals/wave234-same-value-dag-rewrite.json`](evals/wave234-same-value-dag-rewrite.json),
+[`evals/wave234-root-cover-search.json`](evals/wave234-root-cover-search.json),
+[`evals/wave234-lifetime-reuse.json`](evals/wave234-lifetime-reuse.json),
+[`evals/wave234-leader-public-discovery.json`](evals/wave234-leader-public-discovery.json),
+[`evals/leaderboard-refresh-20261231T2206Z.json`](evals/leaderboard-refresh-20261231T2206Z.json), and
+[`logs/2026-12-31-wave234.md`](logs/2026-12-31-wave234.md). Next: recheck
+Tony Meta-Port and continue testing new construction methods.
 
 ## Previous snapshot — Wave226
 

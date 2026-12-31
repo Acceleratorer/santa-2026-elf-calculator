@@ -1,16 +1,54 @@
-## Latest verified frontier — 2026-12-31 (Wave226)
+## Latest verified frontier — 2026-12-31 (Wave228)
 
-The exact-valid frontier remains **123,521** across all 1,000 puzzles, with
+The exact-valid frontier is **123,519** across all 1,000 puzzles. Submission
+**60785657** is COMPLETE at 123,519. Cong Lu leads at **118,087**; the gap is
+**5,432**, and **5,433** further savings are needed to pass. Top 1 has not been
+reached.
+
+Wave228 accepted two exact-valid public rows from Goodpjw's recent output:
+`scored_0441` (156→155) and `scored_0621` (155→154). The merged portfolio
+passed full replay. Wave227's shared binary-basis pilot found no updates and
+was stopped. Tony Meta-Port remained RUNNING at the 20:52 UTC check.
+Earlier same-score submission 60781595 is recorded with its 1,000-puzzle
+replay in [`submission-60781595.json`](submission-60781595.json).
+
+Evidence: [`wave227-constructive-pilot.json`](wave227-constructive-pilot.json),
+[`wave228-public-refresh-audit.json`](wave228-public-refresh-audit.json),
+[`submission-60785657.json`](submission-60785657.json), and
+[`leaderboard-refresh-20261231T2052Z.json`](leaderboard-refresh-20261231T2052Z.json).
+
+## Latest search — 2026-12-31 (Wave229)
+
+Wave229's held-out shared-helper gate checked three hard rows. Pair/triple
+relations generated thousands of possible values per row, but none was both
+buildable from the final live registers in one operation and useful to two
+missing targets. The run stopped before candidate compilation: zero trials,
+zero savings, 0.387 seconds. The exact-valid frontier and submitted score
+remain 123,519; the next pass audits newly run public kernels.
+
+Evidence: [`wave229-multioutput-pilot.json`](wave229-multioutput-pilot.json),
+[`submission-60785657.json`](submission-60785657.json), and
+[`leaderboard-refresh-20261231T2052Z.json`](leaderboard-refresh-20261231T2052Z.json).
+
+Wave229 also audited six new public output CSVs. Every candidate was valid and
+none improved 123,519. Two additional kernels had no submission CSV; one
+failed an obsolete score assertion. Tony Meta-Port remained RUNNING at the
+21:09 UTC leaderboard refresh. Evidence:
+[`wave229-public-refresh-audit.json`](wave229-public-refresh-audit.json) and
+[`leaderboard-refresh-20261231T2109Z.json`](leaderboard-refresh-20261231T2109Z.json).
+
+## Previous verified frontier — 2026-12-31 (Wave226)
+
+The exact-valid frontier was **123,521** across all 1,000 puzzles, with
 SHA-256 `dd92205e307ac095e2b88e9955733d9513c4bb6b0e89157cb54b9ebc332cb2ea`.
-Submission **60784564** is COMPLETE at 123,521. Cong Lu leads at **118,087**;
-the gap is **5,434**, and **5,435** further savings are needed to pass.
+Submission **60784564** completed at 123,521. Cong Lu led at **118,087**; the
+gap was **5,434**, and **5,435** further savings were needed to pass.
 
 Wave226 found zero strict updates across the early and late public refreshes,
 top-score artifact sweep, target-directed two-step scan, backward-beam search,
-and value-diverse Triwalk probes. The latest completed candidates and full
-replays remained valid. Cong Lu's public submission 60665089 returned 403 on
-download; no access workaround was attempted. Tony Meta-Port was still RUNNING
-at the 20:24 UTC check.
+and value-diverse Triwalk probes. Cong Lu's public submission 60665089
+returned 403 on download; no access workaround was attempted. Tony Meta-Port
+was still RUNNING at the 20:24 UTC check.
 
 Evidence: [`submission-60784564.json`](submission-60784564.json),
 [`wave226-leaderboard-snapshot-20261231T2018Z.json`](wave226-leaderboard-snapshot-20261231T2018Z.json),

@@ -1,0 +1,61 @@
+{
+  "wave": 229,
+  "method": "one helper formed from final live registers and shared across at least two targets",
+  "baseline_path": "work/best_now56.csv",
+  "baseline_sha256": "469f9e283f330059c8b3bd09085d5eb512dc90781cdb5c33f7da0c2964e5af51",
+  "baseline_score": 123521,
+  "panel_rule": "held-out hardest ranks 31-33; Wave227 tested ranks 1-30",
+  "panel_size": 3,
+  "panel_baseline_instructions": 719,
+  "panel_candidate_instructions": 719,
+  "panel_strict_savings": 0,
+  "rows": [
+    {
+      "id": "scored_0075",
+      "baseline_instructions": 240,
+      "candidate_instructions": 240,
+      "stats": {
+        "live_registers": 48,
+        "target_relation_helper_values": 9575,
+        "one_op_buildable_relation_helpers": 18,
+        "helpers_supporting_two_targets": 0,
+        "candidate_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_candidates": 0
+      },
+      "row_elapsed_seconds": 0.0464
+    },
+    {
+      "id": "scored_0844",
+      "baseline_instructions": 240,
+      "candidate_instructions": 240,
+      "stats": {
+        "live_registers": 48,
+        "target_relation_helper_values": 11610,
+        "one_op_buildable_relation_helpers": 160,
+        "helpers_supporting_two_targets": 0,
+        "candidate_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_candidates": 0
+      },
+      "row_elapsed_seconds": 0.0583
+    },
+    {
+      "id": "scored_0655",
+      "baseline_instructions": 239,
+      "candidate_instructions": 239,
+      "stats": {
+        "live_registers": 48,
+        "target_relation_helper_values": 10917,
+        "one_op_buildable_relation_helpers": 78,
+        "helpers_supporting_two_targets": 0,
+        "candidate_trials": 0,
+        "exact_valid_trials": 0,
+        "strict_candidates": 0
+      },
+      "row_elapsed_seconds": 0.0532
+    }
+  ],
+  "elapsed_seconds": 0.3866,
+  "result": "negative at the shared-helper feasibility gate; no candidates were compiled"
+}

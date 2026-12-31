@@ -1,0 +1,41 @@
+{
+  "wave": 227,
+  "checked_at_utc": "2026-12-31T20:47:20Z",
+  "method": "independent shared binary basis with fixed-width chunks",
+  "source_reviewed": "https://www.kaggle.com/code/s00u7a/how-to-hit-123-573-public-verified-lab",
+  "source_license_metadata": "not present",
+  "source_code_retained": false,
+  "baseline": "work/best_now56.csv",
+  "baseline_total": 123521,
+  "panel_rule": "30 longest rows in baseline, ties by puzzle ID",
+  "panel_size": 30,
+  "cell_size_limit_bytes": 131072,
+  "widths": {
+    "16": {
+      "valid_rows": 30,
+      "candidate_instructions": 30547,
+      "incumbent_instructions_on_panel": 7526,
+      "strict_rows_vs_incumbent": 0,
+      "gross_savings": 0,
+      "candidate_file": "work/wave227-constructive/candidates-ch16.csv"
+    },
+    "20": {
+      "valid_rows": 30,
+      "candidate_instructions": 29703,
+      "incumbent_instructions_on_panel": 7526,
+      "strict_rows_vs_incumbent": 0,
+      "gross_savings": 0,
+      "candidate_file": "work/wave227-constructive/candidates-ch20.csv"
+    },
+    "24": {
+      "valid_rows": 30,
+      "candidate_instructions": 29823,
+      "incumbent_instructions_on_panel": 7526,
+      "strict_rows_vs_incumbent": 0,
+      "gross_savings": 0,
+      "candidate_file": "work/wave227-constructive/candidates-ch24.csv"
+    }
+  },
+  "full_replay": "skipped because no candidate beat its incumbent row",
+  "result": "negative; do not extend this fixed-width binary-basis recipe"
+}

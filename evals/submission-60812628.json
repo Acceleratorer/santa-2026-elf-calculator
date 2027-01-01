@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2027-01-01T10:54:00Z",
+  "competition": "santa-2026",
+  "submission_ref": "60812628",
+  "file": "submission-123518.csv",
+  "path": "work/wave259-smt/submission-123518.csv",
+  "description": "Wave259 verified best frontier 123518; exact replay 1000/1000",
+  "status": "COMPLETE",
+  "public_score": 123518,
+  "local_score": 123518,
+  "scored_puzzles": 1000,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "submitted_at_reported_by_kaggle": "2027-01-01T10:53:30.797Z",
+  "new_submission_this_wave": true,
+  "top1": { "team": "Cong Lu", "score": 117976 },
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20270101T1054Z.json",
+  "verified_gap_to_top1": 5542,
+  "instructions_needed_to_pass": 5543,
+  "top1_reached": false
+}

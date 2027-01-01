@@ -1,9 +1,18 @@
-## Current status — 2027-01-01 (Wave258)
+## Current status — 2027-01-01 (Wave259)
 
 The exact-valid frontier remains **123,518** across 1,000 puzzles; submission
-[60808431](submission-60808431.json) is COMPLETE at that score and matches
+[60812628](submission-60812628.json) is COMPLETE at that score and matches
 local replay. Cong Lu leads at **117,976**, a **5,542-instruction gap**;
 5,543 savings are needed to pass. Top 1 has not been reached.
+
+Wave259 found no strict row update. The only cut-four candidate with at most
+16 live registers, `scored_0892`, had no one-, two-, or three-instruction
+completion for its remaining target. Two nonlinear SMT probes were stopped
+before returning a solver result and are not counted as proofs. The exact-valid
+frontier was resubmitted as 60812628 under the user's best-submission policy.
+See [wave259-summary.json](wave259-summary.json),
+[submission record](submission-60812628.json), and
+[leaderboard snapshot](leaderboard-refresh-20270101T1054Z.json).
 
 Wave254 was rerun on the current frontier (`ae36d598…`) and found no strict
 update. Wave255's recorded retained-tail search and Wave257's 997-row beam
@@ -12,8 +21,7 @@ current-frontier coverage. A Wave255 rerun against the current frontier was
 stopped before a complete report and is not counted as evidence. Wave258's
 bounded-state pilot exact-replayed the current frontier at 123,518 with zero
 strict updates; three rows hit their time caps. Its fresh public-kernel audit
-also found no eligible improvement. The authorized best frontier remains
-submission 60808431. See
+also found no eligible improvement. See
 [wave258-state-search.json](wave258-state-search.json),
 [wave258-public-kernel-audit.json](wave258-public-kernel-audit.json),
 [wave257-summary.json](wave257-summary.json),

@@ -13,6 +13,8 @@ submission was made. Evidence:
 [`evals/wave248-summary.json`](evals/wave248-summary.json),
 [`evals/wave249-summary.json`](evals/wave249-summary.json), and
 [`logs/2027-01-01-wave248-249.md`](logs/2027-01-01-wave248-249.md).
+Next: recheck the three running public kernels after they publish fresh output,
+then pursue a new arithmetic value-generation basin.
 
 # Wave240 — 2027-01-01 search and submission update
 

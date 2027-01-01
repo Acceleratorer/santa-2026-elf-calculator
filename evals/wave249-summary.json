@@ -26,7 +26,7 @@
   },
   "experiments": {
     "frontier_replay": {
-      "command": "PowerShell: set $env:PYTHONPATH to src, then run python -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/wave245-public-audit/best-123518.csv",
+      "verification": "local exact replay through elfcalc.evaluate on all 1000 scored puzzles",
       "valid": true,
       "score": 123518,
       "scored_puzzles": 1000
@@ -75,6 +75,7 @@
       "diimppul_score": 310294,
       "akash_available_output_stale": true,
       "ghazaros_dataset_license": "Other",
+      "ghazaros_reuse_eligibility": "unresolved; dataset descriptions defer untagged rows to original authors' terms",
       "fresh_row_reuse": false,
       "running_without_new_outputs": [
         "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
@@ -82,12 +83,6 @@
         "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-518"
       ]
     }
-  },
-  "artifacts": {
-    "joint_search": "work/wave249-joint-search/README.md",
-    "milp_and_dag_schedule": "work/wave249-milp-route/report.json",
-    "public_refresh": "work/wave249-public-sources/README.md",
-    "expanded_joint_closure": "work/wave249-deeper-closure/report-0876-wide.json"
   },
   "next": "Recheck the three running public kernels after they publish fresh output, and pursue a new arithmetic value-generation basin rather than another incumbent-DAG scheduling sweep."
 }

@@ -11,6 +11,8 @@ cuts, pressure-aware helper scheduling, 40-row incumbent-DAG scheduling, and
 fresh public audit also found zero. The verified frontier replay remains valid;
 no duplicate submission was made. Three public kernels still had no fresh
 output at 06:48 UTC.
+Next: recheck those kernels after completion, then pursue a new arithmetic
+value-generation basin.
 
 Evidence: [wave248-summary.json](wave248-summary.json),
 [wave249-summary.json](wave249-summary.json), and

@@ -3,6 +3,7 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2026-12-31-wave238.md — Ghazaros pool and final-pair searches found no strict update; Tony Meta-Port remained RUNNING at 00:04 UTC.
 - 2026-12-31-wave226.md — public refresh and value-diverse search found no strict update; best frontier submission 60784564 completed at 123,521.
 - 2026-12-31-wave225.md — public refresh and targeted reheat found no strict update; staggered scheduling reduced pressure without shortening programs.
 - 2026-12-31-wave224.md — whole-DAG LNS found no strict update; best-frontier submission 60779159 completed at 123,521.

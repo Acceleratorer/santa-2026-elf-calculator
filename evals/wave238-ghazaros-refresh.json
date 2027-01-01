@@ -1,0 +1,25 @@
+{
+  "wave": 238,
+  "checked_at_utc": "2026-12-31T23:32:47Z",
+  "competition": "santa-2026",
+  "kernel_ref": "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
+  "kernel_status": "COMPLETE",
+  "baseline_path": "work/wave228-goodpjw/merged.csv",
+  "baseline_score": 123519,
+  "baseline_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave238-ghazaros-refresh/submission.csv",
+      "sha256": "52b3943bebbe0decba2f51f04463e9e142d06ae738de83c638ea9edab3a561fa"
+    }
+  ],
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "merged_score": 123519,
+  "merged_valid": true,
+  "merged_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "merged_byte_identical_to_frontier": true,
+  "raw_output_path": "work/wave238-ghazaros-refresh/",
+  "submission_made": false
+}

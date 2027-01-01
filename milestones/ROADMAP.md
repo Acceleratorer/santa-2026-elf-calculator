@@ -1,4 +1,15 @@
-## Current status — 2026-12-31 Wave237
+## Current status — 2026-12-31 Wave238
+
+- Exact-valid frontier: **123,519** across 1,000 puzzles; submission **60788802** is COMPLETE at the same score.
+- Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
+- Ghazaros Best Public and Error-Chunk outputs exact-audited valid with zero strict row updates; both outputs have the same CSV hash.
+- A final-pair reassociation pilot exact-validated 199 of 200 trials across the 20 longest rows and found zero strict updates.
+- Ghazaros's 10,519-program diverse pool had no raw candidate shorter than the frontier; its compaction follow-up was interrupted before a result.
+- Tony Meta-Port remained RUNNING at 00:04 UTC.
+- Next: recheck Tony after completion; preserve full replay before any improved submission.
+- Evidence: `evals/wave238-ghazaros-refresh.json`, `evals/wave238-ghazaros-error-chunk.json`, `evals/wave238-finalpair-reassociation.json`, `evals/wave238-ghazaros-pool-scan.json`, `evals/wave238-pending-kernels.json`, and `evals/leaderboard-refresh-20270101T0004Z.json`.
+
+## Previous status — 2026-12-31 Wave237
 
 - Exact-valid frontier: **123,519** across 1,000 puzzles; submission **60788802** is COMPLETE at the same score.
 - Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.

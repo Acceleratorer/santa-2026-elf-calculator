@@ -1,3 +1,18 @@
+# Wave239 — 2027-01-01 public refresh update
+
+The exact-valid frontier remains **123,519**. The completed Lucifer X-Ray V73
+output and a sweep of its X-Ray Programs dataset (76 unique CSVs, 35,062 rows)
+found zero strict row updates. A targeted compaction pass over 224 Ghazaros
+near-frontier candidates also found zero wins. Tony Meta-Port remained RUNNING
+at 00:20 UTC; submission **60788802** remains COMPLETE at 123,519. Cong Lu leads
+at **118,087**, a **5,432-instruction gap**; 5,433 savings are needed to pass.
+
+Evidence: [`evals/wave239-xray-public-audit.json`](evals/wave239-xray-public-audit.json),
+[`evals/wave239-target-pool-compaction.json`](evals/wave239-target-pool-compaction.json),
+[`evals/wave239-pending-kernels.json`](evals/wave239-pending-kernels.json),
+[`evals/leaderboard-refresh-20270101T0020Z.json`](evals/leaderboard-refresh-20270101T0020Z.json),
+and [`logs/2027-01-01-wave239.md`](logs/2027-01-01-wave239.md).
+
 # Wave238 — 2026-12-31 public refresh update
 
 The exact-valid frontier remains **123,519 instructions** across all 1,000

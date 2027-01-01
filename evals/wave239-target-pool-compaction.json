@@ -1,0 +1,21 @@
+{
+  "wave": 239,
+  "method": "targeted Ghazaros near-frontier pool compaction",
+  "checked_at_utc": "2027-01-01T00:13:22Z",
+  "frontier_path": "work/wave228-goodpjw/merged.csv",
+  "frontier_score": 123519,
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "panel_rule": "30 longest frontier rows; raw candidate length at most baseline + 3; exact duplicate programs excluded",
+  "panel_rows": 30,
+  "candidate_rows": 224,
+  "candidate_bank_path": "work/wave238-target-pool-compact-0004/pool-near-frontier.csv",
+  "candidate_bank_sha256": "38e3d8e8fa87af8079782e6cf58584014020e114d2221a1a318dc98c02fb8f90",
+  "compaction_enabled": true,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 0,
+  "merged_score": 123519,
+  "merged_valid": true,
+  "merged_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "raw_report": "work/wave238-target-pool-compact-0004/audit.json",
+  "submission_made": false
+}

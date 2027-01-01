@@ -1,0 +1,29 @@
+{
+  "wave": 239,
+  "checked_at_utc": "2027-01-01T00:13:15Z",
+  "competition": "santa-2026",
+  "kernel_ref": "lucifer19/santa-2026-the-elf-calculator-x-ray",
+  "kernel_status": "COMPLETE",
+  "kernel_version": "V73",
+  "kernel_candidate_path": "work/wave239-lucifer-xray-0010/submission.csv",
+  "kernel_candidate_sha256": "065e07059d1c637f8e8c9511bdb6bd53e8955fb80d66887b93a11750734ee713",
+  "kernel_validation_receipt": {
+    "programs": 1000,
+    "instructions": 123519,
+    "sha256": "065e07059d1c637f8e8c9511bdb6bd53e8955fb80d66887b93a11750734ee713"
+  },
+  "dataset_ref": "lucifer19/elf-calculator-x-ray-programs",
+  "dataset_path": "work/wave239-lucifer-xray-0010/dataset",
+  "candidate_files_unique": 76,
+  "rows_scanned": 35062,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 0,
+  "strict_row_updates": 0,
+  "frontier_path": "work/wave228-goodpjw/merged.csv",
+  "frontier_score": 123519,
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "merged_valid": true,
+  "merged_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "raw_report": "work/wave239-lucifer-xray-0010/dataset-audit.json",
+  "submission_made": false
+}

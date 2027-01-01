@@ -1,4 +1,13 @@
-## Current status — 2027-01-01 Wave244
+## Current status — 2027-01-01 Wave245
+
+- Exact-valid frontier: **123,518** across 1,000 puzzles; submission **60800884** is COMPLETE at the same score.
+- Cong Lu leads at **117,976**, leaving a **5,542-instruction gap**; 5,543 further savings are needed to pass. Top 1 is not reached.
+- A fresh public audit found one strict row: scored_0853 improved from 162 to 161. The selected Sefa Hyperwalk dataset declares Apache-2.0; reuse eligibility discussion remains unanswered by hosts.
+- Direct target-prefix construction, full-frontier recompaction, and seven independent local synthesis configurations found no second strict update.
+- Next: pursue a distinct value-generation or cross-target synthesis basin, then exact-replay all 1,000 rows before promotion.
+- Evidence: evals/wave245-summary.json, evals/wave245-public-audit.json, evals/wave245-public-refresh.json, evals/submission-60800884.json, and evals/leaderboard-refresh-20270101T0510Z.json.
+
+## Previous status — 2027-01-01 Wave244
 
 - Exact-valid frontier: **123,519** across 1,000 puzzles; submission **60798415** is COMPLETE at the same score.
 - Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.

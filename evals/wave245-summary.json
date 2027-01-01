@@ -1,0 +1,59 @@
+{
+  "wave": 245,
+  "checked_at_utc": "2027-01-01T05:10:25Z",
+  "competition": "santa-2026",
+  "baseline_score": 123519,
+  "baseline_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "best_score": 123518,
+  "best_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 1,
+  "instructions_saved": 1,
+  "strict_rows": ["scored_0853"],
+  "submission": {
+    "ref": "60800884",
+    "status": "COMPLETE",
+    "score": 123518,
+    "record": "evals/submission-60800884.json"
+  },
+  "leader": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "gap": 5542,
+    "instructions_needed_to_pass": 5543,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0510Z.json"
+  },
+  "experiments": {
+    "public_refresh": {
+      "audit": "evals/wave245-public-audit.json",
+      "available_valid_candidates": 7,
+      "candidates_at_123518": 7,
+      "strict_rows": 1,
+      "all_strict_row_ids": ["scored_0853"],
+      "source_selected": "sefacicek46/santa-2026-hyperwalk-programs-127988",
+      "license": "Apache-2.0"
+    },
+    "target_relation": {
+      "evidence": "work/wave245-target-relation-analysis/report.json",
+      "rows_with_constructible_target_prefix": 8,
+      "strict_rows": 0,
+      "score": 123519
+    },
+    "local_recompaction": {
+      "evidence": "work/row-neighborhoods-peephole/report.json",
+      "rows": 1000,
+      "strict_rows": 0,
+      "score": 123519
+    },
+    "independent_0853_synthesis": {
+      "evidence": "work/wave245-0853-native-synthesis/summary.json",
+      "configs": 7,
+      "best_generated_row_length": 206,
+      "baseline_row_length": 162,
+      "strict_rows": 0
+    }
+  },
+  "next": "Continue with a distinct value-generation or cross-target synthesis basin; exact-replay every promoted portfolio before submission."
+}

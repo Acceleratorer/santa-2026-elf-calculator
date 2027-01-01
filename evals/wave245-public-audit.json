@@ -1,0 +1,106 @@
+{
+  "wave": 245,
+  "checked_at_utc": "2027-01-01T05:10:25Z",
+  "competition": "santa-2026",
+  "baseline_score": 123519,
+  "baseline_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "candidate_results": [
+    {
+      "source": "Gamerd Triwalk Annealing II",
+      "ref": "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-518",
+      "candidate_sha256": "fa8135015fed5d06fa9039a53cadabec82006f879df0b71c216cc2f9422dc736",
+      "score": 123518,
+      "valid": true,
+      "strict_row_count": 1,
+      "strict_row_ids": ["scored_0853"]
+    },
+    {
+      "source": "Omralinov",
+      "ref": "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-518",
+      "candidate_sha256": "91dbe8d8a32e052dcf6eb7f0b150f1bb23df86e2116d00f824df5f5db2dd2251",
+      "score": 123518,
+      "valid": true,
+      "strict_row_count": 1,
+      "strict_row_ids": ["scored_0853"]
+    },
+    {
+      "source": "Ozertuu",
+      "ref": "ozertuu/santa-2026-public-frontier-lb-123-518",
+      "candidate_sha256": "97ca22cb3cadf46961da91fa4a32b058454882cd5ad36741d82f879a5f1ad9f4",
+      "score": 123518,
+      "valid": true,
+      "strict_row_count": 1,
+      "strict_row_ids": ["scored_0853"]
+    },
+    {
+      "source": "Sefa Hyperwalk",
+      "ref": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-518",
+      "candidate_sha256": "779ac9788f0a863bec66b2c924737fd37f49e13e0b6f521a6c05c3e707598af4",
+      "score": 123518,
+      "valid": true,
+      "strict_row_count": 1,
+      "strict_row_ids": ["scored_0853"],
+      "source_dataset": "sefacicek46/santa-2026-hyperwalk-programs-127988",
+      "source_dataset_license": "Apache-2.0"
+    },
+    {
+      "source": "Siem Mebrahtu",
+      "ref": "siemmebrahtu/lb-123-518-verified-public-merge-what-changed",
+      "candidate_sha256": "91dbe8d8a32e052dcf6eb7f0b150f1bb23df86e2116d00f824df5f5db2dd2251",
+      "score": 123518,
+      "valid": true,
+      "strict_row_count": 1,
+      "strict_row_ids": ["scored_0853"]
+    },
+    {
+      "source": "Goodpjw",
+      "ref": "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-518",
+      "candidate_sha256": "91dbe8d8a32e052dcf6eb7f0b150f1bb23df86e2116d00f824df5f5db2dd2251",
+      "score": 123518,
+      "valid": true,
+      "strict_row_count": 1,
+      "strict_row_ids": ["scored_0853"],
+      "duplicate_outputs": 2
+    },
+    {
+      "source": "ByteTraveller",
+      "ref": "bytetraveller/santa-2026-123518-verified-frontier",
+      "candidate_sha256": "5a5317a4c46a3afcb3be60708fa786db9a395548295227374b7c8e2fb2922676",
+      "score": 123518,
+      "valid": true,
+      "strict_row_count": 1,
+      "strict_row_ids": ["scored_0853"]
+    },
+    {
+      "source": "Sefa Beam-Dict",
+      "ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-518",
+      "status": "ERROR",
+      "output_available": false
+    }
+  ],
+  "selected_source": "sefacicek46/santa-2026-hyperwalk-programs-127988",
+  "selected_source_license": "Apache-2.0",
+  "strict_rows": [
+    {
+      "puzzle_id": "scored_0853",
+      "previous_instructions": 162,
+      "instructions": 161,
+      "saved": 1
+    }
+  ],
+  "submission": {
+    "ref": "60800884",
+    "status": "COMPLETE",
+    "score": 123518,
+    "record": "evals/submission-60800884.json"
+  },
+  "leader": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "gap": 5542,
+    "instructions_needed_to_pass": 5543,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0510Z.json"
+  },
+  "license_note": "The selected Kaggle dataset metadata declares Apache-2.0. Public discussion about eligibility of reused instruction sequences has no host clarification; attribution is recorded and no eligibility ruling is claimed."
+}

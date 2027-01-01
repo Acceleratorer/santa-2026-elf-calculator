@@ -1,4 +1,23 @@
-## Current status — 2027-01-01 (Wave244)
+## Current status — 2027-01-01 (Wave245)
+
+The exact-valid frontier is **123,518** across all 1,000 puzzles. Submission
+[60800884](submission-60800884.json) is COMPLETE at 123,518 and matches local
+replay. Cong Lu leads at **117,976**, leaving a **5,542-instruction gap**;
+5,543 savings are needed to pass. Top 1 has not been reached.
+
+Wave245 exact-audited seven recent valid public candidates at 123,518; all
+shortened only scored_0853 (162→161). The selected Sefa Hyperwalk dataset
+declares Apache-2.0. Local target-prefix construction, full-frontier
+recompaction, and seven independent local synthesis configurations supplied no
+second strict row.
+
+Evidence: [wave245-summary.json](wave245-summary.json),
+[wave245-public-audit.json](wave245-public-audit.json),
+[wave245-public-refresh.json](wave245-public-refresh.json),
+[submission-60800884.json](submission-60800884.json), and
+[leaderboard-refresh-20270101T0510Z.json](leaderboard-refresh-20270101T0510Z.json).
+
+## Previous status — 2027-01-01 (Wave244)
 
 The exact-valid frontier remains **123,519** across 1,000 puzzles. Submission
 [`60798415`](submission-60798415.json) is COMPLETE at 123,519 and matches local

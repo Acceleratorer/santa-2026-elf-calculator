@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2027-01-01T05:10:25Z",
+  "competition": "santa-2026",
+  "submission_ref": "60800884",
+  "file": "best-123518.csv",
+  "path": "work/wave245-public-audit/best-123518.csv",
+  "description": "Wave245 exact-valid best 123518; replayed 1000/1000; scored_0853 162-to-161; source Sefa Hyperwalk Apache-2.0",
+  "status": "COMPLETE",
+  "public_score": 123518,
+  "local_score": 123518,
+  "scored_puzzles": 1000,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "submitted_at_reported_by_kaggle": "2027-01-01T05:09:51.447Z",
+  "top1": {
+    "team": "Cong Lu",
+    "score": 117976
+  },
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20270101T0510Z.json",
+  "verified_gap_to_top1": 5542,
+  "instructions_needed_to_pass": 5543,
+  "top1_reached": false
+}

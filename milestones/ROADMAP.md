@@ -1,4 +1,39 @@
-## Current status — 2027-01-01 Wave250
+## Current status — 2027-01-01 Wave253
+
+- Exact-valid frontier: **123,518** across 1,000 puzzles; submission
+  **60804806** is the last confirmed COMPLETE best submission at that score.
+- Cong Lu leads at **117,976**, a **5,542-instruction gap**; 5,543 savings are
+  needed to pass. Top 1 is not reached.
+- Wave253 found no positive-net helper path from the current mixed-radix donor
+  bank before scheduling. Stop scaling that bank under this cost rule.
+- Next: test a synthesis family outside the current donor pool, then require
+  exact row replay and full 1,000-row validation before submission.
+- Evidence: `evals/wave253-summary.json`,
+  `evals/leaderboard-refresh-20270101T0800Z.json`, and
+  `logs/2027-01-01-wave253.md`.
+
+## Previous status — 2027-01-01 Wave252
+
+- Exact-valid frontier: **123,518** across 1,000 puzzles; submission
+  **60804806** is the last confirmed COMPLETE best submission at that score.
+- Cong Lu leads at **117,976**, a **5,542-instruction gap**; 5,543 savings are
+  needed to pass.
+- Wave251 relation, GCD, and user-pool audits plus Wave252's diverse donor bank
+  found zero strict updates. Donor unions were schedule-feasible but too long.
+- Follow-up Wave253 selection found no positive-net donor helper before
+  register scheduling; stop scaling this bank under that cost rule.
+- Evidence: `evals/wave251-summary.json`, `evals/wave252-summary.json`,
+  `evals/leaderboard-refresh-20270101T0800Z.json`, and
+  `logs/2027-01-01-wave252.md`.
+
+## Previous status — 2027-01-01 Wave251
+
+- Exact-valid frontier: **123,518**; no strict row update.
+- Live target-to-target, shared-GCD, and 358-program user-kernel pool audits
+  found no candidate shorter than the incumbent.
+- Evidence: `evals/wave251-summary.json` and `logs/2027-01-01-wave251.md`.
+
+## Previous status — 2027-01-01 Wave250
 
 - Exact-valid frontier: **123,518** across 1,000 puzzles; submission
   **60804806** is COMPLETE at that score.

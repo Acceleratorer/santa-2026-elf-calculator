@@ -1,0 +1,63 @@
+{
+  "wave": 251,
+  "checked_at_utc": "2027-01-01T08:00:54Z",
+  "competition": "santa-2026",
+  "baseline_score": 123518,
+  "baseline_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "best_score": 123518,
+  "best_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "submission": {
+    "last_confirmed_ref": "60804806",
+    "status": "COMPLETE",
+    "score": 123518,
+    "new_submission_this_wave": false
+  },
+  "leader": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "gap": 5542,
+    "instructions_needed_to_pass": 5543,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0800Z.json"
+  },
+  "experiments": {
+    "live_target_relations": {
+      "one_op_scan_rows": 1000,
+      "one_op_hits": 0,
+      "two_op_panel_rows": 30,
+      "two_op_affine_relations": 244,
+      "two_op_rows_with_hits": 13,
+      "attempted_rewrites": 244,
+      "valid_rewrites": 244,
+      "strict_row_updates": 0,
+      "candidate_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+      "scratch_evidence": "work/wave251-agent-relations/"
+    },
+    "shared_gcd_insertion": {
+      "large_shared_divisor_groups": 297,
+      "direct_insertions": 29,
+      "valid_insertions": 29,
+      "strict_row_updates": 0,
+      "candidate_score": 123518,
+      "candidate_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+      "scratch_evidence": "work/wave251-agent-basin/"
+    },
+    "user_kernel_candidate_pool": {
+      "ref": "accelra/s26-sf-c2",
+      "pool_file": "work/wave250-user-kernel-audit/s26-sf-c2/pool.jsonl",
+      "pool_rows": 358,
+      "valid_programs": 358,
+      "distinct_puzzle_ids": 64,
+      "invalid_programs": 0,
+      "strict_row_updates": 0,
+      "merged_portfolio_score": 123518,
+      "merged_portfolio_valid": true,
+      "merged_portfolio_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158"
+    }
+  },
+  "next": "Test a cost-aware target-level selection from independent constructive value banks; do not repeat full donor unions, direct shared-GCD insertion, or incumbent scheduling sweeps."
+}

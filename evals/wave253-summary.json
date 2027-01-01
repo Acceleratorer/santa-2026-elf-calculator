@@ -1,0 +1,47 @@
+{
+  "wave": 253,
+  "checked_at_utc": "2027-01-01T08:00:54Z",
+  "competition": "santa-2026",
+  "baseline_score": 123518,
+  "baseline_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "best_score": 123518,
+  "best_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "submission": {
+    "last_confirmed_ref": "60804806",
+    "status": "COMPLETE",
+    "score": 123518,
+    "new_submission_this_wave": false
+  },
+  "leader": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "gap": 5542,
+    "instructions_needed_to_pass": 5543,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0800Z.json"
+  },
+  "experiment": {
+    "method": "cost-aware target-level selection from the Wave252 mixed-radix donor bank",
+    "panel_ids": ["scored_0183", "scored_0218", "scored_0051"],
+    "constructors_per_row": 24,
+    "novel_value_instances": {
+      "scored_0183": 23686,
+      "scored_0218": 23491,
+      "scored_0051": 23705
+    },
+    "positive_net_helper_paths": 0,
+    "positive_net_helper_pairs": 0,
+    "exact_register_compiled_candidates": 0,
+    "strict_row_updates": 0,
+    "candidate_valid": true,
+    "candidate_score": 123518,
+    "candidate_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+    "scratch_evidence": "work/wave253-agent-selective-bank/report.json"
+  },
+  "conclusion": "No donor helper had positive net target-DAG savings before register scheduling. Do not scale this selection route with the current mixed-radix donor bank.",
+  "next": "Find a search family outside the current mixed-radix donor bank and exact-replay any strict candidate."
+}

@@ -1,3 +1,41 @@
+# Wave253 — 2027-01-01 value selection
+
+The exact-valid frontier remains **123,518**; submission **60804806** is the
+last confirmed COMPLETE submission at that score. Cong Lu leads at **117,976**,
+a **5,542-instruction gap**; 5,543 savings are needed to pass.
+
+Wave253 found no donor helper with positive net target-DAG savings on its
+three-row panel, so the current mixed-radix donor bank is a no-go to scale.
+Wave252's full unions were also longer than the incumbent. Evidence:
+[`evals/wave253-summary.json`](evals/wave253-summary.json),
+[`evals/wave252-summary.json`](evals/wave252-summary.json), and
+[`logs/2027-01-01-wave253.md`](logs/2027-01-01-wave253.md). Next, test a search
+family outside the current donor pool.
+
+# Wave252 — 2027-01-01 value-bank search
+
+The exact-valid frontier remains **123,518** across all 1,000 puzzles; the last
+confirmed best submission, **60804806**, is COMPLETE at that score. Cong Lu
+leads at **117,976**, leaving a **5,542-instruction gap**; 5,543 savings are
+needed to pass. Top 1 has not been reached.
+
+Wave251's live target relations, shared-GCD insertions, and latest user-kernel
+pool supplied zero strict rows. Wave252 generated diverse constructive donors,
+but even the best scheduled unions were longer than the incumbent. Evidence:
+[`evals/wave251-summary.json`](evals/wave251-summary.json),
+[`evals/wave252-summary.json`](evals/wave252-summary.json), and
+[`logs/2027-01-01-wave252.md`](logs/2027-01-01-wave252.md). Next, select donor
+helpers by target-level savings. Wave253 tested that filter and found no
+positive-net helper from this bank; see
+[`evals/wave253-summary.json`](evals/wave253-summary.json).
+
+# Wave251 — 2027-01-01 targeted synthesis checks
+
+Wave251's relation and shared-GCD pilots plus the latest user-owned candidate
+pool found zero strict updates. The frontier stayed exact-valid at 123,518.
+See [`evals/wave251-summary.json`](evals/wave251-summary.json) and
+[`logs/2027-01-01-wave251.md`](logs/2027-01-01-wave251.md).
+
 # Wave250 — 2027-01-01 public refresh
 
 The exact-valid frontier remains **123,518** across all 1,000 puzzles.

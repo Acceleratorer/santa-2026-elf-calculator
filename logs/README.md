@@ -3,6 +3,12 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2027-01-01-wave253.md — selective value-bank search found no positive-net
+  helper path; frontier remains 123,518.
+- 2027-01-01-wave252.md — diverse constructive donors scheduled successfully,
+  but their unions were longer than the frontier; no strict update.
+- 2027-01-01-wave251.md — relation, shared-GCD and user-pool audits found no
+  strict update; frontier remains 123,518.
 - 2027-01-01-wave250.md — refreshed public outputs and a factoring pilot found
   no strict update; submission 60804806 remains COMPLETE at 123,518.
 - 2027-01-01-wave248-249.md — public refresh and joint/value-DAG scheduling

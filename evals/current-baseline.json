@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T00:20:32Z",
+  "checked_at_utc": "2027-01-01T01:42:17Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,14 +9,14 @@
   "verified_local_score": 123519,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave239-xray-public-audit.json",
+  "latest_refresh": "evals/wave240-summary.json",
   "current_frontier": {
     "score": 123519,
     "output_path": "work/wave228-goodpjw/merged.csv",
     "output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
     "strict_improvements": 2,
     "changed_puzzles_count": 2,
-    "source_version": "2026-12-31 Wave228 public frontier; Wave237-238 audits; 2027-01-01 Wave239 X-Ray and targeted pool compaction audits; exact replay",
+    "source_version": "2026-12-31 Wave228 public frontier; 2027-01-01 Wave240 public, Rajan-seeded LNS, and early-cut shared-hub audits; exact replay",
     "source_refs": [
       "evals/wave228-public-refresh-audit.json",
       "evals/submission-60785657.json",
@@ -63,13 +63,22 @@
       "evals/wave239-target-pool-compaction.json",
       "evals/wave239-pending-kernels.json",
       "evals/leaderboard-refresh-20270101T0017Z.json",
-      "evals/leaderboard-refresh-20270101T0020Z.json"
+      "evals/leaderboard-refresh-20270101T0020Z.json",
+      "evals/wave240-summary.json",
+      "evals/wave240-rajan-lns.json",
+      "evals/wave240-earlycut-sharedhub-1op.json",
+      "evals/wave240-earlycut-sharedhub-2op.json",
+      "evals/wave240-alex-refresh.json",
+      "evals/wave240-nozomu-practice-only.json",
+      "evals/wave240-tony-pending.json",
+      "evals/submission-60794581.json",
+      "evals/leaderboard-refresh-20270101T0134Z.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2026-12-31T23:15:28Z",
+    "checked_at_utc": "2027-01-01T01:34:29Z",
     "competition": "santa-2026",
-    "submission_ref": "60788802",
+    "submission_ref": "60794581",
     "file": "merged.csv",
     "path": "work/wave228-goodpjw/merged.csv",
     "status": "COMPLETE",
@@ -78,20 +87,20 @@
     "exact_replay_matches": true,
     "valid": true,
     "sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
-    "submitted_at_reported_by_kaggle": "2026-12-31T23:15:28.067000",
-    "duplicate_of": "60785657",
+    "submitted_at_reported_by_kaggle": "2027-01-01T01:34:24.973000",
+    "duplicate_of": "60788802",
     "top1": {
       "team_id": 17592424,
       "team_name": "Cong Lu",
       "score": 118087
     },
-    "leaderboard_snapshot_checked_at_utc": "2027-01-01T00:20:32Z",
+    "leaderboard_snapshot_checked_at_utc": "2027-01-01T01:35:33Z",
     "verified_gap_to_top1": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "source_audit": "evals/wave239-xray-public-audit.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20270101T0020Z.json",
-    "record": "evals/submission-60788802.json"
+    "source_audit": "evals/wave240-summary.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20270101T0134Z.json",
+    "record": "evals/submission-60794581.json"
   },
   "public_leader": {
     "team_name": "Cong Lu",
@@ -99,8 +108,8 @@
     "verified_gap": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20270101T0020Z.json",
-    "checked_at_utc": "2027-01-01T00:20:32Z",
+    "record": "evals/leaderboard-refresh-20270101T0134Z.json",
+    "checked_at_utc": "2027-01-01T01:35:33Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [
@@ -5748,5 +5757,22 @@
     "top1_reached": false,
     "verified_gap_to_top1": 5432,
     "instructions_needed_to_pass": 5433
+  },
+  "latest_wave240": {
+    "summary": "evals/wave240-summary.json",
+    "leaderboard": "evals/leaderboard-refresh-20270101T0134Z.json",
+    "submission": "evals/submission-60794581.json",
+    "score": 123519,
+    "valid": true,
+    "strict_row_updates": 0,
+    "instructions_saved": 0,
+    "submission_id": "60794581",
+    "submission_status": "COMPLETE",
+    "top1_reached": false,
+    "verified_gap_to_top1": 5432,
+    "instructions_needed_to_pass": 5433,
+    "next_pending_kernel": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
+    "next_pending_kernel_status": "RUNNING",
+    "next_pending_kernel_status_checked_at_utc": "2027-01-01T01:42:10Z"
   }
 }

@@ -1,0 +1,85 @@
+{
+  "wave": 240,
+  "checked_at_utc": "2027-01-01T01:35:33Z",
+  "competition": "santa-2026",
+  "baseline_score": 123519,
+  "baseline_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "leader": {
+    "team": "Cong Lu",
+    "score": 118087,
+    "gap": 5432,
+    "instructions_needed_to_pass": 5433,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0134Z.json"
+  },
+  "submission": {
+    "ref": "60794581",
+    "status": "COMPLETE",
+    "score": 123519,
+    "record": "evals/submission-60794581.json"
+  },
+  "experiments": {
+    "public_refresh": {
+      "alex_valid": true,
+      "alex_score": 123519,
+      "alex_strict_rows": 0,
+      "nozomu_status": "COMPLETE",
+      "nozomu_scored_candidate": false,
+      "nozomu_note": "Practice-only radix comparison; its CSV has no id/program columns.",
+      "tony_status": "RUNNING",
+      "tony_output_csv_available": false,
+      "evidence": [
+        "evals/wave240-alex-refresh.json",
+        "evals/wave240-nozomu-practice-only.json",
+        "evals/wave240-tony-pending.json"
+      ]
+    },
+    "rajan_seeded_lns": {
+      "source_score": 221632,
+      "source_valid": true,
+      "source_structurally_novel": true,
+      "rows": 10,
+      "runs": 30,
+      "restarts_per_row": 3,
+      "seconds_per_restart": 30,
+      "improved_seed_runs": 30,
+      "strict_frontier_updates": 0,
+      "merged_score": 123519,
+      "evidence": "evals/wave240-rajan-lns.json"
+    },
+    "earlycut_shared_hub": {
+      "one_operation": {
+        "rows": 8,
+        "triple_groups": 13,
+        "shared_hub_support_hits": 0,
+        "exact_trials": 0,
+        "strict_frontier_updates": 0,
+        "evidence": "evals/wave240-earlycut-sharedhub-1op.json"
+      },
+      "two_operations": {
+        "rows": 8,
+        "relation_values_across_cuts": 10325,
+        "multi_target_helpers": 7,
+        "constructible_two_operation_helpers": 3,
+        "candidate_trials": 0,
+        "exact_trials": 0,
+        "strict_frontier_updates": 0,
+        "evidence": "evals/wave240-earlycut-sharedhub-2op.json"
+      }
+    },
+    "full_replay": {
+      "files": [
+        "work/wave228-goodpjw/merged.csv",
+        "work/wave240-rajan-lns-0121/candidate.csv",
+        "work/wave240-sharedhub-proto-0050/candidate.csv",
+        "work/wave240-sharedhub2-earlycut-0051/candidate.csv"
+      ],
+      "all_valid": true,
+      "all_scores": [123519, 123519, 123519, 123519]
+    }
+  }
+}

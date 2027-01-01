@@ -1,3 +1,22 @@
+## Current status — 2027-01-01 (Wave240)
+
+The exact-valid frontier remains **123,519** across 1,000 puzzles. Submission
+**60794581** is COMPLETE at 123,519 and matches local replay. Cong Lu leads at
+**118,087**, leaving a **5,432-instruction gap**; 5,433 savings are needed to
+pass. Top 1 has not been reached.
+
+The latest Alex refresh, Rajan-seeded LNS, and one-operation/two-operation
+early-cut shared-hub pilots supplied zero strict row updates. Nozomu's output
+was a practice-only radix table with no program column. Tony Meta-Port remained
+RUNNING without an output CSV at 01:42 UTC.
+
+Evidence: [`wave240-summary.json`](wave240-summary.json),
+[`wave240-rajan-lns.json`](wave240-rajan-lns.json),
+[`wave240-earlycut-sharedhub-1op.json`](wave240-earlycut-sharedhub-1op.json),
+[`wave240-earlycut-sharedhub-2op.json`](wave240-earlycut-sharedhub-2op.json),
+[`submission-60794581.json`](submission-60794581.json), and
+[`leaderboard-refresh-20270101T0134Z.json`](leaderboard-refresh-20270101T0134Z.json).
+
 ## Current status — 2027-01-01 (Wave239)
 
 The exact-valid frontier remains **123,519** across 1,000 puzzles. Lucifer

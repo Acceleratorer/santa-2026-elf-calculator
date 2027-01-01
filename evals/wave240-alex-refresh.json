@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2027-01-01T01:19:26Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_path": "work/wave228-goodpjw/merged.csv",
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "frontier_score": 123519,
+  "candidate_files_unique": 1,
+  "candidate_artifacts": [
+    {
+      "path": "work/agent-kaggle-refresh-20270101/refresh-0118/alex/submission.csv",
+      "sha256": "0cda91132e4735cfeb1baa6edcb4980f0cbbb6f980aa8c85f8230e28cf847230"
+    }
+  ],
+  "rows_scanned": 1000,
+  "unknown_rows": 0,
+  "malformed_rows": 0,
+  "invalid_shorter_rows": 0,
+  "valid_shorter_rows": 0,
+  "compaction_enabled": false,
+  "rows_shortened_by_compactor": 0,
+  "strict_row_updates": 0,
+  "score": 123519,
+  "valid": true,
+  "changes": [],
+  "skipped_files": [],
+  "output_path": "work/agent-kaggle-refresh-20270101/refresh-0118/alex-merged.csv",
+  "output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358"
+}

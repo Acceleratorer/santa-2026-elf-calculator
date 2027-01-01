@@ -1,7 +1,7 @@
-## Current status — 2027-01-01 Wave258
+## Current status — 2027-01-01 Wave259
 
 - Exact-valid frontier: **123,518** across 1,000 puzzles; submission
-  **60808431** is COMPLETE at that score and matches exact replay.
+  **60812628** is COMPLETE at that score and matches exact replay.
 - Cong Lu leads at **117,976**, a **5,542-instruction gap**; 5,543 savings are
   needed to pass. Top 1 is not reached.
 - Wave254 was rerun against current frontier hash `ae36d598…` with no strict
@@ -12,14 +12,17 @@
 - Wave258's bounded-state pilot exact-replayed the current frontier at
   **123,518** with zero strict updates; three of five rows hit the 42-second
   cap. The fresh public-kernel audit supplied no eligible improvement.
-- Next: change the search state so it can value multiple non-target
-  intermediates jointly, or wait for new program-bearing public artifacts.
-  Require exact row replay and full 1,000-row validation before promotion.
+- Wave259 exhausted the compact cut-four case `scored_0892` with no target
+  completion in one to three instructions. Nonlinear SMT probes were stopped
+  before returning results.
+- Next: try target backward preimages with a capped, exact integer domain on
+  compact rows. Require exact row replay and full 1,000-row validation before
+  promotion.
 - Evidence: `evals/wave254-summary.json`, `evals/wave255-summary.json`,
   `evals/wave256-public-delta.json`, `evals/wave257-summary.json`,
   `evals/wave258-state-search.json`, `evals/wave258-public-kernel-audit.json`,
-  `evals/submission-60808431.json`, and
-  `evals/leaderboard-refresh-20270101T0939Z.json`.
+  `evals/wave259-summary.json`, `evals/submission-60812628.json`, and
+  `evals/leaderboard-refresh-20270101T1054Z.json`.
 
 ## Previous status — 2027-01-01 Wave252
 

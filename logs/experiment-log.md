@@ -1989,3 +1989,21 @@ replay; it duplicates **60077980** by authorization. Evidence:
   `evals/wave258-state-search.json`, `evals/wave258-public-kernel-audit.json`,
   `evals/submission-60808431.json`, and
   `evals/leaderboard-refresh-20270101T0939Z.json`.
+
+## 2027-01-01 10:54 UTC — Wave259 compact suffix search and submission 60812628
+
+- An exact three-operation enumeration on the only cut-four row with at most
+  16 live registers (`scored_0892`) found no way to reach its remaining target
+  from the seven live values. One- and two-operation reachability were also
+  absent; 74 unique first-step outputs and 6,853 second-step states were
+  checked.
+- Nonlinear QF_BV probes grew in memory and were stopped before returning a
+  solver result. No result from those probes is counted as proof.
+- The current frontier replayed valid across 1,000 puzzles at **123,518**;
+  its hash stayed `ae36d598…`. Per user policy, Kaggle submission **60812628**
+  is COMPLETE at **123,518**.
+- Cong Lu remains first at **117,976**. The gap is **5,542** and 5,543
+  savings are needed to pass.
+- Evidence: `evals/wave259-summary.json`,
+  `evals/submission-60812628.json`, and
+  `evals/leaderboard-refresh-20270101T1054Z.json`.

@@ -1,0 +1,62 @@
+{
+  "wave": 259,
+  "experiment": "bounded exact suffix search",
+  "competition": "santa-2026",
+  "checked_at_utc": "2027-01-01T10:54:00Z",
+  "baseline_score": 123518,
+  "score": 123518,
+  "valid": true,
+  "frontier_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "exact_replay": "1,000/1,000 valid",
+  "compact_cut_scan": {
+    "puzzle_id": "scored_0892",
+    "cut": 12,
+    "incumbent_tail": 4,
+    "missing_target": 789432,
+    "live_registers": 7,
+    "boundary_values": [5, 1692, 17, 128, 92, 179, 467],
+    "one_or_two_step_reachable": false,
+    "three_step_enumeration": "complete over all valid bounded +, -, *, and exact / operations from the seven live values",
+    "unique_first_step_outputs": 74,
+    "second_step_states_examined": 6853,
+    "status": "no completion in 1, 2, or 3 instructions",
+    "runtime_seconds": 0.256
+  },
+  "smt_probes": [
+    {
+      "puzzle_id": "scored_0218",
+      "cut": 254,
+      "incumbent_tail": 6,
+      "modeled_tail": 5,
+      "boundary_registers": 8,
+      "status": "stopped before solver result",
+      "reason": "QF_BV search grew in memory; no candidate or proof was returned"
+    },
+    {
+      "puzzle_id": "scored_0892",
+      "cut": 12,
+      "modeled_tail": 3,
+      "status": "stopped before solver result",
+      "reason": "nonlinear bit-vector search reached about 2.9 GB RSS; the exact integer enumeration completed separately"
+    }
+  ],
+  "submission": {
+    "ref": 60812628,
+    "status": "COMPLETE",
+    "public_score": 123518,
+    "local_score": 123518,
+    "exact_replay_matches": true,
+    "new_submission_this_wave": true,
+    "sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158"
+  },
+  "top1": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "verified_gap": 5542,
+    "instructions_needed_to_pass": 5543,
+    "reached": false
+  },
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20270101T1054Z.json"
+}

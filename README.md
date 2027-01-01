@@ -1,3 +1,24 @@
+# Wave238 — 2026-12-31 public refresh update
+
+The exact-valid frontier remains **123,519 instructions** across all 1,000
+puzzles. Submission **60788802** is COMPLETE at the same score and artifact
+hash. Ghazaros Best Public and Error-Chunk both replayed validly, supplied zero
+strict row updates, and emitted the same candidate CSV. Tony Meta-Port was
+still RUNNING at 00:04 UTC. A separate 200-trial final-pair reassociation pilot
+also found zero strict wins. Ghazaros's 10,519-program pool had no raw row
+candidate shorter than the frontier; its slower compaction follow-up was
+interrupted before producing a report. Cong Lu leads at **118,087**, a
+**5,432-instruction gap**; 5,433 further savings are needed to pass.
+
+Evidence: [`evals/wave238-ghazaros-refresh.json`](evals/wave238-ghazaros-refresh.json),
+[`evals/wave238-pending-kernels.json`](evals/wave238-pending-kernels.json),
+[`evals/wave238-ghazaros-error-chunk.json`](evals/wave238-ghazaros-error-chunk.json),
+[`evals/wave238-finalpair-reassociation.json`](evals/wave238-finalpair-reassociation.json),
+[`evals/wave238-ghazaros-pool-scan.json`](evals/wave238-ghazaros-pool-scan.json),
+[`evals/leaderboard-refresh-20270101T0004Z.json`](evals/leaderboard-refresh-20270101T0004Z.json),
+and [`logs/2026-12-31-wave238.md`](logs/2026-12-31-wave238.md). Next: recheck
+Tony after it completes and exact-audit its public output.
+
 # Wave237 — 2026-12-31 search and submission update
 
 The exact-valid frontier remains **123,519 instructions** across all 1,000

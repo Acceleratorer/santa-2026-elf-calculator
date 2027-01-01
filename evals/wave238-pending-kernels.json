@@ -1,0 +1,52 @@
+{
+  "wave": 238,
+  "checked_at_utc": "2027-01-01T00:04:08Z",
+  "competition": "santa-2026",
+  "pending": [
+    {
+      "output_downloaded": false,
+      "status": "RUNNING",
+      "last_status_check_utc": "2027-01-01T00:04:04Z",
+      "ref": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port"
+    }
+  ],
+  "completed": [
+    {
+      "strict_row_updates": 0,
+      "candidate_sha256": "52b3943bebbe0decba2f51f04463e9e142d06ae738de83c638ea9edab3a561fa",
+      "status": "COMPLETE",
+      "output_downloaded": true,
+      "audit": "evals/wave238-ghazaros-refresh.json",
+      "ref": "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis"
+    },
+    {
+      "strict_row_updates": 0,
+      "candidate_sha256": "52b3943bebbe0decba2f51f04463e9e142d06ae738de83c638ea9edab3a561fa",
+      "status": "COMPLETE",
+      "output_downloaded": true,
+      "audit": "evals/wave238-ghazaros-error-chunk.json",
+      "ref": "ghazarosbarseghyan91/santa-2026-error-chunk-merge"
+    },
+    {
+      "strict_row_updates": 0,
+      "status": "COMPLETE",
+      "audit": "evals/wave237-public-frontier-audit.json",
+      "ref": "alexchilton/rudolph-the-red-nosed-register-allocator"
+    }
+  ],
+  "frontier_score": 123519,
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "latest_submission": {
+    "status": "COMPLETE",
+    "public_score": 123519,
+    "ref": "60788802"
+  },
+  "current_leader": {
+    "score": 118087,
+    "team": "Cong Lu"
+  },
+  "gap_to_first": 5432,
+  "additional_savings_needed_to_pass": 5433,
+  "top_one_reached": false,
+  "next": "Recheck Tony Meta-Port after completion and exact-audit any public output."
+}

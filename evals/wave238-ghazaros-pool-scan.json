@@ -1,0 +1,20 @@
+{
+  "wave": 238,
+  "method": "Ghazaros diverse-pool raw candidate scan",
+  "pool_path": "work/wave238-ghazaros-error-chunk-2350/pool_diverse.json.gz",
+  "pool_sha256": "f895d700718fdf64cace883ffdd8448be9fcd62688db168aa2a57583c846c5b0",
+  "pool_rows": 1000,
+  "program_candidates": 10519,
+  "frontier_path": "work/wave228-goodpjw/merged.csv",
+  "frontier_score": 123519,
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "raw_shorter_candidates": 0,
+  "shorter_candidates_validated": 0,
+  "strict_row_updates": 0,
+  "candidate_path": "work/wave238-ghazaros-pool-mine-2353/pool-best-valid.csv",
+  "candidate_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "candidate_score": 123519,
+  "candidate_valid": true,
+  "compaction_followup": "Interrupted after exceeding the 90-second cap before producing a report; no compaction wins were emitted, so this portion is inconclusive.",
+  "submission_made": false
+}

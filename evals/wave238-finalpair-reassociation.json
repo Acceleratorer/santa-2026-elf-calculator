@@ -1,0 +1,21 @@
+{
+  "wave": 238,
+  "method": "equal-cost final-pair reassociation",
+  "hypothesis": "Alternative exact two-operation decompositions of target roots may expose shared dependency closures that the existing exact compactor can shorten.",
+  "baseline_path": "work/wave228-goodpjw/merged.csv",
+  "baseline_score": 123519,
+  "baseline_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "panel_rule": "20 longest rows; four target roots per row; up to ten trials per row",
+  "panel_rows": 20,
+  "panel_baseline_instructions": 5093,
+  "trials": 200,
+  "exact_valid_trials": 199,
+  "strict_row_updates": 0,
+  "panel_candidate_instructions": 5093,
+  "runtime_seconds": 36.9972,
+  "full_1000_row_replay": false,
+  "reason_no_full_replay": "No strict row improvement was produced.",
+  "raw_report": "work/wave238-finalpair-reassociation/report.json",
+  "candidate_path": "work/wave238-finalpair-reassociation/panel-candidate.csv",
+  "submission_made": false
+}

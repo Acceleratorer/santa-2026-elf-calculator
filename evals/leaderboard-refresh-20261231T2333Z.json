@@ -1,0 +1,71 @@
+{
+  "competition": "santa-2026",
+  "captured_at_utc": "2026-12-31T23:33:25Z",
+  "source": "Kaggle CLI: kaggle competitions leaderboard santa-2026 --show --page-size 10 --format json",
+  "top_ten": [
+    {
+      "rank": 1,
+      "team": "Cong Lu",
+      "score": 118087,
+      "submission_at_utc": "2026-12-29T12:29:25.803"
+    },
+    {
+      "rank": 2,
+      "team": "Isaiah @ Tufa Labs",
+      "score": 118088,
+      "submission_at_utc": "2026-12-29T12:27:29.803"
+    },
+    {
+      "rank": 3,
+      "team": "Gnomes Alone",
+      "score": 118917,
+      "submission_at_utc": "2026-12-31T20:00:04.973"
+    },
+    {
+      "rank": 4,
+      "team": "Yash & Aneesh & PJ & Sato",
+      "score": 119026,
+      "submission_at_utc": "2026-12-31T03:42:59.52"
+    },
+    {
+      "rank": 5,
+      "team": "wata",
+      "score": 119117,
+      "submission_at_utc": "2026-12-23T00:51:44.35"
+    },
+    {
+      "rank": 6,
+      "team": "67",
+      "score": 119136,
+      "submission_at_utc": "2026-12-29T05:21:26.793"
+    },
+    {
+      "rank": 7,
+      "team": "yicheng guang",
+      "score": 119408,
+      "submission_at_utc": "2026-12-31T23:20:00.676"
+    },
+    {
+      "rank": 8,
+      "team": "fshindo",
+      "score": 119409,
+      "submission_at_utc": "2026-12-30T03:54:43.59"
+    },
+    {
+      "rank": 9,
+      "team": "Elias-Luis-Steven-Egor-Ilmari",
+      "score": 119569,
+      "submission_at_utc": "2026-12-31T22:28:24.366"
+    },
+    {
+      "rank": 10,
+      "team": "Tao He",
+      "score": 119600,
+      "submission_at_utc": "2026-12-31T17:00:18.373"
+    }
+  ],
+  "frontier_score": 123519,
+  "gap_to_first": 5432,
+  "additional_savings_needed_to_pass": 5433,
+  "top_one_reached": false
+}

@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2027-01-01T03:53:57Z",
+  "competition": "santa-2026",
+  "source": "kaggle competitions leaderboard -c santa-2026 -s",
+  "top_rows": [
+    {"rank": 1, "team": "Cong Lu", "score": 118087},
+    {"rank": 2, "team": "Isaiah @ Tufa Labs", "score": 118088},
+    {"rank": 3, "team": "Gnomes Alone", "score": 118914},
+    {"rank": 4, "team": "Yash & Aneesh & PJ & Sato", "score": 119026}
+  ],
+  "frontier_score": 123519,
+  "gap_to_top1": 5432,
+  "instructions_needed_to_pass": 5433,
+  "top1_reached": false
+}

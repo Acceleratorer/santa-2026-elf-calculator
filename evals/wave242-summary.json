@@ -1,0 +1,82 @@
+{
+  "wave": 242,
+  "checked_at_utc": "2027-01-01T03:53:57Z",
+  "competition": "santa-2026",
+  "baseline_score": 123519,
+  "baseline_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "leader": {
+    "team": "Cong Lu",
+    "score": 118087,
+    "gap": 5432,
+    "instructions_needed_to_pass": 5433,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0353Z.json"
+  },
+  "submission": {
+    "ref": "60798415",
+    "status": "COMPLETE",
+    "score": 123519,
+    "record": "evals/submission-60798415.json"
+  },
+  "experiments": {
+    "four_seed_local_sweep": {
+      "rows": 1000,
+      "rounds": 4,
+      "seconds_per_row_per_round": 25,
+      "jobs": 20,
+      "elapsed_seconds": 5160.09,
+      "valid": true,
+      "strict_rows": 0,
+      "score": 123519,
+      "candidate_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+      "artifact": "work/wave241-tony-local/candidate.csv"
+    },
+    "tony_meta_port_public_output": {
+      "source": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
+      "status": "COMPLETE",
+      "valid": true,
+      "score": 123521,
+      "rows_equal": 998,
+      "rows_longer": 2,
+      "instructions_added": 2,
+      "strict_rows": 0,
+      "evidence": "work/wave242-public-refresh/audit.json"
+    },
+    "span_contraction": {
+      "rows": 80,
+      "window_instructions": [3, 8],
+      "replacement_instructions": [1, 2],
+      "valid": true,
+      "strict_rows": 0,
+      "evidence": "work/wave242-agent-rootset/span-report.json"
+    },
+    "native_deep_pass": {
+      "rows": 100,
+      "seconds_per_row": 120,
+      "jobs": 20,
+      "valid": true,
+      "errors": 0,
+      "strict_rows": 0,
+      "score": 123519,
+      "elapsed_seconds": 607.132,
+      "evidence": "work/wave242-native-deep/report.json"
+    },
+    "user_variants_register_schedule": {
+      "variant_lines": [13, 18],
+      "unique_closure_graphs": 1,
+      "closure_operations": 258,
+      "closure_hash": "463961bfd4899083",
+      "beam_width": 2000,
+      "branch": 32,
+      "deepest_completed_depth": 93,
+      "candidate_scheduled": false,
+      "strict_rows": 0,
+      "evidence": "work/wave242-variant-schedule/report.json"
+    }
+  },
+  "note": "The best exact-valid portfolio remains 123519. It was resubmitted as Kaggle submission 60798415 and completed at the same score. Top 1 has not been reached."
+}

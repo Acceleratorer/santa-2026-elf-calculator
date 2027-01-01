@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T08:18:48Z",
+  "checked_at_utc": "2027-01-01T09:02:28Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,14 +9,14 @@
   "verified_local_score": 123518,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave253-summary.json",
+  "latest_refresh": "evals/wave257-summary.json",
   "current_frontier": {
     "score": 123518,
     "output_path": "work/wave245-public-audit/best-123518.csv",
     "output_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
     "strict_improvements": 3,
     "changed_puzzles_count": 3,
-    "source_version": "Wave253 exact replay; 123518 instructions; submission 60804806 COMPLETE",
+    "source_version": "Wave257 all-puzzle search and exact replay; 123518 instructions; submission 60808431 COMPLETE",
     "source_refs": [
       "evals/wave228-public-refresh-audit.json",
       "evals/submission-60785657.json",
@@ -90,27 +90,33 @@
       "evals/wave252-summary.json",
       "evals/wave253-summary.json",
       "evals/submission-60804806.json",
-      "evals/leaderboard-refresh-20270101T0800Z.json"
+      "evals/leaderboard-refresh-20270101T0800Z.json",
+      "evals/wave254-summary.json",
+      "evals/wave255-summary.json",
+      "evals/wave256-public-delta.json",
+      "evals/wave257-summary.json",
+      "evals/submission-60808431.json",
+      "evals/leaderboard-refresh-20270101T0902Z.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2027-01-01T07:30:50Z",
+    "checked_at_utc": "2027-01-01T09:02:28Z",
     "competition": "santa-2026",
-    "submission_ref": "60804806",
-    "file": "best_now60.csv",
-    "path": "work/best_now60.csv",
-    "description": "Wave250 public refresh; exact replay confirmed",
+    "submission_ref": "60808431",
+    "file": "merged.csv",
+    "path": "work/wave257-input-beam/merged.csv",
+    "description": "Wave257 exact-valid best frontier 123518; full replay 1000/1000",
     "status": "COMPLETE",
     "public_score": 123518,
     "local_score": 123518,
     "scored_puzzles": 1000,
     "exact_replay_matches": true,
     "valid": true,
-    "sha256": "53a1d3d7731f0db318d6c6129ca9c97e64422f24d4e366bc39030cef4a16bbb9",
-    "submitted_at_reported_by_kaggle": "2027-01-01T07:11:20.317Z",
-    "new_submission_this_wave": false,
+    "sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+    "submitted_at_reported_by_kaggle": "2027-01-01T08:55:42.287Z",
+    "new_submission_this_wave": true,
     "top1": { "team": "Cong Lu", "score": 117976 },
-    "leaderboard_snapshot": "evals/leaderboard-refresh-20270101T0730Z.json",
+    "leaderboard_snapshot": "evals/leaderboard-refresh-20270101T0902Z.json",
     "verified_gap_to_top1": 5542,
     "instructions_needed_to_pass": 5543,
     "top1_reached": false
@@ -121,8 +127,8 @@
     "verified_gap": 5542,
     "instructions_needed_to_pass": 5543,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20270101T0800Z.json",
-    "checked_at_utc": "2027-01-01T08:00:54Z",
+    "record": "evals/leaderboard-refresh-20270101T0902Z.json",
+    "checked_at_utc": "2027-01-01T09:02:28Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [
@@ -5806,5 +5812,23 @@
     ],
     "source_license": "Apache-2.0",
     "reuse_eligibility_host_clarification": "unanswered in the public discussion threads checked"
+  },
+  "latest_wave257": {
+    "summary": "evals/wave257-summary.json",
+    "public_delta": "evals/wave256-public-delta.json",
+    "submission": "evals/submission-60808431.json",
+    "leaderboard": "evals/leaderboard-refresh-20270101T0902Z.json",
+    "score": 123518,
+    "valid": true,
+    "strict_row_updates": 0,
+    "instructions_saved": 0,
+    "submission_id": "60808431",
+    "submission_status": "COMPLETE",
+    "top1_reached": false,
+    "verified_gap_to_top1": 5542,
+    "instructions_needed_to_pass": 5543,
+    "searched_rows": 997,
+    "cut_states": 5894,
+    "helper_transitions_expanded": 160538
   }
 }

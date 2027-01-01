@@ -1959,3 +1959,22 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - Kaggle still lists submission **60228918** as the latest completed submission at **124,155**.
 - The leader remains `Isaiah @ Tufa Labs` at **119,119**; the **5,036** gap is unchanged. Top 1 remains unreached.
 - Evidence: `evals/leaderboard-refresh-20261221T1723Z.json` and `evals/submission-60228918.json`.
+
+## 2027-01-01 — Waves254–257 and submission 60808431
+
+- Wave254 scanned 3,087 incumbent cuts on 40 long rows; 1,478 shared helpers
+  and 1,379 two-step tests produced no register-compilable strict update.
+- Wave255 ran 40 retained-tail searches over eight rows and expanded 19,760
+  transitions; no target-covering route was found.
+- Wave256 searched current public artifacts and discussion-reported row IDs;
+  it found no eligible new program-bearing candidate. Ambiguous `Other`-term
+  source output was excluded.
+- Wave257's full target-directed beam searched 997 rows, 5,894 cut states,
+  and 160,538 helper transitions in 248.439 seconds. It found no strict row
+  update; the 1,000-row exact replay remained valid at 123,518.
+- The authorized best frontier was submitted as Kaggle **60808431** and
+  completed at **123,518**, matching exact replay. Cong Lu remains first at
+  **117,976**; 5,543 savings are needed to pass.
+- Evidence: `evals/wave254-summary.json` through
+  `evals/wave257-summary.json`, `evals/submission-60808431.json`, and
+  `evals/leaderboard-refresh-20270101T0902Z.json`.

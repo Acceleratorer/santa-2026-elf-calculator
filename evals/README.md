@@ -1,14 +1,21 @@
-## Current status — 2027-01-01 (Wave253)
+## Current status — 2027-01-01 (Wave257)
 
 The exact-valid frontier remains **123,518** across 1,000 puzzles; submission
-[60804806](submission-60804806.json) is the last confirmed COMPLETE submission
-at that score. Cong Lu leads at **117,976**, a **5,542-instruction gap**;
+[60808431](submission-60808431.json) is COMPLETE at that score and matches
+local replay. Cong Lu leads at **117,976**, a **5,542-instruction gap**;
 5,543 savings are needed to pass. Top 1 has not been reached.
 
-Wave253's cost-aware selection found zero positive-net helpers from the current
-mixed-radix donor bank before register scheduling. No strict row update or new
-submission resulted. See [wave253-summary.json](wave253-summary.json) and
-[leaderboard snapshot](leaderboard-refresh-20270101T0800Z.json).
+Wave254–255 helper and retained-tail searches, Wave256's public-source audit,
+and Wave257's full 997-row target-directed beam found no strict update. The
+authorized best frontier was resubmitted as 60808431. See
+[wave257-summary.json](wave257-summary.json),
+[submission record](submission-60808431.json), and
+[leaderboard snapshot](leaderboard-refresh-20270101T0902Z.json).
+
+Wave256's exact-source checks are in
+[wave256-public-delta.json](wave256-public-delta.json). Wave254 and Wave255
+records are in [wave254-summary.json](wave254-summary.json) and
+[wave255-summary.json](wave255-summary.json).
 
 ## Previous status — 2027-01-01 (Wave252)
 

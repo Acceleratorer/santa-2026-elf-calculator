@@ -1,4 +1,19 @@
-## Current status — 2026-12-31 (Wave238)
+## Current status — 2027-01-01 (Wave239)
+
+The exact-valid frontier remains **123,519** across 1,000 puzzles. Lucifer
+X-Ray V73 and a sweep of its public program dataset (76 unique CSVs, 35,062
+candidate rows) found zero strict updates. A targeted Ghazaros pool compaction
+pass scanned 224 candidates and found zero strict updates. Tony Meta-Port
+remained RUNNING at 00:20 UTC; submission **60788802** is COMPLETE at 123,519.
+Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; top 1 has
+not been reached.
+
+Evidence: [`wave239-xray-public-audit.json`](wave239-xray-public-audit.json),
+[`wave239-target-pool-compaction.json`](wave239-target-pool-compaction.json),
+[`wave239-pending-kernels.json`](wave239-pending-kernels.json), and
+[`leaderboard-refresh-20270101T0020Z.json`](leaderboard-refresh-20270101T0020Z.json).
+
+## Previous status — 2026-12-31 (Wave238)
 
 The exact-valid frontier remains **123,519** across 1,000 puzzles. Submission
 **60788802** is COMPLETE at the same score. Ghazaros Best Public and

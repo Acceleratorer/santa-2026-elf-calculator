@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T00:04:08Z",
+  "checked_at_utc": "2027-01-01T00:20:32Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,14 +9,14 @@
   "verified_local_score": 123519,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave238-ghazaros-error-chunk.json",
+  "latest_refresh": "evals/wave239-xray-public-audit.json",
   "current_frontier": {
     "score": 123519,
     "output_path": "work/wave228-goodpjw/merged.csv",
     "output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
     "strict_improvements": 2,
     "changed_puzzles_count": 2,
-    "source_version": "2026-12-31 Wave228 public frontier; Wave237 audits; Wave238 Ghazaros refresh, pool scan, and final-pair reassociation; exact replay",
+    "source_version": "2026-12-31 Wave228 public frontier; Wave237-238 audits; 2027-01-01 Wave239 X-Ray and targeted pool compaction audits; exact replay",
     "source_refs": [
       "evals/wave228-public-refresh-audit.json",
       "evals/submission-60785657.json",
@@ -58,7 +58,12 @@
       "evals/wave238-ghazaros-pool-scan.json",
       "evals/leaderboard-refresh-20261231T2348Z.json",
       "evals/leaderboard-refresh-20261231T2358Z.json",
-      "evals/leaderboard-refresh-20270101T0004Z.json"
+      "evals/leaderboard-refresh-20270101T0004Z.json",
+      "evals/wave239-xray-public-audit.json",
+      "evals/wave239-target-pool-compaction.json",
+      "evals/wave239-pending-kernels.json",
+      "evals/leaderboard-refresh-20270101T0017Z.json",
+      "evals/leaderboard-refresh-20270101T0020Z.json"
     ]
   },
   "latest_submission": {
@@ -80,12 +85,12 @@
       "team_name": "Cong Lu",
       "score": 118087
     },
-    "leaderboard_snapshot_checked_at_utc": "2027-01-01T00:04:08Z",
+    "leaderboard_snapshot_checked_at_utc": "2027-01-01T00:20:32Z",
     "verified_gap_to_top1": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "source_audit": "evals/wave238-ghazaros-error-chunk.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20270101T0004Z.json",
+    "source_audit": "evals/wave239-xray-public-audit.json",
+    "leaderboard_record": "evals/leaderboard-refresh-20270101T0020Z.json",
     "record": "evals/submission-60788802.json"
   },
   "public_leader": {
@@ -94,8 +99,8 @@
     "verified_gap": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20270101T0004Z.json",
-    "checked_at_utc": "2027-01-01T00:04:08Z",
+    "record": "evals/leaderboard-refresh-20270101T0020Z.json",
+    "checked_at_utc": "2027-01-01T00:20:32Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [

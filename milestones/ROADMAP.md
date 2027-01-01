@@ -1,4 +1,14 @@
-## Current status — 2026-12-31 Wave238
+## Current status — 2027-01-01 Wave239
+
+- Exact-valid frontier: **123,519**; submission **60788802** is COMPLETE at the same score.
+- Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
+- Lucifer X-Ray V73 and 76 unique CSVs from its public dataset produced zero strict updates across 35,062 rows.
+- Targeted compaction scanned 224 Ghazaros near-frontier candidates; zero rows shortened.
+- Tony Meta-Port remained RUNNING at 00:20 UTC.
+- Next: recheck Tony after completion; exact-replay any improved portfolio before submitting.
+- Evidence: `evals/wave239-xray-public-audit.json`, `evals/wave239-target-pool-compaction.json`, `evals/wave239-pending-kernels.json`, and `evals/leaderboard-refresh-20270101T0020Z.json`.
+
+## Previous status — 2026-12-31 Wave238
 
 - Exact-valid frontier: **123,519** across 1,000 puzzles; submission **60788802** is COMPLETE at the same score.
 - Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.

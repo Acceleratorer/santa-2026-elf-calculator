@@ -1,0 +1,28 @@
+{
+  "wave": 239,
+  "checked_at_utc": "2027-01-01T00:20:32Z",
+  "competition": "santa-2026",
+  "pending": [
+    {
+      "ref": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
+      "status": "RUNNING",
+      "last_status_check_utc": "2027-01-01T00:20:27Z",
+      "output_downloaded": false
+    }
+  ],
+  "latest_submission": {
+    "ref": "60788802",
+    "status": "COMPLETE",
+    "public_score": 123519
+  },
+  "frontier_score": 123519,
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "leader": {
+    "team": "Cong Lu",
+    "score": 118087,
+    "gap": 5432,
+    "savings_needed_to_pass": 5433
+  },
+  "top_one_reached": false,
+  "next": "Recheck Tony Meta-Port after completion and exact-audit any output."
+}

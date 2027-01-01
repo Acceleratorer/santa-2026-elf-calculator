@@ -9,8 +9,9 @@
 ## Findings
 
 Rajan's portfolio replayed valid at 221,632. Its top-30 DAGs were structurally
-novel relative to the audited alternatives, but every row was longer than the
-123,519 frontier. A 30-run whole-DAG LNS experiment improved each Rajan seed by
+novel relative to the audited alternatives (mean DAG multiset Jaccard distance
+0.996599; see `evals/wave240-rajan-structural-diversity.json`), but every row
+was longer than the 123,519 frontier. A 30-run whole-DAG LNS experiment improved each Rajan seed by
 up to 23 instructions without crossing any incumbent row.
 
 The one-operation early-cut shared-hub search found no helper that could serve

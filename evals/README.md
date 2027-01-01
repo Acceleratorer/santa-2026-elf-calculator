@@ -12,6 +12,7 @@ RUNNING without an output CSV at 01:42 UTC.
 
 Evidence: [`wave240-summary.json`](wave240-summary.json),
 [`wave240-rajan-lns.json`](wave240-rajan-lns.json),
+[`wave240-rajan-structural-diversity.json`](wave240-rajan-structural-diversity.json),
 [`wave240-earlycut-sharedhub-1op.json`](wave240-earlycut-sharedhub-1op.json),
 [`wave240-earlycut-sharedhub-2op.json`](wave240-earlycut-sharedhub-2op.json),
 [`submission-60794581.json`](submission-60794581.json), and

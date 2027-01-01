@@ -13,6 +13,8 @@ valid at 123,519. Evidence: [`evals/wave240-summary.json`](evals/wave240-summary
 [`logs/2027-01-01-wave240.md`](logs/2027-01-01-wave240.md), and
 [`milestones/2027-01-01-wave240.md`](milestones/2027-01-01-wave240.md). Research:
 [`research/WAVE240-STRUCTURAL-SEARCH.md`](research/WAVE240-STRUCTURAL-SEARCH.md).
+The Rajan DAG-distance audit is in
+[`evals/wave240-rajan-structural-diversity.json`](evals/wave240-rajan-structural-diversity.json).
 
 # Wave239 — 2027-01-01 public refresh update
 

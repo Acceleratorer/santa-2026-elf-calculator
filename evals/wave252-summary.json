@@ -1,0 +1,54 @@
+{
+  "wave": 252,
+  "checked_at_utc": "2027-01-01T08:00:54Z",
+  "competition": "santa-2026",
+  "baseline_score": 123518,
+  "baseline_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "best_score": 123518,
+  "best_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "submission": {
+    "last_confirmed_ref": "60804806",
+    "status": "COMPLETE",
+    "score": 123518,
+    "new_submission_this_wave": false
+  },
+  "leader": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "gap": 5542,
+    "instructions_needed_to_pass": 5543,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0800Z.json"
+  },
+  "experiment": {
+    "method": "independent mixed-radix constructive trajectory bank, recipe-union target cover, then exact 48-register graph compile",
+    "panel_ids": ["scored_0183", "scored_0218", "scored_0051"],
+    "bases_per_row": 4,
+    "constructor_modes_per_base": 2,
+    "target_orders_per_mode": 2,
+    "trajectories_per_row": 24,
+    "valid_donors_per_row": 24,
+    "unique_programs_including_incumbent_per_row": 25,
+    "union_schedule_trials_per_row": 4,
+    "feasible_union_schedules_per_row": 4,
+    "mean_pairwise_value_jaccard_range": [0.1467, 0.1498],
+    "mean_novel_values_vs_incumbent_range": [978.4, 988.0],
+    "best_union_instructions": {
+      "scored_0183": { "incumbent": 264, "union": 397 },
+      "scored_0218": { "incumbent": 260, "union": 353 },
+      "scored_0051": { "incumbent": 259, "union": 503 }
+    },
+    "runtime_seconds": 52.098,
+    "strict_row_updates": 0,
+    "candidate_score": 123518,
+    "candidate_valid": true,
+    "candidate_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+    "scratch_evidence": "work/wave252-agent-valuebank/report.json"
+  },
+  "conclusion": "The donor bank was value-diverse and every union had a feasible register schedule, but even the best union was longer than the incumbent on all three rows. Scaling the same full-union heuristic is unlikely to help; select only helpers with positive target-level savings.",
+  "next": "Run a cost-aware target-level selection from the value bank and exact-replay any strict candidate."
+}

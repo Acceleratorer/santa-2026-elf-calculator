@@ -1,4 +1,35 @@
-## Current status — 2027-01-01 (Wave250)
+## Current status — 2027-01-01 (Wave253)
+
+The exact-valid frontier remains **123,518** across 1,000 puzzles; submission
+[60804806](submission-60804806.json) is the last confirmed COMPLETE submission
+at that score. Cong Lu leads at **117,976**, a **5,542-instruction gap**;
+5,543 savings are needed to pass. Top 1 has not been reached.
+
+Wave253's cost-aware selection found zero positive-net helpers from the current
+mixed-radix donor bank before register scheduling. No strict row update or new
+submission resulted. See [wave253-summary.json](wave253-summary.json) and
+[leaderboard snapshot](leaderboard-refresh-20270101T0800Z.json).
+
+## Previous status — 2027-01-01 (Wave252)
+
+The frontier remains **123,518** exact-valid instructions across all 1,000
+puzzles; submission [60804806](submission-60804806.json) is the last confirmed
+COMPLETE submission at that score. Cong Lu leads at **117,976**, a
+**5,542-instruction gap**; 5,543 savings are needed to pass.
+
+Wave251's relation/GCD and user-kernel pool audits found no shorter row.
+Wave252's diverse donor bank replayed valid, but all best unions were longer
+than the incumbent. No submission was made. See [wave251-summary.json](wave251-summary.json),
+[wave252-summary.json](wave252-summary.json), and
+[leaderboard snapshot](leaderboard-refresh-20270101T0800Z.json).
+
+## Previous status — 2027-01-01 (Wave251)
+
+The frontier stayed at **123,518**. Live target relations, shared-GCD
+insertions, and the latest 358-program user-kernel pool produced zero strict
+updates. See [wave251-summary.json](wave251-summary.json).
+
+## Previous status — 2027-01-01 (Wave250)
 
 The exact-valid frontier remains **123,518** across all 1,000 puzzles.
 Submission [60804806](submission-60804806.json) is COMPLETE at 123,518 and

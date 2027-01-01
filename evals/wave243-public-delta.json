@@ -1,0 +1,78 @@
+{
+  "wave": 243,
+  "checked_at_utc": "2027-01-01T04:32:38Z",
+  "delta_window_start_utc": "2027-01-01T03:53:00Z",
+  "competition": "santa-2026",
+  "frontier_score": 123519,
+  "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "candidate_count_audited": 5,
+  "valid_candidates": 5,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "candidate_results": [
+    {
+      "kernel": "dennis6886/santa-2026-elf-calculator-public-merge",
+      "valid": true,
+      "score": 123519,
+      "rows_equal": 1000,
+      "rows_longer": 0,
+      "strict_rows": 0,
+      "different_equal_length_programs": 281,
+      "candidate_sha256": "25a48a42f40a6fda20649e6b7a76f62e91747800b58ca531824e3eff3e6538c1"
+    },
+    {
+      "kernel": "banany338/santa-2026-124-424-explained-triwalk-anneal",
+      "valid": true,
+      "score": 123519,
+      "rows_equal": 1000,
+      "rows_longer": 0,
+      "strict_rows": 0,
+      "candidate_sha256": "e57be33697f348110e98e81adbf2e48264932c103f884180e16f03e50b19a3d3",
+      "notebook_reported_annealed": 97,
+      "notebook_reported_shorter": 0
+    },
+    {
+      "kernel": "ozertuu/santa-2026-sota-frontier-lb-123-519",
+      "valid": true,
+      "score": 123519,
+      "rows_equal": 1000,
+      "rows_longer": 0,
+      "strict_rows": 0,
+      "different_equal_length_programs": 260,
+      "candidate_sha256": "62676a8f4e0d3dbc08eec89725d5ab0b90ec2ca09bad7f4356795431f54839c2"
+    },
+    {
+      "kernel": "boruikang/santa-2026-live-intel-frontier-lb-123-907",
+      "valid": true,
+      "score": 123907,
+      "rows_equal": 825,
+      "rows_longer": 175,
+      "instructions_added": 388,
+      "strict_rows": 0,
+      "candidate_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "kernel": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "valid": true,
+      "score": 123519,
+      "rows_equal": 1000,
+      "rows_longer": 0,
+      "strict_rows": 0,
+      "different_equal_length_programs": 175,
+      "candidate_sha256": "1d9c1d65341942afcce5919cb3d4b6a1f2487ecfdf0fce5cf9b62ea19f74927a"
+    }
+  ],
+  "pending_kernels_at_043238z": [
+    "navneetprabhat/santa-2026-beam-dictionary-explained",
+    "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis"
+  ],
+  "license_note": "Pulled kernel metadata had no license field. Outputs were used for local exact audits; no public output was used as a candidate seed.",
+  "leader": {
+    "team": "Cong Lu",
+    "score": 118087,
+    "gap": 5432,
+    "instructions_needed_to_pass": 5433,
+    "snapshot": "evals/leaderboard-refresh-20270101T0431Z.json"
+  },
+  "evidence": "work/wave243-public-delta/README.md"
+}

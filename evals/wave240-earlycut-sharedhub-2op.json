@@ -1,0 +1,129 @@
+{
+  "method": "early common-cone cut; pair/triple target preimages; 2-operation shared hub and 1-op terminals; suffix-safe register schedule",
+  "baseline_path": "work\\wave228-goodpjw\\merged.csv",
+  "baseline_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "baseline_score": 123519,
+  "panel_ids": [
+    "scored_0183",
+    "scored_0218",
+    "scored_0051",
+    "scored_0069",
+    "scored_0744",
+    "scored_0269",
+    "scored_0321",
+    "scored_0405"
+  ],
+  "panel_rows": 8,
+  "target_root_cap": 14,
+  "group_cap_per_row": 6,
+  "time_budget_seconds": 230.0,
+  "timed_out": false,
+  "relation_helper_values_sum_over_cuts": 10325,
+  "relation_helpers_supporting_two_targets_sum_over_cuts": 7,
+  "built_two_op_helpers_sum_over_cuts": 3,
+  "two_op_helper_forms_examined_sum_over_cuts": 19,
+  "candidate_trials": 0,
+  "exact_valid_trials": 0,
+  "strict_rows": [],
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "rows": [
+    {
+      "puzzle_id": "scored_0183",
+      "baseline_instructions": 264,
+      "targets_considered": 14,
+      "pair_triple_groups_after_gate": 2,
+      "cut_count": 2,
+      "group_two_op_hub_hits": 0,
+      "candidate_trials": 0,
+      "exact_valid_trials": 0,
+      "strict_update": false
+    },
+    {
+      "puzzle_id": "scored_0218",
+      "baseline_instructions": 260,
+      "targets_considered": 14,
+      "pair_triple_groups_after_gate": 3,
+      "cut_count": 2,
+      "group_two_op_hub_hits": 0,
+      "candidate_trials": 0,
+      "exact_valid_trials": 0,
+      "strict_update": false
+    },
+    {
+      "puzzle_id": "scored_0051",
+      "baseline_instructions": 259,
+      "targets_considered": 14,
+      "pair_triple_groups_after_gate": 2,
+      "cut_count": 2,
+      "group_two_op_hub_hits": 0,
+      "candidate_trials": 0,
+      "exact_valid_trials": 0,
+      "strict_update": false
+    },
+    {
+      "puzzle_id": "scored_0069",
+      "baseline_instructions": 259,
+      "targets_considered": 14,
+      "pair_triple_groups_after_gate": 2,
+      "cut_count": 2,
+      "group_two_op_hub_hits": 0,
+      "candidate_trials": 0,
+      "exact_valid_trials": 0,
+      "strict_update": false
+    },
+    {
+      "puzzle_id": "scored_0744",
+      "baseline_instructions": 257,
+      "targets_considered": 14,
+      "pair_triple_groups_after_gate": 0,
+      "cut_count": 0,
+      "group_two_op_hub_hits": 0,
+      "candidate_trials": 0,
+      "exact_valid_trials": 0,
+      "strict_update": false
+    },
+    {
+      "puzzle_id": "scored_0269",
+      "baseline_instructions": 256,
+      "targets_considered": 14,
+      "pair_triple_groups_after_gate": 5,
+      "cut_count": 2,
+      "group_two_op_hub_hits": 1,
+      "candidate_trials": 0,
+      "exact_valid_trials": 0,
+      "strict_update": false
+    },
+    {
+      "puzzle_id": "scored_0321",
+      "baseline_instructions": 256,
+      "targets_considered": 14,
+      "pair_triple_groups_after_gate": 1,
+      "cut_count": 1,
+      "group_two_op_hub_hits": 0,
+      "candidate_trials": 0,
+      "exact_valid_trials": 0,
+      "strict_update": false
+    },
+    {
+      "puzzle_id": "scored_0405",
+      "baseline_instructions": 256,
+      "targets_considered": 14,
+      "pair_triple_groups_after_gate": 5,
+      "cut_count": 1,
+      "group_two_op_hub_hits": 0,
+      "candidate_trials": 0,
+      "exact_valid_trials": 0,
+      "strict_update": false
+    }
+  ],
+  "merged_score": 123519,
+  "merged_valid": true,
+  "full_1000_row_replay": {
+    "valid": true,
+    "score": 123519
+  },
+  "candidate_path": "work\\wave240-sharedhub2-earlycut-0051\\candidate.csv",
+  "candidate_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "elapsed_seconds": 13.448
+}

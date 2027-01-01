@@ -1,0 +1,11 @@
+{
+  "output_query_exit_code": 0,
+  "output_query_checked_at_utc": "2027-01-01T01:42:10Z",
+  "ref": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
+  "status_checked_at_utc": "2027-01-01T01:42:10Z",
+  "output_files": [],
+  "audit_written_at_utc": "2027-01-01T01:42:17Z",
+  "status": "RUNNING",
+  "output_csv_exists": false,
+  "output_directory": "work/wave240-tony-0142"
+}

@@ -1,3 +1,21 @@
+# Wave240 — 2027-01-01 search and submission update
+
+The exact-valid frontier remains **123,519 instructions** across all 1,000
+puzzles. Submission **60794581** is COMPLETE at 123,519 and matches the exact
+replay hash. Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**;
+5,433 savings are needed to pass. Top 1 has not been reached.
+
+Rajan-seeded LNS, one-operation and two-operation early-cut shared-hub pilots,
+and the latest Alex refresh found zero strict row updates. Nozomu's new kernel
+contains only a practice-puzzle radix comparison. Tony Meta-Port was still
+RUNNING without an output CSV at 01:42 UTC. All tested merged portfolios replayed
+valid at 123,519. Evidence: [`evals/wave240-summary.json`](evals/wave240-summary.json),
+[`logs/2027-01-01-wave240.md`](logs/2027-01-01-wave240.md), and
+[`milestones/2027-01-01-wave240.md`](milestones/2027-01-01-wave240.md). Research:
+[`research/WAVE240-STRUCTURAL-SEARCH.md`](research/WAVE240-STRUCTURAL-SEARCH.md).
+The Rajan DAG-distance audit is in
+[`evals/wave240-rajan-structural-diversity.json`](evals/wave240-rajan-structural-diversity.json).
+
 # Wave239 — 2027-01-01 public refresh update
 
 The exact-valid frontier remains **123,519**. The completed Lucifer X-Ray V73

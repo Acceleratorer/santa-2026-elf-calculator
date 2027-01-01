@@ -1502,3 +1502,15 @@ The new checkpoint harvest supplied 11 strict exact-valid rows, lowering 125,113
 - Public top 1 snapshot: **119,533** (`wata`); verified gap: **4,789** instructions.
 - Next search should prioritize newly published lineage bytes or synthesis states; repeated bounded controls remain negative.
 - Evidence: `evals/live-refresh-20261218-wave44.json`, `evals/live-refresh-20261218-wave45.json`, `evals/live-refresh-20261218-wave46.json`, `evals/leaderboard-refresh-20261218T0455Z.json`, and `evals/current-baseline.json`.
+
+## Milestone — 2027-01-01 Wave240
+
+- Exact-valid frontier and completed submission: **123,519** (`60794581`).
+- Cong Lu leads at **118,087**; the verified gap is **5,432**, and 5,433
+  savings are needed to pass.
+- Rajan-seeded LNS, one-operation and two-operation early-cut shared-hub pilots,
+  and the latest Alex refresh found no strict row updates. Tony Meta-Port remains
+  pending without an output CSV.
+- Next: refresh Tony after completion and change the synthesis state beyond the
+  tested one/two-operation hub search.
+- Evidence: `evals/wave240-summary.json` and `logs/2027-01-01-wave240.md`.

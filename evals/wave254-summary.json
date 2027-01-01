@@ -1,0 +1,21 @@
+{
+  "wave": 254,
+  "competition": "santa-2026",
+  "baseline_score": 123518,
+  "score": 123518,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "panel_rows": 40,
+  "method": "Two-sided shared-helper synthesis: intersect target preimages at incumbent cuts, then enumerate helpers constructible in one, two, or three operations.",
+  "cuts_scanned": 3087,
+  "shared_helpers": 1478,
+  "two_step_tests": 1379,
+  "register_compiled_candidates": 0,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "elapsed_seconds": 72.528,
+  "three_step_tests": 1112,
+  "input_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "candidate_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "scratch_report": "work/wave254-backward-search/current-frontier-report.json"
+}

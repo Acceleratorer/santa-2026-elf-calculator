@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2027-01-01T09:39:20Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI: kaggle competitions leaderboard santa-2026 --show --format json",
+  "top_rows": [
+    { "rank": 1, "team_id": 17592424, "team": "Cong Lu", "score": 117976 },
+    { "rank": 2, "team_id": 17399636, "team": "Isaiah @ Tufa Labs", "score": 117977 }
+  ],
+  "frontier_score": 123518,
+  "gap_to_top1": 5542,
+  "instructions_needed_to_pass": 5543,
+  "top1_reached": false
+}

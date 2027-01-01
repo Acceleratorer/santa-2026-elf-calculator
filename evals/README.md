@@ -1,14 +1,29 @@
-## Current status — 2027-01-01 (Wave253)
+## Current status — 2027-01-01 (Wave258)
 
 The exact-valid frontier remains **123,518** across 1,000 puzzles; submission
-[60804806](submission-60804806.json) is the last confirmed COMPLETE submission
-at that score. Cong Lu leads at **117,976**, a **5,542-instruction gap**;
+[60808431](submission-60808431.json) is COMPLETE at that score and matches
+local replay. Cong Lu leads at **117,976**, a **5,542-instruction gap**;
 5,543 savings are needed to pass. Top 1 has not been reached.
 
-Wave253's cost-aware selection found zero positive-net helpers from the current
-mixed-radix donor bank before register scheduling. No strict row update or new
-submission resulted. See [wave253-summary.json](wave253-summary.json) and
-[leaderboard snapshot](leaderboard-refresh-20270101T0800Z.json).
+Wave254 was rerun on the current frontier (`ae36d598…`) and found no strict
+update. Wave255's recorded retained-tail search and Wave257's 997-row beam
+used an earlier equal-score portfolio (`53a1d3d…`); those results do not claim
+current-frontier coverage. A Wave255 rerun against the current frontier was
+stopped before a complete report and is not counted as evidence. Wave258's
+bounded-state pilot exact-replayed the current frontier at 123,518 with zero
+strict updates; three rows hit their time caps. Its fresh public-kernel audit
+also found no eligible improvement. The authorized best frontier remains
+submission 60808431. See
+[wave258-state-search.json](wave258-state-search.json),
+[wave258-public-kernel-audit.json](wave258-public-kernel-audit.json),
+[wave257-summary.json](wave257-summary.json),
+[submission record](submission-60808431.json), and
+[leaderboard snapshot](leaderboard-refresh-20270101T0939Z.json).
+
+Wave256's exact-source checks are in
+[wave256-public-delta.json](wave256-public-delta.json). Wave254 and Wave255
+records are in [wave254-summary.json](wave254-summary.json) and
+[wave255-summary.json](wave255-summary.json).
 
 ## Previous status — 2027-01-01 (Wave252)
 

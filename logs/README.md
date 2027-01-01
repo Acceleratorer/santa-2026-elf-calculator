@@ -3,6 +3,14 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2027-01-01-wave258-state-search.md — bounded-state pilot found no strict
+  row update.
+- 2027-01-01-wave258-public-kernels.md — fresh public-kernel audit found no
+  reusable improvement.
+- 2027-01-01-wave257.md — full target-directed scan and authorized best-frontier submission 60808431; no strict update.
+- 2027-01-01-wave256.md — public source delta found no eligible program artifact.
+- 2027-01-01-wave255.md — retained value-set search found no target-covering tail.
+- 2027-01-01-wave254.md — two-sided helper search found no register-compilable candidate.
 - 2027-01-01-wave253.md — selective value-bank search found no positive-net
   helper path; frontier remains 123,518.
 - 2027-01-01-wave252.md — diverse constructive donors scheduled successfully,

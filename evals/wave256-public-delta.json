@@ -1,0 +1,47 @@
+{
+  "audit_scope_start_utc": "2027-01-01T08:00:00Z",
+  "checked_at_utc": "2027-01-01T08:50:39Z",
+  "scope": "Fresh public Kaggle source delta; read-only artifact discovery and provenance screening",
+  "leaderboard": {
+    "team_id": 17592424,
+    "team_name": "Cong Lu",
+    "score": 117976,
+    "confirmed_via": "kaggle competitions leaderboard santa-2026 --show"
+  },
+  "row_targets": [
+    { "id": "scored_0757", "candidate_length": 116, "current_public_length": 118 },
+    { "id": "scored_0269", "candidate_length": 255, "current_public_length": 257 },
+    { "id": "scored_0382", "candidate_length": 126, "current_public_length": 130 }
+  ],
+  "checks": [
+    {
+      "source": "Mobashir profile and kernels",
+      "outcome": "Resolved profile handle mdmobashirrahman; no Santa 2026 kernels or matching row artifact surfaced."
+    },
+    {
+      "source": "Discussion-reported row IDs",
+      "outcome": "No exact notebook reference or downloadable candidate for scored_0757, scored_0269, or scored_0382."
+    },
+    {
+      "source": "Current leader public artifacts",
+      "outcome": "Owner lookup by display name returned no kernels or datasets; team ID cannot be used as a CLI owner filter and exact-name user lookup was ambiguous."
+    },
+    {
+      "source": "Alex allocator rerun",
+      "outcome": "No fresh output files were returned."
+    },
+    {
+      "source": "Yujiyyy dataset",
+      "outcome": "CC0-1.0 lengths-only file; no programs to exact-audit."
+    },
+    {
+      "source": "Ghazaros output",
+      "outcome": "Excluded because dataset license is Other and original-author terms are unclear; scratch output directory removed."
+    }
+  ],
+  "candidate": null,
+  "exact_audit": "Not run; no new eligible program-bearing candidate artifact.",
+  "tracked_files_modified_by_source_audit": false,
+  "submission_made_in_wave": false,
+  "scratch_report": "work/wave256-public-delta/report.json"
+}

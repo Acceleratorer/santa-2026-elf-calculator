@@ -1,3 +1,22 @@
+# Wave258 — 2027-01-01 current-frontier search and public refresh
+
+The exact-valid frontier remains **123,518** across all 1,000 puzzles. Kaggle
+submission **60808431** is COMPLETE at 123,518 and matches local exact replay.
+Cong Lu leads at **117,976**, leaving a **5,542-instruction gap**; 5,543
+savings are needed to pass. Top 1 has not been reached.
+
+Wave254 was rerun against the current frontier and found no strict update.
+Wave255 and Wave257 used an earlier equal-score portfolio, so their results do
+not claim current-frontier coverage; the Wave255 rerun stopped without a
+complete report. Wave258's bounded-state pilot replayed valid with no strict
+row wins. A fresh public-kernel audit also found no reusable improvement.
+
+Evidence: [Wave258 state search](evals/wave258-state-search.json),
+[public-kernel audit](evals/wave258-public-kernel-audit.json),
+[Wave257 evaluation](evals/wave257-summary.json),
+[submission](evals/submission-60808431.json), and
+[leaderboard](evals/leaderboard-refresh-20270101T0939Z.json).
+
 # Wave253 — 2027-01-01 value selection
 
 The exact-valid frontier remains **123,518**; submission **60804806** is the

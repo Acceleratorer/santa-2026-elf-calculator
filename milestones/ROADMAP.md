@@ -1,4 +1,22 @@
-## Current status — 2027-01-01 Wave239
+## Current status — 2027-01-01 Wave242
+
+- Exact-valid frontier: **123,519** across 1,000 puzzles; submission **60798415** is COMPLETE at the same score.
+- Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
+- Wave242's four-seed all-row sweep, 100-row native deep pass, and 80-row span-contraction search found zero strict updates.
+- Tony Meta-Port's completed public output replayed valid at 123,521, with two rows one instruction longer than the frontier.
+- The six user variants share one 258-operation closure DAG; a bounded 48-register schedule search exhausted at depth 93 without a candidate.
+- Next: pursue a different intermediate-value construction and broader target-order search; exact-replay all 1,000 rows before submitting.
+- Evidence: `evals/wave242-summary.json`, `evals/submission-60798415.json`, and `evals/leaderboard-refresh-20270101T0353Z.json`.
+
+## Previous status — 2027-01-01 Wave240
+
+- Exact-valid frontier: **123,519** across 1,000 puzzles; submission **60794581** is COMPLETE at the same score.
+- Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
+- Rajan-seeded whole-DAG LNS, one-operation and two-operation early-cut shared-hub pilots, and the latest public refresh found zero strict updates.
+- Tony Meta-Port was still RUNNING at the final Wave240 check; Wave242 later audited its completed output.
+- Evidence: `evals/wave240-summary.json`, `evals/submission-60794581.json`, and `evals/leaderboard-refresh-20270101T0134Z.json`.
+
+## Previous status — 2027-01-01 Wave239
 
 - Exact-valid frontier: **123,519**; submission **60788802** is COMPLETE at the same score.
 - Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.

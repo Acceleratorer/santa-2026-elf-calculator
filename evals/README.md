@@ -1,24 +1,39 @@
-## Current status — 2027-01-01 (Wave240)
+## Current status — 2027-01-01 (Wave244)
 
 The exact-valid frontier remains **123,519** across 1,000 puzzles. Submission
-**60794581** is COMPLETE at 123,519 and matches local replay. Cong Lu leads at
-**118,087**, leaving a **5,432-instruction gap**; 5,433 savings are needed to
-pass. Top 1 has not been reached.
+[`60798415`](submission-60798415.json) is COMPLETE at 123,519 and matches local
+replay. Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**;
+5,433 savings are needed to pass. Top 1 has not been reached.
 
-The latest Alex refresh, Rajan-seeded LNS, and one-operation/two-operation
-early-cut shared-hub pilots supplied zero strict row updates. Nozomu's output
-was a practice-only radix table with no program column. Tony Meta-Port remained
-RUNNING without an output CSV at 01:42 UTC.
+Wave243 exact-audited six completed public outputs, including a fresh
+byte-identical Ghazaros rerun; none supplied a strict row reduction. Navneet
+Beam+Dictionary remained RUNNING at 04:43 UTC. Wave244's bounded chain and
+target-order pilot made 80 attempts on the 20 longest rows and emitted no
+complete program.
+
+Evidence: [`wave244-summary.json`](wave244-summary.json),
+[`wave243-public-delta.json`](wave243-public-delta.json),
+[`wave244-chain-target-order.json`](wave244-chain-target-order.json),
+[`submission-60798415.json`](submission-60798415.json), and
+[`leaderboard-refresh-20270101T0431Z.json`](leaderboard-refresh-20270101T0431Z.json).
+
+## Previous status — 2027-01-01 (Wave240)
+
+The exact-valid frontier remained **123,519** across 1,000 puzzles. Submission
+**60794581** was COMPLETE at 123,519 and matched local replay. Cong Lu led at
+**118,087**, leaving a **5,432-instruction gap**; 5,433 savings were needed to
+pass. Wave240's Rajan-seeded LNS, early-cut shared-hub pilots, and public
+refresh supplied zero strict row updates. Tony Meta-Port later completed and
+was audited in Wave243.
 
 Evidence: [`wave240-summary.json`](wave240-summary.json),
 [`wave240-rajan-lns.json`](wave240-rajan-lns.json),
-[`wave240-rajan-structural-diversity.json`](wave240-rajan-structural-diversity.json),
 [`wave240-earlycut-sharedhub-1op.json`](wave240-earlycut-sharedhub-1op.json),
 [`wave240-earlycut-sharedhub-2op.json`](wave240-earlycut-sharedhub-2op.json),
 [`submission-60794581.json`](submission-60794581.json), and
 [`leaderboard-refresh-20270101T0134Z.json`](leaderboard-refresh-20270101T0134Z.json).
 
-## Current status — 2027-01-01 (Wave239)
+## Previous status — 2027-01-01 (Wave239)
 
 The exact-valid frontier remains **123,519** across 1,000 puzzles. Lucifer
 X-Ray V73 and a sweep of its public program dataset (76 unique CSVs, 35,062

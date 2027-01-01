@@ -1,0 +1,47 @@
+{
+  "wave": 244,
+  "checked_at_utc": "2027-01-01T04:43:24Z",
+  "competition": "santa-2026",
+  "baseline_score": 123519,
+  "baseline_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "leader": {
+    "team": "Cong Lu",
+    "score": 118087,
+    "gap": 5432,
+    "instructions_needed_to_pass": 5433,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0431Z.json"
+  },
+  "submission": {
+    "ref": "60798415",
+    "status": "COMPLETE",
+    "score": 123519,
+    "record": "evals/submission-60798415.json"
+  },
+  "experiments": {
+    "wave243_public_delta": {
+      "completed_candidates": 6,
+      "valid_candidates": 6,
+      "strict_rows": 0,
+      "instructions_saved": 0,
+      "pending_kernels": ["navneetprabhat/santa-2026-beam-dictionary-explained"],
+      "evidence": "evals/wave243-public-delta.json"
+    },
+    "wave244_chain_target_order": {
+      "held_out_rows": 20,
+      "attempts": 80,
+      "solver_returned_no_program": 73,
+      "timed_out": 7,
+      "valid_programs": 0,
+      "full_portfolio_valid": true,
+      "strict_rows": 0,
+      "instructions_saved": 0,
+      "evidence": "evals/wave244-chain-target-order.json"
+    }
+  },
+  "note": "The best exact-valid portfolio remains 123519. Submission 60798415 is COMPLETE at that score; top 1 has not been reached."
+}

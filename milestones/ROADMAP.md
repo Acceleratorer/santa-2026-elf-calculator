@@ -4,6 +4,7 @@
 - Cong Lu leads at **117,976**, leaving a **5,542-instruction gap**; 5,543 further savings are needed to pass. Top 1 is not reached.
 - Wave247 public refresh, Sefa Hyperwalk reheat, and a bounded neutral value-exchange pilot supplied zero strict row updates. No duplicate submission was made.
 - The separate 32-row neutral-walk attempt was interrupted before it produced candidate records and is excluded from completed results.
+- Fresh Hyperwalk sweep evidence is stored under `work/wave247-hyperwalk-reheat/`.
 - Next: pursue a distinct constructive value-generation or cross-target synthesis basin, then exact-replay all 1,000 rows before promotion and submission.
 - Evidence: evals/wave247-summary.json, evals/wave247-public-refresh.json, evals/wave247-hyperwalk-reheat.json, evals/wave247-neutral-walk.json, and evals/leaderboard-refresh-20270101T0539Z.json.
 

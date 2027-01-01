@@ -7,6 +7,8 @@ to pass. Top 1 has not been reached.
 
 Wave247's public refresh, Sefa Hyperwalk reheat, and completed neutral-walk
 pilot found zero strict row updates. No duplicate submission was made.
+The fresh Hyperwalk sweep summary and worker logs are stored under the Wave247
+workspace path referenced by [its evaluation record](wave247-hyperwalk-reheat.json).
 
 Evidence: [wave247-summary.json](wave247-summary.json),
 [wave247-public-refresh.json](wave247-public-refresh.json),

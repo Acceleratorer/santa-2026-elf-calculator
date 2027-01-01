@@ -13,5 +13,7 @@
   "full_portfolio_valid": true,
   "full_portfolio_score": 123518,
   "full_portfolio_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
-  "evidence": "work/wave245-sefa-reheat/sweep-summary.json"
+  "evidence": "work/wave247-hyperwalk-reheat/sweep-summary.json",
+  "worker_logs": "work/wave247-hyperwalk-reheat/sweep-*.log",
+  "focused_run_log": "work/wave247-hyperwalk-reheat/scored_0853.log"
 }

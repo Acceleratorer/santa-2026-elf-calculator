@@ -1,0 +1,151 @@
+{
+  "wave": 250,
+  "checked_at_utc": "2027-01-01T07:30:50Z",
+  "competition": "santa-2026",
+  "baseline_score": 123518,
+  "baseline_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "best_score": 123518,
+  "best_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "submission": {
+    "ref": "60804806",
+    "status": "COMPLETE",
+    "score": 123518,
+    "new_submission_this_wave": false,
+    "record": "evals/submission-60804806.json"
+  },
+  "leader": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "gap": 5542,
+    "instructions_needed_to_pass": 5543,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0730Z.json"
+  },
+  "experiments": {
+    "frontier_replay": {
+      "file": "work/best_now60.csv",
+      "sha256": "53a1d3d7731f0db318d6c6129ca9c97e64422f24d4e366bc39030cef4a16bbb9",
+      "verification": "local exact replay through elfcalc.evaluate",
+      "valid": true,
+      "score": 123518,
+      "scored_puzzles": 1000
+    },
+    "public_refresh": {
+      "audited_candidates": [
+        {
+          "source": "Akib",
+          "ref": "akibshaikh07/santa-2026-lb-123521-merge-value-fusion",
+          "valid": true,
+          "score": 123518,
+          "strict_row_updates": 0,
+          "longer_rows": 0,
+          "sha256": "b2baab94ca3ddad0b1e90bdc093e714314a88209b5d57f36f879d9037d24afa6"
+        },
+        {
+          "source": "Alex Rudolph",
+          "ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+          "valid": true,
+          "score": 123518,
+          "strict_row_updates": 0,
+          "longer_rows": 0,
+          "sha256": "b2baab94ca3dd0b1e90bdc093e714314a88209b5d57f36f879d9037d24afa6",
+          "duplicate_of": "Akib latest output"
+        },
+        {
+          "source": "Aryan Got a Spare Step",
+          "ref": "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-518",
+          "valid": true,
+          "score": 123518,
+          "strict_row_updates": 0,
+          "longer_rows": 0,
+          "sha256": "264fd9e871885113a60bfad9e67551562301b867aceb6974a7d31ec1f29e36a8"
+        },
+        {
+          "source": "Banany Explained Triwalk",
+          "ref": "banany338/santa-2026-124-424-explained-triwalk-anneal",
+          "valid": true,
+          "score": 123518,
+          "strict_row_updates": 0,
+          "longer_rows": 0,
+          "sha256": "af82a6823566a864c7aa43f026f2d3bd827afde99ef37dc0300ed063b8cdbaec"
+        },
+        {
+          "source": "Borui Live Intel",
+          "ref": "boruikang/santa-2026-live-intel-frontier-lb-123-907",
+          "valid": true,
+          "score": 123907,
+          "strict_row_updates": 0,
+          "longer_rows": 175,
+          "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+        },
+        {
+          "source": "Ghazaros Best Public previous output",
+          "ref": "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
+          "valid": true,
+          "score": 123518,
+          "strict_row_updates": 0,
+          "longer_rows": 0,
+          "sha256": "e3e441f4fe26d56fbd3808fbe2499fd2bc9dd7795da514ff80058af2ac7b9eba"
+        },
+        {
+          "source": "Ghazaros Error-Chunk previous output",
+          "ref": "ghazarosbarseghyan91/santa-2026-error-chunk-merge",
+          "valid": true,
+          "score": 123518,
+          "strict_row_updates": 0,
+          "longer_rows": 0,
+          "sha256": "af82a6823566a864c7aa43f026f2d3bd827afde99ef37dc0300ed063b8cdbaec"
+        }
+      ],
+      "latest_completed_reruns_without_submission_csv": [
+        "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
+        "ghazarosbarseghyan91/santa-2026-error-chunk-merge"
+      ],
+      "fresh_row_reuse": false
+    },
+    "new_public_artifact_audit": {
+      "nevska_dataset": {
+        "ref": "nevska/santa-2026-explorer-files",
+        "license": "Apache-2.0 per NOTICE",
+        "source_programs": 999,
+        "valid": true,
+        "portfolio_score": 132380,
+        "strict_row_updates": 0,
+        "longer_rows": 905,
+        "source_programs_sha256": "216921b12cc7f4f211b9a7584b321bb22205291627fe0c676e602149748bc190",
+        "portfolio_sha256": "75c9400d9a28832f0e346edd6e7ac516f914b9268b2923af4653ea9282b33b07"
+      },
+      "diimppul_kernel": {
+        "ref": "diimppul/santa-2026-c-compiler-dag-solver",
+        "valid": true,
+        "score": 313281,
+        "strict_row_updates": 0,
+        "longer_rows": 990,
+        "submission_sha256": "dec75d11cb68393d5a2d5393305c5cc247b0c9c0dbd37e632d896a8aea186a10",
+        "row_reuse": false
+      }
+    },
+    "leader_public_source_check": {
+      "handles_searched": ["congluml", "pressman1"],
+      "public_notebooks_datasets_models_found": false,
+      "meaning": "No top-team artifact surfaced through the checked public Kaggle CLI handles; this does not prove no source exists elsewhere.",
+      "record": "research/2027-01-01-wave250-top1-source-check.md"
+    },
+    "incumbent_algebraic_factor_rewrite": {
+      "rewrite": "(a*c) +/- (b*c) -> (a +/- b)*c, gated on exclusive product use and exact register validity",
+      "product_pairs_scanned": 6914,
+      "shared_source_factor_pairs": 340,
+      "exclusive_product_consumer_pairs": 3,
+      "strict_row_updates": 0,
+      "instructions_saved": 0,
+      "candidate_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+      "elapsed_seconds": 1.6,
+      "scratch_evidence": "work/wave250-agent-algorithm/"
+    }
+  },
+  "next": "Build a value-diverse bank from independent target-construction trajectories and evaluate full target coverage together with the 48-register schedule; avoid repeating incumbent-DAG scheduling or the tested simple factoring rewrite."
+}

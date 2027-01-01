@@ -1,4 +1,18 @@
-## Current status — 2027-01-01 (Wave249)
+## Current status — 2027-01-01 (Wave250)
+
+The exact-valid frontier remains **123,518** across all 1,000 puzzles.
+Submission [60804806](submission-60804806.json) is COMPLETE at 123,518 and
+matches exact replay. Cong Lu leads at **117,976**, leaving a **5,542-instruction
+gap**; 5,543 savings are needed to pass. Top 1 has not been reached.
+
+Wave250's public refresh audited seven recent candidate portfolios with zero
+strict row updates. Nevska replayed at 132,380 and Diimppul at 313,281; neither
+had a shorter row. The incumbent algebraic factoring pilot also found zero
+updates. No new submission was made. See [wave250-summary.json](wave250-summary.json),
+[leaderboard snapshot](leaderboard-refresh-20270101T0730Z.json), and
+[submission record](submission-60804806.json).
+
+## Previous status — 2027-01-01 (Wave249)
 
 The exact-valid frontier remains **123,518** across all 1,000 puzzles.
 Submission [60800884](submission-60800884.json) is COMPLETE at 123,518. Cong Lu

@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2027-01-01T07:30:50Z",
+  "competition": "santa-2026",
+  "submission_ref": "60804806",
+  "file": "best_now60.csv",
+  "path": "work/best_now60.csv",
+  "description": "Wave250 public refresh; exact replay confirmed",
+  "status": "COMPLETE",
+  "public_score": 123518,
+  "local_score": 123518,
+  "scored_puzzles": 1000,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "53a1d3d7731f0db318d6c6129ca9c97e64422f24d4e366bc39030cef4a16bbb9",
+  "submitted_at_reported_by_kaggle": "2027-01-01T07:11:20.317Z",
+  "new_submission_this_wave": false,
+  "top1": { "team": "Cong Lu", "score": 117976 },
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20270101T0730Z.json",
+  "verified_gap_to_top1": 5542,
+  "instructions_needed_to_pass": 5543,
+  "top1_reached": false
+}

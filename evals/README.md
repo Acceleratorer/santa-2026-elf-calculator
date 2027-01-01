@@ -1,4 +1,20 @@
-## Current status — 2027-01-01 (Wave245)
+## Current status — 2027-01-01 (Wave247)
+
+The exact-valid frontier is **123,518** across all 1,000 puzzles. Submission
+[60800884](submission-60800884.json) remains COMPLETE at 123,518. Cong Lu leads
+at **117,976**, leaving a **5,542-instruction gap**; 5,543 savings are needed
+to pass. Top 1 has not been reached.
+
+Wave247's public refresh, Sefa Hyperwalk reheat, and completed neutral-walk
+pilot found zero strict row updates. No duplicate submission was made.
+
+Evidence: [wave247-summary.json](wave247-summary.json),
+[wave247-public-refresh.json](wave247-public-refresh.json),
+[wave247-hyperwalk-reheat.json](wave247-hyperwalk-reheat.json),
+[wave247-neutral-walk.json](wave247-neutral-walk.json), and
+[leaderboard-refresh-20270101T0539Z.json](leaderboard-refresh-20270101T0539Z.json).
+
+## Previous status — 2027-01-01 (Wave245)
 
 The exact-valid frontier is **123,518** across all 1,000 puzzles. Submission
 [60800884](submission-60800884.json) is COMPLETE at 123,518 and matches local

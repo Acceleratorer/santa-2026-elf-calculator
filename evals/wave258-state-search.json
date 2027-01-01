@@ -1,0 +1,32 @@
+{
+  "wave": 258,
+  "experiment": "bounded-state search with dynamic helper preimages",
+  "competition": "santa-2026",
+  "baseline_score": 123518,
+  "score": 123518,
+  "valid": true,
+  "input_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "candidate_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "panel": [
+    { "id": "scored_0173", "baseline_instructions": 163, "cut": 150, "tail": 13 },
+    { "id": "scored_0155", "baseline_instructions": 209, "cut": 195, "tail": 14 },
+    { "id": "scored_0235", "baseline_instructions": 183, "cut": 165, "tail": 18 },
+    { "id": "scored_0087", "baseline_instructions": 229, "cut": 216, "tail": 13 },
+    { "id": "scored_0312", "baseline_instructions": 232, "cut": 220, "tail": 12 }
+  ],
+  "targets_left_at_cut": 4,
+  "state": "Concrete 48-register contents plus covered-target mask",
+  "helper_generation": "Dynamic backward-preimage lookahead up to two layers",
+  "beam_width": 120,
+  "max_depth": 14,
+  "max_action_values_per_state": 12,
+  "row_time_limit_seconds": 42,
+  "row_time_capped": ["scored_0155", "scored_0235", "scored_0312"],
+  "runtime_seconds": 180.664,
+  "goal_states": 0,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "exact_replay": "1,000/1,000 valid; 123,518 instructions",
+  "scratch_script": "work/wave258-state-search/search.py",
+  "scratch_report": "work/wave258-state-search/report.json"
+}

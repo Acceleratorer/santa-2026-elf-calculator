@@ -13,16 +13,20 @@ from currently available register values. A helper entered the beam only when
 it enabled at least one missing target. Target closure, register assignment,
 the 48-register rule, and exact row validation were checked before promotion.
 
-The full pass selected all 1,000 puzzles, searched 997, skipped three rows
-with fewer than two target writes, evaluated 5,894 cut states, and expanded
-160,538 helper transitions. It took 248.439 seconds and found zero strict row
-updates. Full exact replay remained valid at **123,518**. This closes the
-current target-directed helper gate; increasing the same beam width or depth
-without changing its state representation is unlikely to be useful.
+The full pass selected all 1,000 puzzles from the earlier equal-score input
+with SHA-256 `53a1d3d7731f0db318d6c6129ca9c97e64422f24d4e366bc39030cef4a16bbb9`.
+It searched 997, skipped three rows with fewer than two target writes,
+evaluated 5,894 cut states, and expanded 160,538 helper transitions. It took
+248.439 seconds and found zero strict row updates on that input. The merged
+portfolio retained the current frontier hash and exact-replayed valid at
+**123,518**. This does not close the current-frontier target-directed helper
+gate; a rerun on the current hash is still needed before drawing that
+conclusion.
 
 ## Related experiments and next direction
 
-- Wave254 searched incumbent-cut preimages and one/two-operation helpers.
+- Wave254's rerun searched incumbent-cut preimages and one/two/three-operation
+  helpers from current frontier hash `ae36d598…`.
 - Wave255 searched retained incumbent-tail value sets.
 - Waves252–253 tested independent mixed-radix donor programs and
   cost-aware helper selection; none had positive net savings.

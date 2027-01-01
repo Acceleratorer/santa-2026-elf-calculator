@@ -17,5 +17,6 @@
   "source_dataset": "labring/santa-2026-35420-puzzles-with-exact-optima (CC BY 4.0; inspiration only)",
   "input_sha256": "53a1d3d7731f0db318d6c6129ca9c97e64422f24d4e366bc39030cef4a16bbb9",
   "candidate_sha256": "293ef5cd716dfa8b6bc8ce0d65f4f0f829a504d28e3805775f2668ba2935679d",
+  "input_frontier_status": "Earlier equal-score portfolio; current frontier is ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158. The attempted current-frontier rerun did not complete and is not evidence about that frontier.",
   "scratch_report": "work/wave255-optima-retained/report.json"
 }

@@ -1960,21 +1960,32 @@ replay; it duplicates **60077980** by authorization. Evidence:
 - The leader remains `Isaiah @ Tufa Labs` at **119,119**; the **5,036** gap is unchanged. Top 1 remains unreached.
 - Evidence: `evals/leaderboard-refresh-20261221T1723Z.json` and `evals/submission-60228918.json`.
 
-## 2027-01-01 — Waves254–257 and submission 60808431
+## 2027-01-01 — Waves254–258 and submission 60808431
 
-- Wave254 scanned 3,087 incumbent cuts on 40 long rows; 1,478 shared helpers
-  and 1,379 two-step tests produced no register-compilable strict update.
-- Wave255 ran 40 retained-tail searches over eight rows and expanded 19,760
-  transitions; no target-covering route was found.
+- Wave254 reran on current frontier hash `ae36d598…`, scanning 3,087 cuts on
+  40 long rows. It found 1,478 helpers and tested 1,379 two-step plus 1,112
+  three-step extensions, with no strict update.
+- Wave255's retained-tail search used earlier equal-score input hash
+  `53a1d3d…`; its 40 searches and 19,760 transitions found no target-covering
+  route on that input. The current-frontier rerun stopped without a report.
 - Wave256 searched current public artifacts and discussion-reported row IDs;
   it found no eligible new program-bearing candidate. Ambiguous `Other`-term
   source output was excluded.
-- Wave257's full target-directed beam searched 997 rows, 5,894 cut states,
-  and 160,538 helper transitions in 248.439 seconds. It found no strict row
-  update; the 1,000-row exact replay remained valid at 123,518.
+- Wave257's full target-directed beam also used earlier equal-score input hash
+  `53a1d3d…`; it searched 997 rows, 5,894 cut states, and 160,538 helper
+  transitions in 248.439 seconds with no strict update. Its merged output
+  retained current frontier hash `ae36d598…`, and the 1,000-row replay stayed
+  valid at 123,518.
+- Wave258's dynamic two-layer helper pilot carried concrete 48-register states
+  and target masks across five non-overlapping rows. It ran 180.664 seconds,
+  hit row caps on three rows, and found zero goal states or strict updates.
+- A fresh public-kernel audit exact-replayed Borui's output at 123,907 with no
+  strict row gains. Alex Chilton's running allocator kernel repeated methods
+  already audited here and had no explicit code license.
 - The authorized best frontier was submitted as Kaggle **60808431** and
   completed at **123,518**, matching exact replay. Cong Lu remains first at
   **117,976**; 5,543 savings are needed to pass.
 - Evidence: `evals/wave254-summary.json` through
-  `evals/wave257-summary.json`, `evals/submission-60808431.json`, and
-  `evals/leaderboard-refresh-20270101T0902Z.json`.
+  `evals/wave258-state-search.json`, `evals/wave258-public-kernel-audit.json`,
+  `evals/submission-60808431.json`, and
+  `evals/leaderboard-refresh-20270101T0939Z.json`.

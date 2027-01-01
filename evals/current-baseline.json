@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T09:02:28Z",
+  "checked_at_utc": "2027-01-01T09:44:42Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,14 +9,14 @@
   "verified_local_score": 123518,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave257-summary.json",
+  "latest_refresh": "evals/wave258-state-search.json",
   "current_frontier": {
     "score": 123518,
     "output_path": "work/wave245-public-audit/best-123518.csv",
     "output_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
     "strict_improvements": 3,
     "changed_puzzles_count": 3,
-    "source_version": "Wave257 all-puzzle search and exact replay; 123518 instructions; submission 60808431 COMPLETE",
+    "source_version": "Wave257 current-frontier merge, revalidated by Wave258; 123518 instructions; submission 60808431 COMPLETE",
     "source_refs": [
       "evals/wave228-public-refresh-audit.json",
       "evals/submission-60785657.json",
@@ -96,7 +96,10 @@
       "evals/wave256-public-delta.json",
       "evals/wave257-summary.json",
       "evals/submission-60808431.json",
-      "evals/leaderboard-refresh-20270101T0902Z.json"
+      "evals/leaderboard-refresh-20270101T0902Z.json",
+      "evals/leaderboard-refresh-20270101T0939Z.json",
+      "evals/wave258-state-search.json",
+      "evals/wave258-public-kernel-audit.json"
     ]
   },
   "latest_submission": {
@@ -127,8 +130,8 @@
     "verified_gap": 5542,
     "instructions_needed_to_pass": 5543,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20270101T0902Z.json",
-    "checked_at_utc": "2027-01-01T09:02:28Z",
+    "record": "evals/leaderboard-refresh-20270101T0939Z.json",
+    "checked_at_utc": "2027-01-01T09:39:20Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [
@@ -5817,7 +5820,7 @@
     "summary": "evals/wave257-summary.json",
     "public_delta": "evals/wave256-public-delta.json",
     "submission": "evals/submission-60808431.json",
-    "leaderboard": "evals/leaderboard-refresh-20270101T0902Z.json",
+    "leaderboard": "evals/leaderboard-refresh-20270101T0939Z.json",
     "score": 123518,
     "valid": true,
     "strict_row_updates": 0,
@@ -5827,8 +5830,27 @@
     "top1_reached": false,
     "verified_gap_to_top1": 5542,
     "instructions_needed_to_pass": 5543,
+    "input_sha256": "53a1d3d7731f0db318d6c6129ca9c97e64422f24d4e366bc39030cef4a16bbb9",
+    "merged_frontier_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+    "input_frontier_note": "The beam searched an earlier equal-score portfolio; only the merged output used the current frontier.",
     "searched_rows": 997,
     "cut_states": 5894,
     "helper_transitions_expanded": 160538
+  },
+  "latest_wave258": {
+    "state_search": "evals/wave258-state-search.json",
+    "public_kernel_audit": "evals/wave258-public-kernel-audit.json",
+    "leaderboard": "evals/leaderboard-refresh-20270101T0939Z.json",
+    "score": 123518,
+    "valid": true,
+    "current_frontier_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+    "strict_row_updates": 0,
+    "instructions_saved": 0,
+    "public_strict_row_updates": 0,
+    "top1_reached": false,
+    "verified_gap_to_top1": 5542,
+    "instructions_needed_to_pass": 5543,
+    "state_search_runtime_seconds": 180.664,
+    "row_time_capped": 3
   }
 }

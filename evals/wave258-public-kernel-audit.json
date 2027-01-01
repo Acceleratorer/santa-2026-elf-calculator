@@ -1,0 +1,34 @@
+{
+  "wave": 258,
+  "experiment": "fresh public-kernel audit",
+  "competition": "santa-2026",
+  "checked_at_utc": "2027-01-01T09:44:42Z",
+  "baseline_score": 123518,
+  "valid": true,
+  "sources": [
+    {
+      "ref": "boruikang/santa-2026-live-intel-frontier-lb-123-907",
+      "url": "https://www.kaggle.com/code/boruikang/santa-2026-live-intel-frontier-lb-123-907",
+      "last_run_utc": "2027-01-01T09:03:36Z",
+      "replay_score": 123907,
+      "replay_valid": true,
+      "strict_shorter_rows": 0,
+      "merged_score": 123518,
+      "declared_source_licenses": ["CC-BY-SA-4.0", "Apache-2.0"],
+      "reuse": "No rows used; no reusable contribution found."
+    },
+    {
+      "ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "url": "https://www.kaggle.com/code/alexchilton/rudolph-the-red-nosed-register-allocator",
+      "last_run_utc": "2027-01-01T09:31:28Z",
+      "status_when_checked": "RUNNING (confirmed by Kaggle CLI at 09:44 UTC)",
+      "method": "Two-step dictionary, backward residual beam, farthest-next-use register allocation, and polish; already covered by Waves112, 138, and 139.",
+      "code_license": "No explicit license found",
+      "reuse": "No code or candidate artifact reused."
+    }
+  ],
+  "new_eligible_artifact": false,
+  "strict_row_updates": 0,
+  "current_frontier_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "scratch_directory": "work/wave258-public-kernels/"
+}

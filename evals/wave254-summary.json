@@ -6,15 +6,16 @@
   "valid": true,
   "scored_puzzles": 1000,
   "panel_rows": 40,
-  "method": "Two-sided shared-helper synthesis: intersect target preimages at incumbent cuts, then enumerate helpers constructible in one or two operations.",
+  "method": "Two-sided shared-helper synthesis: intersect target preimages at incumbent cuts, then enumerate helpers constructible in one, two, or three operations.",
   "cuts_scanned": 3087,
   "shared_helpers": 1478,
   "two_step_tests": 1379,
   "register_compiled_candidates": 0,
   "strict_row_updates": 0,
   "instructions_saved": 0,
-  "elapsed_seconds": 36.728,
-  "input_sha256": "53a1d3d7731f0db318d6c6129ca9c97e64422f24d4e366bc39030cef4a16bbb9",
-  "candidate_sha256": "293ef5cd716dfa8b6bc8ce0d65f4f0f829a504d28e3805775f2668ba2935679d",
-  "scratch_report": "work/wave254-backward-search/report.json"
+  "elapsed_seconds": 72.528,
+  "three_step_tests": 1112,
+  "input_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "candidate_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "scratch_report": "work/wave254-backward-search/current-frontier-report.json"
 }

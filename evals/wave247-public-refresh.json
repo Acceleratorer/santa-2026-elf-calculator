@@ -1,0 +1,44 @@
+{
+  "wave": 247,
+  "checked_at_utc": "2027-01-01T05:32:46Z",
+  "competition": "santa-2026",
+  "baseline_score": 123518,
+  "baseline_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "candidates": [
+    {
+      "source": "Alex Chilton: Rudolph",
+      "ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "candidate_sha256": "91dbe8d8a32e052dcf6eb7f0b150f1bb23df86e2116d00f824df5f5db2dd2251",
+      "valid": true,
+      "scored_puzzles": 1000,
+      "strict_row_updates": 0,
+      "license_metadata": "not declared in kernel metadata"
+    },
+    {
+      "source": "Avazaku: Center vs Peak",
+      "ref": "avazaku/elf-calc-center-vs-peak-48-to-45-registers",
+      "candidate_sha256": "b2baab94ca3ddad0b1e90bdc093e714314a88209b5d57f36f879d9037d24afa6",
+      "valid": true,
+      "scored_puzzles": 1000,
+      "strict_row_updates": 0,
+      "license_metadata": "bundled Apache-2.0 license; lineage notice lists CC0-1.0 or Apache-2.0 sources"
+    },
+    {
+      "source": "Borui: Live Intel & Frontier",
+      "ref": "boruikang/santa-2026-live-intel-frontier-lb-123-907",
+      "candidate_sha256": "6c82f88c88d0f8d3facdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "valid": true,
+      "scored_puzzles": 1000,
+      "strict_row_updates": 0,
+      "license_metadata": "not declared in kernel metadata"
+    }
+  ],
+  "newest_kernel": {
+    "source": "katsudonchan/road-to-557th-123-518-santa-bronze-public-lab",
+    "last_run_utc": "2027-01-01T05:20:55Z",
+    "candidate_output_available": false
+  },
+  "valid": true,
+  "strict_row_updates": 0,
+  "output_path": "work/wave247-public-scan/README.md"
+}

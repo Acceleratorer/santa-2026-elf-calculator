@@ -1,0 +1,17 @@
+{
+  "wave": 247,
+  "method": "neutral value-exchange walk",
+  "parameters": { "depth": 3, "width": 2, "fanout": 3 },
+  "rows_searched": 2,
+  "winner_records": 0,
+  "strict_row_updates": 0,
+  "elapsed_seconds": 2.38,
+  "baseline_score": 123518,
+  "full_portfolio_valid": true,
+  "full_portfolio_score": 123518,
+  "evidence": "work/wave247-neutral/report.json",
+  "additional_run": {
+    "rows_requested": 32,
+    "status": "interrupted before records; excluded from completed experiment"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "wave": 247,
+  "checked_at_utc": "2027-01-01T05:42:47Z",
+  "competition": "santa-2026",
+  "baseline_score": 123518,
+  "baseline_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "best_score": 123518,
+  "best_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "submission": {
+    "ref": "60800884",
+    "status": "COMPLETE",
+    "score": 123518,
+    "new_submission": false
+  },
+  "leader": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "gap": 5542,
+    "instructions_needed_to_pass": 5543,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0539Z.json"
+  },
+  "experiments": {
+    "public_refresh": "evals/wave247-public-refresh.json",
+    "hyperwalk_reheat": "evals/wave247-hyperwalk-reheat.json",
+    "neutral_walk": "evals/wave247-neutral-walk.json"
+  },
+  "next": "Seek a distinct constructive value-generation or cross-target synthesis basin; exact-replay every strict row and full portfolio before submitting."
+}

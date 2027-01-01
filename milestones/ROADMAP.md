@@ -1,4 +1,18 @@
-## Current status — 2027-01-01 Wave249
+## Current status — 2027-01-01 Wave250
+
+- Exact-valid frontier: **123,518** across 1,000 puzzles; submission
+  **60804806** is COMPLETE at that score.
+- Cong Lu leads at **117,976**, a **5,542-instruction gap**; 5,543 savings are
+  needed to pass. Top 1 is not reached.
+- Wave250's public refresh and incumbent factoring pilot found zero strict row
+  updates; no new submission was needed.
+- Next: search value-diverse target-construction trajectories while evaluating
+  full target coverage and the 48-register schedule together.
+- Evidence: `evals/wave250-summary.json`,
+  `evals/leaderboard-refresh-20270101T0730Z.json`, and
+  `logs/2027-01-01-wave250.md`.
+
+## Previous status — 2027-01-01 Wave249
 
 - Exact-valid frontier: **123,518** across 1,000 puzzles; submission
   **60800884** remains COMPLETE at that score.

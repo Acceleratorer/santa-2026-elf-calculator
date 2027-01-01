@@ -1,3 +1,18 @@
+# Wave250 — 2027-01-01 public refresh
+
+The exact-valid frontier remains **123,518** across all 1,000 puzzles.
+Submission **60804806** is COMPLETE at 123,518 and matches local exact replay.
+Cong Lu leads at **117,976**, leaving a **5,542-instruction gap**; 5,543
+savings are needed to pass. Top 1 has not been reached.
+
+Wave250's public refresh, top-team source check, and bounded incumbent factoring
+pass found zero strict row updates. No new submission was made. Evidence:
+[`evals/wave250-summary.json`](evals/wave250-summary.json),
+[`evals/leaderboard-refresh-20270101T0730Z.json`](evals/leaderboard-refresh-20270101T0730Z.json),
+and [`logs/2027-01-01-wave250.md`](logs/2027-01-01-wave250.md). Next, search a
+value-diverse bank from independent target-construction trajectories with full
+coverage and 48-register scheduling in the acceptance loop.
+
 # Wave249 — 2027-01-01 search update
 
 The exact-valid frontier remains **123,518 instructions** across all 1,000

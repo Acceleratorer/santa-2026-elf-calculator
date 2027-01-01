@@ -1,3 +1,21 @@
+# Wave249 — 2027-01-01 search update
+
+The exact-valid frontier remains **123,518 instructions** across all 1,000
+puzzles. Submission **60800884** remains COMPLETE at that score. Cong Lu leads
+at **117,976**, a **5,542-instruction gap**; 5,543 savings are needed to pass.
+Top 1 has not been reached.
+
+Wave248 and Wave249 expanded public refresh, joint-helper synthesis, and
+register-aware scheduling searches without finding a strict row update. Fresh
+public candidates tied or scored worse; three newly run kernels still had no
+fresh outputs at the last check. The frontier replay is valid and no duplicate
+submission was made. Evidence:
+[`evals/wave248-summary.json`](evals/wave248-summary.json),
+[`evals/wave249-summary.json`](evals/wave249-summary.json), and
+[`logs/2027-01-01-wave248-249.md`](logs/2027-01-01-wave248-249.md).
+Next: recheck the three running public kernels after they publish fresh output,
+then pursue a new arithmetic value-generation basin.
+
 # Wave240 — 2027-01-01 search and submission update
 
 The exact-valid frontier remains **123,519 instructions** across all 1,000

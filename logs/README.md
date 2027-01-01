@@ -3,6 +3,9 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2027-01-01-wave248-249.md — public refresh and joint/value-DAG scheduling
+  searches found no strict update; frontier remains 123,518. Next, recheck the
+  three running kernels and pursue a new value-generation basin.
 - 2027-01-01-wave247.md — public refresh, Hyperwalk reheat, and neutral-walk pilot found no strict update; frontier remains 123,518.
 - 2027-01-01-wave240.md — Rajan-seeded LNS and early-cut shared-hub searches found no strict update; best submission 60794581 completed at 123,519.
 - 2027-01-01-wave239.md — X-Ray lineage and targeted Ghazaros pool audits found no strict update; Tony Meta-Port remained RUNNING at 00:20 UTC.

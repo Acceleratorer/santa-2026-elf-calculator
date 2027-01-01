@@ -1,0 +1,93 @@
+{
+  "wave": 249,
+  "checked_at_utc": "2027-01-01T06:53:08Z",
+  "competition": "santa-2026",
+  "baseline_score": 123518,
+  "baseline_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "best_score": 123518,
+  "best_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "submission": {
+    "ref": "60800884",
+    "status": "COMPLETE",
+    "score": 123518,
+    "new_submission": false
+  },
+  "leader": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "gap": 5542,
+    "instructions_needed_to_pass": 5543,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0647Z.json"
+  },
+  "experiments": {
+    "frontier_replay": {
+      "command": "PowerShell: set $env:PYTHONPATH to src, then run python -m elfcalc evaluate --puzzles data/raw/puzzles.csv work/wave245-public-audit/best-123518.csv",
+      "valid": true,
+      "score": 123518,
+      "scored_puzzles": 1000
+    },
+    "joint_closure_expansion": {
+      "row": "scored_0876",
+      "prefix_cut_fraction": 0.7,
+      "one_helpers_ranked": 3359,
+      "one_helpers_expanded": 512,
+      "two_helper_states_scored": 67645,
+      "three_helper_states_scored": 59116,
+      "allocator_candidates": 256,
+      "register_feasible_candidates": 0,
+      "strict_updates": 0,
+      "elapsed_seconds": 30.969
+    },
+    "joint_closure_cut_sensitivity": {
+      "row": "scored_0876",
+      "prefix_cut_fractions": [0.45, 0.7, 0.85],
+      "allocator_candidates_per_run": 128,
+      "schedules_per_candidate": 6,
+      "register_feasible_candidates": 0,
+      "strict_updates": 0
+    },
+    "pressure_aware_joint_scheduling": {
+      "rows": ["scored_0876", "scored_0183", "scored_0218"],
+      "finalist_graphs": 96,
+      "randomized_schedules_per_graph": 16,
+      "register_feasible_candidates": 0,
+      "strict_updates": 0
+    },
+    "incumbent_value_dag_scheduling": {
+      "rows": 40,
+      "policies_per_row": 13,
+      "register_feasible_candidates": 0,
+      "strict_updates": 0,
+      "cp_sat_available": false,
+      "z3_available": false,
+      "prior_bounded_solver_evidence": ["Wave89", "Wave149"]
+    },
+    "public_refresh": {
+      "checked_at_utc": "2027-01-01T06:48:51Z",
+      "fresh_completed_portfolios": 3,
+      "fresh_completed_scores": { "akib": 123518, "alex": 123518, "farshid": 123518 },
+      "fresh_strict_row_updates": 0,
+      "diimppul_score": 310294,
+      "akash_available_output_stale": true,
+      "ghazaros_dataset_license": "Other",
+      "fresh_row_reuse": false,
+      "running_without_new_outputs": [
+        "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
+        "ghazarosbarseghyan91/santa-2026-error-chunk-merge",
+        "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-518"
+      ]
+    }
+  },
+  "artifacts": {
+    "joint_search": "work/wave249-joint-search/README.md",
+    "milp_and_dag_schedule": "work/wave249-milp-route/report.json",
+    "public_refresh": "work/wave249-public-sources/README.md",
+    "expanded_joint_closure": "work/wave249-deeper-closure/report-0876-wide.json"
+  },
+  "next": "Recheck the three running public kernels after they publish fresh output, and pursue a new arithmetic value-generation basin rather than another incumbent-DAG scheduling sweep."
+}

@@ -1,4 +1,22 @@
-## Current status — 2027-01-01 Wave247
+## Current status — 2027-01-01 Wave249
+
+- Exact-valid frontier: **123,518** across 1,000 puzzles; submission
+  **60800884** remains COMPLETE at that score.
+- Cong Lu leads at **117,976**, leaving a **5,542-instruction gap**; 5,543
+  further savings are needed to pass. Top 1 is not reached.
+- Wave248 public refresh, shared-DAG factor search, model-priority review,
+  joint-helper pilot, and register scheduler found no strict update.
+- Wave249 expanded joint-helper search, pressure-scheduled three helper rows,
+  and tried incumbent-DAG schedules on 40 rows. Fresh public portfolios tied or
+  scored worse. No strict update and no new submission.
+- Next: recheck the three running public kernels after they publish fresh
+  output, then explore a new arithmetic value-generation basin and exact-replay
+  any improvement.
+- Evidence: `evals/wave248-summary.json`, `evals/wave249-summary.json`,
+  `evals/leaderboard-refresh-20270101T0647Z.json`, and
+  `logs/2027-01-01-wave248-249.md`.
+
+## Previous status — 2027-01-01 Wave247
 
 - Exact-valid frontier: **123,518** across 1,000 puzzles; submission **60800884** remains COMPLETE at the same score.
 - Cong Lu leads at **117,976**, leaving a **5,542-instruction gap**; 5,543 further savings are needed to pass. Top 1 is not reached.

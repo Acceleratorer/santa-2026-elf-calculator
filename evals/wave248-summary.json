@@ -1,0 +1,64 @@
+{
+  "wave": 248,
+  "checked_at_utc": "2027-01-01T06:16:10Z",
+  "competition": "santa-2026",
+  "baseline_score": 123518,
+  "baseline_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "best_score": 123518,
+  "best_sha256": "ae36d59894019de095e3f9a33828fbbd7227f44f83605c2365607850a7b93158",
+  "valid": true,
+  "scored_puzzles": 1000,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "submission": {
+    "ref": "60800884",
+    "status": "COMPLETE",
+    "score": 123518,
+    "new_submission": false
+  },
+  "leader": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "gap": 5542,
+    "instructions_needed_to_pass": 5543,
+    "top1_reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270101T0539Z.json"
+  },
+  "experiments": {
+    "public_refresh": {
+      "akib": { "valid": true, "score": 123521, "strict_row_updates": 0, "license": null },
+      "aryan": { "status": "RUNNING", "fresh_output": false },
+      "prvsiyan": { "valid": true, "score": 123518, "strict_row_updates": 0, "license": null }
+    },
+    "atakan_factor_modes": {
+      "panel_rows": 12,
+      "mode_3_valid_candidates": 12,
+      "mode_3_shortest_candidate": 355,
+      "best_incumbent_in_panel": 255,
+      "mode_3_strict_updates": 0,
+      "mode_4_status": "timed_out_after_six_valid_candidates",
+      "mode_4_strict_updates": 0
+    },
+    "register_scheduler": {
+      "panel_rows": 12,
+      "attempts": 32,
+      "register_feasible_candidates": 0,
+      "strict_updates": 0
+    },
+    "joint_helper_closure": {
+      "row": "scored_0876",
+      "one_helpers_ranked": 3359,
+      "one_helpers_expanded": 64,
+      "two_helper_states_scored": 8188,
+      "three_helper_states_scored": 7808,
+      "allocator_candidates": 32,
+      "register_feasible_candidates": 0,
+      "strict_updates": 0
+    },
+    "model_outliers": {
+      "new_search": false,
+      "reason": "same 15 IDs had already received a 300-second-per-row native search in Wave78 with zero strict updates"
+    }
+  },
+  "next": "Expand joint value construction beyond one-helper seeded closure and exact-replay any strict row before portfolio promotion."
+}

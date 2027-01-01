@@ -1,4 +1,31 @@
-## Current status — 2027-01-01 (Wave247)
+## Current status — 2027-01-01 (Wave249)
+
+The exact-valid frontier remains **123,518** across all 1,000 puzzles.
+Submission [60800884](submission-60800884.json) is COMPLETE at 123,518. Cong Lu
+leads at **117,976**, leaving a **5,542-instruction gap**; 5,543 more savings
+are needed to pass. Top 1 has not been reached.
+
+Wave248's public, factor-search, model-priority, and register-scheduled probes
+found zero strict updates. Wave249's wider joint-helper expansion, three prefix
+cuts, pressure-aware helper scheduling, 40-row incumbent-DAG scheduling, and
+fresh public audit also found zero. The verified frontier replay remains valid;
+no duplicate submission was made. Three public kernels still had no fresh
+output at 06:48 UTC.
+
+Evidence: [wave248-summary.json](wave248-summary.json),
+[wave249-summary.json](wave249-summary.json), and
+[leaderboard-refresh-20270101T0647Z.json](leaderboard-refresh-20270101T0647Z.json).
+See [logs/2027-01-01-wave248-249.md](../logs/2027-01-01-wave248-249.md) and
+[milestones/2027-01-01-wave248-249.md](../milestones/2027-01-01-wave248-249.md).
+
+## Previous status — 2027-01-01 (Wave248)
+
+Wave248's public refresh, Atakan factor-search modes, model-outlier review,
+joint-helper closure pilot, and register scheduler supplied zero strict row
+updates. The frontier and COMPLETE submission 60800884 remained at 123,518.
+Details are in [wave248-summary.json](wave248-summary.json).
+
+## Previous status — 2027-01-01 (Wave247)
 
 The exact-valid frontier is **123,518** across all 1,000 puzzles. Submission
 [60800884](submission-60800884.json) remains COMPLETE at 123,518. Cong Lu leads

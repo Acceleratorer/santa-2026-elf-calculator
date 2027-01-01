@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T01:42:17Z",
+  "checked_at_utc": "2027-01-01T04:43:24Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,14 +9,14 @@
   "verified_local_score": 123519,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave240-summary.json",
+  "latest_refresh": "evals/wave244-summary.json",
   "current_frontier": {
     "score": 123519,
     "output_path": "work/wave228-goodpjw/merged.csv",
     "output_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
     "strict_improvements": 2,
     "changed_puzzles_count": 2,
-    "source_version": "2026-12-31 Wave228 public frontier; 2027-01-01 Wave240 public, Rajan-seeded LNS, and early-cut shared-hub audits; exact replay",
+    "source_version": "Wave228 exact-valid frontier; Wave240–244 audits and submission 60798415; exact replay",
     "source_refs": [
       "evals/wave228-public-refresh-audit.json",
       "evals/submission-60785657.json",
@@ -73,35 +73,38 @@
       "evals/wave240-tony-pending.json",
       "evals/submission-60794581.json",
       "evals/leaderboard-refresh-20270101T0134Z.json",
-      "evals/wave240-rajan-structural-diversity.json"
+      "evals/wave240-rajan-structural-diversity.json",
+      "evals/wave242-summary.json",
+      "evals/submission-60798415.json",
+      "evals/wave243-public-delta.json",
+      "evals/wave244-chain-target-order.json",
+      "evals/leaderboard-refresh-20270101T0431Z.json",
+      "evals/wave244-summary.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2027-01-01T01:34:29Z",
+    "checked_at_utc": "2027-01-01T03:53:57Z",
     "competition": "santa-2026",
-    "submission_ref": "60794581",
+    "submission_ref": "60798415",
     "file": "merged.csv",
     "path": "work/wave228-goodpjw/merged.csv",
+    "description": "Wave242 verified best available; 123519 instructions; exact replay 1000/1000",
     "status": "COMPLETE",
     "public_score": 123519,
     "local_score": 123519,
+    "scored_puzzles": 1000,
     "exact_replay_matches": true,
     "valid": true,
     "sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
-    "submitted_at_reported_by_kaggle": "2027-01-01T01:34:24.973000",
-    "duplicate_of": "60788802",
+    "submitted_at_reported_by_kaggle": "2027-01-01T03:52:28.383Z",
     "top1": {
-      "team_id": 17592424,
-      "team_name": "Cong Lu",
+      "team": "Cong Lu",
       "score": 118087
     },
-    "leaderboard_snapshot_checked_at_utc": "2027-01-01T01:35:33Z",
+    "leaderboard_snapshot": "evals/leaderboard-refresh-20270101T0353Z.json",
     "verified_gap_to_top1": 5432,
     "instructions_needed_to_pass": 5433,
-    "top1_reached": false,
-    "source_audit": "evals/wave240-summary.json",
-    "leaderboard_record": "evals/leaderboard-refresh-20270101T0134Z.json",
-    "record": "evals/submission-60794581.json"
+    "top1_reached": false
   },
   "public_leader": {
     "team_name": "Cong Lu",
@@ -109,8 +112,8 @@
     "verified_gap": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20270101T0134Z.json",
-    "checked_at_utc": "2027-01-01T01:35:33Z",
+    "record": "evals/leaderboard-refresh-20270101T0431Z.json",
+    "checked_at_utc": "2027-01-01T04:31:37Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [
@@ -2550,7 +2553,7 @@
     }
   ],
   "leaderboard_snapshot": {
-    "checked_at_utc": "2026-12-31T21:45:10Z",
+    "checked_at_utc": "2027-01-01T04:31:37Z",
     "competition": "santa-2026",
     "source": "Kaggle CLI 2.2.5",
     "top5": [
@@ -2567,7 +2570,7 @@
       {
         "team_id": 17386520,
         "team_name": "Gnomes Alone",
-        "score": 118917
+        "score": 118908
       },
       {
         "team_id": 17385129,
@@ -2586,7 +2589,7 @@
     "gap_to_verified_local": 5432,
     "instructions_needed_to_pass": 5433,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20261231T2145Z.json"
+    "record": "evals/leaderboard-refresh-20270101T0431Z.json"
   },
   "build_command": "$manifest = Get-Content evals/public-audit-inputs.json -Raw | ConvertFrom-Json; $files = @($manifest.files | ForEach-Object { $_.path }); $env:PYTHONPATH = 'src'; python -m elfcalc build --puzzles $manifest.puzzles_path --output $manifest.output_path @files",
   "raw_data_committed": false,
@@ -3944,10 +3947,10 @@
     "noncsv_programs": "evals/noncsv-program-audit-20261202.json",
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
-  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20261231T2145Z.json",
+  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20270101T0431Z.json",
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20261231T2145Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20270101T0431Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -5775,5 +5778,23 @@
     "next_pending_kernel": "tonymonyte/santa-2026-the-elf-calculator-winning-meta-port",
     "next_pending_kernel_status": "RUNNING",
     "next_pending_kernel_status_checked_at_utc": "2027-01-01T01:42:10Z"
+  },
+  "latest_wave244": {
+    "summary": "evals/wave244-summary.json",
+    "public_delta": "evals/wave243-public-delta.json",
+    "chain_target_order": "evals/wave244-chain-target-order.json",
+    "leaderboard": "evals/leaderboard-refresh-20270101T0431Z.json",
+    "score": 123519,
+    "valid": true,
+    "strict_row_updates": 0,
+    "instructions_saved": 0,
+    "submission_id": "60798415",
+    "submission_status": "COMPLETE",
+    "top1_reached": false,
+    "verified_gap_to_top1": 5432,
+    "instructions_needed_to_pass": 5433,
+    "pending_kernel": "navneetprabhat/santa-2026-beam-dictionary-explained",
+    "pending_kernel_status": "RUNNING",
+    "pending_kernel_status_checked_at_utc": "2027-01-01T04:43:24Z"
   }
 }

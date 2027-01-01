@@ -1,12 +1,12 @@
 {
   "wave": 243,
-  "checked_at_utc": "2027-01-01T04:32:38Z",
+  "checked_at_utc": "2027-01-01T04:43:24Z",
   "delta_window_start_utc": "2027-01-01T03:53:00Z",
   "competition": "santa-2026",
   "frontier_score": 123519,
   "frontier_sha256": "476e53917a8cf8b7a6f173b7bae40ed772b121da7762a05bfc773f1326c2d358",
-  "candidate_count_audited": 5,
-  "valid_candidates": 5,
+  "candidate_count_audited": 6,
+  "valid_candidates": 6,
   "strict_row_updates": 0,
   "instructions_saved": 0,
   "candidate_results": [
@@ -60,11 +60,21 @@
       "strict_rows": 0,
       "different_equal_length_programs": 175,
       "candidate_sha256": "1d9c1d65341942afcce5919cb3d4b6a1f2487ecfdf0fce5cf9b62ea19f74927a"
+    },
+    {
+      "kernel": "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
+      "valid": true,
+      "score": 123519,
+      "rows_equal": 1000,
+      "rows_longer": 0,
+      "strict_rows": 0,
+      "candidate_sha256": "52b3943bebbe0decba2f51f04463e9e142d06ae738de83c638ea9edab3a561fa",
+      "duplicate_of_previously_audited_output": "work/wave238-ghazaros-refresh/submission.csv",
+      "previous_exact_audit": "evals/wave238-ghazaros-refresh.json"
     }
   ],
-  "pending_kernels_at_043238z": [
-    "navneetprabhat/santa-2026-beam-dictionary-explained",
-    "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis"
+  "pending_kernels_at_044324z": [
+    "navneetprabhat/santa-2026-beam-dictionary-explained"
   ],
   "license_note": "Pulled kernel metadata had no license field. Outputs were used for local exact audits; no public output was used as a candidate seed.",
   "leader": {

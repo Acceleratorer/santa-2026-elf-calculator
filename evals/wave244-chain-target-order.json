@@ -11,7 +11,14 @@
   "variants_per_row": 4,
   "attempts": 80,
   "completed_attempts": 80,
-  "pool_sizes": [16, 24],
+  "attempt_matrix_per_row": [
+    {"pool_seed": 244000, "target_order": "canonical"},
+    {"pool_seed": 244000, "target_order": "seeded random permutation"},
+    {"pool_seed": 244001, "target_order": "canonical"},
+    {"pool_seed": 244001, "target_order": "seeded random permutation"}
+  ],
+  "pool_size_policy": "sequential fallback, not an independent Cartesian axis: try pool 16 first, then pool 24 only after a no-program return",
+  "pool_sizes_tried": [16, 24],
   "pool_seeds": [244000, 244001],
   "target_orders": ["canonical", "seeded random permutation"],
   "depth": 2,

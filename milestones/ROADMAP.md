@@ -2,8 +2,8 @@
 
 - Exact-valid frontier: **123,519** across 1,000 puzzles; submission **60798415** is COMPLETE at the same score.
 - Cong Lu leads at **118,087**, leaving a **5,432-instruction gap**; 5,433 further savings are needed to pass. Top 1 is not reached.
-- Wave243 exact-audited five completed public portfolios; none supplied a strict row update. Navneet and Ghazaros were still RUNNING at 04:32 UTC.
-- Wave244's 80 bounded chain/target-order attempts on 20 hard rows emitted no complete program; the unchanged portfolio replayed valid.
+- Wave243 exact-audited six completed public outputs; none supplied a strict row update. Ghazaros matched its prior exact-audited hash; Navneet remained RUNNING at 04:43 UTC.
+- Wave244's 80 bounded chain/target-order attempts on 20 hard rows emitted no complete program; pool sizes were sequential fallback settings, not a crossed axis.
 - Next: use a constructive route that emits programs within budget, then measure new intermediate values and cross-target reuse on a held-out panel.
 - Evidence: `evals/wave243-public-delta.json`, `evals/wave244-chain-target-order.json`, and `evals/leaderboard-refresh-20270101T0431Z.json`.
 

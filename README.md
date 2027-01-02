@@ -1,3 +1,34 @@
+# Wave265 — 2027-01-02 independent search
+
+The exact-valid frontier remains **123,232**; submission **60860475** is still
+COMPLETE at the same score. Cong Lu leads at **117,976** in the 12:52 UTC
+snapshot, so 5,257 savings are needed to pass. Top 1 has not been reached.
+
+An official-input-only factor-chain search produced no complete row, and a
+Triwalk pass over 60 long rows found no strict update. Seven fresh public CSVs
+were valid but supplied no shorter row. Kaggle also shows a later COMPLETE
+123,232 [submission 60865185](evals/submission-60865185.json); its local
+artifact is unavailable here.
+Evidence:
+[Wave265 evaluation](evals/wave265-summary.json),
+[public refresh](evals/wave265-public-refresh.json),
+[factor-chain search](evals/wave265-independent-factor-chain.json), and
+[native optimizer](evals/wave265-native-optimizer.json),
+[leaderboard](evals/leaderboard-refresh-20270102T1252Z.json).
+
+# Wave264 — 2027-01-02 frontier improvement and submission
+
+The exact-valid candidate is **123,232**; Kaggle submission **60860475** is
+COMPLETE at the same score. Cong Lu leads at **117,976**; 5,257 savings are
+needed to pass. Top 1 has not been reached.
+
+One exact-valid public row shortened `scored_0847` from 159 to 158. Avazaku's
+changelog links the matching program to Apache-2.0 source versions. Evidence:
+[Wave264 evaluation](evals/wave264-summary.json),
+[row and license audit](evals/wave264-public-refresh.json),
+[submission](evals/submission-60860475.json), and
+[leaderboard](evals/leaderboard-refresh-20270102T0935Z.json).
+
 # Wave263 — 2027-01-02 public refresh and independent search
 
 The exact-valid candidate remains **123,233**, with submission **60855945**

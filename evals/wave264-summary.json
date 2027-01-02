@@ -1,0 +1,38 @@
+{
+  "wave": 264,
+  "checked_at_utc": "2027-01-02T09:35:48Z",
+  "competition": "santa-2026",
+  "baseline_score": 123233,
+  "score": 123232,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "frontier_sha256": "830d4cea7ad1aa2b913ec7706e4c233e734122696b963deb5eab2cdb0486a144",
+  "strict_row_updates": 1,
+  "submission": {
+    "ref": "60860475",
+    "status": "COMPLETE",
+    "public_score": 123232,
+    "new_submission_this_wave": true
+  },
+  "leaderboard": "evals/leaderboard-refresh-20270102T0935Z.json",
+  "verified_gap_to_top1": 5256,
+  "instructions_needed_to_pass": 5257,
+  "top1_reached": false,
+  "public_refresh": {
+    "evaluation": "evals/wave264-public-refresh.json",
+    "candidate_files_unique": 10,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 1
+  },
+  "independent_search": {
+    "evaluation": "evals/wave264-independent-search.json",
+    "complete_valid_rows": 0
+  },
+  "row_provenance": {
+    "puzzle_id": "scored_0847",
+    "instructions": 158,
+    "license": "Apache-2.0",
+    "prior_105_rows_license_mapping_complete": false,
+    "public_reuse_eligibility_host_clarified": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "wave": 265,
+  "checked_at_utc": "2027-01-02T09:49:00Z",
+  "competition": "santa-2026",
+  "method": "Triwalk native optimizer with a high-capacity, medium-temperature configuration",
+  "input_path": "work/wave264-public/merged-current.csv",
+  "input_sha256": "830d4cea7ad1aa2b913ec7706e4c233e734122696b963deb5eab2cdb0486a144",
+  "output_path": "work/wave265-native-frontier/cap3-t035-rb065-deep025.csv",
+  "output_sha256": "830d4cea7ad1aa2b913ec7706e4c233e734122696b963deb5eab2cdb0486a144",
+  "panel": "60 longest current-frontier rows",
+  "seconds_per_row": 24,
+  "jobs": 8,
+  "flags": ["--cap", "3", "--T", "0.35", "--rb", "0.65", "--deep", "0.25"],
+  "baseline_score": 123232,
+  "score": 123232,
+  "strict_improvements": 0,
+  "valid": true,
+  "exact_replay": "1000/1000; 0 invalid, 0 missing, 0 extra",
+  "elapsed_seconds": 154.3,
+  "result": "No row improved; optimizer output is byte-identical to the input."
+}

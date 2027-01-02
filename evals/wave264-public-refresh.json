@@ -1,0 +1,58 @@
+{
+  "wave": 264,
+  "checked_at_utc": "2027-01-02T09:29:14Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "baseline_sha256": "3a99633ab3cf2733dc9f7a90539eae9b1366623fedce3a03fbaed17c4122304e",
+  "baseline_score": 123233,
+  "candidate_csvs_downloaded": 11,
+  "candidate_files_unique": 10,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score_after_merge": 123232,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/wave264-public/merged-current.csv",
+  "output_sha256": "830d4cea7ad1aa2b913ec7706e4c233e734122696b963deb5eab2cdb0486a144",
+  "artifacts": [
+    { "path": "work/wave264-public/alex/submission.csv", "sha256": "c2220e715dad6436630be186d9b766c78011807c9b5f472aa329ab18002514ea" },
+    { "path": "work/wave264-public/avazaku/submission.csv", "sha256": "724c964004f90278bda2a7c3eaf54878b307c1f25f24a65f86f8f1b6744dfc9b" },
+    { "path": "work/wave264-public/borui/submission.csv", "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c" },
+    { "path": "work/wave264-public/dennis/submission.csv", "sha256": "13b61e5eb5d30a60e03753c969eb0b47c897811aa409ec8901f266205eca3114" },
+    { "path": "work/wave264-public/evgeny/submission.csv", "sha256": "51066f2bc585d289f3fbda8ee7dcfbcb23b9de673c59bf11ac468287de281d84" },
+    { "path": "work/wave264-public/goodpjw/submission.csv", "sha256": "d1963bd52e4b33e07b966d24f3af9c044e8facc87c8b917153982e01f6abb42b" },
+    { "path": "work/wave264-public/goodpjw/submission_live_merge.csv", "sha256": "e94ec3aafc19521b8232ecb3db0ab4ab57fc4eaf8ed8a62e47a04ca1c474c7f0" },
+    { "path": "work/wave264-public/lucifer/submission.csv", "sha256": "cefb4ab7b8f16008645490422e8034fa6456132cb54d11d01c8438be89ed0cb9" },
+    { "path": "work/wave264-public/ozertuu/submission.csv", "sha256": "4cdcffec5c198bbf4925c59aa272b8e632803d3799b8595a54140f810149c99e" },
+    { "path": "work/wave264-public/sefa-hyperwalk/submission.csv", "sha256": "54d7af9193484ffe61a2c344a40a9c73539ac7e483d9b97013e94d318b4214fb" }
+  ],
+  "public_runs": [
+    { "ref": "dennis6886/santa-2026-elf-calculator-public-merge", "last_run_utc": "2027-01-02T09:23:22.630Z", "score": 123232 },
+    { "ref": "avazaku/elf-calc-break-window-ties-backwards", "last_run_utc": "2027-01-02T09:23:19.133Z", "score": 123232 },
+    { "ref": "lucifer19/santa-2026-the-elf-calculator-x-ray", "last_run_utc": "2027-01-02T09:20:04.670Z", "score": 123233 },
+    { "ref": "ozertuu/santa-2026-public-frontier-lb-123-232", "last_run_utc": "2027-01-02T09:20:00.487Z", "score": 123232 },
+    { "ref": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-232", "last_run_utc": "2027-01-02T09:15:32.377Z", "score": 123232 },
+    { "ref": "siemmebrahtu/lb-123-232-verified-public-merge-what-changed", "last_run_utc": "2027-01-02T09:15:11.393Z", "score": 123232 },
+    { "ref": "evgendvorkin/santa-2026-inside-the-elf-s-calculator", "last_run_utc": "2027-01-02T09:13:30.950Z", "score": 123233 },
+    { "ref": "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-232", "last_run_utc": "2027-01-02T09:12:27.130Z", "score": 123232, "outputs": 2 },
+    { "ref": "boruikang/santa-2026-live-intel-frontier-lb-123-907", "last_run_utc": "2027-01-02T09:03:23.413Z", "score": 123907 },
+    { "ref": "alexchilton/rudolph-the-red-nosed-register-allocator", "last_run_utc": "2027-01-02T09:01:11.897Z", "score": 123233 }
+  ],
+  "unavailable_outputs": [
+    { "ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-232", "last_run_utc": "2027-01-02T09:15:35.470Z", "reason": "Run log only; no CSV output." },
+    { "ref": "ghazarosbarseghyan91/santa-2026-error-chunk-merge", "last_run_utc": "2027-01-02T09:07:35.927Z", "reason": "No downloadable output files." }
+  ],
+  "row_update": {
+    "puzzle_id": "scored_0847",
+    "previous_instructions": 159,
+    "instructions": 158,
+    "source_ref": "avazaku/elf-calc-break-window-ties-backwards",
+    "source_csv_sha256": "724c964004f90278bda2a7c3eaf54878b307c1f25f24a65f86f8f1b6744dfc9b",
+    "program_cell_sha256": "7bd04de72377251b60497a400677888de162708b4f4e7ce556e059eea968b699",
+    "source_versions": ["391823185", "391824207"],
+    "license": "Apache-2.0",
+    "license_evidence": "CHANGES.txt explicitly lists scored_0847, links the source and matching program versions, and states all Apache 2.0."
+  },
+  "prior_105_rows_license_mapping_complete": false,
+  "official_host_clarification_on_public_sequence_reuse": false
+}

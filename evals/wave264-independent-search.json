@@ -1,0 +1,18 @@
+{
+  "wave": 264,
+  "checked_at_utc": "2027-01-02T09:32:00Z",
+  "competition": "santa-2026",
+  "source_constraint": "Official puzzle starts and targets plus numeric row budgets only; no public or incumbent program instructions were read.",
+  "puzzle_data_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "method": "target prime factorization and shared multiplication DAG from short start-derived values",
+  "depth_bounded_expression_beam_reused": false,
+  "subtree_cost_cap": 7,
+  "complete_valid_rows": 0,
+  "rows": [
+    { "puzzle_id": "scored_0764", "row_budget": 171, "target_count": 30, "expression_pool_values": 92991, "targets_with_factor_chain": 3, "runtime_seconds": 2.452 },
+    { "puzzle_id": "scored_0876", "row_budget": 173, "target_count": 31, "expression_pool_values": 3417707, "targets_with_factor_chain": 9, "runtime_seconds": 50.733 },
+    { "puzzle_id": "scored_0692", "row_budget": 177, "target_count": 31, "expression_pool_values": 27771, "targets_with_factor_chain": 4, "runtime_seconds": 2.379 }
+  ],
+  "runtime_seconds": 55.602,
+  "result": "Partial target coverage only; no complete row program was generated, so no exact row replay was possible."
+}

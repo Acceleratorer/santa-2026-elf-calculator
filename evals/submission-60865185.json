@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2027-01-02T12:52:40Z",
+  "competition": "santa-2026",
+  "submission_ref": "60865185",
+  "file": "best_now65.csv",
+  "description": "123232: public refresh pub37; exact replay",
+  "status": "COMPLETE",
+  "public_score": 123232,
+  "account_submission_observed": true,
+  "submitted_by_this_session": false,
+  "local_artifact_available": false,
+  "local_hash": null,
+  "exact_replay_independently_verified": false,
+  "description_claims_exact_replay": true,
+  "same_score_as_verified_frontier": true,
+  "verified_frontier_submission": "60860475",
+  "top1_reached": false
+}

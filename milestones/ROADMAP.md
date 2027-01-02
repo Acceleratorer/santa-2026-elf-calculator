@@ -1,28 +1,24 @@
-## Current status — 2027-01-01 Wave259
+## Current status — 2027-01-02 Wave261
 
-- Exact-valid frontier: **123,518** across 1,000 puzzles; submission
-  **60812628** is COMPLETE at that score and matches exact replay.
-- Cong Lu leads at **117,976**, a **5,542-instruction gap**; 5,543 savings are
-  needed to pass. Top 1 is not reached.
-- Wave254 was rerun against current frontier hash `ae36d598…` with no strict
-  update. Wave255's retained-tail search and Wave257's target-directed beam
-  used earlier equal-score input hash `53a1d3d…`; their no-update results do
-  not establish current-frontier coverage. The Wave255 rerun stopped before a
-  complete report. Wave256 found no eligible public program source.
-- Wave258's bounded-state pilot exact-replayed the current frontier at
-  **123,518** with zero strict updates; three of five rows hit the 42-second
-  cap. The fresh public-kernel audit supplied no eligible improvement.
-- Wave259 exhausted the compact cut-four case `scored_0892` with no target
-  completion in one to three instructions. Nonlinear SMT probes were stopped
-  before returning results.
-- Next: try target backward preimages with a capped, exact integer domain on
-  compact rows. Require exact row replay and full 1,000-row validation before
-  promotion.
-- Evidence: `evals/wave254-summary.json`, `evals/wave255-summary.json`,
-  `evals/wave256-public-delta.json`, `evals/wave257-summary.json`,
-  `evals/wave258-state-search.json`, `evals/wave258-public-kernel-audit.json`,
-  `evals/wave259-summary.json`, `evals/submission-60812628.json`, and
-  `evals/leaderboard-refresh-20270101T1054Z.json`.
+- Exact-valid local candidate: **123,233** across 1,000 puzzles; Kaggle
+  submission **60855945** is COMPLETE at the same score.
+- Cong Lu leads at **117,976**, leaving a **5,257-instruction gap**; 5,258
+  savings are needed to pass. Top 1 is not reached.
+- The 97-file public refresh, full-frontier peephole pass, bounded 3-to-2
+  rewrite over the 40 longest rows, and independent `scored_0399` search
+  through three helpers found no strict update.
+- All 105 rows that beat the previous 123,518 candidate by 285 instructions
+  match Sanpier's output. Available artifacts do not establish row-level
+  licenses; keep the rows as independent-search targets and regenerate any
+  adopted replacement from official puzzle inputs or a verified licensed
+  source.
+- Next: widen official-input-only synthesis beyond two helper operations and
+  pursue a different arithmetic value-generation basin. Require exact replay
+  and tracked source provenance before promoting new rows.
+- Evidence: `evals/wave261-summary.json`,
+  `evals/submission-60855945.json`,
+  `evals/leaderboard-refresh-20270102T0753Z.json`, and
+  `evals/wave261-target-lengths.csv`.
 
 ## Previous status — 2027-01-01 Wave252
 

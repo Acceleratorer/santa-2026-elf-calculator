@@ -1,3 +1,24 @@
+# Wave261 — 2027-01-02 current frontier and independent search
+
+Kaggle submission **60855945** is COMPLETE at **123,233**. The submitted
+candidate exact-replays valid across all 1,000 puzzles; the local artifact hash
+is `3a99633ab3cf2733dc9f7a90539eae9b1366623fedce3a03fbaed17c4122304e`.
+Cong Lu leads at **117,976**, a **5,257-instruction gap**; 5,258 savings are
+needed to pass. Top 1 has not been reached.
+
+Wave261's 97-file public refresh, full-frontier peephole pass, 40-row bounded
+3-to-2 rewrite, and independent `scored_0399` search through three helpers
+found no strict improvement. The 105 rows that reduced the previous 123,518 frontier by 285
+all match Sanpier's output, and the available artifacts do not establish their
+row-level licenses. Keep those rows as an unresolved submitted benchmark and
+regenerate any future replacement from the official puzzles or verified
+licensed sources.
+
+Evidence: [Wave261 evaluation](evals/wave261-summary.json),
+[submission](evals/submission-60855945.json),
+[leaderboard](evals/leaderboard-refresh-20270102T0753Z.json), and
+[independent-search target lengths](evals/wave261-target-lengths.csv).
+
 # Wave258 — 2027-01-01 current-frontier search and public refresh
 
 The exact-valid frontier remains **123,518** across all 1,000 puzzles. Kaggle

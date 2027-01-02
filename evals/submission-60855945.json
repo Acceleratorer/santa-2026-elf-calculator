@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2027-01-02T07:53:03Z",
+  "competition": "santa-2026",
+  "submission_ref": "60855945",
+  "file": "best_now64.csv",
+  "path": "work/wave260-kernels/merged-current.csv",
+  "description": "123233: public refresh pub36; exact replay",
+  "status": "COMPLETE",
+  "public_score": 123233,
+  "local_score": 123233,
+  "scored_puzzles": 1000,
+  "exact_replay_matches": true,
+  "valid": true,
+  "local_candidate_sha256": "3a99633ab3cf2733dc9f7a90539eae9b1366623fedce3a03fbaed17c4122304e",
+  "submitted_at_reported_by_kaggle": "2027-01-02T07:26:28.310000Z",
+  "new_submission_this_wave": false,
+  "source_provenance_note": "105 rows that beat the former 123518 frontier exactly match a Sanpier output; the available public artifacts do not establish row-level licenses. This record describes the already-completed Kaggle submission and does not clear those rows for reuse.",
+  "top1": { "team": "Cong Lu", "score": 117976 },
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20270102T0753Z.json",
+  "verified_gap_to_top1": 5257,
+  "instructions_needed_to_pass": 5258,
+  "top1_reached": false
+}

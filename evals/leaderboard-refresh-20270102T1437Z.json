@@ -1,0 +1,131 @@
+{
+  "checked_at_utc": "2027-01-02T14:37:00Z",
+  "competition": "santa-2026",
+  "source": "Kaggle CLI: kaggle competitions leaderboard santa-2026 --show --format json --page-size 20",
+  "top_rows": [
+    {
+      "rank": 1,
+      "team_id": 17592424,
+      "team": "Cong Lu",
+      "score": 117976
+    },
+    {
+      "rank": 2,
+      "team_id": 17399636,
+      "team": "Isaiah @ Tufa Labs",
+      "score": 117977
+    },
+    {
+      "rank": 3,
+      "team_id": 17386520,
+      "team": "Gnomes Alone",
+      "score": 118798
+    },
+    {
+      "rank": 4,
+      "team_id": 17385129,
+      "team": "Yash & Aneesh & PJ & Sato",
+      "score": 119026
+    },
+    {
+      "rank": 5,
+      "team_id": 17386277,
+      "team": "wata",
+      "score": 119117
+    },
+    {
+      "rank": 6,
+      "team_id": 17432876,
+      "team": "67",
+      "score": 119136
+    },
+    {
+      "rank": 7,
+      "team_id": 17559758,
+      "team": "fshindo",
+      "score": 119200
+    },
+    {
+      "rank": 8,
+      "team_id": 17601284,
+      "team": "yicheng guang",
+      "score": 119408
+    },
+    {
+      "rank": 9,
+      "team_id": 17385452,
+      "team": "Smart Santa 🎅",
+      "score": 119530
+    },
+    {
+      "rank": 10,
+      "team_id": 17657866,
+      "team": "Roberto Manea",
+      "score": 119531
+    },
+    {
+      "rank": 11,
+      "team_id": 17387314,
+      "team": "Elias-Luis-Steven-Egor-Ilmari",
+      "score": 119569
+    },
+    {
+      "rank": 12,
+      "team_id": 17657300,
+      "team": "Tao He",
+      "score": 119600
+    },
+    {
+      "rank": 13,
+      "team_id": 17386020,
+      "team": "racket",
+      "score": 119858
+    },
+    {
+      "rank": 14,
+      "team_id": 17405703,
+      "team": "Los Santas",
+      "score": 119894
+    },
+    {
+      "rank": 15,
+      "team_id": 17419753,
+      "team": "Ushimaru",
+      "score": 120129
+    },
+    {
+      "rank": 16,
+      "team_id": 17392866,
+      "team": "Elf-Oriented Programming",
+      "score": 120187
+    },
+    {
+      "rank": 17,
+      "team_id": 17392575,
+      "team": "吃肥鱼的大白饭",
+      "score": 120189
+    },
+    {
+      "rank": 18,
+      "team_id": 17422830,
+      "team": "thoth",
+      "score": 120190
+    },
+    {
+      "rank": 19,
+      "team_id": 17582793,
+      "team": "一切都是为了女皇大人",
+      "score": 120222
+    },
+    {
+      "rank": 20,
+      "team_id": 17384923,
+      "team": "Santa's TOY",
+      "score": 120240
+    }
+  ],
+  "frontier_score": 123231,
+  "gap_to_top1": 5255,
+  "instructions_needed_to_pass": 5256,
+  "top1_reached": false
+}

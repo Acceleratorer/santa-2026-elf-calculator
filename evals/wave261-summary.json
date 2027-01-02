@@ -1,0 +1,79 @@
+{
+  "wave": 261,
+  "checked_at_utc": "2027-01-02T07:53:03Z",
+  "competition": "santa-2026",
+  "baseline_score": 123233,
+  "score": 123233,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "frontier_path": "work/wave260-kernels/merged-current.csv",
+  "frontier_sha256": "3a99633ab3cf2733dc9f7a90539eae9b1366623fedce3a03fbaed17c4122304e",
+  "submission": {
+    "ref": "60855945",
+    "status": "COMPLETE",
+    "public_score": 123233,
+    "new_submission_this_wave": false
+  },
+  "top1": {
+    "team": "Cong Lu",
+    "score": 117976,
+    "verified_gap": 5257,
+    "instructions_needed_to_pass": 5258,
+    "reached": false,
+    "snapshot": "evals/leaderboard-refresh-20270102T0753Z.json"
+  },
+  "public_sources": {
+    "candidate_files_audited": 97,
+    "strict_row_updates": 0,
+    "score_after_merge": 123233,
+    "valid": true,
+    "scratch_report": "work/wave261-optimizer/pub36-frontier.json"
+  },
+  "local_optimizers": [
+    {
+      "method": "exact dead-code, duplicate live-value forwarding, and two-to-one rewrite",
+      "rows_scanned": 1000,
+      "strict_row_updates": 0,
+      "score": 123233,
+      "valid": true,
+      "elapsed_seconds": 52.837,
+      "scratch_report": "work/wave261-optimizer/peephole.json"
+    },
+    {
+      "method": "bounded three-to-two block equivalence preserving suffix-live registers and unique target outputs",
+      "rows_scanned": 40,
+      "strict_row_updates": 0,
+      "score": 123233,
+      "valid": true,
+      "elapsed_seconds": 47.587,
+      "scratch_report": "work/wave261-optimizer-current/report.json"
+    }
+  ],
+  "independent_suffix_search": {
+    "puzzle_id": "scored_0399",
+    "incumbent_instructions": 21,
+    "official_targets": 11,
+    "starting_values": [3, 6, 12, 16],
+    "maximum_helper_operations": 3,
+    "maximum_total_instructions": 14,
+    "budgets_checked": "no construction with up to 3 non-target helpers; the prior ≤2-helper search covered budgets 20 down through 13",
+    "unique_helper_sets": { "one": 20, "two": 379, "three": 260 },
+    "helper_transitions_examined": 33449,
+    "reverse_preimage_known_value_probes": 2565159,
+    "maximum_queue": 412,
+    "reverse_preimage_cross_check": "all 11 target sets matched independent full-domain operand enumeration on a representative pool",
+    "runtime_seconds": 4.793,
+    "result": "no construction with up to 3 helpers (≤14 total instructions)",
+    "scratch_report": "work/wave261-suffix-0399-3helper/report.json"
+  },
+  "provenance": {
+    "shorter_rows_vs_123518": 105,
+    "instructions_saved_vs_123518": 285,
+    "exact_program_matches_to_sanpier": 105,
+    "demonstrably_reusable_rows": 0,
+    "decision": "Use the IDs and instruction budgets as independent synthesis targets; do not label the rows Apache-licensed or reuse them without a verified row-level source license.",
+    "scratch_report": "work/wave261-provenance/goodpjw-123233-audit.json",
+    "target_table": "evals/wave261-target-lengths.csv"
+  },
+  "next": "Search official-input-only value-generation families beyond three-helper suffixes, then exact-replay the complete portfolio and verify row-level source provenance before submission."
+}

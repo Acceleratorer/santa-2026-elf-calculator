@@ -1,0 +1,32 @@
+{
+  "wave": 263,
+  "checked_at_utc": "2027-01-02T09:18:45Z",
+  "competition": "santa-2026",
+  "baseline_score": 123233,
+  "score": 123233,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "frontier_sha256": "3a99633ab3cf2733dc9f7a90539eae9b1366623fedce3a03fbaed17c4122304e",
+  "submission": {
+    "ref": "60855945",
+    "status": "COMPLETE",
+    "public_score": 123233,
+    "new_submission_this_wave": false
+  },
+  "leaderboard": "evals/leaderboard-refresh-20270102T0909Z.json",
+  "verified_gap_to_top1": 5257,
+  "instructions_needed_to_pass": 5258,
+  "top1_reached": false,
+  "public_refresh": {
+    "evaluation": "evals/wave263-public-refresh.json",
+    "candidate_files_unique": 6,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0
+  },
+  "independent_search": {
+    "evaluation": "evals/wave263-independent-search.json",
+    "complete_valid_rows": 0,
+    "exact_replay_performed": false
+  },
+  "no_public_rows_adopted": true
+}

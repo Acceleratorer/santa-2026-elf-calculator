@@ -1,4 +1,18 @@
-## Current status — 2027-01-02 (Wave262)
+## Current status — 2027-01-02 (Wave263)
+
+The exact-valid local candidate remains **123,233**; Kaggle submission
+[60855945](submission-60855945.json) is COMPLETE. Cong Lu leads at **117,976**
+in the 09:09 UTC snapshot, so 5,258 savings are needed to pass. Top 1 has not
+been reached.
+
+Wave263 exact-replayed six fresh public portfolios and found zero strict row
+updates. Independent target-cover searches, including a depth-8 extension,
+produced no complete row program. See [wave263-summary.json](wave263-summary.json),
+[wave263-public-refresh.json](wave263-public-refresh.json),
+[wave263-independent-search.json](wave263-independent-search.json), and
+[leaderboard snapshot](leaderboard-refresh-20270102T0909Z.json).
+
+## Previous status — 2027-01-02 (Wave262)
 
 The exact-valid local candidate remains **123,233**; Kaggle submission
 [60855945](submission-60855945.json) is COMPLETE at that score. Cong Lu is

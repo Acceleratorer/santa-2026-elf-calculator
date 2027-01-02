@@ -1,4 +1,18 @@
-## Current status — 2027-01-02 Wave265
+## Current status — 2027-01-02 Wave266
+
+- Exact-valid local candidate: **123,231** across 1,000 puzzles; Kaggle
+  submission **60867296** is COMPLETE at the same score.
+- Cong Lu leads at **117,976**, leaving a **5,255-instruction gap**; 5,256
+  savings are needed to pass. Top 1 is not reached.
+- Wave266 shortened `scored_0898` from 73 to 72. Its exact row matches the
+  Apache-2.0 Ozertuu dataset and has Apache 2.0 / Kaggle Public source credits.
+- Next: continue an independent search family; exact-replay and source-audit
+  any candidate before promotion.
+- Evidence: `evals/wave266-summary.json`, `evals/wave266-public-refresh.json`,
+  `evals/submission-60867296.json`, and
+  `evals/leaderboard-refresh-20270102T1314Z.json`.
+
+## Previous status — 2027-01-02 Wave265
 
 - Exact-valid local candidate: **123,232** across 1,000 puzzles; Kaggle
   submission **60860475** remains COMPLETE at the same score.

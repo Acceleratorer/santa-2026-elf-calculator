@@ -1,0 +1,29 @@
+{
+  "checked_at_utc": "2027-01-02T13:14:28Z",
+  "competition": "santa-2026",
+  "submission_ref": "60867296",
+  "file": "merged-current.csv",
+  "path": "work/wave266-public-refresh/merged-current.csv",
+  "description": "Wave266 exact-valid 123231; scored_0898 73-to-72; Apache-2.0 provenance verified",
+  "status": "COMPLETE",
+  "public_score": 123231,
+  "local_score": 123231,
+  "scored_puzzles": 1000,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "7a10cff354e4700a8399fe0a28d356f7833739124576c4a22d02ae80945a8605",
+  "submitted_at_reported_by_kaggle": "2027-01-02T13:12:17.973000Z",
+  "top1": { "team": "Cong Lu", "score": 117976 },
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20270102T1314Z.json",
+  "verified_gap_to_top1": 5255,
+  "instructions_needed_to_pass": 5256,
+  "top1_reached": false,
+  "row_update": {
+    "puzzle_id": "scored_0898",
+    "previous_instructions": 73,
+    "instructions": 72,
+    "program_cell_sha256": "d9d82c2501be659ec6a175a8aeb034dba2b797b92d11438b326fc2bae18f5a26",
+    "license": "Apache-2.0",
+    "license_evidence": "The program cell matches best_programs.csv in ozertuu/santa-2026-sota-portfolio-programs; Kaggle dataset metadata declares apache-2.0 and credits.json attributes scored_0898 to sources marked Apache 2.0 / Kaggle Public."
+  }
+}

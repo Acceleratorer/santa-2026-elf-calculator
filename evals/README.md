@@ -1,4 +1,18 @@
-## Current status — 2027-01-02 (Wave265)
+## Current status — 2027-01-02 (Wave266)
+
+The exact-valid candidate is **123,231**; Kaggle submission
+[60867296](submission-60867296.json) is COMPLETE at that score. Cong Lu leads
+at **117,976** in the 13:14 UTC snapshot, so 5,256 savings are needed to pass.
+Top 1 has not been reached.
+
+Four fresh public CSVs replayed valid at 123,231 and shared a strict update on
+`scored_0898` (73→72). The exact program cell matches the Apache-2.0 dataset
+row, and `credits.json` records Apache 2.0 / Kaggle Public attribution. See
+[wave266-summary.json](wave266-summary.json),
+[wave266-public-refresh.json](wave266-public-refresh.json), and
+[leaderboard-refresh-20270102T1314Z.json](leaderboard-refresh-20270102T1314Z.json).
+
+## Previous status — 2027-01-02 (Wave265)
 
 The exact-valid candidate remains **123,232**; Kaggle submission
 [60860475](submission-60860475.json) is COMPLETE at that score. The account

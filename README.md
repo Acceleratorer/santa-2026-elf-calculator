@@ -1,3 +1,17 @@
+# Wave266 — 2027-01-02 one-row improvement and submission
+
+The exact-valid frontier is **123,231**; Kaggle submission **60867296** is
+COMPLETE at the same score. Cong Lu leads at **117,976** in the 13:14 UTC
+snapshot, so 5,256 savings are needed to pass. Top 1 has not been reached.
+
+Four fresh public CSVs shared one valid row improvement: `scored_0898` went
+from 73 to 72 instructions. Its exact program cell matches an Apache-2.0
+dataset row with Apache/Kaggle attribution. Evidence:
+[Wave266 evaluation](evals/wave266-summary.json),
+[source audit](evals/wave266-public-refresh.json),
+[submission](evals/submission-60867296.json), and
+[leaderboard](evals/leaderboard-refresh-20270102T1314Z.json).
+
 # Wave265 — 2027-01-02 independent search
 
 The exact-valid frontier remains **123,232**; submission **60860475** is still

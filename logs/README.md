@@ -3,6 +3,10 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2027-01-02-wave271.md — matched alternate-start Triwalk sweeps found no
+  strict update; the exact-valid frontier remains 123,231.
+- 2027-01-02-wave270.md — 238-row multiparent union and fresh public refresh
+  found no strict update; submission 60867296 remains COMPLETE.
 - 2027-01-02-wave267.md — public refresh and full cut-resynthesis found no
   strict update; 45 provenance-cleared target IDs guide the next crossover pilot.
 

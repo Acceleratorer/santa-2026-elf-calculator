@@ -1,3 +1,31 @@
+# Wave271 — 2027-01-02 matched alternate-start search
+
+The exact-valid frontier remains **123,231**, and Kaggle submission **60867296**
+is COMPLETE at that score. Matched-seed Triwalk runs on four source-cleared
+alternate starts found no shorter row; all 128 runs finished and the merged
+portfolio replayed valid across 1,000 puzzles with the frontier hash unchanged.
+Cong Lu leads at **117,976**; 5,256 more savings are needed to pass.
+
+The alternates came from the CC0 Alex v1062 dataset; current starts were matched
+to its CC0 v1090 version or Apache-attributed Ozertuu rows. See
+[`evals/wave271-alternate-seeds.json`](evals/wave271-alternate-seeds.json) and
+[`logs/2027-01-02-wave271.md`](logs/2027-01-02-wave271.md).
+Top 1 has not been reached.
+
+# Wave270 — 2027-01-02 multiparent search and public refresh
+
+The exact-valid frontier remains **123,231**; submission **60867296** is
+COMPLETE. A source-cleared 238-row multiparent value-DAG search, five fresh
+public candidate portfolios, and a public cut-and-regrow portfolio found no
+strict update. The 238-row candidate is byte-identical to the frontier and
+replays valid across all 1,000 puzzles. Cong Lu leads at **117,976**, so 5,256
+more savings are needed to pass. Top 1 has not been reached.
+
+Evidence: [`evals/wave270-multiparent.json`](evals/wave270-multiparent.json),
+[`evals/wave270-public-refresh.json`](evals/wave270-public-refresh.json),
+[`evals/wave270-cut-regrow-audit.json`](evals/wave270-cut-regrow-audit.json),
+and [`milestones/2027-01-02-wave270.md`](milestones/2027-01-02-wave270.md).
+
 # Wave267 — 2027-01-02 frontier audit
 
 The exact-valid frontier remains **123,231** across 1,000 puzzles, and Kaggle

@@ -1,0 +1,147 @@
+{
+  "wave": 271,
+  "checked_at_utc": "2027-01-02T14:47:51Z",
+  "competition": "santa-2026",
+  "method": "matched-seed Triwalk reheat from current frontier starts and CC0 Alex v1062 alternates selected by lower register peak",
+  "baseline_score": 123231,
+  "score": 123231,
+  "strict_row_updates": 0,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "selected_rows": 4,
+  "runs": 128,
+  "elapsed_seconds_total": 399.056,
+  "settings": {
+    "seed_range_inclusive": [0, 15],
+    "seed_count_per_start": 16,
+    "seconds_per_run": 24,
+    "parallel_runs": 8,
+    "flags": ["--cap", "3", "--T", "0.35", "--rb", "0.65", "--deep", "0.25"],
+    "binary": "work/bin/triwalk.exe",
+    "binary_sha256": "4110d8029b1da2211e2ee606d2780a77583bee423613d2bee086f205c84fbde8"
+  },
+  "source_files": {
+    "try_first_csv": {
+      "path": "work/wave270-public-refresh/seventeen-output/picker_output/try_first.csv",
+      "sha256": "f236b59c19635807bf4dc9e3222939eaf9be910875b72866866de2bafd3aed35"
+    },
+    "alex_v1062": {
+      "url": "https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs/versions/1062",
+      "license": "CC0-1.0",
+      "path": "work/local-algorithm-audit/alex-1062/rudolph_programs.csv",
+      "sha256": "c7b76361c40bd3c8224f1f06236068aee45b0a910ca13acba697ef2833ba16dd"
+    },
+    "alex_v1090": {
+      "url": "https://www.kaggle.com/datasets/alexchilton/santa-2026-rudolph-programs/versions/1090",
+      "license": "CC0-1.0",
+      "path": "work/local-algorithm-audit/alex-1090/rudolph_programs.csv",
+      "sha256": "bd4dd3d92ef7fc57c35de0ce2a7e9a791a645e2712f9c647c772d8c9ead40e99"
+    },
+    "ozertuu_credits": {
+      "path": "work/wave266-public-refresh/ozertuu/dataset/credits.json",
+      "sha256": "428ccf249b0fd0c28a93b3991a90c1c566af308a5eaa97e7eb189e52714b4cde"
+    }
+  },
+  "rows": [
+    {
+      "id": "scored_0384",
+      "current_instructions": 130,
+      "alternate_instructions": 131,
+      "current_peak": 42,
+      "alternate_peak": 33,
+      "peak_drop": 9,
+      "current_source": "Alex v1090 CC0-1.0",
+      "alternate_source": "Alex v1062 CC0-1.0",
+      "current_program_sha256": "bdbb255c4e4fd505e70858bdce86316fee69933ae9fd66b0593261c14563eb64",
+      "alternate_program_sha256": "72fd3df5a41627e1277906e9aef99d36f8bf87e0ebe6134c14527c01d0ddab3e",
+      "current_row_sha256": "d7e05dd32d7cdfc2d086f646b61e47d57ab66d06c91700b1a43a6662152510b3",
+      "alternate_row_sha256": "093df4b1924ce26b7e80460b635f888aa734b87da9ecbb29c78bda37bcc74861",
+      "best_current": 130,
+      "best_alternate": 131
+    },
+    {
+      "id": "scored_0353",
+      "current_instructions": 133,
+      "alternate_instructions": 134,
+      "current_peak": 37,
+      "alternate_peak": 35,
+      "peak_drop": 2,
+      "current_source": "Apache-attributed Ozertuu row; alternate Alex v1062 CC0-1.0",
+      "alternate_source": "Alex v1062 CC0-1.0",
+      "current_program_sha256": "9a18bd02d98ce9576a4d6f2572655ecd406adcd836e56555477eec399ca38f3b",
+      "alternate_program_sha256": "048e594aa9041237861a6af5078b8f81e822a167ae095d9f4bc8ecac8d670ecf",
+      "current_row_sha256": "0eb8eb9702fbc8c1d38a33553b6c59e5183a502c61df3741c7d171d74ddfbec5",
+      "alternate_row_sha256": "c8ae668a2431faf4cd1fd5491693c728dc69b2101a15a1c564984ff4d89edeef",
+      "best_current": 133,
+      "best_alternate": 134
+    },
+    {
+      "id": "scored_0408",
+      "current_instructions": 140,
+      "alternate_instructions": 141,
+      "current_peak": 39,
+      "alternate_peak": 37,
+      "peak_drop": 2,
+      "current_source": "Apache-attributed Ozertuu row; alternate Alex v1062 CC0-1.0",
+      "alternate_source": "Alex v1062 CC0-1.0",
+      "current_program_sha256": "280da0c4a5c3913607d01793d49bbccd625f8fdc51c217cfb7ce809a122cb3b9",
+      "alternate_program_sha256": "6293db4827c1953de050aa862c446118ae5e76a771ff89730c702c9962f955e4",
+      "current_row_sha256": "dddbdb250ad4a38654b76f0b89d48bcf947551934c2f156fcdd251c3fcfae1de",
+      "alternate_row_sha256": "84a3499dc3697649d7350e7994e7ed890a6eb8d56e050e97a4957db32657f882",
+      "best_current": 140,
+      "best_alternate": 141
+    },
+    {
+      "id": "scored_0860",
+      "current_instructions": 126,
+      "alternate_instructions": 127,
+      "current_peak": 33,
+      "alternate_peak": 31,
+      "peak_drop": 2,
+      "current_source": "Apache-attributed Ozertuu row; alternate Alex v1062 CC0-1.0",
+      "alternate_source": "Alex v1062 CC0-1.0",
+      "current_program_sha256": "cc5d2605edd12935e0a32035f56e5a8bfccbe1c6f8c180cba9a6fd05b8636a3d",
+      "alternate_program_sha256": "6b83c8d13b22c327a4756654b2c8282d03c4e30fab1944150c2655560aa25e50",
+      "current_row_sha256": "0d22063a59248d1bd3e231082e9a6d136a3b40d8674b1353d4e1006751e7bb1e",
+      "alternate_row_sha256": "83cc90ea5c89977cd456529e148042947be94980bd9ef8bea047c2c5a2dcc5b4",
+      "best_current": 126,
+      "best_alternate": 127
+    }
+  ],
+  "candidate_path": "work/local-algorithm-audit/v1062-cohort-candidate-merged.csv",
+  "candidate_sha256": "7a10cff354e4700a8399fe0a28d356f7833739124576c4a22d02ae80945a8605",
+  "raw_run_reports": [
+    "work/local-algorithm-audit/alternate-seed-sweep.json",
+    "work/local-algorithm-audit/v1062-cohort-report.json"
+  ],
+  "exact_replay": {
+    "valid": true,
+    "puzzles": 1000,
+    "invalid": 0,
+    "missing": 0,
+    "extra": 0
+  },
+  "new_submission": false,
+  "existing_submission": {
+    "ref": "60867296",
+    "status": "COMPLETE",
+    "score": 123231
+  },
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20270102T1437Z.json",
+  "excluded_alternates": [
+    {
+      "id": "scored_0290",
+      "reason": "source dataset version is labeled other"
+    },
+    {
+      "id": "scored_0853",
+      "reason": "merged dataset artifact has no row-level lineage record"
+    }
+  ],
+  "top1_team": "Cong Lu",
+  "top1_score": 117976,
+  "gap": 5255,
+  "instructions_needed_to_pass": 5256,
+  "top1_reached": false,
+  "raw_run_report": "work/local-algorithm-audit/v1062-cohort-report.json"
+}

@@ -1,0 +1,39 @@
+{
+  "checked_at_utc": "2027-01-02T14:24:24Z",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "7a10cff354e4700a8399fe0a28d356f7833739124576c4a22d02ae80945a8605",
+  "frontier_path": "work/wave266-public-refresh/merged-current.csv",
+  "frontier_score": 123231,
+  "candidate_files_unique": 5,
+  "candidate_artifacts": [
+    {
+      "path": "work/wave270-public-refresh/alex-register/submission.csv",
+      "sha256": "d16f158846b86296d1067317b05e42cf832ded43d053d0e8667657d8cd18fef6"
+    },
+    {
+      "path": "work/wave270-public-refresh/avazaku/submission.csv",
+      "sha256": "d15df43335956d738566746a7f7dad74b19ec279646e958fca0756b77b609401"
+    },
+    {
+      "path": "work/wave270-public-refresh/boruikang/submission.csv",
+      "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c"
+    },
+    {
+      "path": "work/wave270-public-refresh/cut-regrow-output/submission.csv",
+      "sha256": "f96b79ef1bf0005af9dedbe4f391d20f11086cda69152a87ad24f11c673f0821"
+    },
+    {
+      "path": "work/wave270-public-refresh/shorter-output/submission.csv",
+      "sha256": "ef1d49b9ea56d550815d0f8ae2e522f1b2c0ed7582fd6d9e724c3106f057d96b"
+    }
+  ],
+  "skipped_files": [],
+  "skipped_file_count": 0,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score": 123231,
+  "valid": true,
+  "output_path": "work/wave270-public-refresh/merged-current.csv",
+  "output_sha256": "7a10cff354e4700a8399fe0a28d356f7833739124576c4a22d02ae80945a8605",
+  "changes": []
+}

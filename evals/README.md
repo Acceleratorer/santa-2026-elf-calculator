@@ -8,11 +8,11 @@ pass. Top 1 has not been reached.
 Wave261 found no strict update. A 97-file public audit, exact local peepholes,
 bounded 3-to-2 rewrites, and an exact suffix search through three helpers for
 `scored_0399` all replayed or searched completely within their stated bounds.
-All 105 rows that
-improved the prior 123,518 candidate match a public Sanpier output, but the
-available artifacts do not establish row-level licenses. The 105 puzzle IDs
-and lengths are kept as independent synthesis targets; do not reuse those row
-programs without a license trail. See [wave261-summary.json](wave261-summary.json),
+All 105 rows that improved the prior 123,518 candidate match a public Sanpier
+output, but the available artifacts do not establish row-level licenses. The
+105 puzzle IDs and lengths are kept as independent synthesis targets; do not
+reuse those row programs without a license trail. See
+[wave261-summary.json](wave261-summary.json),
 [submission record](submission-60855945.json), and
 [leaderboard snapshot](leaderboard-refresh-20270102T0753Z.json).
 

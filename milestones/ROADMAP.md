@@ -12,7 +12,7 @@
   licenses; keep the rows as independent-search targets and regenerate any
   adopted replacement from official puzzle inputs or a verified licensed
   source.
-- Next: widen official-input-only synthesis beyond two helper operations and
+- Next: widen official-input-only synthesis beyond three helper operations and
   pursue a different arithmetic value-generation basin. Require exact replay
   and tracked source provenance before promoting new rows.
 - Evidence: `evals/wave261-summary.json`,

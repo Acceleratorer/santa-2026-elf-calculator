@@ -75,5 +75,5 @@
     "scratch_report": "work/wave261-provenance/goodpjw-123233-audit.json",
     "target_table": "evals/wave261-target-lengths.csv"
   },
-  "next": "Search official-input-only value-generation families beyond two-helper suffixes, then exact-replay the complete portfolio and verify row-level source provenance before submission."
+  "next": "Search official-input-only value-generation families beyond three-helper suffixes, then exact-replay the complete portfolio and verify row-level source provenance before submission."
 }

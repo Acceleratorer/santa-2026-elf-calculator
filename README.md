@@ -8,11 +8,11 @@ needed to pass. Top 1 has not been reached.
 
 Wave261's 97-file public refresh, full-frontier peephole pass, 40-row bounded
 3-to-2 rewrite, and independent `scored_0399` search through three helpers
-found no strict improvement. The 105 rows that reduced the previous 123,518 frontier by 285
-all match Sanpier's output, and the available artifacts do not establish their
-row-level licenses. Keep those rows as an unresolved submitted benchmark and
-regenerate any future replacement from the official puzzles or verified
-licensed sources.
+found no strict improvement. The 105 rows that reduced the previous 123,518
+frontier by 285 all match Sanpier's output, and the available artifacts do not
+establish their row-level licenses. Keep those rows as an unresolved submitted
+benchmark and regenerate any future replacement from the official puzzles or
+verified licensed sources.
 
 Evidence: [Wave261 evaluation](evals/wave261-summary.json),
 [submission](evals/submission-60855945.json),

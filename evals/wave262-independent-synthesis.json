@@ -36,5 +36,5 @@
     }
   ],
   "result": "Partial target decompositions only; no complete valid row program was found, so no portfolio replay or submission was possible.",
-  "scratch_report": "work/wave261-independent-synthesis/results.json"
+  "details_report": "evals/wave262-independent-synthesis-details.json"
 }

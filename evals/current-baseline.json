@@ -106,6 +106,7 @@
       "evals/wave262-summary.json",
       "evals/wave262-public-refresh.json",
       "evals/wave262-independent-synthesis.json",
+      "evals/wave262-independent-synthesis-details.json",
       "evals/leaderboard-refresh-20270102T0846Z.json"
     ]
   },
@@ -3952,10 +3953,10 @@
     "noncsv_programs": "evals/noncsv-program-audit-20261202.json",
     "latest_batch": "evals/latest-batch-audit-20261202.json"
   },
-  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20270101T0800Z.json",
+  "latest_cli_leaderboard_snapshot": "evals/leaderboard-refresh-20270102T0846Z.json",
   "latest_new_artifacts_audit": "evals/live-refresh-20261208-final.json",
   "latest_hansen_json_gz_audit": "evals/hansen-json-gz-audit-20261202.json",
-  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20270101T0800Z.json",
+  "latest_leaderboard_refresh": "evals/leaderboard-refresh-20270102T0846Z.json",
   "latest_prvsiyan_audit": "evals/prvsiyan-latest-audit-20261202.json",
   "latest_post_frontier_audit": "evals/live-refresh-20261207-new-datasets.json",
   "latest_leaderboard_history_snapshot": {
@@ -5879,6 +5880,7 @@
     "summary": "evals/wave262-summary.json",
     "public_refresh": "evals/wave262-public-refresh.json",
     "independent_synthesis": "evals/wave262-independent-synthesis.json",
+    "independent_synthesis_details": "evals/wave262-independent-synthesis-details.json",
     "leaderboard": "evals/leaderboard-refresh-20270102T0846Z.json",
     "score": 123233,
     "valid": true,

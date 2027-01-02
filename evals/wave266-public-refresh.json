@@ -1,0 +1,47 @@
+{
+  "wave": 266,
+  "checked_at_utc": "2027-01-02T13:14:28Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "baseline_path": "work/wave264-public/merged-current.csv",
+  "baseline_sha256": "830d4cea7ad1aa2b913ec7706e4c233e734122696b963deb5eab2cdb0486a144",
+  "baseline_score": 123232,
+  "candidate_csvs_downloaded": 4,
+  "candidate_files_unique": 4,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 1,
+  "score_after_merge": 123231,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/wave266-public-refresh/merged-current.csv",
+  "output_sha256": "7a10cff354e4700a8399fe0a28d356f7833739124576c4a22d02ae80945a8605",
+  "candidate_artifacts": [
+    { "ref": "ozertuu/santa-2026-public-frontier-lb-123-231", "last_run_utc": "2027-01-02T13:04:18.667Z", "path": "work/wave266-public-refresh/ozertuu/submission.csv", "sha256": "ef1d49b9ea56d550815d0f8ae2e522f1b2c0ed7582fd6d9e724c3106f057d96b", "score": 123231 },
+    { "ref": "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-231", "last_run_utc": "2027-01-02T13:02:33.937Z", "path": "work/wave266-public-refresh/sefa_hyper/submission.csv", "sha256": "ef0ff0c7bd557cda349c78b96767c3e45a46c9430093c3b81aa0105abeda1a78", "score": 123231 },
+    { "ref": "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-231", "last_run_utc": "2027-01-02T12:59:22.120Z", "path": "work/wave266-public-refresh/goodpjw/submission.csv", "sha256": "f2dac1f64c52349977c0a7e5edc82a6479a9f514bbfe7ddec94b66fe3a630cc0", "score": 123231 },
+    { "ref": "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-231", "last_run_utc": "2027-01-02T12:59:22.120Z", "path": "work/wave266-public-refresh/goodpjw/submission_live_merge.csv", "sha256": "7f1cdb2c6df827045f7297143ad01addc5f49f27a859dd15f2a3818e43cd98fe", "score": 123231 }
+  ],
+  "unavailable_outputs": [
+    { "ref": "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-231", "last_run_utc": "2027-01-02T13:02:35.477Z", "reason": "Kernel output contained no matching submission CSV." },
+    { "ref": "alexchilton/rudolph-the-red-nosed-register-allocator", "last_run_utc": "2027-01-02T13:01:41.060Z", "reason": "Kernel output contained no matching submission CSV." }
+  ],
+  "row_update": {
+    "puzzle_id": "scored_0898",
+    "previous_instructions": 73,
+    "instructions": 72,
+    "program_cell_sha256": "d9d82c2501be659ec6a175a8aeb034dba2b797b92d11438b326fc2bae18f5a26",
+    "candidate_rows_identical": true,
+    "source_dataset": "ozertuu/santa-2026-sota-portfolio-programs",
+    "source_dataset_id": 14248556,
+    "dataset_license": "Apache-2.0",
+    "dataset_programs_sha256": "ef1d49b9ea56d550815d0f8ae2e522f1b2c0ed7582fd6d9e724c3106f057d96b",
+    "credits_sha256": "428ccf249b0fd0c28a93b3991a90c1c566af308a5eaa97e7eb189e52714b4cde",
+    "attributed_sources": [
+      { "key": "dataset:sefacicek46/santa-2026-hyperwalk-programs-127988", "license": "Apache 2.0 / Kaggle Public", "url": "https://www.kaggle.com/datasets/sefacicek46/santa-2026-hyperwalk-programs-127988" },
+      { "key": "kernel:goodpjw2008/santa-2026-gap-guided-gpu-rebuild", "license": "Apache 2.0 / Kaggle Public", "url": "https://www.kaggle.com/code/goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-231" },
+      { "key": "kernel:sefacicek46/santa-2026-hyperwalk-pollard-rho", "license": "Apache 2.0 / Kaggle Public", "url": "https://www.kaggle.com/code/sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-233" }
+    ],
+    "license_evidence": "The candidate program cell exactly matches the Apache-2.0 dataset best_programs.csv row, and credits.json explicitly maps scored_0898 to the listed Apache 2.0 / Kaggle Public sources."
+  },
+  "result": "All four CSVs replayed valid at 123231 and carried the same 72-instruction scored_0898 row; the merged candidate improved exactly one frontier row."
+}

@@ -1,3 +1,20 @@
+# Wave262 — 2027-01-02 latest public refresh and synthesis
+
+The exact-valid candidate remains **123,233**, and Kaggle submission
+**60855945** is still COMPLETE at that score. Cong Lu leads at **117,976**,
+so the verified gap is **5,257 instructions** and 5,258 savings are needed to
+pass. Top 1 has not been reached.
+
+Four newly run public portfolios exact-replayed valid at 123,233 or 123,907
+and supplied zero strict row updates. The latest output from Alex Chilton's
+kernel was unavailable. Independent expression-DAG synthesis on the three
+largest public improvement targets found partial target decompositions but no
+complete valid row program. Evidence:
+[Wave262 evaluation](evals/wave262-summary.json),
+[public refresh](evals/wave262-public-refresh.json),
+[synthesis audit](evals/wave262-independent-synthesis.json), and
+[leaderboard](evals/leaderboard-refresh-20270102T0846Z.json).
+
 # Wave261 — 2027-01-02 current frontier and independent search
 
 Kaggle submission **60855945** is COMPLETE at **123,233**. The submitted

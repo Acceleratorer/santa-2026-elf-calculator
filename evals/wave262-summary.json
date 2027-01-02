@@ -1,0 +1,37 @@
+{
+  "wave": 262,
+  "checked_at_utc": "2027-01-02T08:46:16Z",
+  "competition": "santa-2026",
+  "baseline_score": 123233,
+  "score": 123233,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "frontier_sha256": "3a99633ab3cf2733dc9f7a90539eae9b1366623fedce3a03fbaed17c4122304e",
+  "submission": {
+    "ref": "60855945",
+    "status": "COMPLETE",
+    "public_score": 123233,
+    "new_submission_this_wave": false
+  },
+  "leaderboard": "evals/leaderboard-refresh-20270102T0846Z.json",
+  "verified_gap_to_top1": 5257,
+  "instructions_needed_to_pass": 5258,
+  "top1_reached": false,
+  "public_refresh": {
+    "evaluation": "evals/wave262-public-refresh.json",
+    "candidate_files_unique": 4,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0
+  },
+  "independent_synthesis": {
+    "evaluation": "evals/wave262-independent-synthesis.json",
+    "complete_valid_rows": 0,
+    "depth": 7,
+    "root_instruction_cap": 15
+  },
+  "provenance": {
+    "current_105_rows_unverified": true,
+    "no_new_public_rows_adopted": true
+  },
+  "next": "Broaden independent shared-DAG synthesis beyond depth 7 and the 15-instruction root cap; keep refreshing new public outputs and exact-replay any complete candidate before submission."
+}

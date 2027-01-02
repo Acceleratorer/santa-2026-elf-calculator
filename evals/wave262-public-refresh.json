@@ -1,0 +1,52 @@
+{
+  "checked_at_utc": "2027-01-02T08:39:00Z",
+  "competition": "santa-2026",
+  "baseline_score": 123233,
+  "score": 123233,
+  "valid": true,
+  "candidate_files_unique": 4,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "sources": [
+    {
+      "ref": "boruikang/santa-2026-live-intel-frontier-lb-123-907",
+      "last_run_utc": "2027-01-02T08:03:26.297000Z",
+      "score": 123907,
+      "valid": true,
+      "sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c",
+      "strict_row_updates": 0
+    },
+    {
+      "ref": "georgymamarin/santa-2026-public-frontier-register-windows",
+      "last_run_utc": "2027-01-02T08:27:39.357000Z",
+      "score": 123233,
+      "valid": true,
+      "sha256": "e749c20883baee295ff5bce26a4e5d84426f8115f1aee54eb8300c36088584c4",
+      "strict_row_updates": 0
+    },
+    {
+      "ref": "leoprovorov/cut-regrow-value-set-search-santa-2026",
+      "last_run_utc": "2027-01-02T08:03:14.290000Z",
+      "score": 123233,
+      "valid": true,
+      "sha256": "b4c6501e2e593928033216f298f62d52a561d88c1f3f270c107caeabb1d48c18",
+      "strict_row_updates": 0
+    },
+    {
+      "ref": "farshidamira/opprime-six-public-programs-in-1-place",
+      "last_run_utc": "2027-01-02T08:00:48.867000Z",
+      "score": 123233,
+      "valid": true,
+      "sha256": "eae455f3d5d9498b2a14d6f6029ca47ec1e98a0ca9702efc09d6f92501b0de20",
+      "strict_row_updates": 0
+    }
+  ],
+  "unavailable_outputs": [
+    {
+      "ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "last_run_utc": "2027-01-02T08:31:17.010000Z",
+      "reason": "Kaggle CLI returned no output files for the latest run."
+    }
+  ],
+  "scratch_report": "work/wave262-public/audit.json"
+}

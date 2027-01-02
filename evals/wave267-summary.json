@@ -1,0 +1,44 @@
+{
+  "wave": 267,
+  "checked_at_utc": "2027-01-02T13:51:04Z",
+  "competition": "santa-2026",
+  "baseline_score": 123231,
+  "score": 123231,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "frontier_sha256": "7a10cff354e4700a8399fe0a28d356f7833739124576c4a22d02ae80945a8605",
+  "strict_row_updates": 0,
+  "existing_best_submission": {
+    "ref": "60867296",
+    "status": "COMPLETE",
+    "public_score": 123231,
+    "new_submission_this_wave": false
+  },
+  "leaderboard": "evals/leaderboard-refresh-20270102T1351Z.json",
+  "verified_gap_to_top1": 5255,
+  "instructions_needed_to_pass": 5256,
+  "top1_reached": false,
+  "public_refresh": {
+    "evaluation": "evals/wave267-public-refresh.json",
+    "candidate_files_unique": 4,
+    "invalid_candidate_rows": 0,
+    "strict_row_updates": 0
+  },
+  "local_search": {
+    "evaluation": "evals/wave267-native-cut-resynthesis.json",
+    "method": "exact 4-8 instruction cut resynthesis to one or two operations",
+    "rows_scanned": 1000,
+    "elapsed_seconds": 41.227,
+    "strict_row_updates": 0
+  },
+  "target_cohort": {
+    "evaluation": "evals/wave267-target-cohort.json",
+    "reference_dataset_license": "CC0-1.0",
+    "reference_score": 123140,
+    "reference_contains_programs": false,
+    "shorter_rows": 73,
+    "target_rows_after_excluding_unverified_baseline_rows": 45,
+    "candidate_programs_used": false
+  },
+  "next": "Run a bounded multi-graph crossover pilot on provenance-cleared rows, exact-replay any candidate, and submit only after row-level source review."
+}

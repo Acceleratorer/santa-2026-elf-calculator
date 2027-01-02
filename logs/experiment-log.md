@@ -1,3 +1,18 @@
+# 2027-01-02 13:51 UTC — Wave267 frontier audit
+
+- The best exact-valid frontier remains **123,231**; submission **60867296**
+  remains COMPLETE at that score. Cong Lu leads at **117,976**; 5,256 further
+  savings are needed to pass.
+- Four fresh public CSVs exact-replayed valid and supplied zero strict updates.
+  A 4–8 instruction cut-resynthesis search covered all 1,000 rows, found zero
+  updates, and produced the same frontier hash.
+- A CC0 lengths-only dataset sums to 123,140 and flags 73 rows / 91 operations
+  of difference. It has no programs and served only as a target selector. The
+  next pilot excludes 28 IDs overlapping unresolved row provenance.
+- Evidence: `evals/wave267-summary.json`, `evals/wave267-public-refresh.json`,
+  `evals/wave267-native-cut-resynthesis.json`, and
+  `evals/wave267-target-cohort.json`.
+
 # 2026-12-22 03:07 UTC — Wave133 best submission 60251812
 
 - ByteTraveller's public verified portfolio supplied eight strict exact-valid row updates, saving 10 instructions and lowering the frontier from **124,155** to **124,145**.

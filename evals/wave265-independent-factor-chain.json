@@ -1,0 +1,25 @@
+{
+  "wave": 265,
+  "checked_at_utc": "2027-01-02T09:38:00Z",
+  "competition": "santa-2026",
+  "source_report": "work/wave265-target-basis/factor-chain-report.json",
+  "source_constraint": "Official puzzle inputs and numeric row budgets only; no public or incumbent program instructions were read.",
+  "method": "independent target factorization and shared prime-power multiplication DAG",
+  "depth_bounded_expression_beam_reused": false,
+  "subtree_cost_cap": 7,
+  "panel_ids": ["scored_0847", "scored_0106", "scored_0208", "scored_0004", "scored_0133", "scored_0820"],
+  "complete_valid_rows": 0,
+  "frontier_score_before": 123232,
+  "frontier_score_after": 123232,
+  "valid": true,
+  "target_roots_by_row": {
+    "scored_0847": { "budget": 158, "target_count": 30, "roots": 10 },
+    "scored_0106": { "budget": 201, "target_count": 32, "roots": 0 },
+    "scored_0208": { "budget": 200, "target_count": 31, "roots": 2 },
+    "scored_0004": { "budget": 195, "target_count": 29, "roots": 1 },
+    "scored_0133": { "budget": 193, "target_count": 32, "roots": 4 },
+    "scored_0820": { "budget": 191, "target_count": 30, "roots": 3 }
+  },
+  "elapsed_seconds": 258.93,
+  "result": "Partial target coverage only; no complete program was generated and no row could be exact-replayed."
+}

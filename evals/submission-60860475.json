@@ -1,0 +1,33 @@
+{
+  "checked_at_utc": "2027-01-02T09:35:48Z",
+  "competition": "santa-2026",
+  "submission_ref": "60860475",
+  "file": "merged-current.csv",
+  "path": "work/wave264-public/merged-current.csv",
+  "description": "Wave264 exact-valid best 123232; scored_0847 159-to-158; Apache-2.0 row source",
+  "status": "COMPLETE",
+  "public_score": 123232,
+  "local_score": 123232,
+  "scored_puzzles": 1000,
+  "exact_replay_matches": true,
+  "valid": true,
+  "sha256": "830d4cea7ad1aa2b913ec7706e4c233e734122696b963deb5eab2cdb0486a144",
+  "submitted_at_reported_by_kaggle": "2027-01-02T09:33:03.950000Z",
+  "new_submission_this_wave": true,
+  "row_update": {
+    "puzzle_id": "scored_0847",
+    "previous_instructions": 159,
+    "instructions": 158,
+    "source_ref": "avazaku/elf-calc-break-window-ties-backwards",
+    "source_csv_sha256": "724c964004f90278bda2a7c3eaf54878b307c1f25f24a65f86f8f1b6744dfc9b",
+    "program_cell_sha256": "7bd04de72377251b60497a400677888de162708b4f4e7ce556e059eea968b699",
+    "license": "Apache-2.0",
+    "license_evidence": "The source CHANGES.txt names scored_0847, matching Kaggle version 391824207, and states all Apache 2.0."
+  },
+  "prior_105_row_license_mapping_complete": false,
+  "top1": { "team": "Cong Lu", "score": 117976 },
+  "leaderboard_snapshot": "evals/leaderboard-refresh-20270102T0935Z.json",
+  "verified_gap_to_top1": 5256,
+  "instructions_needed_to_pass": 5257,
+  "top1_reached": false
+}

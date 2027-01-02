@@ -1,4 +1,37 @@
-## Current status — 2027-01-02 (Wave263)
+## Current status — 2027-01-02 (Wave265)
+
+The exact-valid candidate remains **123,232**; Kaggle submission
+[60860475](submission-60860475.json) is COMPLETE at that score. The account
+also shows submission [60865185](submission-60865185.json) COMPLETE at 123,232,
+though its artifact is not available locally. Cong Lu leads at **117,976** in
+the 12:52 UTC snapshot, so 5,257 savings are needed to pass.
+Top 1 has not been reached.
+
+The independent factor-chain search produced no complete row. A native
+Triwalk pass over 60 long rows found no strict update. Seven fresh public CSVs
+replayed valid but supplied no shorter row. See
+[wave265-summary.json](wave265-summary.json),
+[wave265-independent-factor-chain.json](wave265-independent-factor-chain.json),
+[wave265-native-optimizer.json](wave265-native-optimizer.json),
+[wave265-public-refresh.json](wave265-public-refresh.json), and
+[leaderboard-refresh-20270102T1252Z.json](leaderboard-refresh-20270102T1252Z.json).
+
+## Previous status — 2027-01-02 (Wave264)
+
+The exact-valid candidate is **123,232**; Kaggle submission
+[60860475](submission-60860475.json) is COMPLETE at that score. Cong Lu leads
+at **117,976** in the 09:35 UTC snapshot, so 5,257 savings are needed to pass.
+Top 1 has not been reached.
+
+Wave264 exact-replayed ten unique public portfolios and found one strict row
+update (`scored_0847`, 159→158). The matching program is tied in the source
+changelog to Apache-2.0 versions; the remaining 105-row provenance limitation
+is still open. See [wave264-summary.json](wave264-summary.json),
+[wave264-public-refresh.json](wave264-public-refresh.json),
+[wave264-independent-search.json](wave264-independent-search.json), and
+[submission record](submission-60860475.json).
+
+## Previous status — 2027-01-02 (Wave263)
 
 The exact-valid local candidate remains **123,233**; Kaggle submission
 [60855945](submission-60855945.json) is COMPLETE. Cong Lu leads at **117,976**

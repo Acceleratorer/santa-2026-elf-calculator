@@ -1,23 +1,45 @@
-## Current status — 2027-01-02 Wave263
+## Current status — 2027-01-02 Wave265
 
-- Exact-valid local candidate: **123,233** across 1,000 puzzles; Kaggle
-  submission **60855945** is COMPLETE at the same score.
-- Cong Lu leads at **117,976**, leaving a **5,257-instruction gap**; 5,258
+- Exact-valid local candidate: **123,232** across 1,000 puzzles; Kaggle
+  submission **60860475** remains COMPLETE at the same score.
+- Kaggle account also lists **60865185** COMPLETE at 123,232; its submitted
+  file is not available locally for independent hash/replay verification.
+- Cong Lu leads at **117,976**, leaving a **5,256-instruction gap**; 5,257
   savings are needed to pass. Top 1 is not reached.
-- Six fresh public portfolios exact-replayed valid and supplied zero strict
-  row updates. No public row was adopted.
-- Independent input-only search on three hard rows and a depth-8 extension on
-  `scored_0117` produced no complete program; the deeper pool still left 21/31
-  targets without a root option.
+- Wave265's official-input-only factor-chain search generated no complete row;
+  Triwalk found no strict update on 60 long rows. Seven fresh public CSVs
+  replayed valid but supplied no strict row update.
+- Next: explore a different independent synthesis family from the official
+  puzzle inputs; keep exact replay and row provenance gates for candidates.
+- Evidence: `evals/wave265-summary.json`,
+  `evals/wave265-independent-factor-chain.json`,
+  `evals/wave265-native-optimizer.json`, `evals/wave265-public-refresh.json`,
+  `evals/submission-60865185.json`, and
+  `evals/leaderboard-refresh-20270102T1252Z.json`.
+
+## Previous status — 2027-01-02 Wave264
+
+- Exact-valid local candidate: **123,232** across 1,000 puzzles; Kaggle
+  submission **60860475** is COMPLETE at the same score.
+- Cong Lu leads at **117,976**, leaving a **5,256-instruction gap**; 5,257
+  savings are needed to pass. Top 1 is not reached.
+- Wave264 public refresh supplied one strict row update: `scored_0847`,
+  159→158. Its source changelog names Apache-2.0 versions; the prior 105
+  shorter rows still lack a complete row-level license map.
+- Independent target-factor search produced partial coverage only and no
+  complete row program.
 - All 105 rows that beat the previous 123,518 candidate by 285 instructions
   match Sanpier's output. Available artifacts do not establish row-level
   licenses; keep the rows as independent-search targets and regenerate any
   adopted replacement from official puzzle inputs or a verified licensed
   source.
-- Next: change the generated intermediate-value basis around target factors,
-  quotients, and remainders; record source provenance and exact-replay any
-  complete candidate before promotion.
-- Evidence: `evals/wave263-summary.json`, `evals/wave263-public-refresh.json`,
+- Next: test target-derived values on the 123,232 frontier, record row
+  provenance, and exact-replay any complete candidate before submission.
+- Evidence: `evals/wave264-summary.json`, `evals/wave264-public-refresh.json`,
+  `evals/wave264-independent-search.json`, `evals/submission-60860475.json`,
+  and `evals/leaderboard-refresh-20270102T0935Z.json`.
+- Prior Wave263 evidence: `evals/wave263-summary.json`,
+  `evals/wave263-public-refresh.json`,
   `evals/wave263-independent-search.json`, and
   `evals/leaderboard-refresh-20270102T0909Z.json`.
 - Prior Wave262 evidence: `evals/wave262-summary.json`,

@@ -1,0 +1,36 @@
+{
+  "wave": 265,
+  "checked_at_utc": "2027-01-02T12:52:40Z",
+  "competition": "santa-2026",
+  "baseline_score": 123232,
+  "baseline_sha256": "830d4cea7ad1aa2b913ec7706e4c233e734122696b963deb5eab2cdb0486a144",
+  "candidate_csvs_downloaded": 7,
+  "candidate_files_unique": 7,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score_after_merge": 123232,
+  "valid": true,
+  "scored_puzzles": 1000,
+  "output_path": "work/wave265-public-refresh2/merged-current.csv",
+  "output_sha256": "830d4cea7ad1aa2b913ec7706e4c233e734122696b963deb5eab2cdb0486a144",
+  "public_runs": [
+    { "ref": "georgymamarin/santa-2026-public-frontier-register-windows", "last_run_utc": "2027-01-02T09:36:39Z", "score": 123232, "source_license_status": "dataset metadata says Other; no row was adopted", "csv_path": "work/wave265-public-refresh2/georgy/output/submission.csv", "csv_sha256": "21ccd00d370311611dbb9071d1fd130e6a2f5c6a579910f65774a0b972410eb1" },
+    { "ref": "farshidamira/opprime-six-public-programs-in-1-place", "last_run_utc": "2027-01-02T10:06:04.710Z", "score": 123232, "csv_path": "work/wave265-public-refresh2/farshid/output/submission.csv", "csv_sha256": "f4cc5a55e3f19f7ec4dd9f449ab57754e7006eb7d9c343e5a85cc1f1d893f65c" },
+    { "ref": "leoprovorov/cut-regrow-value-set-search-santa-2026", "last_run_utc": "2027-01-02T11:04:21.507Z", "score": 123232, "csv_path": "work/wave265-public-refresh2/leo/output/submission.csv", "csv_sha256": "f96b79ef1bf0005af9dedbe4f391d20f11086cda69152a87ad24f11c673f0821" },
+    { "ref": "prvsiyan/santa-and-the-sleepless-elves", "last_run_utc": "2027-01-02T11:04:59.737Z", "score": 123232, "csv_path": "work/wave265-public-refresh2/prvsiyan/output/submission.csv", "csv_sha256": "f4b5447406ca000f9319ca8fb760574d5a6c28ecd178c1c83efe69fc51140985" },
+    { "ref": "boruikang/santa-2026-live-intel-frontier-lb-123-907", "last_run_utc": "2027-01-02T12:03:25.873Z", "score": 123907, "csv_path": "work/wave265-public-refresh2/borui/output/submission.csv", "csv_sha256": "6c82f88c88d0d8f3dacdafa9ec465ba80e4a46482cc7a401981807099ca97b6c" },
+    { "ref": "alexchilton/rudolph-the-red-nosed-register-allocator", "last_run_utc": "2027-01-02T12:31:37.730Z", "score": 123232, "csv_path": "work/wave265-public-refresh2/alex/output/submission.csv", "csv_sha256": "e794e62ea00393174ac825fcaa76332af0c5b16e1ad7d07ccdee62fa1ea61943" },
+    { "ref": "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis", "last_run_utc": "2027-01-02T12:21:45.067Z", "score": 123232, "source_license_status": "kernel metadata has no license; no row was adopted", "csv_path": "work/wave265-public-refresh2/ghazaros/output/submission.csv", "csv_sha256": "3e1c032cb5f028f6a043319a0d745141c8b8f2fdd66beed2b30617d3d2c74ada" }
+  ],
+  "unavailable_outputs": [
+    { "ref": "ghazarosbarseghyan91/santa-2026-error-chunk-merge", "last_run_utc": "2027-01-02T12:48:17.403Z", "reason": "Kaggle kernel output had no file matching submission/merged/best CSV names." }
+  ],
+  "merged_candidate": {
+    "valid": true,
+    "scored_puzzles": 1000,
+    "score": 123232,
+    "strict_row_updates": 0,
+    "sha256_matches_baseline": true
+  },
+  "result": "Six candidates tied the current score and one scored worse. The portfolio merge selected the baseline for all 1,000 rows; no public row was adopted."
+}

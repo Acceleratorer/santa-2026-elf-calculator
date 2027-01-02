@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-02T09:09:01Z",
+  "checked_at_utc": "2027-01-02T09:18:45Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 123233,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave262-summary.json",
+  "latest_refresh": "evals/wave263-summary.json",
   "current_frontier": {
     "score": 123233,
     "output_path": "work/wave260-kernels/merged-current.csv",
@@ -108,7 +108,10 @@
       "evals/wave262-independent-synthesis.json",
       "evals/wave262-independent-synthesis-details.json",
       "evals/leaderboard-refresh-20270102T0846Z.json",
-      "evals/leaderboard-refresh-20270102T0909Z.json"
+      "evals/leaderboard-refresh-20270102T0909Z.json",
+      "evals/wave263-summary.json",
+      "evals/wave263-public-refresh.json",
+      "evals/wave263-independent-search.json"
     ]
   },
   "latest_submission": {
@@ -5892,6 +5895,23 @@
     "verified_gap_to_top1": 5257,
     "instructions_needed_to_pass": 5258,
     "public_outputs": 4,
+    "independently_synthesized_complete_rows": 0
+  },
+  "latest_wave263": {
+    "summary": "evals/wave263-summary.json",
+    "public_refresh": "evals/wave263-public-refresh.json",
+    "independent_search": "evals/wave263-independent-search.json",
+    "leaderboard": "evals/leaderboard-refresh-20270102T0909Z.json",
+    "score": 123233,
+    "valid": true,
+    "strict_row_updates": 0,
+    "submission_id": "60855945",
+    "submission_status": "COMPLETE",
+    "new_submission": false,
+    "top1_reached": false,
+    "verified_gap_to_top1": 5257,
+    "instructions_needed_to_pass": 5258,
+    "public_outputs": 6,
     "independently_synthesized_complete_rows": 0
   }
 }

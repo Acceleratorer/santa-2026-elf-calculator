@@ -1,0 +1,60 @@
+{
+  "wave": 263,
+  "checked_at_utc": "2027-01-02T09:18:45Z",
+  "competition": "santa-2026",
+  "source_constraint": "Only official puzzle starts and targets plus numeric row-length budgets were used. Public and incumbent instruction sequences were not read or reused.",
+  "puzzle_data_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "candidate_programs": 0,
+  "complete_valid_rows": 0,
+  "exact_replay_performed": false,
+  "result": "No complete program was generated; no portfolio replay or submission was possible.",
+  "searches": [
+    {
+      "method": "expression DAG with four target orders and diversity-aware sharing beam",
+      "subtree_cost_cap": 7,
+      "root_instruction_cap": 15,
+      "beam_width": 750,
+      "target_orders_per_row": 4,
+      "rows": [
+        {
+          "puzzle_id": "scored_0764",
+          "row_budget": 171,
+          "expression_pool_values": 92991,
+          "targets_without_root_options": 30,
+          "target_count": 30,
+          "runtime_seconds": 6.559
+        },
+        {
+          "puzzle_id": "scored_0876",
+          "row_budget": 173,
+          "expression_pool_values": 3417707,
+          "targets_without_root_options": 24,
+          "target_count": 32,
+          "runtime_seconds": 404.924
+        },
+        {
+          "puzzle_id": "scored_0692",
+          "row_budget": 177,
+          "expression_pool_values": 27771,
+          "targets_without_root_options": 31,
+          "target_count": 31,
+          "runtime_seconds": 2.017
+        }
+      ]
+    },
+    {
+      "method": "depth-8 expression DAG extension with a 300-state sharing beam",
+      "subtree_cost_cap": 8,
+      "root_instruction_cap": 18,
+      "puzzle_id": "scored_0117",
+      "row_budget": 173,
+      "expression_pool_values": 2572323,
+      "new_depth_8_values": 2122170,
+      "targets_without_root_options": 21,
+      "target_count": 31,
+      "runtime_seconds": 338.964,
+      "peak_working_set_mb": 512
+    }
+  ],
+  "next": "Change the generated intermediate-value basis to target-derived factors, quotients, and remainders; do not widen the same depth-bounded pool without first reducing the unreachable-target count."
+}

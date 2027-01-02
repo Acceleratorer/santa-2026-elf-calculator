@@ -1,4 +1,18 @@
-# Wave262 — 2027-01-02 latest public refresh and synthesis
+# Wave263 — 2027-01-02 public refresh and independent search
+
+The exact-valid candidate remains **123,233**, with submission **60855945**
+COMPLETE at the same score. Cong Lu leads at **117,976**; 5,258 savings are
+needed to pass. Top 1 has not been reached.
+
+Six fresh public portfolios exact-replayed valid and supplied zero strict row
+updates. Independent input-only searches on four targets produced no complete
+row, including a depth-8 extension that still left 21/31 targets without a
+root option. Evidence: [Wave263 evaluation](evals/wave263-summary.json),
+[public refresh](evals/wave263-public-refresh.json),
+[independent search](evals/wave263-independent-search.json), and
+[leaderboard](evals/leaderboard-refresh-20270102T0909Z.json).
+
+# Wave262 — 2027-01-02 public refresh and synthesis
 
 The exact-valid candidate remains **123,233**, and Kaggle submission
 **60855945** is still COMPLETE at that score. Cong Lu leads at **117,976**,

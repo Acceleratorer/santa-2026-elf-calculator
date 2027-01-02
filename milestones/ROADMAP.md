@@ -1,24 +1,27 @@
-## Current status — 2027-01-02 Wave262
+## Current status — 2027-01-02 Wave263
 
 - Exact-valid local candidate: **123,233** across 1,000 puzzles; Kaggle
   submission **60855945** is COMPLETE at the same score.
 - Cong Lu leads at **117,976**, leaving a **5,257-instruction gap**; 5,258
   savings are needed to pass. Top 1 is not reached.
-- Four fresh public portfolios exact-replayed valid and supplied no strict
-  row updates. The newest Alex Chilton output was unavailable at check time.
-- Official-input-only expression-DAG synthesis on `scored_0573`, `scored_0531`,
-  and `scored_0117` produced partial target decompositions but no complete row
-  program. Wave261's `scored_0399` search through three helpers also found no
-  construction.
+- Six fresh public portfolios exact-replayed valid and supplied zero strict
+  row updates. No public row was adopted.
+- Independent input-only search on three hard rows and a depth-8 extension on
+  `scored_0117` produced no complete program; the deeper pool still left 21/31
+  targets without a root option.
 - All 105 rows that beat the previous 123,518 candidate by 285 instructions
   match Sanpier's output. Available artifacts do not establish row-level
   licenses; keep the rows as independent-search targets and regenerate any
   adopted replacement from official puzzle inputs or a verified licensed
   source.
-- Next: broaden independent shared-DAG search beyond the depth-7 expression
-  pool and 15-operation root cap, then exact-replay any complete row and keep
-  per-row source provenance before promotion.
-- Evidence: `evals/wave262-summary.json`, `evals/wave262-public-refresh.json`,
+- Next: change the generated intermediate-value basis around target factors,
+  quotients, and remainders; record source provenance and exact-replay any
+  complete candidate before promotion.
+- Evidence: `evals/wave263-summary.json`, `evals/wave263-public-refresh.json`,
+  `evals/wave263-independent-search.json`, and
+  `evals/leaderboard-refresh-20270102T0909Z.json`.
+- Prior Wave262 evidence: `evals/wave262-summary.json`,
+  `evals/wave262-public-refresh.json`,
   `evals/wave262-independent-synthesis.json`, and
   `evals/leaderboard-refresh-20270102T0846Z.json`.
 - Prior Wave261 evidence: `evals/wave261-summary.json`,

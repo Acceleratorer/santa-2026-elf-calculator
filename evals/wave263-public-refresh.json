@@ -1,0 +1,81 @@
+{
+  "wave": 263,
+  "checked_at_utc": "2027-01-02T08:55:49Z",
+  "competition": "santa-2026",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "frontier_sha256": "3a99633ab3cf2733dc9f7a90539eae9b1366623fedce3a03fbaed17c4122304e",
+  "frontier_score": 123233,
+  "scored_puzzles": 1000,
+  "candidate_files_unique": 6,
+  "invalid_candidate_rows": 0,
+  "strict_row_updates": 0,
+  "score_after_merge": 123233,
+  "valid": true,
+  "sources": [
+    {
+      "ref": "georgymamarin/santa-2026-public-frontier-register-windows",
+      "last_run_utc": "2027-01-02T08:43:50.907Z",
+      "score": 123233,
+      "sha256": "e749c20883baee295ff5bce26a4e5d84426f8115f1aee54eb8300c36088584c4",
+      "strict_row_updates": 0
+    },
+    {
+      "ref": "alexchilton/rudolph-the-red-nosed-register-allocator",
+      "last_run_utc": "2027-01-02T08:31:17.010Z",
+      "score": 123233,
+      "sha256": "c2220e715dad6436630be186d9b766c78011807c9b5f472aa329ab18002514ea",
+      "strict_row_updates": 0
+    },
+    {
+      "ref": "akashkushwaha1092/santa2026-horner-solver",
+      "last_run_utc": "2027-01-02T07:25:53.600Z",
+      "score": 211291,
+      "sha256": "fc947a0d2e41178a4033bfdf2530818105f48dd4fabbd9f5b61dc4fdd68d114e",
+      "strict_row_updates": 0
+    },
+    {
+      "ref": "ghazarosbarseghyan91/santa-2026-best-public-approach-with-deep-analysis",
+      "last_run_utc": "2027-01-02T07:49:43.273Z",
+      "score": 123233,
+      "sha256": "c45477ac892265e7a44a18873aaa260f79fa49461246d4a32c283ebfdd800c2d",
+      "strict_row_updates": 0
+    },
+    {
+      "ref": "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-233",
+      "last_run_utc": "2027-01-02T07:49:00.667Z",
+      "score": 123233,
+      "sha256": "c1786b2bf42ba98c4999513e92eee017339c31772509d2c51c758b6faea69164",
+      "strict_row_updates": 0
+    },
+    {
+      "ref": "kavindamihiran/santa-2026-123-233-5-puzzle-families-explained",
+      "last_run_utc": "2027-01-02T07:44:58.770Z",
+      "score": 123233,
+      "sha256": "feec56120c5331f899fdc1bf7aa5c5869f18ec6339ce0be79329d99fd2450972",
+      "strict_row_updates": 0
+    }
+  ],
+  "unavailable_outputs": [
+    {
+      "ref": "navneetprabhat/santa-2026-beam-dictionary-explained",
+      "last_run_utc": "2027-01-02T08:37:02.877Z",
+      "reason": "Run log was available; no candidate CSV was published."
+    },
+    {
+      "ref": "katsudonchan/road-to-557th-123-233-santa-bronze-public-lab",
+      "last_run_utc": "2027-01-02T07:25:56.110Z",
+      "reason": "Run log was available; no candidate CSV was published."
+    },
+    {
+      "ref": "diimppul/santa-2026-c-compiler-dag-solver",
+      "last_run_utc": "2027-01-02T06:25:35.627Z",
+      "reason": "Kaggle returned no downloadable output files."
+    },
+    {
+      "ref": "dosssi4nzk/how-to-hit-123-233-verified-santa-2026-audit",
+      "last_run_utc": "2027-01-02T08:37:13.040Z",
+      "reason": "Kaggle kernels.get returned permission denied."
+    }
+  ],
+  "no_public_rows_adopted": true
+}

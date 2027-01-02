@@ -3,6 +3,9 @@
 Run and submission summaries live here. Exact hashes, scores, and replay
 records belong in evals; durable next steps belong in milestones.
 
+- 2027-01-02-wave267.md — public refresh and full cut-resynthesis found no
+  strict update; 45 provenance-cleared target IDs guide the next crossover pilot.
+
 - 2027-01-01-wave259-suffix-search.md — compact exact suffix enumeration found
   no shorter row; best frontier 60812628 completed at 123,518.
 - 2027-01-01-wave258-state-search.md — bounded-state pilot found no strict

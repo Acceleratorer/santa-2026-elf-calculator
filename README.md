@@ -1,3 +1,17 @@
+# Wave267 — 2027-01-02 frontier audit
+
+The exact-valid frontier remains **123,231** across 1,000 puzzles, and Kaggle
+submission **60867296** is COMPLETE at that score. Wave267's four public
+candidate CSVs and full 1,000-row cut-resynthesis search found no strict row
+update. Cong Lu leads at **117,976**, so 5,256 more savings are needed to pass.
+Top 1 has not been reached.
+
+The target-only CC0 lengths table flags 73 rows and 91 instructions of
+potential separation from our frontier; it contains no programs. Twenty-eight
+rows overlap unresolved provenance and are excluded from the next pilot.
+See [`evals/wave267-summary.json`](evals/wave267-summary.json) and
+[`research/WAVE267-RESULTS.md`](research/WAVE267-RESULTS.md).
+
 # Wave266 — 2027-01-02 one-row improvement and submission
 
 The exact-valid frontier is **123,231**; Kaggle submission **60867296** is

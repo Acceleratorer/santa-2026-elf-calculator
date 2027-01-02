@@ -1,4 +1,18 @@
-## Current status — 2027-01-02 Wave266
+## Current status — 2027-01-02 Wave267
+
+- Exact-valid local candidate: **123,231** across 1,000 puzzles; Kaggle
+  submission **60867296** is COMPLETE at the same score.
+- Cong Lu leads at **117,976**, leaving a **5,255-instruction gap**; 5,256
+  savings are needed to pass. Top 1 is not reached.
+- Wave267's fresh public refresh and full exact cut-resynthesis pass found no
+  strict update. A CC0 lengths-only table gives a 45-row provenance-cleared
+  target cohort for a distinct multi-graph crossover pilot.
+- Next: test cross-graph search on the cleared cohort; replay and source-audit
+  any candidate before submission.
+- Evidence: `evals/wave267-summary.json`, `evals/wave267-target-cohort.json`,
+  `research/WAVE267-RESULTS.md`, and `evals/leaderboard-refresh-20270102T1351Z.json`.
+
+## Previous status — 2027-01-02 Wave266
 
 - Exact-valid local candidate: **123,231** across 1,000 puzzles; Kaggle
   submission **60867296** is COMPLETE at the same score.

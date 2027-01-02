@@ -1,0 +1,30 @@
+{
+  "wave": 267,
+  "checked_at_utc": "2027-01-02T13:47:57Z",
+  "competition": "santa-2026",
+  "method": "exact cut resynthesis: scan 4-8 instruction spans with one live-out/unique-target value and synthesize it in one or two operations",
+  "input_path": "work\\wave266-public-refresh\\merged-current.csv",
+  "input_sha256": "7a10cff354e4700a8399fe0a28d356f7833739124576c4a22d02ae80945a8605",
+  "puzzles_sha256": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+  "output_path": "work\\wave267-native-idea\\candidate-all.csv",
+  "output_sha256": "7a10cff354e4700a8399fe0a28d356f7833739124576c4a22d02ae80945a8605",
+  "rows_scanned": 1000,
+  "window_range": [
+    4,
+    8
+  ],
+  "baseline_score": 123231,
+  "score": 123231,
+  "strict_row_updates": 0,
+  "instructions_saved": 0,
+  "valid": true,
+  "exact_replay": {
+    "valid_rows": 1000,
+    "invalid_rows": 0,
+    "missing_rows": 0,
+    "extra_rows": 0
+  },
+  "elapsed_seconds": 41.227,
+  "commands": "work/wave267-native-idea/commands.txt",
+  "result": "No candidate; output is byte-identical to the input frontier."
+}

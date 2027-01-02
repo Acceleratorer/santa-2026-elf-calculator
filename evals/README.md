@@ -1,4 +1,22 @@
-## Current status — 2027-01-02 (Wave266)
+## Current status — 2027-01-02 (Wave267)
+
+The exact-valid candidate remains **123,231** across 1,000 puzzles; Kaggle
+submission [60867296](submission-60867296.json) is COMPLETE at the same score.
+Cong Lu leads at **117,976** in the 13:51 UTC snapshot, so 5,255 instructions
+remain and 5,256 additional savings are needed to pass. Top 1 has not been
+reached.
+
+Wave267's four public CSVs and full 1,000-row exact cut-resynthesis pass found
+zero strict updates. A CC0 lengths-only table marks 73 rows shorter by 91
+instructions total; after excluding 28 IDs with unresolved baseline
+provenance, 45 target IDs remain. The table contains no programs. See
+[wave267-summary.json](wave267-summary.json),
+[wave267-public-refresh.json](wave267-public-refresh.json),
+[wave267-native-cut-resynthesis.json](wave267-native-cut-resynthesis.json),
+[wave267-target-cohort.json](wave267-target-cohort.json), and
+[leaderboard-refresh-20270102T1351Z.json](leaderboard-refresh-20270102T1351Z.json).
+
+## Previous status — 2027-01-02 (Wave266)
 
 The exact-valid candidate is **123,231**; Kaggle submission
 [60867296](submission-60867296.json) is COMPLETE at that score. Cong Lu leads

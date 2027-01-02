@@ -1,3 +1,18 @@
+## Current status — 2027-01-02 (Wave262)
+
+The exact-valid local candidate remains **123,233**; Kaggle submission
+[60855945](submission-60855945.json) is COMPLETE at that score. Cong Lu is
+still first at **117,976**, a **5,257-instruction gap**; 5,258 savings are
+needed to pass. Gnomes Alone moved to 118,833. Top 1 has not been reached.
+
+Wave262 exact-replayed four fresh public portfolios and found zero strict row
+updates. A separate official-input-only expression-DAG search found partial
+target decompositions for three high-savings IDs but no full row program.
+See [wave262-summary.json](wave262-summary.json),
+[wave262-public-refresh.json](wave262-public-refresh.json),
+[wave262-independent-synthesis.json](wave262-independent-synthesis.json), and
+[leaderboard snapshot](leaderboard-refresh-20270102T0846Z.json).
+
 ## Current status — 2027-01-02 (Wave261)
 
 Kaggle submission [60855945](submission-60855945.json) is COMPLETE at **123,233**;

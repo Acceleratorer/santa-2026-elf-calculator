@@ -1,21 +1,27 @@
-## Current status — 2027-01-02 Wave261
+## Current status — 2027-01-02 Wave262
 
 - Exact-valid local candidate: **123,233** across 1,000 puzzles; Kaggle
   submission **60855945** is COMPLETE at the same score.
 - Cong Lu leads at **117,976**, leaving a **5,257-instruction gap**; 5,258
   savings are needed to pass. Top 1 is not reached.
-- The 97-file public refresh, full-frontier peephole pass, bounded 3-to-2
-  rewrite over the 40 longest rows, and independent `scored_0399` search
-  through three helpers found no strict update.
+- Four fresh public portfolios exact-replayed valid and supplied no strict
+  row updates. The newest Alex Chilton output was unavailable at check time.
+- Official-input-only expression-DAG synthesis on `scored_0573`, `scored_0531`,
+  and `scored_0117` produced partial target decompositions but no complete row
+  program. Wave261's `scored_0399` search through three helpers also found no
+  construction.
 - All 105 rows that beat the previous 123,518 candidate by 285 instructions
   match Sanpier's output. Available artifacts do not establish row-level
   licenses; keep the rows as independent-search targets and regenerate any
   adopted replacement from official puzzle inputs or a verified licensed
   source.
-- Next: widen official-input-only synthesis beyond three helper operations and
-  pursue a different arithmetic value-generation basin. Require exact replay
-  and tracked source provenance before promoting new rows.
-- Evidence: `evals/wave261-summary.json`,
+- Next: broaden independent shared-DAG search beyond the depth-7 expression
+  pool and 15-operation root cap, then exact-replay any complete row and keep
+  per-row source provenance before promotion.
+- Evidence: `evals/wave262-summary.json`, `evals/wave262-public-refresh.json`,
+  `evals/wave262-independent-synthesis.json`, and
+  `evals/leaderboard-refresh-20270102T0846Z.json`.
+- Prior Wave261 evidence: `evals/wave261-summary.json`,
   `evals/submission-60855945.json`,
   `evals/leaderboard-refresh-20270102T0753Z.json`, and
   `evals/wave261-target-lengths.csv`.

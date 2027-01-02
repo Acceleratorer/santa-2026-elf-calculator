@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2027-01-02T08:39:00Z",
+  "method": "official-input-only expression DAG synthesis",
+  "candidate_programs": 0,
+  "complete_valid_rows": 0,
+  "source_constraint": "Only official puzzle starts and targets plus numeric row budgets were used; public and incumbent program instructions were not read.",
+  "expression_tree_depth": 7,
+  "root_instruction_cap": 15,
+  "results": [
+    {
+      "puzzle_id": "scored_0573",
+      "baseline_instructions": 168,
+      "public_target_budget": 159,
+      "target_count": 28,
+      "decomposable_targets": 1,
+      "expression_pool_values": 1202217,
+      "runtime_seconds": 126.1
+    },
+    {
+      "puzzle_id": "scored_0531",
+      "baseline_instructions": 172,
+      "public_target_budget": 163,
+      "target_count": 32,
+      "decomposable_targets": 9,
+      "expression_pool_values": 2744043,
+      "runtime_seconds": 359.0
+    },
+    {
+      "puzzle_id": "scored_0117",
+      "baseline_instructions": 173,
+      "public_target_budget": 164,
+      "target_count": 31,
+      "decomposable_targets": 5,
+      "expression_pool_values": 450617,
+      "runtime_seconds": 43.2
+    }
+  ],
+  "result": "Partial target decompositions only; no complete valid row program was found, so no portfolio replay or submission was possible.",
+  "scratch_report": "work/wave261-independent-synthesis/results.json"
+}

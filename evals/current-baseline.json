@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-02T07:53:03Z",
+  "checked_at_utc": "2027-01-02T08:46:16Z",
   "competition": "santa-2026",
   "scored_puzzles": 1000,
   "practice_puzzles": 200,
@@ -9,7 +9,7 @@
   "verified_local_score": 123233,
   "invalid_programs": 0,
   "top1_reached": false,
-  "latest_refresh": "evals/wave261-summary.json",
+  "latest_refresh": "evals/wave262-summary.json",
   "current_frontier": {
     "score": 123233,
     "output_path": "work/wave260-kernels/merged-current.csv",
@@ -102,11 +102,15 @@
       "evals/wave258-public-kernel-audit.json",
       "evals/wave261-summary.json",
       "evals/submission-60855945.json",
-      "evals/leaderboard-refresh-20270102T0753Z.json"
+      "evals/leaderboard-refresh-20270102T0753Z.json",
+      "evals/wave262-summary.json",
+      "evals/wave262-public-refresh.json",
+      "evals/wave262-independent-synthesis.json",
+      "evals/leaderboard-refresh-20270102T0846Z.json"
     ]
   },
   "latest_submission": {
-    "checked_at_utc": "2027-01-02T07:53:03Z",
+    "checked_at_utc": "2027-01-02T08:46:16Z",
     "competition": "santa-2026",
     "submission_ref": "60855945",
     "file": "best_now64.csv",
@@ -122,7 +126,7 @@
     "submitted_at_reported_by_kaggle": "2027-01-02T07:26:28.310000Z",
     "new_submission_this_wave": false,
     "top1": { "team": "Cong Lu", "score": 117976 },
-    "leaderboard_snapshot": "evals/leaderboard-refresh-20270102T0753Z.json",
+    "leaderboard_snapshot": "evals/leaderboard-refresh-20270102T0846Z.json",
     "verified_gap_to_top1": 5257,
     "instructions_needed_to_pass": 5258,
     "top1_reached": false
@@ -133,8 +137,8 @@
     "verified_gap": 5257,
     "instructions_needed_to_pass": 5258,
     "top1_reached": false,
-    "record": "evals/leaderboard-refresh-20270102T0753Z.json",
-    "checked_at_utc": "2027-01-02T07:53:03Z",
+    "record": "evals/leaderboard-refresh-20270102T0846Z.json",
+    "checked_at_utc": "2027-01-02T08:46:16Z",
     "refresh_status": "Kaggle CLI leaderboard query succeeded."
   },
   "public_candidate_replays": [
@@ -5870,5 +5874,21 @@
     "verified_gap_to_top1": 5257,
     "instructions_needed_to_pass": 5258,
     "shorter_rows_source_review": "105 rows match a Sanpier output; no row-level license mapping was found; rows remain unverified for reuse."
+  },
+  "latest_wave262": {
+    "summary": "evals/wave262-summary.json",
+    "public_refresh": "evals/wave262-public-refresh.json",
+    "independent_synthesis": "evals/wave262-independent-synthesis.json",
+    "leaderboard": "evals/leaderboard-refresh-20270102T0846Z.json",
+    "score": 123233,
+    "valid": true,
+    "strict_row_updates": 0,
+    "submission_id": "60855945",
+    "submission_status": "COMPLETE",
+    "top1_reached": false,
+    "verified_gap_to_top1": 5257,
+    "instructions_needed_to_pass": 5258,
+    "public_outputs": 4,
+    "independently_synthesized_complete_rows": 0
   }
 }
